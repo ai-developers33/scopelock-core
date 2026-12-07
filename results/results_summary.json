@@ -1,0 +1,568 @@
+{
+  "Full-Regen": {
+    "drift_free_pass": {
+      "mean": 67.97,
+      "std": 1.64,
+      "ci95": 1.44
+    },
+    "target_pass": {
+      "mean": 78.27,
+      "std": 1.69,
+      "ci95": 1.48
+    },
+    "collateral_drift": {
+      "mean": 27.23,
+      "std": 1.35,
+      "ci95": 1.18
+    },
+    "syntax_valid": {
+      "mean": 98.1,
+      "std": 0.58,
+      "ci95": 0.51
+    },
+    "local_pass": {
+      "mean": 66.67,
+      "std": 2.53,
+      "ci95": 2.22
+    },
+    "iface_pass": {
+      "mean": 69.27,
+      "std": 2.44,
+      "ci95": 2.14
+    },
+    "python_pass": {
+      "mean": 60.6,
+      "std": 3.36,
+      "ci95": 2.95
+    },
+    "sql_pass": {
+      "mean": 74.7,
+      "std": 2.54,
+      "ci95": 2.23
+    },
+    "iac_pass": {
+      "mean": 68.6,
+      "std": 4.17,
+      "ci95": 3.66
+    },
+    "decode_steps": {
+      "mean": 172.0,
+      "std": 0.0,
+      "ci95": 0.0
+    },
+    "editable_ratio": {
+      "mean": 100.0,
+      "std": 0.0,
+      "ci95": 0.0
+    },
+    "speedup": {
+      "mean": 1.0,
+      "std": 0.0,
+      "ci95": 0.0
+    },
+    "wilcoxon_p_vs_scopelock": 3.56108527215666e-77
+  },
+  "Prompt-Fence": {
+    "drift_free_pass": {
+      "mean": 78.0,
+      "std": 1.21,
+      "ci95": 1.06
+    },
+    "target_pass": {
+      "mean": 84.33,
+      "std": 0.73,
+      "ci95": 0.64
+    },
+    "collateral_drift": {
+      "mean": 17.23,
+      "std": 1.67,
+      "ci95": 1.46
+    },
+    "syntax_valid": {
+      "mean": 98.3,
+      "std": 0.52,
+      "ci95": 0.45
+    },
+    "local_pass": {
+      "mean": 78.6,
+      "std": 2.44,
+      "ci95": 2.14
+    },
+    "iface_pass": {
+      "mean": 77.4,
+      "std": 1.23,
+      "ci95": 1.08
+    },
+    "python_pass": {
+      "mean": 73.9,
+      "std": 1.92,
+      "ci95": 1.68
+    },
+    "sql_pass": {
+      "mean": 82.3,
+      "std": 1.2,
+      "ci95": 1.06
+    },
+    "iac_pass": {
+      "mean": 77.8,
+      "std": 3.29,
+      "ci95": 2.88
+    },
+    "decode_steps": {
+      "mean": 172.0,
+      "std": 0.0,
+      "ci95": 0.0
+    },
+    "editable_ratio": {
+      "mean": 100.0,
+      "std": 0.0,
+      "ci95": 0.0
+    },
+    "speedup": {
+      "mean": 1.0,
+      "std": 0.0,
+      "ci95": 0.0
+    },
+    "wilcoxon_p_vs_scopelock": 3.053435890295262e-61
+  },
+  "EfficientEdit-SD": {
+    "drift_free_pass": {
+      "mean": 69.27,
+      "std": 0.99,
+      "ci95": 0.87
+    },
+    "target_pass": {
+      "mean": 78.8,
+      "std": 0.69,
+      "ci95": 0.61
+    },
+    "collateral_drift": {
+      "mean": 26.13,
+      "std": 0.95,
+      "ci95": 0.84
+    },
+    "syntax_valid": {
+      "mean": 98.47,
+      "std": 0.25,
+      "ci95": 0.22
+    },
+    "local_pass": {
+      "mean": 69.73,
+      "std": 1.36,
+      "ci95": 1.19
+    },
+    "iface_pass": {
+      "mean": 68.8,
+      "std": 1.35,
+      "ci95": 1.18
+    },
+    "python_pass": {
+      "mean": 62.8,
+      "std": 2.54,
+      "ci95": 2.23
+    },
+    "sql_pass": {
+      "mean": 75.4,
+      "std": 1.39,
+      "ci95": 1.22
+    },
+    "iac_pass": {
+      "mean": 69.6,
+      "std": 2.86,
+      "ci95": 2.51
+    },
+    "decode_steps": {
+      "mean": 42.0,
+      "std": 0.0,
+      "ci95": 0.0
+    },
+    "editable_ratio": {
+      "mean": 100.0,
+      "std": 0.0,
+      "ci95": 0.0
+    },
+    "speedup": {
+      "mean": 4.1,
+      "std": 0.0,
+      "ci95": 0.0
+    },
+    "wilcoxon_p_vs_scopelock": 5.263112024135803e-77
+  },
+  "Unified-Diff-Patch": {
+    "drift_free_pass": {
+      "mean": 71.4,
+      "std": 2.43,
+      "ci95": 2.13
+    },
+    "target_pass": {
+      "mean": 74.27,
+      "std": 2.44,
+      "ci95": 2.14
+    },
+    "collateral_drift": {
+      "mean": 7.23,
+      "std": 0.95,
+      "ci95": 0.84
+    },
+    "syntax_valid": {
+      "mean": 88.97,
+      "std": 1.38,
+      "ci95": 1.21
+    },
+    "local_pass": {
+      "mean": 70.93,
+      "std": 3.11,
+      "ci95": 2.73
+    },
+    "iface_pass": {
+      "mean": 71.87,
+      "std": 3.76,
+      "ci95": 3.3
+    },
+    "python_pass": {
+      "mean": 67.1,
+      "std": 2.22,
+      "ci95": 1.95
+    },
+    "sql_pass": {
+      "mean": 75.4,
+      "std": 5.32,
+      "ci95": 4.66
+    },
+    "iac_pass": {
+      "mean": 71.7,
+      "std": 1.82,
+      "ci95": 1.6
+    },
+    "decode_steps": {
+      "mean": 65.33,
+      "std": 0.0,
+      "ci95": 0.0
+    },
+    "editable_ratio": {
+      "mean": 38.0,
+      "std": 0.0,
+      "ci95": 0.0
+    },
+    "speedup": {
+      "mean": 2.63,
+      "std": 0.0,
+      "ci95": 0.0
+    },
+    "wilcoxon_p_vs_scopelock": 9.956402486070733e-78
+  },
+  "Local-AST-Infill": {
+    "drift_free_pass": {
+      "mean": 49.33,
+      "std": 0.42,
+      "ci95": 0.37
+    },
+    "target_pass": {
+      "mean": 49.33,
+      "std": 0.42,
+      "ci95": 0.37
+    },
+    "collateral_drift": {
+      "mean": 0.0,
+      "std": 0.0,
+      "ci95": 0.0
+    },
+    "syntax_valid": {
+      "mean": 67.07,
+      "std": 0.25,
+      "ci95": 0.22
+    },
+    "local_pass": {
+      "mean": 98.33,
+      "std": 0.75,
+      "ci95": 0.65
+    },
+    "iface_pass": {
+      "mean": 0.33,
+      "std": 0.33,
+      "ci95": 0.29
+    },
+    "python_pass": {
+      "mean": 49.2,
+      "std": 0.76,
+      "ci95": 0.66
+    },
+    "sql_pass": {
+      "mean": 49.8,
+      "std": 0.84,
+      "ci95": 0.73
+    },
+    "iac_pass": {
+      "mean": 49.0,
+      "std": 0.5,
+      "ci95": 0.44
+    },
+    "decode_steps": {
+      "mean": 43.58,
+      "std": 0.0,
+      "ci95": 0.0
+    },
+    "editable_ratio": {
+      "mean": 24.45,
+      "std": 0.0,
+      "ci95": 0.0
+    },
+    "speedup": {
+      "mean": 3.95,
+      "std": 0.0,
+      "ci95": 0.0
+    },
+    "wilcoxon_p_vs_scopelock": 1.5873637496558387e-61
+  },
+  "ScopeLock": {
+    "drift_free_pass": {
+      "mean": 97.07,
+      "std": 0.89,
+      "ci95": 0.78
+    },
+    "target_pass": {
+      "mean": 97.07,
+      "std": 0.89,
+      "ci95": 0.78
+    },
+    "collateral_drift": {
+      "mean": 0.0,
+      "std": 0.0,
+      "ci95": 0.0
+    },
+    "syntax_valid": {
+      "mean": 98.57,
+      "std": 0.38,
+      "ci95": 0.34
+    },
+    "local_pass": {
+      "mean": 98.4,
+      "std": 1.3,
+      "ci95": 1.14
+    },
+    "iface_pass": {
+      "mean": 95.73,
+      "std": 1.16,
+      "ci95": 1.02
+    },
+    "python_pass": {
+      "mean": 96.9,
+      "std": 1.34,
+      "ci95": 1.18
+    },
+    "sql_pass": {
+      "mean": 96.6,
+      "std": 1.75,
+      "ci95": 1.53
+    },
+    "iac_pass": {
+      "mean": 97.7,
+      "std": 0.91,
+      "ci95": 0.8
+    },
+    "decode_steps": {
+      "mean": 72.39,
+      "std": 0.14,
+      "ci95": 0.13
+    },
+    "editable_ratio": {
+      "mean": 37.54,
+      "std": 0.08,
+      "ci95": 0.07
+    },
+    "speedup": {
+      "mean": 2.38,
+      "std": 0.0,
+      "ci95": 0.0
+    }
+  },
+  "ScopeLock-NoSigClosure": {
+    "drift_free_pass": {
+      "mean": 49.37,
+      "std": 0.52,
+      "ci95": 0.45
+    },
+    "target_pass": {
+      "mean": 49.37,
+      "std": 0.52,
+      "ci95": 0.45
+    },
+    "collateral_drift": {
+      "mean": 0.0,
+      "std": 0.0,
+      "ci95": 0.0
+    },
+    "syntax_valid": {
+      "mean": 67.17,
+      "std": 0.49,
+      "ci95": 0.43
+    },
+    "local_pass": {
+      "mean": 98.33,
+      "std": 0.85,
+      "ci95": 0.74
+    },
+    "iface_pass": {
+      "mean": 0.4,
+      "std": 0.37,
+      "ci95": 0.32
+    },
+    "python_pass": {
+      "mean": 49.6,
+      "std": 0.42,
+      "ci95": 0.37
+    },
+    "sql_pass": {
+      "mean": 49.8,
+      "std": 1.25,
+      "ci95": 1.1
+    },
+    "iac_pass": {
+      "mean": 48.7,
+      "std": 0.91,
+      "ci95": 0.8
+    },
+    "decode_steps": {
+      "mean": 43.58,
+      "std": 0.0,
+      "ci95": 0.0
+    },
+    "editable_ratio": {
+      "mean": 24.45,
+      "std": 0.0,
+      "ci95": 0.0
+    },
+    "speedup": {
+      "mean": 3.95,
+      "std": 0.0,
+      "ci95": 0.0
+    },
+    "wilcoxon_p_vs_scopelock": 4.020742824854415e-61
+  },
+  "ScopeLock-NoPushdownGate": {
+    "drift_free_pass": {
+      "mean": 83.93,
+      "std": 1.3,
+      "ci95": 1.14
+    },
+    "target_pass": {
+      "mean": 83.93,
+      "std": 1.3,
+      "ci95": 1.14
+    },
+    "collateral_drift": {
+      "mean": 0.0,
+      "std": 0.0,
+      "ci95": 0.0
+    },
+    "syntax_valid": {
+      "mean": 85.2,
+      "std": 1.14,
+      "ci95": 1.0
+    },
+    "local_pass": {
+      "mean": 86.73,
+      "std": 2.15,
+      "ci95": 1.89
+    },
+    "iface_pass": {
+      "mean": 81.13,
+      "std": 2.79,
+      "ci95": 2.45
+    },
+    "python_pass": {
+      "mean": 85.3,
+      "std": 3.01,
+      "ci95": 2.64
+    },
+    "sql_pass": {
+      "mean": 81.2,
+      "std": 1.68,
+      "ci95": 1.47
+    },
+    "iac_pass": {
+      "mean": 85.3,
+      "std": 2.17,
+      "ci95": 1.9
+    },
+    "decode_steps": {
+      "mean": 72.35,
+      "std": 0.16,
+      "ci95": 0.14
+    },
+    "editable_ratio": {
+      "mean": 37.51,
+      "std": 0.09,
+      "ci95": 0.08
+    },
+    "speedup": {
+      "mean": 2.38,
+      "std": 0.01,
+      "ci95": 0.0
+    },
+    "wilcoxon_p_vs_scopelock": 1.056366454485385e-45
+  },
+  "ScopeLock-NoHeaderProbe": {
+    "drift_free_pass": {
+      "mean": 81.9,
+      "std": 0.35,
+      "ci95": 0.3
+    },
+    "target_pass": {
+      "mean": 81.9,
+      "std": 0.35,
+      "ci95": 0.3
+    },
+    "collateral_drift": {
+      "mean": 0.0,
+      "std": 0.0,
+      "ci95": 0.0
+    },
+    "syntax_valid": {
+      "mean": 88.53,
+      "std": 0.22,
+      "ci95": 0.19
+    },
+    "local_pass": {
+      "mean": 98.67,
+      "std": 0.41,
+      "ci95": 0.36
+    },
+    "iface_pass": {
+      "mean": 65.13,
+      "std": 0.61,
+      "ci95": 0.53
+    },
+    "python_pass": {
+      "mean": 81.7,
+      "std": 0.84,
+      "ci95": 0.73
+    },
+    "sql_pass": {
+      "mean": 82.2,
+      "std": 0.76,
+      "ci95": 0.66
+    },
+    "iac_pass": {
+      "mean": 81.8,
+      "std": 0.45,
+      "ci95": 0.39
+    },
+    "decode_steps": {
+      "mean": 57.54,
+      "std": 0.0,
+      "ci95": 0.0
+    },
+    "editable_ratio": {
+      "mean": 32.46,
+      "std": 0.0,
+      "ci95": 0.0
+    },
+    "speedup": {
+      "mean": 2.99,
+      "std": 0.0,
+      "ci95": 0.0
+    },
+    "wilcoxon_p_vs_scopelock": 9.511608282927777e-21
+  }
+}

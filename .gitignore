@@ -5,3 +5,7 @@ __pycache__/
 *.pdf
 *.tex
 *.md
+!/README.md
+.venv/
+/reproduction/
+/scopelock_live_7b_results/

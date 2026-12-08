@@ -90,6 +90,11 @@ The [related-work matrix](docs/related_work.md) documents close optimization, co
 
 Use `notebooks/scopelock_v2_colab_t4.ipynb` for V2. The older notebook and `scopelock.experiments.live` are V1 paths. The V2 collector is `scopelock.experiments.v2_live` and must use the integrated proof-carrying pipeline.
 
+The exact reviewed nine-attempt development pilot has been launched in Colab.
+Complete raw export and independent record checking are pending; the manuscript
+does not report numerical V2 GPU results yet. See the current
+[acceptance ledger](docs/v2_acceptance.md) and [pilot limitations](docs/v2_pilot_limits.md).
+
 A frozen protocol must match the independently reviewed source, task contents, normative specifications, evaluators, model revisions and approved pilot scope. The main-campaign gate additionally requires public-data controls and the required audited baseline roles. Do not widen a pilot by editing its task list or budgets after approval.
 
 ```bash

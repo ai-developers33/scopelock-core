@@ -1,0 +1,28 @@
+{
+  "scope": "Actual preparation cells on CPU; default generation switch remained false",
+  "notebook_sha256": "ef4af751a6e1979b591992b0796c681c0f754f836bf65402849cf06bfd2f92e8",
+  "executed": [
+    {
+      "cell": 1,
+      "seconds": 12.893979029000093
+    },
+    {
+      "cell": 2,
+      "seconds": 15.93290614500006
+    },
+    {
+      "cell": 4,
+      "seconds": 0.00018257900001117378
+    },
+    {
+      "cell": 6,
+      "seconds": 0.0881012689999352
+    }
+  ],
+  "manifest_digest": "ae239f100d1005481382be4471f8876beee48cacd5013479172fe85b54557662",
+  "code_digest": "79e40e2d39639f0b592ee2a123be49dd8ff7ca257530394e05d0894e94f1306d",
+  "unique_tasks": 6,
+  "jobs_assigned": 36,
+  "attempts_present": 0,
+  "completed": true
+}

@@ -1,0 +1,21 @@
+{
+  "schema": "scopelock.decoder-fixed-tests.v1",
+  "evidence_kind": "authored_cpu_regressions_and_tiny_random_hf_callback_not_pretrained_inference",
+  "tests_run": 21,
+  "failures": 0,
+  "errors": 0,
+  "skips": 0,
+  "passed": true,
+  "files_sha256": {
+    "constrained_decoder.py": "fa1dd9df894f96c9536cb3d5f44873537299e7854db0143db844ce725647b0b9",
+    "dev_decode.py": "241902f83e4ce1fdfdd24fb39419bfcb1aad10328602ac7d3e922047a73d5b77"
+  },
+  "versions": {
+    "torch": "2.9.1+cpu",
+    "transformers": "4.57.3",
+    "xgrammar": "0.2.9",
+    "apache-tvm-ffi": "0.1.16",
+    "tokenizers": "0.22.2"
+  },
+  "scope": "JSON envelope; optional immutable single-line Python header token lock; Python AST/interface postchecks; SQL/IaC unsupported"
+}

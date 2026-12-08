@@ -1,0 +1,24 @@
+test_only_explicit_success_statuses_are_feasible (test_vc_fixes.SemanticCutUnknownRegressions.test_only_explicit_success_statuses_are_feasible) ... ok
+test_timeout_is_unknown_and_not_protected_conflict_or_feasible (test_vc_fixes.SemanticCutUnknownRegressions.test_timeout_is_unknown_and_not_protected_conflict_or_feasible) ... ok
+test_actual_global_constant_int_positive (test_vc_fixes.VCSoundnessRegressions.test_actual_global_constant_int_positive) ... ok
+test_all_five_original_false_proofs_are_blocked_in_both_backends (test_vc_fixes.VCSoundnessRegressions.test_all_five_original_false_proofs_are_blocked_in_both_backends) ... ok
+test_all_five_positive_controls_remain_provable (test_vc_fixes.VCSoundnessRegressions.test_all_five_positive_controls_remain_provable) ... ok
+test_all_three_rejection_controls_never_prove (test_vc_fixes.VCSoundnessRegressions.test_all_three_rejection_controls_never_prove) ... ok
+test_changed_actual_argument_global_is_not_hidden_by_same_shape (test_vc_fixes.VCSoundnessRegressions.test_changed_actual_argument_global_is_not_hidden_by_same_shape) ... ok
+test_every_call_is_checked_not_just_one_arity_projection (test_vc_fixes.VCSoundnessRegressions.test_every_call_is_checked_not_just_one_arity_projection) ... ok
+test_frozen_consumer_is_required (test_vc_fixes.VCSoundnessRegressions.test_frozen_consumer_is_required) ... ok
+test_invalid_python_binding_is_rejected_before_vc (test_vc_fixes.VCSoundnessRegressions.test_invalid_python_binding_is_rejected_before_vc) ... ok
+test_keyword_call_and_negative_literal_default_positive (test_vc_fixes.VCSoundnessRegressions.test_keyword_call_and_negative_literal_default_positive) ... ok
+test_literal_boolean_default_preserves_sort (test_vc_fixes.VCSoundnessRegressions.test_literal_boolean_default_preserves_sort) ... ok
+test_missing_call_does_not_invent_an_argument_projection (test_vc_fixes.VCSoundnessRegressions.test_missing_call_does_not_invent_an_argument_projection) ... ok
+test_nested_scope_with_shadowed_global_is_unknown (test_vc_fixes.VCSoundnessRegressions.test_nested_scope_with_shadowed_global_is_unknown) ... ok
+test_rvc_serializes_precise_proved_scope (test_vc_fixes.VCSoundnessRegressions.test_rvc_serializes_precise_proved_scope) ... ok
+test_unknown_bare_top_level_name_is_not_treated_as_inert (test_vc_fixes.VCSoundnessRegressions.test_unknown_bare_top_level_name_is_not_treated_as_inert) ... ok
+test_unknown_parameter_domain_is_not_inferred_from_annotation (test_vc_fixes.VCSoundnessRegressions.test_unknown_parameter_domain_is_not_inferred_from_annotation) ... ok
+test_unreachable_local_annotation_establishes_lexical_binding (test_vc_fixes.VCSoundnessRegressions.test_unreachable_local_annotation_establishes_lexical_binding) ... ok
+test_unsupported_unrelated_default_blocks_module_proof (test_vc_fixes.VCSoundnessRegressions.test_unsupported_unrelated_default_blocks_module_proof) ... ok
+
+----------------------------------------------------------------------
+Ran 19 tests in 0.689s
+
+OK

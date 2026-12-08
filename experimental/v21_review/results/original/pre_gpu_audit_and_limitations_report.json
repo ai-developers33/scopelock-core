@@ -1,0 +1,180 @@
+{
+  "dual_backend_proof_audit": [
+    {
+      "case": "valid_optional_default_zero",
+      "expected": "PROVED",
+      "force_symbolic": "PROVED",
+      "force_z3": "PROVED"
+    },
+    {
+      "case": "unused_dead_div_by_zero",
+      "expected": "VIOLATED",
+      "force_symbolic": "VIOLATED",
+      "force_z3": "VIOLATED"
+    },
+    {
+      "case": "changed_helper_body",
+      "expected": "VIOLATED",
+      "force_symbolic": "UNKNOWN",
+      "force_z3": "VIOLATED"
+    },
+    {
+      "case": "renamed_keyword_param",
+      "expected": "VIOLATED",
+      "force_symbolic": "VIOLATED",
+      "force_z3": "VIOLATED"
+    },
+    {
+      "case": "required_kwonly_param",
+      "expected": "VIOLATED",
+      "force_symbolic": "VIOLATED",
+      "force_z3": "VIOLATED"
+    },
+    {
+      "case": "unsupported_loop_construct",
+      "expected": "UNKNOWN",
+      "force_symbolic": "UNKNOWN",
+      "force_z3": "UNKNOWN"
+    }
+  ],
+  "small_instance_optimization_comparison": [
+    {
+      "instance": "1_Partitioned_Dynamic_And_Protected_Callers",
+      "lfp_feasible": false,
+      "static_mincut_region": [
+        "batch_target",
+        "fee"
+      ],
+      "static_mincut_misses_dynamic_caller": true,
+      "coupled_milp_region": [
+        "batch_target",
+        "dyn_proxy",
+        "fee"
+      ],
+      "coupled_milp_strategies": {
+        "fee": "compatible_adapter",
+        "dyn_proxy": "preserve_interface",
+        "batch_target": "preserve_interface"
+      },
+      "coupled_exhaustive_verified": true,
+      "exhaustive_feasible_count": 1
+    },
+    {
+      "instance": "2_Disjunctive_SQL_CoMutation_Redirection",
+      "static_mincut_region": [
+        "orders_clean",
+        "tax_ledger"
+      ],
+      "static_mincut_unsoundly_mutates_shared_producer": true,
+      "coupled_milp_region": [
+        "tax_ledger"
+      ],
+      "coupled_exhaustive_verified": true,
+      "exhaustive_feasible_count": 2
+    },
+    {
+      "instance": "3_Infeasible_Protected_Sink_Abstention",
+      "coupled_milp_feasible": false,
+      "coupled_milp_status": "INFEASIBLE_PROTECTED_CONFLICT",
+      "coupled_milp_region": [],
+      "infeasibility_reason": "No feasible edit region/mode satisfies disjunctive target clauses [('compute_fee',)] without violating protected observation sinks ['audit_invoice']"
+    },
+    {
+      "instance": "4_Candidate_Refuted_Single_Edge_Partitioned_Unlock",
+      "coupled_milp_region": [
+        "join_view",
+        "u1"
+      ],
+      "coupled_milp_strategies": {
+        "u1": "compatible_adapter",
+        "join_view": "preserve_interface"
+      },
+      "sibling_remained_frozen": true,
+      "coupled_exhaustive_verified": true
+    }
+  ],
+  "scalability_100_to_10k_loc": [
+    {
+      "target_loc": 100,
+      "actual_loc": 109,
+      "num_units": 13,
+      "num_edges": 34,
+      "selected_units_level_b": 1,
+      "level_b_cost": 60.0,
+      "conservative_lfp_cost": 97.0,
+      "pdg_extract_ms": 3.36,
+      "milp_optimize_ms": 4.43,
+      "cert_build_ms": 37.27,
+      "independent_verify_ms": 27.52,
+      "certificate_valid": true,
+      "certification_status": "CERTIFIED_PROVED"
+    },
+    {
+      "target_loc": 500,
+      "actual_loc": 505,
+      "num_units": 57,
+      "num_edges": 79,
+      "selected_units_level_b": 1,
+      "level_b_cost": 61.2,
+      "conservative_lfp_cost": 241.0,
+      "pdg_extract_ms": 13.45,
+      "milp_optimize_ms": 7.39,
+      "cert_build_ms": 73.32,
+      "independent_verify_ms": 147.64,
+      "certificate_valid": true,
+      "certification_status": "CERTIFIED_PROVED"
+    },
+    {
+      "target_loc": 1000,
+      "actual_loc": 1009,
+      "num_units": 113,
+      "num_edges": 134,
+      "selected_units_level_b": 1,
+      "level_b_cost": 61.56,
+      "conservative_lfp_cost": 433.0,
+      "pdg_extract_ms": 71.28,
+      "milp_optimize_ms": 19.89,
+      "cert_build_ms": 156.46,
+      "independent_verify_ms": 199.59,
+      "certificate_valid": true,
+      "certification_status": "CERTIFIED_PROVED"
+    },
+    {
+      "target_loc": 5000,
+      "actual_loc": 5005,
+      "num_units": 557,
+      "num_edges": 346,
+      "selected_units_level_b": 1,
+      "level_b_cost": 61.9,
+      "conservative_lfp_cost": 1873.0,
+      "pdg_extract_ms": 147.76,
+      "milp_optimize_ms": 136.97,
+      "cert_build_ms": 810.86,
+      "independent_verify_ms": 1115.48,
+      "certificate_valid": true,
+      "certification_status": "CERTIFIED_PROVED"
+    },
+    {
+      "target_loc": 10000,
+      "actual_loc": 10009,
+      "num_units": 1113,
+      "num_edges": 679,
+      "selected_units_level_b": 1,
+      "level_b_cost": 61.95,
+      "conservative_lfp_cost": 3649.0,
+      "pdg_extract_ms": 253.83,
+      "milp_optimize_ms": 361.22,
+      "cert_build_ms": 1859.42,
+      "independent_verify_ms": 2384.23,
+      "certificate_valid": true,
+      "certification_status": "CERTIFIED_PROVED"
+    }
+  ],
+  "explicit_remaining_limitations": {
+    "decidable_vc_fragment": "Formal PROVED cut-edge semantic equivalence is restricted to loop-free, recursion-free Python functions over total int/bool arithmetic and pure same-module helper inlining. Functions using loops, recursion, floating-point IEEE-754 rounding, strings, heap/container mutation, exceptions other than ZeroDivisionError, decorators, async/generators, variadic *args/**kwargs, or external library calls are conservatively classified as UNKNOWN (or TESTED when validated by isolated sandbox differential tests, never PROVED).",
+    "dynamic_python_typing": "Python type annotations are not enforced by the CPython runtime. While trusted_vc blocks newly introduced arithmetic on previously unconstrained polymorphic parameters, PROVED integer arithmetic identities assume callers supply int/bool domain values matching the function's static integer operators/annotations.",
+    "sql_and_iac_formal_semantics": "In SQL and HCL/Terraform, PROVED semantic preservation applies strictly to disconnected frozen CTEs/resources with zero transitive dependency on the authorized region. Connected downstream SQL CTEs and HCL blocks are validated against SQLite test instances and attribute resolution contracts and reported honestly as TESTED.",
+    "single_artifact_scope_vs_multifile_repos": "ScopeLock V2.1 analyzes and certifies single-file modules, multi-CTE SQL queries, and single-file HCL topologies. Official multi-file SWE-bench repository evaluation requires full repository Docker builds and cross-file import graph resolution and is therefore excluded rather than approximated with syntax-only proxies.",
+    "sandbox_threat_model": "Untrusted LLM code runs in a separate `python3 -I -B` subprocess in `/tmp` with scrubbed environment variables, RLIMIT caps, and CPython PEP 578 audit hooks blocking `/content/drive`, network sockets, and subprocess/ctypes calls. CPython audit hooks provide defense-in-depth against accidental or script-level file/credential access in Colab, not kernel-level container/VM isolation against CPython C-runtime 0-days."
+  }
+}

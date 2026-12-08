@@ -1,0 +1,359 @@
+{
+  "schema": "scopelock.decoder-audit.v1",
+  "evidence_kind": "authored_cpu_probes_and_source_inspection_not_llm_experiment",
+  "original_source_sha256": {
+    "constrained_decoder.py": "49bf0ef9860218da75d35f5e7569521a689f1e090363a5f979e124479091cf4b",
+    "gpu_baselines_and_runner.py": "1252377500def4861ba5576bedb7c64d8e1f6334892116b928e44f4a26b58275"
+  },
+  "verdict": {
+    "actual_inference_time_masking_hook_implemented": true,
+    "sound_generic_python_sql_iac_grammar_constraints": false,
+    "live_pretrained_generation_demonstrated_by_this_audit": false,
+    "rq4_ready": false
+  },
+  "findings": [
+    {
+      "id": "actual_token_mask_callback",
+      "confirmed": true,
+      "severity": "info",
+      "evidence_kind": "authored_cpu_probe",
+      "source_lines": [
+        "constrained_decoder.py:585-605",
+        "gpu_baselines_and_runner.py:212-218",
+        "gpu_baselines_and_runner.py:280-293"
+      ],
+      "details": {
+        "bad_closer_logit": "-inf",
+        "mask_applications": 1
+      }
+    },
+    {
+      "id": "all_masked_fails_open",
+      "confirmed": true,
+      "severity": "high",
+      "evidence_kind": "authored_cpu_probe",
+      "source_lines": [
+        "constrained_decoder.py:594-604"
+      ],
+      "details": {
+        "invalid_ids": [
+          0,
+          1,
+          2
+        ],
+        "returned_scores": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ]
+      }
+    },
+    {
+      "id": "model_vocab_tail_unmasked",
+      "confirmed": true,
+      "severity": "high",
+      "evidence_kind": "authored_cpu_probe",
+      "source_lines": [
+        "constrained_decoder.py:382-388",
+        "constrained_decoder.py:594-604"
+      ],
+      "details": {
+        "tokenizer_vocab": 3,
+        "score_width": 8,
+        "unmasked_ids": [
+          3,
+          4,
+          5,
+          6,
+          7
+        ]
+      }
+    },
+    {
+      "id": "unicode_prefix_disables_eos_and_grammar_checks",
+      "confirmed": true,
+      "severity": "high",
+      "evidence_kind": "authored_cpu_probe",
+      "source_lines": [
+        "constrained_decoder.py:464-473"
+      ],
+      "details": {
+        "prefix": "def f():\n    return \"\ufffd",
+        "invalid_ids": [
+          3
+        ],
+        "eos_allowed": true
+      }
+    },
+    {
+      "id": "lexical_acceptance_is_not_python_grammar",
+      "confirmed": true,
+      "severity": "high",
+      "evidence_kind": "authored_cpu_probe",
+      "source_lines": [
+        "constrained_decoder.py:158-166",
+        "constrained_decoder.py:261-350"
+      ],
+      "details": {
+        "source": "def f():\n    return +\n",
+        "python_syntax_error": true,
+        "eos_accepting": true
+      }
+    },
+    {
+      "id": "valid_one_line_function_cannot_terminate",
+      "confirmed": true,
+      "severity": "high",
+      "evidence_kind": "authored_cpu_probe",
+      "source_lines": [
+        "constrained_decoder.py:162-163",
+        "constrained_decoder.py:265-267"
+      ],
+      "details": {
+        "source": "def f(): return 1\n",
+        "python_ast_valid": true,
+        "eos_accepting": false
+      }
+    },
+    {
+      "id": "triple_quote_token_chunk_inconsistency",
+      "confirmed": true,
+      "severity": "high",
+      "evidence_kind": "authored_cpu_probe",
+      "source_lines": [
+        "constrained_decoder.py:205",
+        "constrained_decoder.py:232-235"
+      ],
+      "details": {
+        "initial_inside_triple_quote": true,
+        "after_two_closing_quotes": {
+          "domain": "python",
+          "stack": [],
+          "in_single": false,
+          "in_double": false,
+          "in_triple_single": false,
+          "in_triple_double": false,
+          "in_line_comment": false,
+          "escaped": false,
+          "at_line_start": false,
+          "current_indent": 4,
+          "expect_indent_gt": null,
+          "seen_header_newline": true,
+          "seen_body_token": true,
+          "seen_root_opener": false,
+          "closed_root_block": false,
+          "tail_window": "def f():\n    \"\"\"doc\"\""
+        }
+      }
+    },
+    {
+      "id": "header_prefix_return_skips_grammar_check",
+      "confirmed": true,
+      "severity": "high",
+      "evidence_kind": "authored_cpu_probe",
+      "source_lines": [
+        "constrained_decoder.py:494-516"
+      ],
+      "details": {
+        "invalid_indentation_token_allowed": true,
+        "token": "def f():\nreturn 1\n"
+      }
+    },
+    {
+      "id": "declared_global_name_not_enforced_across_tokens",
+      "confirmed": true,
+      "severity": "high",
+      "evidence_kind": "authored_cpu_probe",
+      "source_lines": [
+        "constrained_decoder.py:566-573"
+      ],
+      "details": {
+        "prefix": "def f():\n    global",
+        "candidate_piece": " SECRET",
+        "allowed": true
+      }
+    },
+    {
+      "id": "valid_sql_aggregate_suffix_rejected",
+      "confirmed": true,
+      "severity": "high",
+      "evidence_kind": "authored_cpu_probe",
+      "source_lines": [
+        "constrained_decoder.py:207-208",
+        "constrained_decoder.py:335-346",
+        "constrained_decoder.py:485-492"
+      ],
+      "details": {
+        "prefix": "SELECT COUNT(*)",
+        "valid_continuation": " FROM t;",
+        "masked": true,
+        "eos_allowed": true
+      }
+    },
+    {
+      "id": "full_sql_baseline_cannot_generate_after_first_cte",
+      "confirmed": true,
+      "severity": "high",
+      "evidence_kind": "authored_cpu_probe",
+      "source_lines": [
+        "constrained_decoder.py:457-460",
+        "constrained_decoder.py:485-492",
+        "gpu_baselines_and_runner.py:382-387"
+      ],
+      "details": {
+        "masked_final_select": true
+      }
+    },
+    {
+      "id": "invalid_prefix_not_rejected",
+      "confirmed": true,
+      "severity": "high",
+      "evidence_kind": "authored_cpu_probe",
+      "source_lines": [
+        "constrained_decoder.py:477-483"
+      ],
+      "details": {
+        "prefix": "def f():\n    return 11111111111111111111\n)",
+        "eos_allowed": true
+      }
+    },
+    {
+      "id": "missing_hole_output_silently_copies_original",
+      "confirmed": true,
+      "severity": "high",
+      "evidence_kind": "authored_cpu_probe",
+      "source_lines": [
+        "constrained_decoder.py:691-703"
+      ],
+      "details": {
+        "output": "def f():\n    return 1\n",
+        "validity": {
+          "0": true
+        }
+      }
+    },
+    {
+      "id": "invalid_hole_is_returned_with_ignored_validity",
+      "confirmed": true,
+      "severity": "high",
+      "evidence_kind": "authored_cpu_probe",
+      "source_lines": [
+        "constrained_decoder.py:694-703",
+        "gpu_baselines_and_runner.py:299-300"
+      ],
+      "details": {
+        "output": "def f():\n    return (\n",
+        "validity": {
+          "0": false
+        }
+      }
+    },
+    {
+      "id": "generation_path_accepts_zero_callback_stub",
+      "confirmed": true,
+      "severity": "high",
+      "evidence_kind": "authored_cpu_probe",
+      "source_lines": [
+        "gpu_baselines_and_runner.py:196-223",
+        "gpu_baselines_and_runner.py:292-300"
+      ],
+      "details": {
+        "generator": "explicit_test_stub_not_model",
+        "callbacks": [
+          0
+        ],
+        "returned_source": "def f():\n    return 1\n",
+        "reported_tokens": 1
+      }
+    },
+    {
+      "id": "diff_patcher_ignores_removal_content",
+      "confirmed": true,
+      "severity": "high",
+      "evidence_kind": "authored_cpu_probe",
+      "source_lines": [
+        "gpu_baselines_and_runner.py:137-164"
+      ],
+      "details": {
+        "patched": "a = 99\nb = 2\n"
+      }
+    },
+    {
+      "id": "rq4_ablation_confounded",
+      "confirmed": true,
+      "severity": "high",
+      "evidence_kind": "source_inspection",
+      "source_lines": [
+        "gpu_baselines_and_runner.py:411-424",
+        "gpu_baselines_and_runner.py:299"
+      ],
+      "details": {
+        "no_token_mask_ablation_also_disables_dependency_masks": true,
+        "also_disables_post_generation_sanitizer": true
+      }
+    },
+    {
+      "id": "unequal_generation_budgets_and_omitted_probes",
+      "confirmed": true,
+      "severity": "high",
+      "evidence_kind": "source_inspection",
+      "source_lines": [
+        "gpu_baselines_and_runner.py:233",
+        "gpu_baselines_and_runner.py:292",
+        "gpu_baselines_and_runner.py:338-360",
+        "gpu_baselines_and_runner.py:419-435"
+      ],
+      "details": {
+        "full_regeneration_cap": 512,
+        "diff_cap": 256,
+        "localized_per_hole_cap": "max(96,min(384,len(original_hole)//2+96))",
+        "scopelock_iterations": 3,
+        "aggregate_cap": null,
+        "signature_probe_tokens_in_reported_total": false
+      }
+    },
+    {
+      "id": "raw_trace_and_termination_evidence_missing",
+      "confirmed": true,
+      "severity": "high",
+      "evidence_kind": "source_inspection",
+      "source_lines": [
+        "gpu_baselines_and_runner.py:219-223",
+        "gpu_baselines_and_runner.py:293-300",
+        "gpu_baselines_and_runner.py:558-594",
+        "cells/09.py:120-133"
+      ],
+      "details": {
+        "returned_records_omit_raw_prompts": true,
+        "omit_output_token_ids": true,
+        "omit_per_step_mask_counts": true,
+        "failed_call_exceptions_can_abort_campaign_without_terminal_row": true,
+        "no_final_eos_or_accepting_state_check": true
+      }
+    },
+    {
+      "id": "mutable_revision_fallback",
+      "confirmed": true,
+      "severity": "high",
+      "evidence_kind": "source_inspection",
+      "source_lines": [
+        "gpu_baselines_and_runner.py:38-43",
+        "cells/09.py:91-110",
+        "cells/09.py:47-49"
+      ],
+      "details": {
+        "on_any_revision_load_exception_uses_latest": true,
+        "checkpoint_key_omits_resolved_revision": true
+      }
+    }
+  ],
+  "recommended_fixes": [
+    "Fail closed for all-inadmissible states, unknown tokenizer bytes, padded vocabulary and invalid prefixes.",
+    "Use a pinned established token-byte grammar engine or explicitly bounded supported grammar; do not label lexical balancing as generic language grammar.",
+    "Check every callback/final token and require explicit accepting EOS; reject incomplete or unauthorized holes instead of repairing them silently.",
+    "Compare identical prompt/context/aggregate budgets and isolate token masking from dependency masking and assembly processing.",
+    "Persist raw per-call prompts, token IDs, masks, terminal failures and resolved immutable identities."
+  ]
+}

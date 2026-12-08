@@ -1,0 +1,47 @@
+{
+  "prepared_task_count": 225,
+  "prepared_unique_model_inputs": 225,
+  "unique_groups": {
+    "public": 184,
+    "synthetic": 3
+  },
+  "counts": [
+    {
+      "kind": "public",
+      "domain": "python",
+      "split": "dev",
+      "tasks": 31
+    },
+    {
+      "kind": "public",
+      "domain": "python",
+      "split": "eval",
+      "tasks": 154
+    },
+    {
+      "kind": "synthetic",
+      "domain": "iac",
+      "split": "dev",
+      "tasks": 6
+    },
+    {
+      "kind": "synthetic",
+      "domain": "python",
+      "split": "dev",
+      "tasks": 24
+    },
+    {
+      "kind": "synthetic",
+      "domain": "sql",
+      "split": "dev",
+      "tasks": 10
+    }
+  ],
+  "preparation_events": {
+    "PREPARED_NOT_EVALUATED": 185,
+    "EXCLUDED_PREDECLARED_CAP": 84
+  },
+  "group_separation_error": null,
+  "main_eligible_count": 0,
+  "code_changed_during_preparation": false
+}

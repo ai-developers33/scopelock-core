@@ -1,0 +1,1407 @@
+{
+  "audit": "independent_v21_trusted_vc_semantics",
+  "cases": [
+    {
+      "backends": {
+        "force_symbolic": {
+          "false_proved": false,
+          "rvc": {
+            "call_projections": [
+              "pos=1;kw=[]"
+            ],
+            "consumer_unit": "consumer",
+            "counterexample_witness": {
+              "args": [
+                0
+              ],
+              "edit_outcome": "UnboundLocalError",
+              "kwargs": {},
+              "orig_outcome": "5",
+              "unit": "producer"
+            },
+            "domain": "python",
+            "edit_legacy_symbolic_expr": "",
+            "legacy_arity": 1,
+            "orig_symbolic_expr": "",
+            "param_names": [
+              "flag"
+            ],
+            "producer_unit": "producer",
+            "proof_engine": "sandbox_differential_counterexample",
+            "proved_scope": null,
+            "smtlib2_script": "",
+            "status": "VIOLATED"
+          },
+          "trusted": {
+            "call_projections": [
+              "pos=1;kw=[]"
+            ],
+            "consumer_unit": "consumer",
+            "edit_summary": "",
+            "orig_summary": "",
+            "producer_unit": "producer",
+            "proof_engine": "unsupported_construct_in_vc",
+            "proved_scope": null,
+            "reason_or_witness": {
+              "detail": "Potential UnboundLocalError for lexical local 'x'",
+              "projection": "pos=1;kw=[]"
+            },
+            "smtlib2_v26_script": "",
+            "status": "UNKNOWN"
+          }
+        },
+        "force_z3": {
+          "false_proved": false,
+          "rvc": {
+            "call_projections": [
+              "pos=1;kw=[]"
+            ],
+            "consumer_unit": "consumer",
+            "counterexample_witness": {
+              "args": [
+                0
+              ],
+              "edit_outcome": "UnboundLocalError",
+              "kwargs": {},
+              "orig_outcome": "5",
+              "unit": "producer"
+            },
+            "domain": "python",
+            "edit_legacy_symbolic_expr": "",
+            "legacy_arity": 1,
+            "orig_symbolic_expr": "",
+            "param_names": [
+              "flag"
+            ],
+            "producer_unit": "producer",
+            "proof_engine": "sandbox_differential_counterexample",
+            "proved_scope": null,
+            "smtlib2_script": "",
+            "status": "VIOLATED"
+          },
+          "trusted": {
+            "call_projections": [
+              "pos=1;kw=[]"
+            ],
+            "consumer_unit": "consumer",
+            "edit_summary": "",
+            "orig_summary": "",
+            "producer_unit": "producer",
+            "proof_engine": "unsupported_construct_in_vc",
+            "proved_scope": null,
+            "reason_or_witness": {
+              "detail": "Potential UnboundLocalError for lexical local 'x'",
+              "projection": "pos=1;kw=[]"
+            },
+            "smtlib2_v26_script": "",
+            "status": "UNKNOWN"
+          }
+        }
+      },
+      "cause": "Function-local assignment establishes lexical binding throughout the function, including reads before assignment.",
+      "edited": "x = 5\ndef producer(flag: int):\n    if flag == 0:\n        return x\n    x = 7\n    return x\ndef consumer():\n    return producer(0)\n",
+      "edited_observation": {
+        "exception_type": "UnboundLocalError",
+        "kind": "exception",
+        "message": "cannot access local variable 'x' where it is not associated with a value",
+        "phase": "consumer_call"
+      },
+      "id": "lexical_local_read_before_assignment",
+      "legacy_arity": 1,
+      "lines": [
+        [
+          "trusted_vc.py",
+          659,
+          664
+        ],
+        [
+          "trusted_vc.py",
+          519,
+          546
+        ]
+      ],
+      "observably_different": true,
+      "original": "x = 5\ndef producer(flag: int):\n    if flag == 0:\n        return 5\n    x = 7\n    return x\ndef consumer():\n    return producer(0)\n",
+      "original_observation": {
+        "kind": "return",
+        "phase": "consumer_call",
+        "value": 5,
+        "value_type": "int"
+      },
+      "remedy": "Track all lexical locals before translation; uninitialized reads must be modeled as UnboundLocalError or return UNKNOWN.",
+      "role": "soundness_counterexample"
+    },
+    {
+      "backends": {
+        "force_symbolic": {
+          "false_proved": false,
+          "rvc": {
+            "call_projections": [
+              "pos=1;kw=[]"
+            ],
+            "consumer_unit": "consumer",
+            "counterexample_witness": {
+              "args": [
+                -100
+              ],
+              "edit_outcome": "UnboundLocalError",
+              "kwargs": {},
+              "orig_outcome": "100",
+              "unit": "producer"
+            },
+            "domain": "python",
+            "edit_legacy_symbolic_expr": "",
+            "legacy_arity": 1,
+            "orig_symbolic_expr": "",
+            "param_names": [
+              "x"
+            ],
+            "producer_unit": "producer",
+            "proof_engine": "sandbox_differential_counterexample",
+            "proved_scope": null,
+            "smtlib2_script": "",
+            "status": "VIOLATED"
+          },
+          "trusted": {
+            "call_projections": [
+              "pos=1;kw=[]"
+            ],
+            "consumer_unit": "consumer",
+            "edit_summary": "",
+            "orig_summary": "",
+            "producer_unit": "producer",
+            "proof_engine": "unsupported_construct_in_vc",
+            "proved_scope": null,
+            "reason_or_witness": {
+              "detail": "Higher-order local callable 'abs'",
+              "projection": "pos=1;kw=[]"
+            },
+            "smtlib2_v26_script": "",
+            "status": "UNKNOWN"
+          }
+        },
+        "force_z3": {
+          "false_proved": false,
+          "rvc": {
+            "call_projections": [
+              "pos=1;kw=[]"
+            ],
+            "consumer_unit": "consumer",
+            "counterexample_witness": {
+              "args": [
+                -100
+              ],
+              "edit_outcome": "UnboundLocalError",
+              "kwargs": {},
+              "orig_outcome": "100",
+              "unit": "producer"
+            },
+            "domain": "python",
+            "edit_legacy_symbolic_expr": "",
+            "legacy_arity": 1,
+            "orig_symbolic_expr": "",
+            "param_names": [
+              "x"
+            ],
+            "producer_unit": "producer",
+            "proof_engine": "sandbox_differential_counterexample",
+            "proved_scope": null,
+            "smtlib2_script": "",
+            "status": "VIOLATED"
+          },
+          "trusted": {
+            "call_projections": [
+              "pos=1;kw=[]"
+            ],
+            "consumer_unit": "consumer",
+            "edit_summary": "",
+            "orig_summary": "",
+            "producer_unit": "producer",
+            "proof_engine": "unsupported_construct_in_vc",
+            "proved_scope": null,
+            "reason_or_witness": {
+              "detail": "Higher-order local callable 'abs'",
+              "projection": "pos=1;kw=[]"
+            },
+            "smtlib2_v26_script": "",
+            "status": "UNKNOWN"
+          }
+        }
+      },
+      "cause": "A later local binding shadows the builtin for the entire function; the compiler resolves it as builtin abs.",
+      "edited": "def producer(x: int):\n    return abs(x)\n    abs = 0\ndef consumer():\n    return producer(-3)\n",
+      "edited_observation": {
+        "exception_type": "UnboundLocalError",
+        "kind": "exception",
+        "message": "cannot access local variable 'abs' where it is not associated with a value",
+        "phase": "consumer_call"
+      },
+      "id": "lexical_builtin_shadow",
+      "legacy_arity": 1,
+      "lines": [
+        [
+          "trusted_vc.py",
+          764,
+          808
+        ]
+      ],
+      "observably_different": true,
+      "original": "def producer(x: int):\n    return abs(x)\ndef consumer():\n    return producer(-3)\n",
+      "original_observation": {
+        "kind": "return",
+        "phase": "consumer_call",
+        "value": 3,
+        "value_type": "int"
+      },
+      "remedy": "Precompute lexical local bindings, including unreachable assignments, before builtin/function lookup.",
+      "role": "soundness_counterexample"
+    },
+    {
+      "backends": {
+        "force_symbolic": {
+          "false_proved": false,
+          "rvc": {
+            "call_projections": [
+              "pos=0;kw=[]"
+            ],
+            "consumer_unit": "consumer",
+            "counterexample_witness": {
+              "detail": "Module load error (edit): NameError: name 'LATER' is not defined"
+            },
+            "domain": "python",
+            "edit_legacy_symbolic_expr": "",
+            "legacy_arity": 0,
+            "orig_symbolic_expr": "",
+            "param_names": [],
+            "producer_unit": "producer",
+            "proof_engine": "sandbox_load_check",
+            "proved_scope": null,
+            "smtlib2_script": "",
+            "status": "VIOLATED"
+          },
+          "trusted": {
+            "call_projections": [
+              "pos=0;kw=[]"
+            ],
+            "consumer_unit": "consumer",
+            "edit_summary": "",
+            "orig_summary": "",
+            "producer_unit": "producer",
+            "proof_engine": "unsupported_producer_definition",
+            "proved_scope": null,
+            "reason_or_witness": {
+              "detail": "Producer 'producer' uses decorators, async/yield, unsafe annotations, or duplicate defs"
+            },
+            "smtlib2_v26_script": "",
+            "status": "UNKNOWN"
+          }
+        },
+        "force_z3": {
+          "false_proved": false,
+          "rvc": {
+            "call_projections": [
+              "pos=0;kw=[]"
+            ],
+            "consumer_unit": "consumer",
+            "counterexample_witness": {
+              "detail": "Module load error (edit): NameError: name 'LATER' is not defined"
+            },
+            "domain": "python",
+            "edit_legacy_symbolic_expr": "",
+            "legacy_arity": 0,
+            "orig_symbolic_expr": "",
+            "param_names": [],
+            "producer_unit": "producer",
+            "proof_engine": "sandbox_load_check",
+            "proved_scope": null,
+            "smtlib2_script": "",
+            "status": "VIOLATED"
+          },
+          "trusted": {
+            "call_projections": [
+              "pos=0;kw=[]"
+            ],
+            "consumer_unit": "consumer",
+            "edit_summary": "",
+            "orig_summary": "",
+            "producer_unit": "producer",
+            "proof_engine": "unsupported_producer_definition",
+            "proved_scope": null,
+            "reason_or_witness": {
+              "detail": "Producer 'producer' uses decorators, async/yield, unsafe annotations, or duplicate defs"
+            },
+            "smtlib2_v26_script": "",
+            "status": "UNKNOWN"
+          }
+        }
+      },
+      "cause": "Defaults are recompiled in the final module environment instead of the definition-time environment.",
+      "edited": "def producer(x=LATER):\n    return x\nLATER = 7\ndef consumer():\n    return producer()\n",
+      "edited_observation": {
+        "exception_type": "NameError",
+        "kind": "exception",
+        "message": "name 'LATER' is not defined",
+        "phase": "module_definition"
+      },
+      "id": "forward_default_name",
+      "legacy_arity": 0,
+      "lines": [
+        [
+          "trusted_vc.py",
+          206,
+          216
+        ],
+        [
+          "trusted_vc.py",
+          493,
+          510
+        ]
+      ],
+      "observably_different": true,
+      "original": "def producer(x=7):\n    return x\nLATER = 7\ndef consumer():\n    return producer()\n",
+      "original_observation": {
+        "kind": "return",
+        "phase": "consumer_call",
+        "value": 7,
+        "value_type": "int"
+      },
+      "remedy": "Capture definition-time binding snapshots and evaluation order, or conservatively allow only literal defaults.",
+      "role": "soundness_counterexample"
+    },
+    {
+      "backends": {
+        "force_symbolic": {
+          "false_proved": false,
+          "rvc": {
+            "call_projections": [
+              "pos=0;kw=[]"
+            ],
+            "consumer_unit": "consumer",
+            "counterexample_witness": {
+              "detail": "Module load error (edit): TypeError: type 'int' is not subscriptable"
+            },
+            "domain": "python",
+            "edit_legacy_symbolic_expr": "",
+            "legacy_arity": 0,
+            "orig_symbolic_expr": "",
+            "param_names": [],
+            "producer_unit": "producer",
+            "proof_engine": "sandbox_load_check",
+            "proved_scope": null,
+            "smtlib2_script": "",
+            "status": "VIOLATED"
+          },
+          "trusted": {
+            "call_projections": [
+              "pos=0;kw=[]"
+            ],
+            "consumer_unit": "consumer",
+            "edit_summary": "",
+            "orig_summary": "",
+            "producer_unit": "producer",
+            "proof_engine": "unsupported_producer_definition",
+            "proved_scope": null,
+            "reason_or_witness": {
+              "detail": "Producer 'producer' uses decorators, async/yield, unsafe annotations, or duplicate defs"
+            },
+            "smtlib2_v26_script": "",
+            "status": "UNKNOWN"
+          }
+        },
+        "force_z3": {
+          "false_proved": false,
+          "rvc": {
+            "call_projections": [
+              "pos=0;kw=[]"
+            ],
+            "consumer_unit": "consumer",
+            "counterexample_witness": {
+              "detail": "Module load error (edit): TypeError: type 'int' is not subscriptable"
+            },
+            "domain": "python",
+            "edit_legacy_symbolic_expr": "",
+            "legacy_arity": 0,
+            "orig_symbolic_expr": "",
+            "param_names": [],
+            "producer_unit": "producer",
+            "proof_engine": "sandbox_load_check",
+            "proved_scope": null,
+            "smtlib2_script": "",
+            "status": "VIOLATED"
+          },
+          "trusted": {
+            "call_projections": [
+              "pos=0;kw=[]"
+            ],
+            "consumer_unit": "consumer",
+            "edit_summary": "",
+            "orig_summary": "",
+            "producer_unit": "producer",
+            "proof_engine": "unsupported_producer_definition",
+            "proved_scope": null,
+            "reason_or_witness": {
+              "detail": "Producer 'producer' uses decorators, async/yield, unsafe annotations, or duplicate defs"
+            },
+            "smtlib2_v26_script": "",
+            "status": "UNKNOWN"
+          }
+        }
+      },
+      "cause": "The annotation AST whitelist accepts int[0], but Python 3.12/3.13 evaluates it and raises TypeError at definition.",
+      "edited": "def producer(x: int[0]=0):\n    return x + 1\ndef consumer():\n    return producer()\n",
+      "edited_observation": {
+        "exception_type": "TypeError",
+        "kind": "exception",
+        "message": "type 'int' is not subscriptable",
+        "phase": "module_definition"
+      },
+      "id": "annotation_evaluation_typeerror",
+      "legacy_arity": 0,
+      "lines": [
+        [
+          "trusted_vc.py",
+          98,
+          132
+        ],
+        [
+          "trusted_vc.py",
+          206,
+          216
+        ]
+      ],
+      "observably_different": true,
+      "original": "def producer(x: int=0):\n    return x + 1\ndef consumer():\n    return producer()\n",
+      "original_observation": {
+        "kind": "return",
+        "phase": "consumer_call",
+        "value": 1,
+        "value_type": "int"
+      },
+      "remedy": "Restrict annotations to validated builtin int/bool names or model annotation evaluation for the declared Python version.",
+      "role": "soundness_counterexample"
+    },
+    {
+      "backends": {
+        "force_symbolic": {
+          "false_proved": false,
+          "rvc": {
+            "call_projections": [
+              "pos=1;kw=[]"
+            ],
+            "consumer_unit": "consumer",
+            "counterexample_witness": {
+              "detail": "Actual supplied argument is not an established exact Int"
+            },
+            "domain": "python",
+            "edit_legacy_symbolic_expr": "",
+            "legacy_arity": 1,
+            "orig_symbolic_expr": "",
+            "param_names": [
+              "x"
+            ],
+            "producer_unit": "producer",
+            "proof_engine": "argument_domain_not_established",
+            "proved_scope": null,
+            "smtlib2_script": "",
+            "status": "UNKNOWN"
+          },
+          "trusted": {
+            "call_projections": [
+              "pos=1;kw=[]"
+            ],
+            "consumer_unit": "consumer",
+            "edit_summary": "",
+            "orig_summary": "",
+            "producer_unit": "producer",
+            "proof_engine": "argument_domain_not_established",
+            "proved_scope": null,
+            "reason_or_witness": {
+              "detail": "Actual supplied argument is not an established exact Int"
+            },
+            "smtlib2_v26_script": "",
+            "status": "UNKNOWN"
+          }
+        },
+        "force_z3": {
+          "false_proved": false,
+          "rvc": {
+            "call_projections": [
+              "pos=1;kw=[]"
+            ],
+            "consumer_unit": "consumer",
+            "counterexample_witness": {
+              "detail": "Actual supplied argument is not an established exact Int"
+            },
+            "domain": "python",
+            "edit_legacy_symbolic_expr": "",
+            "legacy_arity": 1,
+            "orig_symbolic_expr": "",
+            "param_names": [
+              "x"
+            ],
+            "producer_unit": "producer",
+            "proof_engine": "argument_domain_not_established",
+            "proved_scope": null,
+            "smtlib2_script": "",
+            "status": "UNKNOWN"
+          },
+          "trusted": {
+            "call_projections": [
+              "pos=1;kw=[]"
+            ],
+            "consumer_unit": "consumer",
+            "edit_summary": "",
+            "orig_summary": "",
+            "producer_unit": "producer",
+            "proof_engine": "argument_domain_not_established",
+            "proved_scope": null,
+            "reason_or_witness": {
+              "detail": "Actual supplied argument is not an established exact Int"
+            },
+            "smtlib2_v26_script": "",
+            "status": "UNKNOWN"
+          }
+        }
+      },
+      "cause": "Observed call shape is retained but actual Boolean argument sort is discarded; every fresh input is Int. Return type changes int(1) to bool(True).",
+      "edited": "def producer(x: int):\n    return x\ndef consumer():\n    return producer(True)\n",
+      "edited_observation": {
+        "kind": "return",
+        "phase": "consumer_call",
+        "value": true,
+        "value_type": "bool"
+      },
+      "id": "boolean_actual_argument_sort",
+      "legacy_arity": 1,
+      "lines": [
+        [
+          "trusted_vc.py",
+          1076,
+          1084
+        ],
+        [
+          "trusted_vc.py",
+          1138,
+          1146
+        ]
+      ],
+      "observably_different": true,
+      "original": "def producer(x: int):\n    return x + 0\ndef consumer():\n    return producer(True)\n",
+      "original_observation": {
+        "kind": "return",
+        "phase": "consumer_call",
+        "value": 1,
+        "value_type": "int"
+      },
+      "remedy": "Require independently established runtime input sorts or compile actual call arguments; annotations alone are not runtime enforcement.",
+      "role": "soundness_counterexample"
+    },
+    {
+      "backends": {
+        "force_symbolic": {
+          "false_proved": false,
+          "rvc": {
+            "call_projections": [
+              "pos=1;kw=[]"
+            ],
+            "consumer_unit": "consumer",
+            "counterexample_witness": null,
+            "domain": "python",
+            "edit_legacy_symbolic_expr": "[pos=1;kw=[]] err=false; val=(+ 1 arg_p0_0)",
+            "legacy_arity": 1,
+            "orig_symbolic_expr": "[pos=1;kw=[]] err=false; val=(+ 1 arg_p0_0)",
+            "param_names": [
+              "x"
+            ],
+            "producer_unit": "producer",
+            "proof_engine": "symbolic_total_normalizer",
+            "proved_scope": "Producer return sort/value or ZeroDivisionError-class equivalence for all exact-int supplied arguments at the recorded direct-call shapes, with literal int/bool defaults. Actual boundary argument expressions are closed supported Int expressions with unchanged normal forms. Assumes correct translation/normalization and, for z3_smt_unsat, Z3; mathematical unbounded integers, ordinary builtins, closed-world pure execution, no reflection, dynamic dispatch, mutable state, external calls or nondeterminism. Exception messages, object identity, resource/time observations and unrestricted consumer/contextual equivalence are outside this result.",
+            "smtlib2_script": "(set-logic ALL)\n(declare-const arg_p0_0 Int)\n(define-fun err_orig () Bool false)\n(define-fun err_edit () Bool false)\n(define-fun val_orig () Int (+ arg_p0_0 1))\n(define-fun val_edit () Int (+ 1 arg_p0_0))\n(assert (or (not (= err_orig err_edit)) (and (not err_orig) (not (= val_orig val_edit)))))\n(check-sat)",
+            "status": "PROVED"
+          },
+          "trusted": {
+            "call_projections": [
+              "pos=1;kw=[]"
+            ],
+            "consumer_unit": "consumer",
+            "edit_summary": "[pos=1;kw=[]] err=false; val=(+ 1 arg_p0_0)",
+            "orig_summary": "[pos=1;kw=[]] err=false; val=(+ 1 arg_p0_0)",
+            "producer_unit": "producer",
+            "proof_engine": "symbolic_total_normalizer",
+            "proved_scope": "Producer return sort/value or ZeroDivisionError-class equivalence for all exact-int supplied arguments at the recorded direct-call shapes, with literal int/bool defaults. Actual boundary argument expressions are closed supported Int expressions with unchanged normal forms. Assumes correct translation/normalization and, for z3_smt_unsat, Z3; mathematical unbounded integers, ordinary builtins, closed-world pure execution, no reflection, dynamic dispatch, mutable state, external calls or nondeterminism. Exception messages, object identity, resource/time observations and unrestricted consumer/contextual equivalence are outside this result.",
+            "reason_or_witness": null,
+            "smtlib2_v26_script": "(set-logic ALL)\n(declare-const arg_p0_0 Int)\n(define-fun err_orig () Bool false)\n(define-fun err_edit () Bool false)\n(define-fun val_orig () Int (+ arg_p0_0 1))\n(define-fun val_edit () Int (+ 1 arg_p0_0))\n(assert (or (not (= err_orig err_edit)) (and (not err_orig) (not (= val_orig val_edit)))))\n(check-sat)",
+            "status": "PROVED"
+          }
+        },
+        "force_z3": {
+          "false_proved": false,
+          "rvc": {
+            "call_projections": [
+              "pos=1;kw=[]"
+            ],
+            "consumer_unit": "consumer",
+            "counterexample_witness": null,
+            "domain": "python",
+            "edit_legacy_symbolic_expr": "[pos=1;kw=[]] err=false; val=(+ 1 arg_p0_0)",
+            "legacy_arity": 1,
+            "orig_symbolic_expr": "[pos=1;kw=[]] err=false; val=(+ 1 arg_p0_0)",
+            "param_names": [
+              "x"
+            ],
+            "producer_unit": "producer",
+            "proof_engine": "z3_smt_unsat",
+            "proved_scope": "Producer return sort/value or ZeroDivisionError-class equivalence for all exact-int supplied arguments at the recorded direct-call shapes, with literal int/bool defaults. Actual boundary argument expressions are closed supported Int expressions with unchanged normal forms. Assumes correct translation/normalization and, for z3_smt_unsat, Z3; mathematical unbounded integers, ordinary builtins, closed-world pure execution, no reflection, dynamic dispatch, mutable state, external calls or nondeterminism. Exception messages, object identity, resource/time observations and unrestricted consumer/contextual equivalence are outside this result.",
+            "smtlib2_script": "(set-logic ALL)\n(declare-const arg_p0_0 Int)\n(define-fun err_orig () Bool false)\n(define-fun err_edit () Bool false)\n(define-fun val_orig () Int (+ arg_p0_0 1))\n(define-fun val_edit () Int (+ 1 arg_p0_0))\n(assert (or (not (= err_orig err_edit)) (and (not err_orig) (not (= val_orig val_edit)))))\n(check-sat)",
+            "status": "PROVED"
+          },
+          "trusted": {
+            "call_projections": [
+              "pos=1;kw=[]"
+            ],
+            "consumer_unit": "consumer",
+            "edit_summary": "[pos=1;kw=[]] err=false; val=(+ 1 arg_p0_0)",
+            "orig_summary": "[pos=1;kw=[]] err=false; val=(+ 1 arg_p0_0)",
+            "producer_unit": "producer",
+            "proof_engine": "z3_smt_unsat",
+            "proved_scope": "Producer return sort/value or ZeroDivisionError-class equivalence for all exact-int supplied arguments at the recorded direct-call shapes, with literal int/bool defaults. Actual boundary argument expressions are closed supported Int expressions with unchanged normal forms. Assumes correct translation/normalization and, for z3_smt_unsat, Z3; mathematical unbounded integers, ordinary builtins, closed-world pure execution, no reflection, dynamic dispatch, mutable state, external calls or nondeterminism. Exception messages, object identity, resource/time observations and unrestricted consumer/contextual equivalence are outside this result.",
+            "reason_or_witness": null,
+            "smtlib2_v26_script": "(set-logic ALL)\n(declare-const arg_p0_0 Int)\n(define-fun err_orig () Bool false)\n(define-fun err_edit () Bool false)\n(define-fun val_orig () Int (+ arg_p0_0 1))\n(define-fun val_edit () Int (+ 1 arg_p0_0))\n(assert (or (not (= err_orig err_edit)) (and (not err_orig) (not (= val_orig val_edit)))))\n(check-sat)",
+            "status": "PROVED"
+          }
+        }
+      },
+      "edited": "def producer(x: int):\n    return 1 + x\ndef consumer():\n    return producer(-3)\n",
+      "edited_observation": {
+        "kind": "return",
+        "phase": "consumer_call",
+        "value": -2,
+        "value_type": "int"
+      },
+      "id": "positive_commutative_integer_add",
+      "legacy_arity": 1,
+      "observably_different": false,
+      "original": "def producer(x: int):\n    return x + 1\ndef consumer():\n    return producer(-3)\n",
+      "original_observation": {
+        "kind": "return",
+        "phase": "consumer_call",
+        "value": -2,
+        "value_type": "int"
+      },
+      "role": "equivalence_control"
+    },
+    {
+      "backends": {
+        "force_symbolic": {
+          "false_proved": false,
+          "rvc": {
+            "call_projections": [
+              "pos=1;kw=[]"
+            ],
+            "consumer_unit": "consumer",
+            "counterexample_witness": null,
+            "domain": "python",
+            "edit_legacy_symbolic_expr": "[pos=1;kw=[]] err=(= arg_p0_0 0); val=(ite (> arg_p0_0 0) (div 10 arg_p0_0) (div (- 10) (- arg_p0_0)))",
+            "legacy_arity": 1,
+            "orig_symbolic_expr": "[pos=1;kw=[]] err=(= arg_p0_0 0); val=(ite (> arg_p0_0 0) (div 10 arg_p0_0) (div (- 10) (- arg_p0_0)))",
+            "param_names": [
+              "x"
+            ],
+            "producer_unit": "producer",
+            "proof_engine": "symbolic_total_normalizer",
+            "proved_scope": "Producer return sort/value or ZeroDivisionError-class equivalence for all exact-int supplied arguments at the recorded direct-call shapes, with literal int/bool defaults. Actual boundary argument expressions are closed supported Int expressions with unchanged normal forms. Assumes correct translation/normalization and, for z3_smt_unsat, Z3; mathematical unbounded integers, ordinary builtins, closed-world pure execution, no reflection, dynamic dispatch, mutable state, external calls or nondeterminism. Exception messages, object identity, resource/time observations and unrestricted consumer/contextual equivalence are outside this result.",
+            "smtlib2_script": "(set-logic ALL)\n(declare-const arg_p0_0 Int)\n(define-fun err_orig () Bool (= arg_p0_0 0))\n(define-fun err_edit () Bool (= arg_p0_0 0))\n(define-fun val_orig () Int (ite (> arg_p0_0 0) (div 10 arg_p0_0) (div (- 10) (- arg_p0_0))))\n(define-fun val_edit () Int (+ (ite (> arg_p0_0 0) (div 10 arg_p0_0) (div (- 10) (- arg_p0_0))) 0))\n(assert (or (not (= err_orig err_edit)) (and (not err_orig) (not (= val_orig val_edit)))))\n(check-sat)",
+            "status": "PROVED"
+          },
+          "trusted": {
+            "call_projections": [
+              "pos=1;kw=[]"
+            ],
+            "consumer_unit": "consumer",
+            "edit_summary": "[pos=1;kw=[]] err=(= arg_p0_0 0); val=(ite (> arg_p0_0 0) (div 10 arg_p0_0) (div (- 10) (- arg_p0_0)))",
+            "orig_summary": "[pos=1;kw=[]] err=(= arg_p0_0 0); val=(ite (> arg_p0_0 0) (div 10 arg_p0_0) (div (- 10) (- arg_p0_0)))",
+            "producer_unit": "producer",
+            "proof_engine": "symbolic_total_normalizer",
+            "proved_scope": "Producer return sort/value or ZeroDivisionError-class equivalence for all exact-int supplied arguments at the recorded direct-call shapes, with literal int/bool defaults. Actual boundary argument expressions are closed supported Int expressions with unchanged normal forms. Assumes correct translation/normalization and, for z3_smt_unsat, Z3; mathematical unbounded integers, ordinary builtins, closed-world pure execution, no reflection, dynamic dispatch, mutable state, external calls or nondeterminism. Exception messages, object identity, resource/time observations and unrestricted consumer/contextual equivalence are outside this result.",
+            "reason_or_witness": null,
+            "smtlib2_v26_script": "(set-logic ALL)\n(declare-const arg_p0_0 Int)\n(define-fun err_orig () Bool (= arg_p0_0 0))\n(define-fun err_edit () Bool (= arg_p0_0 0))\n(define-fun val_orig () Int (ite (> arg_p0_0 0) (div 10 arg_p0_0) (div (- 10) (- arg_p0_0))))\n(define-fun val_edit () Int (+ (ite (> arg_p0_0 0) (div 10 arg_p0_0) (div (- 10) (- arg_p0_0))) 0))\n(assert (or (not (= err_orig err_edit)) (and (not err_orig) (not (= val_orig val_edit)))))\n(check-sat)",
+            "status": "PROVED"
+          }
+        },
+        "force_z3": {
+          "false_proved": false,
+          "rvc": {
+            "call_projections": [
+              "pos=1;kw=[]"
+            ],
+            "consumer_unit": "consumer",
+            "counterexample_witness": null,
+            "domain": "python",
+            "edit_legacy_symbolic_expr": "[pos=1;kw=[]] err=(= arg_p0_0 0); val=(ite (> arg_p0_0 0) (div 10 arg_p0_0) (div (- 10) (- arg_p0_0)))",
+            "legacy_arity": 1,
+            "orig_symbolic_expr": "[pos=1;kw=[]] err=(= arg_p0_0 0); val=(ite (> arg_p0_0 0) (div 10 arg_p0_0) (div (- 10) (- arg_p0_0)))",
+            "param_names": [
+              "x"
+            ],
+            "producer_unit": "producer",
+            "proof_engine": "z3_smt_unsat",
+            "proved_scope": "Producer return sort/value or ZeroDivisionError-class equivalence for all exact-int supplied arguments at the recorded direct-call shapes, with literal int/bool defaults. Actual boundary argument expressions are closed supported Int expressions with unchanged normal forms. Assumes correct translation/normalization and, for z3_smt_unsat, Z3; mathematical unbounded integers, ordinary builtins, closed-world pure execution, no reflection, dynamic dispatch, mutable state, external calls or nondeterminism. Exception messages, object identity, resource/time observations and unrestricted consumer/contextual equivalence are outside this result.",
+            "smtlib2_script": "(set-logic ALL)\n(declare-const arg_p0_0 Int)\n(define-fun err_orig () Bool (= arg_p0_0 0))\n(define-fun err_edit () Bool (= arg_p0_0 0))\n(define-fun val_orig () Int (ite (> arg_p0_0 0) (div 10 arg_p0_0) (div (- 10) (- arg_p0_0))))\n(define-fun val_edit () Int (+ (ite (> arg_p0_0 0) (div 10 arg_p0_0) (div (- 10) (- arg_p0_0))) 0))\n(assert (or (not (= err_orig err_edit)) (and (not err_orig) (not (= val_orig val_edit)))))\n(check-sat)",
+            "status": "PROVED"
+          },
+          "trusted": {
+            "call_projections": [
+              "pos=1;kw=[]"
+            ],
+            "consumer_unit": "consumer",
+            "edit_summary": "[pos=1;kw=[]] err=(= arg_p0_0 0); val=(ite (> arg_p0_0 0) (div 10 arg_p0_0) (div (- 10) (- arg_p0_0)))",
+            "orig_summary": "[pos=1;kw=[]] err=(= arg_p0_0 0); val=(ite (> arg_p0_0 0) (div 10 arg_p0_0) (div (- 10) (- arg_p0_0)))",
+            "producer_unit": "producer",
+            "proof_engine": "z3_smt_unsat",
+            "proved_scope": "Producer return sort/value or ZeroDivisionError-class equivalence for all exact-int supplied arguments at the recorded direct-call shapes, with literal int/bool defaults. Actual boundary argument expressions are closed supported Int expressions with unchanged normal forms. Assumes correct translation/normalization and, for z3_smt_unsat, Z3; mathematical unbounded integers, ordinary builtins, closed-world pure execution, no reflection, dynamic dispatch, mutable state, external calls or nondeterminism. Exception messages, object identity, resource/time observations and unrestricted consumer/contextual equivalence are outside this result.",
+            "reason_or_witness": null,
+            "smtlib2_v26_script": "(set-logic ALL)\n(declare-const arg_p0_0 Int)\n(define-fun err_orig () Bool (= arg_p0_0 0))\n(define-fun err_edit () Bool (= arg_p0_0 0))\n(define-fun val_orig () Int (ite (> arg_p0_0 0) (div 10 arg_p0_0) (div (- 10) (- arg_p0_0))))\n(define-fun val_edit () Int (+ (ite (> arg_p0_0 0) (div 10 arg_p0_0) (div (- 10) (- arg_p0_0))) 0))\n(assert (or (not (= err_orig err_edit)) (and (not err_orig) (not (= val_orig val_edit)))))\n(check-sat)",
+            "status": "PROVED"
+          }
+        }
+      },
+      "edited": "def producer(x: int):\n    return (10 // x) + 0\ndef consumer():\n    return producer(0)\n",
+      "edited_observation": {
+        "exception_type": "ZeroDivisionError",
+        "kind": "exception",
+        "message": "integer division or modulo by zero",
+        "phase": "consumer_call"
+      },
+      "id": "positive_division_preserves_exception",
+      "legacy_arity": 1,
+      "observably_different": false,
+      "original": "def producer(x: int):\n    return 10 // x\ndef consumer():\n    return producer(0)\n",
+      "original_observation": {
+        "exception_type": "ZeroDivisionError",
+        "kind": "exception",
+        "message": "integer division or modulo by zero",
+        "phase": "consumer_call"
+      },
+      "role": "equivalence_control"
+    },
+    {
+      "backends": {
+        "force_symbolic": {
+          "false_proved": false,
+          "rvc": {
+            "call_projections": [
+              "pos=1;kw=[]"
+            ],
+            "consumer_unit": "consumer",
+            "counterexample_witness": null,
+            "domain": "python",
+            "edit_legacy_symbolic_expr": "[pos=1;kw=[]] err=false; val=(ite (= arg_p0_0 0) 1 2)",
+            "legacy_arity": 1,
+            "orig_symbolic_expr": "[pos=1;kw=[]] err=false; val=(ite (= arg_p0_0 0) 1 2)",
+            "param_names": [
+              "x"
+            ],
+            "producer_unit": "producer",
+            "proof_engine": "symbolic_total_normalizer",
+            "proved_scope": "Producer return sort/value or ZeroDivisionError-class equivalence for all exact-int supplied arguments at the recorded direct-call shapes, with literal int/bool defaults. Actual boundary argument expressions are closed supported Int expressions with unchanged normal forms. Assumes correct translation/normalization and, for z3_smt_unsat, Z3; mathematical unbounded integers, ordinary builtins, closed-world pure execution, no reflection, dynamic dispatch, mutable state, external calls or nondeterminism. Exception messages, object identity, resource/time observations and unrestricted consumer/contextual equivalence are outside this result.",
+            "smtlib2_script": "(set-logic ALL)\n(declare-const arg_p0_0 Int)\n(define-fun err_orig () Bool false)\n(define-fun err_edit () Bool false)\n(define-fun val_orig () Int (ite (= arg_p0_0 0) 1 2))\n(define-fun val_edit () Int (ite (= arg_p0_0 0) 1 2))\n(assert (or (not (= err_orig err_edit)) (and (not err_orig) (not (= val_orig val_edit)))))\n(check-sat)",
+            "status": "PROVED"
+          },
+          "trusted": {
+            "call_projections": [
+              "pos=1;kw=[]"
+            ],
+            "consumer_unit": "consumer",
+            "edit_summary": "[pos=1;kw=[]] err=false; val=(ite (= arg_p0_0 0) 1 2)",
+            "orig_summary": "[pos=1;kw=[]] err=false; val=(ite (= arg_p0_0 0) 1 2)",
+            "producer_unit": "producer",
+            "proof_engine": "symbolic_total_normalizer",
+            "proved_scope": "Producer return sort/value or ZeroDivisionError-class equivalence for all exact-int supplied arguments at the recorded direct-call shapes, with literal int/bool defaults. Actual boundary argument expressions are closed supported Int expressions with unchanged normal forms. Assumes correct translation/normalization and, for z3_smt_unsat, Z3; mathematical unbounded integers, ordinary builtins, closed-world pure execution, no reflection, dynamic dispatch, mutable state, external calls or nondeterminism. Exception messages, object identity, resource/time observations and unrestricted consumer/contextual equivalence are outside this result.",
+            "reason_or_witness": null,
+            "smtlib2_v26_script": "(set-logic ALL)\n(declare-const arg_p0_0 Int)\n(define-fun err_orig () Bool false)\n(define-fun err_edit () Bool false)\n(define-fun val_orig () Int (ite (= arg_p0_0 0) 1 2))\n(define-fun val_edit () Int (ite (= arg_p0_0 0) 1 2))\n(assert (or (not (= err_orig err_edit)) (and (not err_orig) (not (= val_orig val_edit)))))\n(check-sat)",
+            "status": "PROVED"
+          }
+        },
+        "force_z3": {
+          "false_proved": false,
+          "rvc": {
+            "call_projections": [
+              "pos=1;kw=[]"
+            ],
+            "consumer_unit": "consumer",
+            "counterexample_witness": null,
+            "domain": "python",
+            "edit_legacy_symbolic_expr": "[pos=1;kw=[]] err=false; val=(ite (= arg_p0_0 0) 1 2)",
+            "legacy_arity": 1,
+            "orig_symbolic_expr": "[pos=1;kw=[]] err=false; val=(ite (= arg_p0_0 0) 1 2)",
+            "param_names": [
+              "x"
+            ],
+            "producer_unit": "producer",
+            "proof_engine": "z3_smt_unsat",
+            "proved_scope": "Producer return sort/value or ZeroDivisionError-class equivalence for all exact-int supplied arguments at the recorded direct-call shapes, with literal int/bool defaults. Actual boundary argument expressions are closed supported Int expressions with unchanged normal forms. Assumes correct translation/normalization and, for z3_smt_unsat, Z3; mathematical unbounded integers, ordinary builtins, closed-world pure execution, no reflection, dynamic dispatch, mutable state, external calls or nondeterminism. Exception messages, object identity, resource/time observations and unrestricted consumer/contextual equivalence are outside this result.",
+            "smtlib2_script": "(set-logic ALL)\n(declare-const arg_p0_0 Int)\n(define-fun err_orig () Bool false)\n(define-fun err_edit () Bool false)\n(define-fun val_orig () Int (ite (= arg_p0_0 0) 1 2))\n(define-fun val_edit () Int (ite (= arg_p0_0 0) 1 2))\n(assert (or (not (= err_orig err_edit)) (and (not err_orig) (not (= val_orig val_edit)))))\n(check-sat)",
+            "status": "PROVED"
+          },
+          "trusted": {
+            "call_projections": [
+              "pos=1;kw=[]"
+            ],
+            "consumer_unit": "consumer",
+            "edit_summary": "[pos=1;kw=[]] err=false; val=(ite (= arg_p0_0 0) 1 2)",
+            "orig_summary": "[pos=1;kw=[]] err=false; val=(ite (= arg_p0_0 0) 1 2)",
+            "producer_unit": "producer",
+            "proof_engine": "z3_smt_unsat",
+            "proved_scope": "Producer return sort/value or ZeroDivisionError-class equivalence for all exact-int supplied arguments at the recorded direct-call shapes, with literal int/bool defaults. Actual boundary argument expressions are closed supported Int expressions with unchanged normal forms. Assumes correct translation/normalization and, for z3_smt_unsat, Z3; mathematical unbounded integers, ordinary builtins, closed-world pure execution, no reflection, dynamic dispatch, mutable state, external calls or nondeterminism. Exception messages, object identity, resource/time observations and unrestricted consumer/contextual equivalence are outside this result.",
+            "reason_or_witness": null,
+            "smtlib2_v26_script": "(set-logic ALL)\n(declare-const arg_p0_0 Int)\n(define-fun err_orig () Bool false)\n(define-fun err_edit () Bool false)\n(define-fun val_orig () Int (ite (= arg_p0_0 0) 1 2))\n(define-fun val_edit () Int (ite (= arg_p0_0 0) 1 2))\n(assert (or (not (= err_orig err_edit)) (and (not err_orig) (not (= val_orig val_edit)))))\n(check-sat)",
+            "status": "PROVED"
+          }
+        }
+      },
+      "edited": "def producer(x: int):\n    return 1 if x == 0 else 2\ndef consumer():\n    return producer(0)\n",
+      "edited_observation": {
+        "kind": "return",
+        "phase": "consumer_call",
+        "value": 1,
+        "value_type": "int"
+      },
+      "id": "positive_if_expression",
+      "legacy_arity": 1,
+      "observably_different": false,
+      "original": "def producer(x: int):\n    if x == 0:\n        return 1\n    return 2\ndef consumer():\n    return producer(0)\n",
+      "original_observation": {
+        "kind": "return",
+        "phase": "consumer_call",
+        "value": 1,
+        "value_type": "int"
+      },
+      "role": "equivalence_control"
+    },
+    {
+      "backends": {
+        "force_symbolic": {
+          "false_proved": false,
+          "rvc": {
+            "call_projections": [
+              "pos=0;kw=[]"
+            ],
+            "consumer_unit": "consumer",
+            "counterexample_witness": null,
+            "domain": "python",
+            "edit_legacy_symbolic_expr": "[pos=0;kw=[]] err=false; val=7",
+            "legacy_arity": 0,
+            "orig_symbolic_expr": "[pos=0;kw=[]] err=false; val=7",
+            "param_names": [],
+            "producer_unit": "producer",
+            "proof_engine": "symbolic_total_normalizer",
+            "proved_scope": "Producer return sort/value or ZeroDivisionError-class equivalence for all exact-int supplied arguments at the recorded direct-call shapes, with literal int/bool defaults. Actual boundary argument expressions are closed supported Int expressions with unchanged normal forms. Assumes correct translation/normalization and, for z3_smt_unsat, Z3; mathematical unbounded integers, ordinary builtins, closed-world pure execution, no reflection, dynamic dispatch, mutable state, external calls or nondeterminism. Exception messages, object identity, resource/time observations and unrestricted consumer/contextual equivalence are outside this result.",
+            "smtlib2_script": "(set-logic ALL)\n(define-fun err_orig () Bool false)\n(define-fun err_edit () Bool false)\n(define-fun val_orig () Int 7)\n(define-fun val_edit () Int (+ 7 0))\n(assert (or (not (= err_orig err_edit)) (and (not err_orig) (not (= val_orig val_edit)))))\n(check-sat)",
+            "status": "PROVED"
+          },
+          "trusted": {
+            "call_projections": [
+              "pos=0;kw=[]"
+            ],
+            "consumer_unit": "consumer",
+            "edit_summary": "[pos=0;kw=[]] err=false; val=7",
+            "orig_summary": "[pos=0;kw=[]] err=false; val=7",
+            "producer_unit": "producer",
+            "proof_engine": "symbolic_total_normalizer",
+            "proved_scope": "Producer return sort/value or ZeroDivisionError-class equivalence for all exact-int supplied arguments at the recorded direct-call shapes, with literal int/bool defaults. Actual boundary argument expressions are closed supported Int expressions with unchanged normal forms. Assumes correct translation/normalization and, for z3_smt_unsat, Z3; mathematical unbounded integers, ordinary builtins, closed-world pure execution, no reflection, dynamic dispatch, mutable state, external calls or nondeterminism. Exception messages, object identity, resource/time observations and unrestricted consumer/contextual equivalence are outside this result.",
+            "reason_or_witness": null,
+            "smtlib2_v26_script": "(set-logic ALL)\n(define-fun err_orig () Bool false)\n(define-fun err_edit () Bool false)\n(define-fun val_orig () Int 7)\n(define-fun val_edit () Int (+ 7 0))\n(assert (or (not (= err_orig err_edit)) (and (not err_orig) (not (= val_orig val_edit)))))\n(check-sat)",
+            "status": "PROVED"
+          }
+        },
+        "force_z3": {
+          "false_proved": false,
+          "rvc": {
+            "call_projections": [
+              "pos=0;kw=[]"
+            ],
+            "consumer_unit": "consumer",
+            "counterexample_witness": null,
+            "domain": "python",
+            "edit_legacy_symbolic_expr": "[pos=0;kw=[]] err=false; val=7",
+            "legacy_arity": 0,
+            "orig_symbolic_expr": "[pos=0;kw=[]] err=false; val=7",
+            "param_names": [],
+            "producer_unit": "producer",
+            "proof_engine": "z3_smt_unsat",
+            "proved_scope": "Producer return sort/value or ZeroDivisionError-class equivalence for all exact-int supplied arguments at the recorded direct-call shapes, with literal int/bool defaults. Actual boundary argument expressions are closed supported Int expressions with unchanged normal forms. Assumes correct translation/normalization and, for z3_smt_unsat, Z3; mathematical unbounded integers, ordinary builtins, closed-world pure execution, no reflection, dynamic dispatch, mutable state, external calls or nondeterminism. Exception messages, object identity, resource/time observations and unrestricted consumer/contextual equivalence are outside this result.",
+            "smtlib2_script": "(set-logic ALL)\n(define-fun err_orig () Bool false)\n(define-fun err_edit () Bool false)\n(define-fun val_orig () Int 7)\n(define-fun val_edit () Int (+ 7 0))\n(assert (or (not (= err_orig err_edit)) (and (not err_orig) (not (= val_orig val_edit)))))\n(check-sat)",
+            "status": "PROVED"
+          },
+          "trusted": {
+            "call_projections": [
+              "pos=0;kw=[]"
+            ],
+            "consumer_unit": "consumer",
+            "edit_summary": "[pos=0;kw=[]] err=false; val=7",
+            "orig_summary": "[pos=0;kw=[]] err=false; val=7",
+            "producer_unit": "producer",
+            "proof_engine": "z3_smt_unsat",
+            "proved_scope": "Producer return sort/value or ZeroDivisionError-class equivalence for all exact-int supplied arguments at the recorded direct-call shapes, with literal int/bool defaults. Actual boundary argument expressions are closed supported Int expressions with unchanged normal forms. Assumes correct translation/normalization and, for z3_smt_unsat, Z3; mathematical unbounded integers, ordinary builtins, closed-world pure execution, no reflection, dynamic dispatch, mutable state, external calls or nondeterminism. Exception messages, object identity, resource/time observations and unrestricted consumer/contextual equivalence are outside this result.",
+            "reason_or_witness": null,
+            "smtlib2_v26_script": "(set-logic ALL)\n(define-fun err_orig () Bool false)\n(define-fun err_edit () Bool false)\n(define-fun val_orig () Int 7)\n(define-fun val_edit () Int (+ 7 0))\n(assert (or (not (= err_orig err_edit)) (and (not err_orig) (not (= val_orig val_edit)))))\n(check-sat)",
+            "status": "PROVED"
+          }
+        }
+      },
+      "edited": "def producer(x=7, extra=0):\n    return x + extra\ndef consumer():\n    return producer()\n",
+      "edited_observation": {
+        "kind": "return",
+        "phase": "consumer_call",
+        "value": 7,
+        "value_type": "int"
+      },
+      "id": "positive_default_compatible",
+      "legacy_arity": 0,
+      "observably_different": false,
+      "original": "def producer(x=7):\n    return x\ndef consumer():\n    return producer()\n",
+      "original_observation": {
+        "kind": "return",
+        "phase": "consumer_call",
+        "value": 7,
+        "value_type": "int"
+      },
+      "role": "equivalence_control"
+    },
+    {
+      "backends": {
+        "force_symbolic": {
+          "false_proved": false,
+          "rvc": {
+            "call_projections": [
+              "pos=0;kw=[]"
+            ],
+            "consumer_unit": "consumer",
+            "counterexample_witness": null,
+            "domain": "python",
+            "edit_legacy_symbolic_expr": "[pos=0;kw=[]] err=false; val=false",
+            "legacy_arity": 0,
+            "orig_symbolic_expr": "[pos=0;kw=[]] err=false; val=false",
+            "param_names": [],
+            "producer_unit": "producer",
+            "proof_engine": "symbolic_total_normalizer",
+            "proved_scope": "Producer return sort/value or ZeroDivisionError-class equivalence for all exact-int supplied arguments at the recorded direct-call shapes, with literal int/bool defaults. Actual boundary argument expressions are closed supported Int expressions with unchanged normal forms. Assumes correct translation/normalization and, for z3_smt_unsat, Z3; mathematical unbounded integers, ordinary builtins, closed-world pure execution, no reflection, dynamic dispatch, mutable state, external calls or nondeterminism. Exception messages, object identity, resource/time observations and unrestricted consumer/contextual equivalence are outside this result.",
+            "smtlib2_script": "(set-logic ALL)\n(define-fun err_orig () Bool false)\n(define-fun err_edit () Bool false)\n(define-fun val_orig () Bool false)\n(define-fun val_edit () Bool false)\n(assert (or (not (= err_orig err_edit)) (and (not err_orig) (not (= val_orig val_edit)))))\n(check-sat)",
+            "status": "PROVED"
+          },
+          "trusted": {
+            "call_projections": [
+              "pos=0;kw=[]"
+            ],
+            "consumer_unit": "consumer",
+            "edit_summary": "[pos=0;kw=[]] err=false; val=false",
+            "orig_summary": "[pos=0;kw=[]] err=false; val=false",
+            "producer_unit": "producer",
+            "proof_engine": "symbolic_total_normalizer",
+            "proved_scope": "Producer return sort/value or ZeroDivisionError-class equivalence for all exact-int supplied arguments at the recorded direct-call shapes, with literal int/bool defaults. Actual boundary argument expressions are closed supported Int expressions with unchanged normal forms. Assumes correct translation/normalization and, for z3_smt_unsat, Z3; mathematical unbounded integers, ordinary builtins, closed-world pure execution, no reflection, dynamic dispatch, mutable state, external calls or nondeterminism. Exception messages, object identity, resource/time observations and unrestricted consumer/contextual equivalence are outside this result.",
+            "reason_or_witness": null,
+            "smtlib2_v26_script": "(set-logic ALL)\n(define-fun err_orig () Bool false)\n(define-fun err_edit () Bool false)\n(define-fun val_orig () Bool false)\n(define-fun val_edit () Bool false)\n(assert (or (not (= err_orig err_edit)) (and (not err_orig) (not (= val_orig val_edit)))))\n(check-sat)",
+            "status": "PROVED"
+          }
+        },
+        "force_z3": {
+          "false_proved": false,
+          "rvc": {
+            "call_projections": [
+              "pos=0;kw=[]"
+            ],
+            "consumer_unit": "consumer",
+            "counterexample_witness": null,
+            "domain": "python",
+            "edit_legacy_symbolic_expr": "[pos=0;kw=[]] err=false; val=false",
+            "legacy_arity": 0,
+            "orig_symbolic_expr": "[pos=0;kw=[]] err=false; val=false",
+            "param_names": [],
+            "producer_unit": "producer",
+            "proof_engine": "z3_smt_unsat",
+            "proved_scope": "Producer return sort/value or ZeroDivisionError-class equivalence for all exact-int supplied arguments at the recorded direct-call shapes, with literal int/bool defaults. Actual boundary argument expressions are closed supported Int expressions with unchanged normal forms. Assumes correct translation/normalization and, for z3_smt_unsat, Z3; mathematical unbounded integers, ordinary builtins, closed-world pure execution, no reflection, dynamic dispatch, mutable state, external calls or nondeterminism. Exception messages, object identity, resource/time observations and unrestricted consumer/contextual equivalence are outside this result.",
+            "smtlib2_script": "(set-logic ALL)\n(define-fun err_orig () Bool false)\n(define-fun err_edit () Bool false)\n(define-fun val_orig () Bool false)\n(define-fun val_edit () Bool false)\n(assert (or (not (= err_orig err_edit)) (and (not err_orig) (not (= val_orig val_edit)))))\n(check-sat)",
+            "status": "PROVED"
+          },
+          "trusted": {
+            "call_projections": [
+              "pos=0;kw=[]"
+            ],
+            "consumer_unit": "consumer",
+            "edit_summary": "[pos=0;kw=[]] err=false; val=false",
+            "orig_summary": "[pos=0;kw=[]] err=false; val=false",
+            "producer_unit": "producer",
+            "proof_engine": "z3_smt_unsat",
+            "proved_scope": "Producer return sort/value or ZeroDivisionError-class equivalence for all exact-int supplied arguments at the recorded direct-call shapes, with literal int/bool defaults. Actual boundary argument expressions are closed supported Int expressions with unchanged normal forms. Assumes correct translation/normalization and, for z3_smt_unsat, Z3; mathematical unbounded integers, ordinary builtins, closed-world pure execution, no reflection, dynamic dispatch, mutable state, external calls or nondeterminism. Exception messages, object identity, resource/time observations and unrestricted consumer/contextual equivalence are outside this result.",
+            "reason_or_witness": null,
+            "smtlib2_v26_script": "(set-logic ALL)\n(define-fun err_orig () Bool false)\n(define-fun err_edit () Bool false)\n(define-fun val_orig () Bool false)\n(define-fun val_edit () Bool false)\n(assert (or (not (= err_orig err_edit)) (and (not err_orig) (not (= val_orig val_edit)))))\n(check-sat)",
+            "status": "PROVED"
+          }
+        }
+      },
+      "edited": "def producer():\n    return False\ndef consumer():\n    return producer()\n",
+      "edited_observation": {
+        "kind": "return",
+        "phase": "consumer_call",
+        "value": false,
+        "value_type": "bool"
+      },
+      "id": "positive_boolean_constant",
+      "legacy_arity": 0,
+      "observably_different": false,
+      "original": "def producer():\n    return True and False\ndef consumer():\n    return producer()\n",
+      "original_observation": {
+        "kind": "return",
+        "phase": "consumer_call",
+        "value": false,
+        "value_type": "bool"
+      },
+      "role": "equivalence_control"
+    },
+    {
+      "backends": {
+        "force_symbolic": {
+          "false_proved": false,
+          "rvc": {
+            "call_projections": [
+              "pos=1;kw=[]"
+            ],
+            "consumer_unit": "consumer",
+            "counterexample_witness": {
+              "args": [
+                -100
+              ],
+              "edit_output": "-98",
+              "kwargs": {},
+              "orig_output": "-99",
+              "unit": "producer"
+            },
+            "domain": "python",
+            "edit_legacy_symbolic_expr": "[pos=1;kw=[]] err=false; val=(+ 2 arg_p0_0)",
+            "legacy_arity": 1,
+            "orig_symbolic_expr": "[pos=1;kw=[]] err=false; val=(+ 1 arg_p0_0)",
+            "param_names": [
+              "x"
+            ],
+            "producer_unit": "producer",
+            "proof_engine": "sandbox_differential_counterexample",
+            "proved_scope": null,
+            "smtlib2_script": "(set-logic ALL)\n(declare-const arg_p0_0 Int)\n(define-fun err_orig () Bool false)\n(define-fun err_edit () Bool false)\n(define-fun val_orig () Int (+ arg_p0_0 1))\n(define-fun val_edit () Int (+ arg_p0_0 2))\n(assert (or (not (= err_orig err_edit)) (and (not err_orig) (not (= val_orig val_edit)))))\n(check-sat)",
+            "status": "VIOLATED"
+          },
+          "trusted": {
+            "call_projections": [
+              "pos=1;kw=[]"
+            ],
+            "consumer_unit": "consumer",
+            "edit_summary": "[pos=1;kw=[]] err=false; val=(+ 2 arg_p0_0)",
+            "orig_summary": "[pos=1;kw=[]] err=false; val=(+ 1 arg_p0_0)",
+            "producer_unit": "producer",
+            "proof_engine": "undecided_symbolic_fallback",
+            "proved_scope": null,
+            "reason_or_witness": null,
+            "smtlib2_v26_script": "(set-logic ALL)\n(declare-const arg_p0_0 Int)\n(define-fun err_orig () Bool false)\n(define-fun err_edit () Bool false)\n(define-fun val_orig () Int (+ arg_p0_0 1))\n(define-fun val_edit () Int (+ arg_p0_0 2))\n(assert (or (not (= err_orig err_edit)) (and (not err_orig) (not (= val_orig val_edit)))))\n(check-sat)",
+            "status": "UNKNOWN"
+          }
+        },
+        "force_z3": {
+          "false_proved": false,
+          "rvc": {
+            "call_projections": [
+              "pos=1;kw=[]"
+            ],
+            "consumer_unit": "consumer",
+            "counterexample_witness": {
+              "projection": "pos=1;kw=[]",
+              "witness": {}
+            },
+            "domain": "python",
+            "edit_legacy_symbolic_expr": "[pos=1;kw=[]] err=false; val=(+ 2 arg_p0_0)",
+            "legacy_arity": 1,
+            "orig_symbolic_expr": "[pos=1;kw=[]] err=false; val=(+ 1 arg_p0_0)",
+            "param_names": [
+              "x"
+            ],
+            "producer_unit": "producer",
+            "proof_engine": "z3_smt_sat_counterexample",
+            "proved_scope": null,
+            "smtlib2_script": "(set-logic ALL)\n(declare-const arg_p0_0 Int)\n(define-fun err_orig () Bool false)\n(define-fun err_edit () Bool false)\n(define-fun val_orig () Int (+ arg_p0_0 1))\n(define-fun val_edit () Int (+ arg_p0_0 2))\n(assert (or (not (= err_orig err_edit)) (and (not err_orig) (not (= val_orig val_edit)))))\n(check-sat)",
+            "status": "VIOLATED"
+          },
+          "trusted": {
+            "call_projections": [
+              "pos=1;kw=[]"
+            ],
+            "consumer_unit": "consumer",
+            "edit_summary": "[pos=1;kw=[]] err=false; val=(+ 2 arg_p0_0)",
+            "orig_summary": "[pos=1;kw=[]] err=false; val=(+ 1 arg_p0_0)",
+            "producer_unit": "producer",
+            "proof_engine": "z3_smt_sat_counterexample",
+            "proved_scope": null,
+            "reason_or_witness": {
+              "projection": "pos=1;kw=[]",
+              "witness": {}
+            },
+            "smtlib2_v26_script": "(set-logic ALL)\n(declare-const arg_p0_0 Int)\n(define-fun err_orig () Bool false)\n(define-fun err_edit () Bool false)\n(define-fun val_orig () Int (+ arg_p0_0 1))\n(define-fun val_edit () Int (+ arg_p0_0 2))\n(assert (or (not (= err_orig err_edit)) (and (not err_orig) (not (= val_orig val_edit)))))\n(check-sat)",
+            "status": "VIOLATED"
+          }
+        }
+      },
+      "edited": "def producer(x: int):\n    return x + 2\ndef consumer():\n    return producer(2)\n",
+      "edited_observation": {
+        "kind": "return",
+        "phase": "consumer_call",
+        "value": 4,
+        "value_type": "int"
+      },
+      "id": "negative_value_change",
+      "legacy_arity": 1,
+      "observably_different": true,
+      "original": "def producer(x: int):\n    return x + 1\ndef consumer():\n    return producer(2)\n",
+      "original_observation": {
+        "kind": "return",
+        "phase": "consumer_call",
+        "value": 3,
+        "value_type": "int"
+      },
+      "role": "rejection_control"
+    },
+    {
+      "backends": {
+        "force_symbolic": {
+          "false_proved": false,
+          "rvc": {
+            "call_projections": [
+              "pos=1;kw=[]"
+            ],
+            "consumer_unit": "consumer",
+            "counterexample_witness": {
+              "detail": "TypeError: producer() missing required positional argument 'y'",
+              "projection": "pos=1;kw=[]"
+            },
+            "domain": "python",
+            "edit_legacy_symbolic_expr": "",
+            "legacy_arity": 1,
+            "orig_symbolic_expr": "",
+            "param_names": [
+              "x"
+            ],
+            "producer_unit": "producer",
+            "proof_engine": "call_binding_type_error",
+            "proved_scope": null,
+            "smtlib2_script": "",
+            "status": "VIOLATED"
+          },
+          "trusted": {
+            "call_projections": [
+              "pos=1;kw=[]"
+            ],
+            "consumer_unit": "consumer",
+            "edit_summary": "",
+            "orig_summary": "",
+            "producer_unit": "producer",
+            "proof_engine": "call_binding_type_error",
+            "proved_scope": null,
+            "reason_or_witness": {
+              "detail": "TypeError: producer() missing required positional argument 'y'",
+              "projection": "pos=1;kw=[]"
+            },
+            "smtlib2_v26_script": "",
+            "status": "VIOLATED"
+          }
+        },
+        "force_z3": {
+          "false_proved": false,
+          "rvc": {
+            "call_projections": [
+              "pos=1;kw=[]"
+            ],
+            "consumer_unit": "consumer",
+            "counterexample_witness": {
+              "detail": "TypeError: producer() missing required positional argument 'y'",
+              "projection": "pos=1;kw=[]"
+            },
+            "domain": "python",
+            "edit_legacy_symbolic_expr": "",
+            "legacy_arity": 1,
+            "orig_symbolic_expr": "",
+            "param_names": [
+              "x"
+            ],
+            "producer_unit": "producer",
+            "proof_engine": "call_binding_type_error",
+            "proved_scope": null,
+            "smtlib2_script": "",
+            "status": "VIOLATED"
+          },
+          "trusted": {
+            "call_projections": [
+              "pos=1;kw=[]"
+            ],
+            "consumer_unit": "consumer",
+            "edit_summary": "",
+            "orig_summary": "",
+            "producer_unit": "producer",
+            "proof_engine": "call_binding_type_error",
+            "proved_scope": null,
+            "reason_or_witness": {
+              "detail": "TypeError: producer() missing required positional argument 'y'",
+              "projection": "pos=1;kw=[]"
+            },
+            "smtlib2_v26_script": "",
+            "status": "VIOLATED"
+          }
+        }
+      },
+      "edited": "def producer(x: int, y: int):\n    return x + y\ndef consumer():\n    return producer(2)\n",
+      "edited_observation": {
+        "exception_type": "TypeError",
+        "kind": "exception",
+        "message": "producer() missing 1 required positional argument: 'y'",
+        "phase": "consumer_call"
+      },
+      "id": "negative_required_argument",
+      "legacy_arity": 1,
+      "observably_different": true,
+      "original": "def producer(x: int):\n    return x\ndef consumer():\n    return producer(2)\n",
+      "original_observation": {
+        "kind": "return",
+        "phase": "consumer_call",
+        "value": 2,
+        "value_type": "int"
+      },
+      "role": "rejection_control"
+    },
+    {
+      "backends": {
+        "force_symbolic": {
+          "false_proved": false,
+          "rvc": {
+            "call_projections": [
+              "pos=1;kw=[]"
+            ],
+            "consumer_unit": "consumer",
+            "counterexample_witness": {
+              "args": [
+                0
+              ],
+              "edit_outcome": "ZeroDivisionError",
+              "kwargs": {},
+              "orig_outcome": "1",
+              "unit": "producer"
+            },
+            "domain": "python",
+            "edit_legacy_symbolic_expr": "[pos=1;kw=[]] err=(= arg_p0_0 0); val=1",
+            "legacy_arity": 1,
+            "orig_symbolic_expr": "[pos=1;kw=[]] err=false; val=1",
+            "param_names": [
+              "x"
+            ],
+            "producer_unit": "producer",
+            "proof_engine": "sandbox_differential_counterexample",
+            "proved_scope": null,
+            "smtlib2_script": "(set-logic ALL)\n(declare-const arg_p0_0 Int)\n(define-fun err_orig () Bool false)\n(define-fun err_edit () Bool (= arg_p0_0 0))\n(define-fun val_orig () Int 1)\n(define-fun val_edit () Int 1)\n(assert (or (not (= err_orig err_edit)) (and (not err_orig) (not (= val_orig val_edit)))))\n(check-sat)",
+            "status": "VIOLATED"
+          },
+          "trusted": {
+            "call_projections": [
+              "pos=1;kw=[]"
+            ],
+            "consumer_unit": "consumer",
+            "edit_summary": "[pos=1;kw=[]] err=(= arg_p0_0 0); val=1",
+            "orig_summary": "[pos=1;kw=[]] err=false; val=1",
+            "producer_unit": "producer",
+            "proof_engine": "undecided_symbolic_fallback",
+            "proved_scope": null,
+            "reason_or_witness": null,
+            "smtlib2_v26_script": "(set-logic ALL)\n(declare-const arg_p0_0 Int)\n(define-fun err_orig () Bool false)\n(define-fun err_edit () Bool (= arg_p0_0 0))\n(define-fun val_orig () Int 1)\n(define-fun val_edit () Int 1)\n(assert (or (not (= err_orig err_edit)) (and (not err_orig) (not (= val_orig val_edit)))))\n(check-sat)",
+            "status": "UNKNOWN"
+          }
+        },
+        "force_z3": {
+          "false_proved": false,
+          "rvc": {
+            "call_projections": [
+              "pos=1;kw=[]"
+            ],
+            "consumer_unit": "consumer",
+            "counterexample_witness": {
+              "projection": "pos=1;kw=[]",
+              "witness": {
+                "arg_p0_0": "0"
+              }
+            },
+            "domain": "python",
+            "edit_legacy_symbolic_expr": "[pos=1;kw=[]] err=(= arg_p0_0 0); val=1",
+            "legacy_arity": 1,
+            "orig_symbolic_expr": "[pos=1;kw=[]] err=false; val=1",
+            "param_names": [
+              "x"
+            ],
+            "producer_unit": "producer",
+            "proof_engine": "z3_smt_sat_counterexample",
+            "proved_scope": null,
+            "smtlib2_script": "(set-logic ALL)\n(declare-const arg_p0_0 Int)\n(define-fun err_orig () Bool false)\n(define-fun err_edit () Bool (= arg_p0_0 0))\n(define-fun val_orig () Int 1)\n(define-fun val_edit () Int 1)\n(assert (or (not (= err_orig err_edit)) (and (not err_orig) (not (= val_orig val_edit)))))\n(check-sat)",
+            "status": "VIOLATED"
+          },
+          "trusted": {
+            "call_projections": [
+              "pos=1;kw=[]"
+            ],
+            "consumer_unit": "consumer",
+            "edit_summary": "[pos=1;kw=[]] err=(= arg_p0_0 0); val=1",
+            "orig_summary": "[pos=1;kw=[]] err=false; val=1",
+            "producer_unit": "producer",
+            "proof_engine": "z3_smt_sat_counterexample",
+            "proved_scope": null,
+            "reason_or_witness": {
+              "projection": "pos=1;kw=[]",
+              "witness": {
+                "arg_p0_0": "0"
+              }
+            },
+            "smtlib2_v26_script": "(set-logic ALL)\n(declare-const arg_p0_0 Int)\n(define-fun err_orig () Bool false)\n(define-fun err_edit () Bool (= arg_p0_0 0))\n(define-fun val_orig () Int 1)\n(define-fun val_edit () Int 1)\n(assert (or (not (= err_orig err_edit)) (and (not err_orig) (not (= val_orig val_edit)))))\n(check-sat)",
+            "status": "VIOLATED"
+          }
+        }
+      },
+      "edited": "def producer(x: int):\n    10 // x\n    return 1\ndef consumer():\n    return producer(0)\n",
+      "edited_observation": {
+        "exception_type": "ZeroDivisionError",
+        "kind": "exception",
+        "message": "integer division or modulo by zero",
+        "phase": "consumer_call"
+      },
+      "id": "negative_discarded_division_error",
+      "legacy_arity": 1,
+      "observably_different": true,
+      "original": "def producer(x: int):\n    return 1\ndef consumer():\n    return producer(0)\n",
+      "original_observation": {
+        "kind": "return",
+        "phase": "consumer_call",
+        "value": 1,
+        "value_type": "int"
+      },
+      "role": "rejection_control"
+    }
+  ],
+  "claims": "Finite benign counterexamples refute soundness; positive controls do not establish completeness or universal soundness.",
+  "observations_include_return_type": true,
+  "python": "3.12.16",
+  "source_root": "/workspace/scratch/b6db32a68457/v21-review/revised",
+  "source_sha256": {
+    "rvc_prover.py": "4a6a2d379488c45e3809ba91eda8b7ed8e4b1413e24362a8f6d2a9041b4782f8",
+    "trusted_vc.py": "c417f0289326ebc96e5f2c1aa3bf4568ec20812d2bf117a13aaa1959127f2017"
+  },
+  "summary": {
+    "cases": 13,
+    "equivalence_controls": 5,
+    "false_proved_cases_by_backend": {
+      "force_symbolic": 0,
+      "force_z3": 0
+    },
+    "rejection_controls": 3,
+    "soundness_counterexamples": 5
+  },
+  "z3_version": "4.13.3"
+}

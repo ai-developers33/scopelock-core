@@ -4,6 +4,8 @@ ScopeLock is a training-free research prototype for editing a declared region of
 
 **Status: development implementation, not an EAAI-ready experimental result.** The full public-benchmark campaign, published-method live comparisons, live ablations and independent external replication are incomplete. The proposed 500 × 3 × 9 evaluations have not been performed. Results from the legacy V1 notebook must not be presented as V2 results.
 
+The [V2.1 independent review and Colab development notebook](experimental/v21_review/README.md) cover the December 8 upload, its scoped repairs, public oracle controls, and the matched decoding diagnostic. The recorded CPU checks and public task inventory can be reproduced independently.
+
 ## Reviewed likelihood-localization experiment
 
 The separately uploaded MAP notebook has been audited and repaired in

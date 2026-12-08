@@ -1,0 +1,4 @@
+numpy==2.2.6
+scipy==1.14.1
+z3-solver==4.13.3.0
+pyarrow==18.1.0

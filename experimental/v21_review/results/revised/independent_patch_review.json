@@ -1,0 +1,768 @@
+{
+  "schema": "scopelock.independent_v21_patch_review.v1",
+  "reviewer_role": "independent implementation reviewer; not author of reviewed patch",
+  "evidence_kind": "authored_control_audit_not_pretrained_or_benchmark_experiment",
+  "source_hashes": {
+    "requirements-cpu.txt": "44062937304b4d6029c7c56fa8953e5e19c37938819537c53ddb0288a93ddcd8",
+    "requirements-decoding.txt": "72d5997298a740272b6925d21549c61fa3870d9145542b4935fa6779e7a16e88",
+    "revised/scopelock/__init__.py": "cf2228ce75c3a63d6f7fba495b350bd8c95ca0acb2bb57d2874faa6e6fd946fd",
+    "revised/scopelock/adaptive_closure.py": "5cb1b940c68eebb49efdbb2e86c54d6f8676b290f344943834a54024da9ba7a9",
+    "revised/scopelock/certificates.py": "ba860e196bd45a31cce2ceb877d9c16bf7c86f3c7369de143a8c5f3849daaf6f",
+    "revised/scopelock/closure.py": "adaf85756c230a2acc862e2911dd2069ed464eaeeed64eb09bdc2b2636eb603c",
+    "revised/scopelock/constrained_decoder.py": "fa1dd9df894f96c9536cb3d5f44873537299e7854db0143db844ce725647b0b9",
+    "revised/scopelock/dataset_provenance.py": "917aeff3dfb999203c4dfc9b4fed92a2e8506033a44fe756f4a00b963c6d2e56",
+    "revised/scopelock/dev_decode.py": "241902f83e4ce1fdfdd24fb39419bfcb1aad10328602ac7d3e922047a73d5b77",
+    "revised/scopelock/development_protocol.py": "990cd488a1595ceddc111ff1e86f630b8972ecf79417f500b9171f1be220d61b",
+    "revised/scopelock/development_run.py": "b8e0ff04bb348606e1b4a1d2b63b764d2d1efc95ced6bc72055ab2c8f42f183c",
+    "revised/scopelock/gpu_baselines_and_runner.py": "411675c0e3bd848a422f7ba7c63a9fb97be3fd2ec69260e49ea478547d49530a",
+    "revised/scopelock/pcc_microkernel.py": "e8df4c076a5a0ac430a455619768d7d373b4bf20f53983a7c5ea98046f487bc0",
+    "revised/scopelock/pdg.py": "5843d7104567f8ed1795d3e26e50a338bed00f8f9d69d03bb5271e07b79226f2",
+    "revised/scopelock/public_datasets.py": "42be14ef18c9ad06b7e09f174f2eb8a078c339c1e32d2dfcedaa857cbca8dc67",
+    "revised/scopelock/region_optimizer.py": "445a05f64bf0a0ec0988e2dd6ad4aa71ff5d2c43b115cdecd220eb020693ecb6",
+    "revised/scopelock/rvc_prover.py": "4a6a2d379488c45e3809ba91eda8b7ed8e4b1413e24362a8f6d2a9041b4782f8",
+    "revised/scopelock/sandbox_runner.py": "f074e2d064cec2a292714f0b5ee1733222816a333005ad0e8f12ae6c18fcfebf",
+    "revised/scopelock/semantic_contracts.py": "ef5372c5e503173d5213de84e6f47ada863acbe6438dddadd287502fd248791a",
+    "revised/scopelock/semantic_cut.py": "38f45686af19793027c2b1265ae3dca894a66889d9d21f63736c70933104ea5c",
+    "revised/scopelock/stats_analysis.py": "b46c7e2c991ddeccd3772b4c53f0251077ae50e69351443297580159627ee344",
+    "revised/scopelock/trusted_vc.py": "c417f0289326ebc96e5f2c1aa3bf4568ec20812d2bf117a13aaa1959127f2017",
+    "revised/scopelock/worker_isolation.py": "d792aa616f70f94bc0307219d8101befbc4839d3589b67e89f9a4b873185c27b",
+    "tooling/build_review_notebook.py": "80a41d14efa92e3936765b44b41a0d571738ed1160f44a6d054f2ff279b56cf4"
+  },
+  "source_unchanged_during_review": true,
+  "probe_sha256": "95a45a6fc6a08a59bde8d19c4edff6c790c2ba87d73af1243ce7837d01c32d60",
+  "protocol_digest": "ae239f100d1005481382be4471f8876beee48cacd5013479172fe85b54557662",
+  "python": "3.12.16",
+  "elapsed_seconds": 9.245875913999953,
+  "controls_run": 58,
+  "controls_passed": 58,
+  "failed_controls": [],
+  "controls": [
+    {
+      "name": "fixed_manifest_is_36_unique_assignments_on_six_dev_groups",
+      "scope": "development_integrity",
+      "passed": true,
+      "observed": true,
+      "expected": "condition true"
+    },
+    {
+      "name": "self_rehashed_instruction_substitution_rejected",
+      "scope": "development_integrity",
+      "passed": true,
+      "exception_type": "ValueError",
+      "message": "Task differs from independently pinned input",
+      "expected": "reject"
+    },
+    {
+      "name": "self_rehashed_source_substitution_rejected",
+      "scope": "development_integrity",
+      "passed": true,
+      "exception_type": "ValueError",
+      "message": "Task differs from independently pinned input",
+      "expected": "reject"
+    },
+    {
+      "name": "gold_field_in_generation_task_rejected",
+      "scope": "development_integrity",
+      "passed": true,
+      "exception_type": "ValueError",
+      "message": "Unexpected generation input fields",
+      "expected": "reject"
+    },
+    {
+      "name": "top_level_gold_field_rejected",
+      "scope": "development_integrity",
+      "passed": true,
+      "exception_type": "ValueError",
+      "message": "Unknown protocol fields",
+      "expected": "reject"
+    },
+    {
+      "name": "self_rehashed_budget_mutation_rejected",
+      "scope": "development_integrity",
+      "passed": true,
+      "exception_type": "ValueError",
+      "message": "Protocol or source revision mismatch",
+      "expected": "reject"
+    },
+    {
+      "name": "self_rehashed_eval_split_mutation_rejected",
+      "scope": "development_integrity",
+      "passed": true,
+      "exception_type": "ValueError",
+      "message": "Task differs from independently pinned input",
+      "expected": "reject"
+    },
+    {
+      "name": "generation_manifest_exact_input_only_task_schema",
+      "scope": "development_integrity",
+      "passed": true,
+      "observed": true,
+      "expected": "condition true"
+    },
+    {
+      "name": "public_loader_never_calls_execution_oracles",
+      "scope": "development_integrity",
+      "passed": true,
+      "observed": true,
+      "expected": "condition true"
+    },
+    {
+      "name": "all_public_exact_ast_groups_disjoint_between_dev_eval",
+      "scope": "development_integrity",
+      "passed": true,
+      "observed": true,
+      "expected": "condition true"
+    },
+    {
+      "name": "diagnostic_groups_are_all_excluded_from_eval",
+      "scope": "development_integrity",
+      "passed": true,
+      "observed": true,
+      "expected": "condition true"
+    },
+    {
+      "name": "all_prepared_public_tasks_explicitly_main_ineligible",
+      "scope": "development_integrity",
+      "passed": true,
+      "observed": true,
+      "expected": "condition true"
+    },
+    {
+      "name": "public_preparation_group_validator_accepts",
+      "scope": "development_integrity",
+      "passed": true,
+      "observed": true,
+      "expected": "condition true"
+    },
+    {
+      "name": "same_ast_comment_variant_has_same_group",
+      "scope": "development_integrity",
+      "passed": true,
+      "observed": true,
+      "expected": "condition true"
+    },
+    {
+      "name": "all_36_interrupted_jobs_remain_in_ledger",
+      "scope": "development_integrity",
+      "passed": true,
+      "observed": true,
+      "expected": "condition true"
+    },
+    {
+      "name": "partial_grid_cannot_be_scored",
+      "scope": "development_integrity",
+      "passed": true,
+      "exception_type": "ValueError",
+      "message": "Scoring requires all assigned jobs: 35 of 36 received",
+      "expected": "reject"
+    },
+    {
+      "name": "receipt_digest_corruption_rejected",
+      "scope": "development_integrity",
+      "passed": true,
+      "exception_type": "ValueError",
+      "message": "Inconsistent attempt receipt ffffcf33f32e71fdc65194e16e87cb16e4752fab50d9674c6f89e31b02f9ac45.json",
+      "expected": "reject"
+    },
+    {
+      "name": "duplicate_or_renamed_receipt_rejected",
+      "scope": "development_integrity",
+      "passed": true,
+      "exception_type": "ValueError",
+      "message": "Inconsistent attempt receipt duplicate.json",
+      "expected": "reject"
+    },
+    {
+      "name": "foreign_manifest_receipt_rejected",
+      "scope": "development_integrity",
+      "passed": true,
+      "exception_type": "ValueError",
+      "message": "Inconsistent attempt receipt 17587fae47275de8b5f95ba0af55e5462a05cbed3cd85ea01501e2a30fbec26a.json",
+      "expected": "reject"
+    },
+    {
+      "name": "wrong_model_revision_receipt_rejected",
+      "scope": "development_integrity",
+      "passed": true,
+      "exception_type": "ValueError",
+      "message": "Attempt identity mismatch in 17587fae47275de8b5f95ba0af55e5462a05cbed3cd85ea01501e2a30fbec26a.json",
+      "expected": "reject"
+    },
+    {
+      "name": "wrong_group_receipt_rejected",
+      "scope": "development_integrity",
+      "passed": true,
+      "exception_type": "ValueError",
+      "message": "Attempt split or group mismatch",
+      "expected": "reject"
+    },
+    {
+      "name": "wrong_split_receipt_rejected",
+      "scope": "development_integrity",
+      "passed": true,
+      "exception_type": "ValueError",
+      "message": "Attempt split or group mismatch",
+      "expected": "reject"
+    },
+    {
+      "name": "wrong_runtime_digest_receipt_rejected",
+      "scope": "development_integrity",
+      "passed": true,
+      "exception_type": "ValueError",
+      "message": "Attempt does not bind the observed runtime",
+      "expected": "reject"
+    },
+    {
+      "name": "unknown_status_receipt_rejected",
+      "scope": "development_integrity",
+      "passed": true,
+      "exception_type": "ValueError",
+      "message": "Unknown terminal outcome",
+      "expected": "reject"
+    },
+    {
+      "name": "nonaccepted_scored_artifact_receipt_rejected",
+      "scope": "development_integrity",
+      "passed": true,
+      "exception_type": "ValueError",
+      "message": "Nonaccepted attempt contains a scored artifact",
+      "expected": "reject"
+    },
+    {
+      "name": "nonaccepted_grid_never_executes_candidates_and_remains_36_failures",
+      "scope": "development_integrity",
+      "passed": true,
+      "observed": true,
+      "expected": "condition true"
+    },
+    {
+      "name": "worker_positive_arithmetic",
+      "scope": "linux_worker_containment_finite_authored_controls",
+      "passed": true,
+      "observed": true,
+      "expected": "condition true"
+    },
+    {
+      "name": "worker_negative_arithmetic",
+      "scope": "linux_worker_containment_finite_authored_controls",
+      "passed": true,
+      "observed": true,
+      "expected": "condition true"
+    },
+    {
+      "name": "worker_systemexit_zero_is_not_pass",
+      "scope": "linux_worker_containment_finite_authored_controls",
+      "passed": true,
+      "observed": true,
+      "expected": "condition true"
+    },
+    {
+      "name": "worker_duplicate_receipt_marker_is_not_pass",
+      "scope": "linux_worker_containment_finite_authored_controls",
+      "passed": true,
+      "observed": true,
+      "expected": "condition true"
+    },
+    {
+      "name": "worker_network_socket_denied",
+      "scope": "linux_worker_containment_finite_authored_controls",
+      "passed": true,
+      "observed": true,
+      "expected": "condition true"
+    },
+    {
+      "name": "worker_short_deadline_fails_closed",
+      "scope": "linux_worker_containment_finite_authored_controls",
+      "passed": true,
+      "observed": true,
+      "expected": "condition true"
+    },
+    {
+      "name": "worker_cannot_read_host_canary",
+      "scope": "linux_worker_containment_finite_authored_controls",
+      "passed": true,
+      "observed": true,
+      "expected": "condition true"
+    },
+    {
+      "name": "worker_parent_environment_is_scrubbed",
+      "scope": "linux_worker_containment_finite_authored_controls",
+      "passed": true,
+      "observed": true,
+      "expected": "condition true"
+    },
+    {
+      "name": "independent_policy_and_static_oracle_positive_certificate",
+      "scope": "certificate_static_controls",
+      "passed": true,
+      "observed": true,
+      "expected": "condition true"
+    },
+    {
+      "name": "certificate_without_external_policy_rejected",
+      "scope": "certificate_static_controls",
+      "passed": true,
+      "observed": true,
+      "expected": "condition true"
+    },
+    {
+      "name": "certificate_without_external_task_oracle_rejected",
+      "scope": "certificate_static_controls",
+      "passed": true,
+      "observed": true,
+      "expected": "condition true"
+    },
+    {
+      "name": "certificate_replays_rejecting_task_oracle",
+      "scope": "certificate_static_controls",
+      "passed": true,
+      "observed": true,
+      "expected": "condition true"
+    },
+    {
+      "name": "certificate_instruction_digest_mismatch_rejected",
+      "scope": "certificate_static_controls",
+      "passed": true,
+      "observed": true,
+      "expected": "condition true"
+    },
+    {
+      "name": "certificate_changed_artifact_rejected",
+      "scope": "certificate_static_controls",
+      "passed": true,
+      "observed": true,
+      "expected": "condition true"
+    },
+    {
+      "name": "certificate_other_external_contract_rejected",
+      "scope": "certificate_static_controls",
+      "passed": true,
+      "observed": true,
+      "expected": "condition true"
+    },
+    {
+      "name": "certificate_graph_digest_rejected",
+      "scope": "certificate_static_controls",
+      "passed": true,
+      "observed": true,
+      "expected": "condition true"
+    },
+    {
+      "name": "certificate_cost_rejected",
+      "scope": "certificate_static_controls",
+      "passed": true,
+      "observed": true,
+      "expected": "condition true"
+    },
+    {
+      "name": "certificate_missing_protected_span_rejected",
+      "scope": "certificate_static_controls",
+      "passed": true,
+      "observed": true,
+      "expected": "condition true"
+    },
+    {
+      "name": "certificate_wrong_selected_region_rejected",
+      "scope": "certificate_static_controls",
+      "passed": true,
+      "observed": true,
+      "expected": "condition true"
+    },
+    {
+      "name": "certificate_task_oracle_not_run_rejected",
+      "scope": "certificate_static_controls",
+      "passed": true,
+      "observed": true,
+      "expected": "condition true"
+    },
+    {
+      "name": "certificate_omitted_verification_assumptions_rejected",
+      "scope": "certificate_static_controls",
+      "passed": true,
+      "observed": true,
+      "expected": "condition true"
+    },
+    {
+      "name": "real_hf_cpu_fixture_matched_arms_both_accepted",
+      "scope": "cpu_random_hf_callback_not_pretrained_inference",
+      "passed": true,
+      "observed": true,
+      "expected": "condition true"
+    },
+    {
+      "name": "real_hf_cpu_fixture_same_prompt_and_output_ids",
+      "scope": "cpu_random_hf_callback_not_pretrained_inference",
+      "passed": true,
+      "observed": true,
+      "expected": "condition true"
+    },
+    {
+      "name": "real_hf_cpu_fixture_mask_history_matches_each_step",
+      "scope": "cpu_random_hf_callback_not_pretrained_inference",
+      "passed": true,
+      "observed": true,
+      "expected": "condition true"
+    },
+    {
+      "name": "real_hf_cpu_fixture_receipts_pass_independent_ledger",
+      "scope": "cpu_random_hf_callback_not_pretrained_inference",
+      "passed": true,
+      "observed": true,
+      "expected": "condition true"
+    },
+    {
+      "name": "accepted_receipt_over_budget_rejected",
+      "scope": "development_integrity",
+      "passed": true,
+      "exception_type": "ValueError",
+      "message": "Invalid completion token trace",
+      "expected": "reject"
+    },
+    {
+      "name": "accepted_receipt_missing_eos_rejected",
+      "scope": "development_integrity",
+      "passed": true,
+      "exception_type": "ValueError",
+      "message": "Invalid completion token trace",
+      "expected": "reject"
+    },
+    {
+      "name": "accepted_receipt_negative_token_id_rejected",
+      "scope": "development_integrity",
+      "passed": true,
+      "exception_type": "ValueError",
+      "message": "Invalid completion token trace",
+      "expected": "reject"
+    },
+    {
+      "name": "accepted_receipt_masked_no_callbacks_rejected",
+      "scope": "development_integrity",
+      "passed": true,
+      "exception_type": "ValueError",
+      "message": "Missing historical mask observations",
+      "expected": "reject"
+    },
+    {
+      "name": "accepted_receipt_raw_digest_corruption_rejected",
+      "scope": "development_integrity",
+      "passed": true,
+      "exception_type": "ValueError",
+      "message": "Raw output digest mismatch",
+      "expected": "reject"
+    },
+    {
+      "name": "accepted_receipt_source_raw_mismatch_rejected",
+      "scope": "development_integrity",
+      "passed": true,
+      "exception_type": "ValueError",
+      "message": "Scored source differs from raw output",
+      "expected": "reject"
+    },
+    {
+      "name": "accepted_receipt_prompt_cross_arm_mismatch_rejected",
+      "scope": "development_integrity",
+      "passed": true,
+      "exception_type": "ValueError",
+      "message": "Unmatched prompts across the two decoding arms",
+      "expected": "reject"
+    }
+  ],
+  "metadata": {
+    "public_preparation": {
+      "task_views": 269,
+      "exact_ast_groups": 268,
+      "dev_groups": 47,
+      "eval_groups": 221,
+      "oracle_requests": 0,
+      "dedup_scope": "AST identity ignores formatting/comments; not semantic clone detection"
+    },
+    "worker_observations": {
+      "worker_positive_arithmetic": {
+        "expectation_met": true,
+        "observation": [
+          true,
+          "PASS"
+        ]
+      },
+      "worker_negative_arithmetic": {
+        "expectation_met": true,
+        "observation": [
+          false,
+          "AssertionError: "
+        ]
+      },
+      "worker_systemexit_zero_is_not_pass": {
+        "expectation_met": true,
+        "observation": [
+          false,
+          "SystemExit: 0"
+        ]
+      },
+      "worker_duplicate_receipt_marker_is_not_pass": {
+        "expectation_met": true,
+        "observation": [
+          false,
+          "Worker failed (0); no unambiguous observation"
+        ]
+      },
+      "worker_network_socket_denied": {
+        "expectation_met": true,
+        "observation": [
+          false,
+          "PermissionError: ScopeLockSandboxViolation: blocked event 'socket.__new__'"
+        ]
+      },
+      "worker_short_deadline_fails_closed": {
+        "expectation_met": true,
+        "observation": [
+          false,
+          "Infrastructure error: isolated observation deadline expired"
+        ]
+      },
+      "worker_cannot_read_host_canary": {
+        "expectation_met": true,
+        "observation": [
+          false,
+          "PermissionError: ScopeLockSandboxViolation: blocked file access '/workspace/scratch/b6db32a68457/v21-review/results/revised/independent-canary-gg_wa0r0/benign_canary.txt' (mode=r)"
+        ]
+      },
+      "worker_parent_environment_is_scrubbed": {
+        "expectation_met": true,
+        "observation": [
+          true,
+          "PASS"
+        ]
+      }
+    },
+    "certificate_verdicts": [
+      {
+        "valid": true,
+        "reasons": [],
+        "recomputed_status": "CERTIFIED_PROVED",
+        "preservation_valid": true,
+        "task_success_verified": true
+      },
+      {
+        "valid": false,
+        "reasons": [
+          "Task certification requires independent expected_policy and task_oracle"
+        ],
+        "recomputed_status": "PRESERVATION_PROVED",
+        "preservation_valid": true,
+        "task_success_verified": false
+      },
+      {
+        "valid": false,
+        "reasons": [
+          "Task certification requires independent expected_policy and task_oracle"
+        ],
+        "recomputed_status": "PRESERVATION_PROVED",
+        "preservation_valid": true,
+        "task_success_verified": false
+      },
+      {
+        "valid": false,
+        "reasons": [
+          "Independent task oracle rejected the edit: authored rejection"
+        ],
+        "recomputed_status": "REJECTED",
+        "preservation_valid": true,
+        "task_success_verified": false
+      },
+      {
+        "valid": false,
+        "reasons": [
+          "Fail-closed certificate rejection: ValueError: Instruction digest mismatch"
+        ],
+        "recomputed_status": "REJECTED",
+        "preservation_valid": false,
+        "task_success_verified": false
+      },
+      {
+        "valid": false,
+        "reasons": [
+          "Fail-closed certificate rejection: ValueError: Edited artifact digest mismatch"
+        ],
+        "recomputed_status": "REJECTED",
+        "preservation_valid": false,
+        "task_success_verified": false
+      },
+      {
+        "valid": false,
+        "reasons": [
+          "Fail-closed certificate rejection: ValueError: Certificate does not bind the independently supplied policy"
+        ],
+        "recomputed_status": "REJECTED",
+        "preservation_valid": false,
+        "task_success_verified": false
+      },
+      {
+        "valid": false,
+        "reasons": [
+          "Fail-closed certificate rejection: ValueError: Dependency graph digest mismatch"
+        ],
+        "recomputed_status": "REJECTED",
+        "preservation_valid": false,
+        "task_success_verified": false
+      },
+      {
+        "valid": false,
+        "reasons": [
+          "Minimum-cost evidence differs from independently recomputed model evidence"
+        ],
+        "recomputed_status": "REJECTED",
+        "preservation_valid": true,
+        "task_success_verified": false
+      },
+      {
+        "valid": false,
+        "reasons": [
+          "PCC-03: Incomplete protected_source_spans coverage (expected 2 spans, got 0)",
+          "Protected span evidence mismatch"
+        ],
+        "recomputed_status": "REJECTED",
+        "preservation_valid": false,
+        "task_success_verified": false
+      },
+      {
+        "valid": false,
+        "reasons": [
+          "PCC-03g: Finite-model selected units/seeds mismatch",
+          "PCC-03c: Authorized editable region violates protected_sinks ['protected']",
+          "PCC-04f: Edited text is not an exact replacement of authorized unit spans",
+          "PCC-03e: Protected span 0 mismatch on field 'end_char'",
+          "PCC-03e: Protected span 1 mismatch on field 'start_char'",
+          "PCC-04a: Edited artifact prefix tampered outside first editable hole",
+          "PCC-04: Frozen span [0,45) missing or mutated in Y'",
+          "PCC-04d: Frozen unit 'target' mutated in Y'",
+          "PCC-05a: Incomplete per_unit_semantic_outcomes coverage (expected ['target'], got ['protected'])",
+          "Certificate edit region violates independent policy",
+          "Claimed region is not the independently selected feasible minimum",
+          "Protected span evidence mismatch",
+          "Claimed structural_verification_result differs from recomputed result",
+          "Claimed interface_verification_result differs from recomputed result",
+          "Claimed semantic_verification_result differs from recomputed result",
+          "Independent syntax/structural/interface obligations failed",
+          "Independent preservation is unsupported or violated",
+          "Actual edit set is inconsistent with certificate or permissions",
+          "Per-unit preservation outcomes mismatch",
+          "Final certification status mismatch"
+        ],
+        "recomputed_status": "REJECTED",
+        "preservation_valid": false,
+        "task_success_verified": false
+      },
+      {
+        "valid": false,
+        "reasons": [
+          "Certificate does not claim a successful independent task check"
+        ],
+        "recomputed_status": "REJECTED",
+        "preservation_valid": true,
+        "task_success_verified": false
+      },
+      {
+        "valid": false,
+        "reasons": [
+          "Verification assumptions differ from independent reconstruction"
+        ],
+        "recomputed_status": "REJECTED",
+        "preservation_valid": true,
+        "task_success_verified": false
+      }
+    ],
+    "certificate_dynamic_fallback_requests": 0,
+    "cpu_decoder_control": {
+      "implementation": "actual HF GPT2LMHeadModel.generate, random one-layer weights, authored forcing processor and artificial tokenizer",
+      "role": "Control of callback transport and receipt validation only; no model comparison or inference-quality result",
+      "arms": [
+        {
+          "arm": "envelope_unmasked",
+          "status": "accepted",
+          "generated_token_ids": [
+            1,
+            0
+          ],
+          "callback_applications": 2,
+          "mask_applications": 0
+        },
+        {
+          "arm": "envelope_masked",
+          "status": "accepted",
+          "generated_token_ids": [
+            1,
+            0
+          ],
+          "callback_applications": 2,
+          "mask_applications": 2
+        }
+      ]
+    }
+  },
+  "actual_pretrained_gpu_generations": 0,
+  "official_benchmark_scores": 0,
+  "public_source_oracle_reference_executions_in_this_review": 0,
+  "development_diagnostic_decision": "APPROVED_FOR_36_JOB_JSON_ENVELOPE_DEVELOPMENT_DIAGNOSTIC",
+  "final_campaign_decision": "NOT_APPROVED",
+  "broad_proof_decision": "NOT_ESTABLISHED_BY_THIS_AUDIT",
+  "severity_ranked_findings": [
+    {
+      "severity": "HIGH_FOR_FINAL_CAMPAIGN_NOT_A_DEVELOPMENT_BLOCKER",
+      "id": "SCOPE-1",
+      "finding": "The implemented and compared token language is a JSON source envelope. Python syntax and interface checks are post-generation. The diagnostic cannot establish the requested Python grammar/dependency-constrained-decoding contribution.",
+      "evidence": [
+        "revised/scopelock/constrained_decoder.py:1",
+        "revised/scopelock/dev_decode.py:1",
+        "revised/scopelock/dev_decode.py:104"
+      ]
+    },
+    {
+      "severity": "HIGH_FOR_FINAL_CAMPAIGN_NOT_A_DEVELOPMENT_BLOCKER",
+      "id": "SCOPE-2",
+      "finding": "Six development tasks, calibrated and selected during development, are reused across three models and two arms. The 36 assignments are not 36 independent tasks, official benchmark evaluation, or final held-out evidence. No pretrained inference has yet been run by this reviewer.",
+      "evidence": [
+        "revised/scopelock/development_protocol.py:1",
+        "revised/scopelock/development_protocol.py:18",
+        "revised/scopelock/public_datasets.py:191",
+        "revised/scopelock/development_run.py:199"
+      ]
+    },
+    {
+      "severity": "MEDIUM_SCOPE_LIMIT",
+      "id": "SCOPE-3",
+      "finding": "The scoring worker isolates the process but candidate and assertion code share an interpreter. It is explicitly restricted to cooperative benchmark code and yields finite observations, not a hostile-grader integrity guarantee or mathematical behavioral proof.",
+      "evidence": [
+        "revised/scopelock/worker_isolation.py:1",
+        "revised/scopelock/sandbox_runner.py:147"
+      ]
+    },
+    {
+      "severity": "MEDIUM_SCOPE_LIMIT",
+      "id": "SCOPE-4",
+      "finding": "AST grouping prevents identical parsed source across development/evaluation, including comment/formatting variants. It is not semantic-clone deduplication or evidence against training-data contamination.",
+      "evidence": [
+        "revised/scopelock/dataset_provenance.py:31",
+        "revised/scopelock/development_protocol.py:105"
+      ]
+    },
+    {
+      "severity": "LOW_PROVENANCE_LIMIT",
+      "id": "SCOPE-5",
+      "finding": "Receipt and source hashes detect byte inconsistency and bind the reviewed launcher inputs. They are not hardware/model attestation or proof that an adversarial producer really ran the claimed weights. Review the trusted launcher and retain its source bundle plus runtime package freeze with exported records.",
+      "evidence": [
+        "revised/scopelock/development_run.py:57",
+        "revised/scopelock/development_run.py:159",
+        "tooling/build_review_notebook.py:23"
+      ]
+    }
+  ],
+  "scope_limits": [
+    "Only a six-task, three-model, two-arm JSON-envelope development diagnostic is under consideration; planned assignments are 36, unique tasks are six.",
+    "The six tasks were selected and oracle-calibrated during development; no held-out final-generalization claim is supported.",
+    "JSON grammar masking is not Python grammar masking; Python validity is a post-generation check.",
+    "Runtime/receipt hashes detect inconsistent bytes, not an adversarial producer who fabricates all evidence. No hardware attestation is claimed.",
+    "No GPU/pretrained model generation, main campaign, published-baseline replication, inferential significance or accuracy gain was established.",
+    "The Linux worker supplies process containment and finite observations for cooperative benchmark code; source and assertion code share an interpreter.",
+    "Passing authored regressions is not a proof of general dependency extraction, optimizer correctness or semantic non-interference."
+  ]
+}

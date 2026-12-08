@@ -1,0 +1,82 @@
+{
+  "schema": "scopelock.v2.1.review.v1",
+  "uploaded_sha256": "310bec3e3dfd72463d3ad764a12eb26f9f22830a1156e14a93393ae96f9f0711",
+  "code_sha256": "79e40e2d39639f0b592ee2a123be49dd8ff7ca257530394e05d0894e94f1306d",
+  "source_modules": {
+    "__init__.py": "cf2228ce75c3a63d6f7fba495b350bd8c95ca0acb2bb57d2874faa6e6fd946fd",
+    "adaptive_closure.py": "5cb1b940c68eebb49efdbb2e86c54d6f8676b290f344943834a54024da9ba7a9",
+    "certificates.py": "ba860e196bd45a31cce2ceb877d9c16bf7c86f3c7369de143a8c5f3849daaf6f",
+    "closure.py": "adaf85756c230a2acc862e2911dd2069ed464eaeeed64eb09bdc2b2636eb603c",
+    "constrained_decoder.py": "fa1dd9df894f96c9536cb3d5f44873537299e7854db0143db844ce725647b0b9",
+    "dataset_provenance.py": "917aeff3dfb999203c4dfc9b4fed92a2e8506033a44fe756f4a00b963c6d2e56",
+    "dev_decode.py": "241902f83e4ce1fdfdd24fb39419bfcb1aad10328602ac7d3e922047a73d5b77",
+    "development_protocol.py": "990cd488a1595ceddc111ff1e86f630b8972ecf79417f500b9171f1be220d61b",
+    "development_run.py": "b8e0ff04bb348606e1b4a1d2b63b764d2d1efc95ced6bc72055ab2c8f42f183c",
+    "gpu_baselines_and_runner.py": "411675c0e3bd848a422f7ba7c63a9fb97be3fd2ec69260e49ea478547d49530a",
+    "pcc_microkernel.py": "e8df4c076a5a0ac430a455619768d7d373b4bf20f53983a7c5ea98046f487bc0",
+    "pdg.py": "5843d7104567f8ed1795d3e26e50a338bed00f8f9d69d03bb5271e07b79226f2",
+    "public_datasets.py": "42be14ef18c9ad06b7e09f174f2eb8a078c339c1e32d2dfcedaa857cbca8dc67",
+    "region_optimizer.py": "445a05f64bf0a0ec0988e2dd6ad4aa71ff5d2c43b115cdecd220eb020693ecb6",
+    "rvc_prover.py": "4a6a2d379488c45e3809ba91eda8b7ed8e4b1413e24362a8f6d2a9041b4782f8",
+    "sandbox_runner.py": "f074e2d064cec2a292714f0b5ee1733222816a333005ad0e8f12ae6c18fcfebf",
+    "semantic_contracts.py": "ef5372c5e503173d5213de84e6f47ada863acbe6438dddadd287502fd248791a",
+    "semantic_cut.py": "38f45686af19793027c2b1265ae3dca894a66889d9d21f63736c70933104ea5c",
+    "stats_analysis.py": "b46c7e2c991ddeccd3772b4c53f0251077ae50e69351443297580159627ee344",
+    "trusted_vc.py": "c417f0289326ebc96e5f2c1aa3bf4568ec20812d2bf117a13aaa1959127f2017",
+    "worker_isolation.py": "d792aa616f70f94bc0307219d8101befbc4839d3589b67e89f9a4b873185c27b"
+  },
+  "original_supplied_suite": {
+    "count": 20,
+    "seconds": 9.381,
+    "all_passed": true,
+    "log": "results/original/cell7.log",
+    "sha256": "ee7598a6430fc30ea3a586dccb1e29c2056934890c3d06f9548270283fd9b91c"
+  },
+  "revised_regression_suite": {
+    "count": 85,
+    "seconds": 4.372,
+    "all_passed": true,
+    "log": "results/revised/revised-regressions.log",
+    "sha256": "f29ca8fa0d8a03c6b9f34e038734e66576362835215760cc63c1d7382487e3a4"
+  },
+  "original_suite_on_revised": {
+    "count": 20,
+    "seconds": 9.38,
+    "all_passed": false,
+    "log": "results/revised/original-suite-compatibility.log",
+    "sha256": "a46270ee9f67f5f470fa6187c45efcab4633906f2bcbf37f6eb9c63a126323d9",
+    "passed": 4
+  },
+  "public_oracle_calibration": {
+    "dev_tasks": 6,
+    "reference_passed": 6,
+    "unchanged_passed": 0
+  },
+  "development_diagnostic": {
+    "unique_development_tasks": 6,
+    "assigned_jobs": 36,
+    "pretrained_gpu_attempts": 0
+  },
+  "runtime": {
+    "python": "3.12.16",
+    "packages": {
+      "z3-solver": "4.13.3.0",
+      "scipy": "1.14.1",
+      "numpy": "2.2.6",
+      "torch": "2.9.1+cpu",
+      "transformers": "4.57.3",
+      "xgrammar": "0.2.9",
+      "pyarrow": "18.1.0",
+      "huggingface-hub": "0.36.2"
+    },
+    "cuda_available": false,
+    "cuda_device_count": 0
+  },
+  "interpretation": "Mechanism and development-oracle checks only. No task-model outcomes from a pretrained GPU run in this revision.",
+  "public_candidate_pool": {
+    "prepared": 185,
+    "dev": 31,
+    "heldout_candidates": 154,
+    "static_inventory_file": "results/revised/enrollment.json"
+  }
+}

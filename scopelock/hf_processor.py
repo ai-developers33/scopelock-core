@@ -1,4 +1,8 @@
-"""HuggingFace Transformers LogitsProcessor & KV-Prefill Hole Decoder for Live 7B/8B GPU Execution."""
+"""Legacy Hugging Face hole-generation helper with post-generation boundary checks.
+
+For auditable experiments use scopelock.experiments.live. No cross-hole KV cache
+reuse or token-time vocabulary mask is implemented in this compatibility helper.
+"""
 
 from __future__ import annotations
 from typing import Dict, List, Tuple
@@ -6,7 +10,7 @@ from .automaton import EditableHole, PushdownBoundaryAutomaton, PushdownSplicePl
 
 
 class ScopeLockBoundaryStopper:
-    """Incremental token-stream monitor halting editable hole generation immediately at balanced scope exit."""
+    """Boundary inspection helper; not connected to generate's stopping criteria."""
 
     def __init__(self, domain: str, hole: EditableHole):
         self.automaton = PushdownBoundaryAutomaton(domain)
@@ -38,11 +42,7 @@ def run_hf_scopelock_edit(
     edit_instruction: str,
     max_new_tokens_per_hole: int = 192,
 ) -> Tuple[str, int]:
-    """Execute live hole-by-hole constrained decoding on a HuggingFace causal LM (Qwen2.5-Coder / DeepSeek-Coder).
-
-    Frozen spans F_0..F_m are deterministically spliced verbatim without autoregressive token sampling,
-    guaranteeing 0.00% token drift on all units u in V \\ R* while decoding only |R*| localized holes.
-    """
+    """Generate units, then splice copied frozen spans. This is not a semantic guarantee."""
     import torch  # Imported lazily on GPU runtime (Colab Tesla T4 / CUDA / MPS)
 
     hole_outputs: Dict[int, str] = {}

@@ -112,7 +112,7 @@ def detect_interface_mutation(
     """Disjunctive interface-mutation detector eta_hat(u) = eta_prompt(u) OR eta_probe(u)."""
     unit = pdg.units[unit_id]
 
-    # 1. Check 16-token draft signature header probe when enabled
+    # 1. Compare a normalized interface probe when supplied by the caller.
     probe_mutated = False
     if draft_header_probe is not None:
         probe_mutated = (draft_header_probe.strip() != unit.signature_repr.strip())
@@ -184,8 +184,10 @@ def compute_signature_adaptive_closure(
             for dep_v in pdg.dependents_of(u):
                 if dep_v not in closed_region:
                     closed_region.add(dep_v)
-                    if draft_probes and dep_v in draft_probes:
-                        worklist.append(dep_v)
+                    # Every newly reached unit must be examined. Otherwise a
+                    # static interface cue cannot propagate past one edge when
+                    # no probe was supplied for the intermediate unit.
+                    worklist.append(dep_v)
 
     frozen_units = set(pdg.unit_order) - closed_region
     return AttributionResult(

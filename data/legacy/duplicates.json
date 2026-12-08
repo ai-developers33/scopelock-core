@@ -1,0 +1,2557 @@
+{
+  "all_legacy_tasks_are_development": true,
+  "by_domain": {
+    "iac": 60,
+    "python": 200,
+    "sql": 16
+  },
+  "distinct_specifications": 276,
+  "fingerprint_fields": [
+    "domain",
+    "is_interface_edit",
+    "prompt_style",
+    "original_source",
+    "edit_instruction",
+    "gold_seed_unit",
+    "gold_closed_units",
+    "gold_unit_edits",
+    "collateral_mutations"
+  ],
+  "groups": [
+    {
+      "aliases": [
+        "py_196"
+      ],
+      "canonical_task_id": "legacy_000c6b270b340a8befa4",
+      "domain": "python",
+      "specification_sha256": "000c6b270b340a8befa42d0b162d8b52f9c225fb4d9519c7759851bcda53868b"
+    },
+    {
+      "aliases": [
+        "py_036"
+      ],
+      "canonical_task_id": "legacy_0076ac784c8ac6e41b79",
+      "domain": "python",
+      "specification_sha256": "0076ac784c8ac6e41b791ceee8cde002edfa86102529e814c0e7b148ffdfbc3f"
+    },
+    {
+      "aliases": [
+        "py_199"
+      ],
+      "canonical_task_id": "legacy_020997836f2673287f9a",
+      "domain": "python",
+      "specification_sha256": "020997836f2673287f9abaf4f42caaaf0847efb1543921614ed4a7cf71aa116c"
+    },
+    {
+      "aliases": [
+        "py_183"
+      ],
+      "canonical_task_id": "legacy_058cb072191cba2dd3f7",
+      "domain": "python",
+      "specification_sha256": "058cb072191cba2dd3f7314b0893bb99e036de1d551750b7c1ddd02115716c47"
+    },
+    {
+      "aliases": [
+        "py_030"
+      ],
+      "canonical_task_id": "legacy_065702fbb37f74891abd",
+      "domain": "python",
+      "specification_sha256": "065702fbb37f74891abdf1cd28523ae2be926cdfb520c81f0b27fc00a1bbfece"
+    },
+    {
+      "aliases": [
+        "py_177"
+      ],
+      "canonical_task_id": "legacy_06ff521a2244263d1c6e",
+      "domain": "python",
+      "specification_sha256": "06ff521a2244263d1c6eca455a5bb26e11262ea91a01f5dd7141e2d00f222d02"
+    },
+    {
+      "aliases": [
+        "py_073"
+      ],
+      "canonical_task_id": "legacy_07456752116f878dd183",
+      "domain": "python",
+      "specification_sha256": "07456752116f878dd183007f4897bab5fc2af26e41f2d3cbe913d1944721a231"
+    },
+    {
+      "aliases": [
+        "py_059"
+      ],
+      "canonical_task_id": "legacy_0840ccd5d9cf23b586b0",
+      "domain": "python",
+      "specification_sha256": "0840ccd5d9cf23b586b099d9343b7160e1713e96c9c78a6ec08da29d55ded4e9"
+    },
+    {
+      "aliases": [
+        "py_029"
+      ],
+      "canonical_task_id": "legacy_0900ec9df9d86012970f",
+      "domain": "python",
+      "specification_sha256": "0900ec9df9d86012970f7a29cdaac53431ef476cfb5cc1d81101ab2ab69fdc19"
+    },
+    {
+      "aliases": [
+        "iac_001",
+        "iac_061",
+        "iac_121",
+        "iac_181"
+      ],
+      "canonical_task_id": "legacy_0a05b5b755f0d36be4ba",
+      "domain": "iac",
+      "specification_sha256": "0a05b5b755f0d36be4ba3121673f0a09fa59a8fce4e8e380fb4f741a0eed6c8d"
+    },
+    {
+      "aliases": [
+        "sql_009",
+        "sql_033",
+        "sql_057",
+        "sql_081",
+        "sql_105",
+        "sql_129",
+        "sql_153",
+        "sql_177"
+      ],
+      "canonical_task_id": "legacy_0a2db390d888fd7bf0ee",
+      "domain": "sql",
+      "specification_sha256": "0a2db390d888fd7bf0ee40467c751174d7e7b3031456597576c723e14c8b1fe5"
+    },
+    {
+      "aliases": [
+        "sql_011",
+        "sql_019",
+        "sql_035",
+        "sql_043",
+        "sql_059",
+        "sql_067",
+        "sql_083",
+        "sql_091",
+        "sql_107",
+        "sql_115",
+        "sql_131",
+        "sql_139",
+        "sql_155",
+        "sql_163",
+        "sql_179",
+        "sql_187"
+      ],
+      "canonical_task_id": "legacy_0b118c2d1361c4400e39",
+      "domain": "sql",
+      "specification_sha256": "0b118c2d1361c4400e393f29112ef7935592efbba99d7fa52a4c7db36b5c84a5"
+    },
+    {
+      "aliases": [
+        "iac_027",
+        "iac_087",
+        "iac_147"
+      ],
+      "canonical_task_id": "legacy_0c6c7f1611cc8cf9653f",
+      "domain": "iac",
+      "specification_sha256": "0c6c7f1611cc8cf9653f20f24fb40b66d85fbfb9e3c0ef2d90a546017379ebcf"
+    },
+    {
+      "aliases": [
+        "iac_008",
+        "iac_068",
+        "iac_128",
+        "iac_188"
+      ],
+      "canonical_task_id": "legacy_0c8496c123120a1bcc8c",
+      "domain": "iac",
+      "specification_sha256": "0c8496c123120a1bcc8cbd9861f92f17c9372c2ee4cf094d9b8ec1a48a9f339d"
+    },
+    {
+      "aliases": [
+        "py_103"
+      ],
+      "canonical_task_id": "legacy_0cfae5d23c40cd788265",
+      "domain": "python",
+      "specification_sha256": "0cfae5d23c40cd788265f75ea66921d447059f6239575d2048d465c43879047e"
+    },
+    {
+      "aliases": [
+        "iac_052",
+        "iac_112",
+        "iac_172"
+      ],
+      "canonical_task_id": "legacy_0d0b2fc920593819d6e0",
+      "domain": "iac",
+      "specification_sha256": "0d0b2fc920593819d6e09df935503696a9b34237c39d5ae9082d0f0c6d20838a"
+    },
+    {
+      "aliases": [
+        "py_037"
+      ],
+      "canonical_task_id": "legacy_0d5c07fd48c04d590247",
+      "domain": "python",
+      "specification_sha256": "0d5c07fd48c04d59024712105c78808b7b4f359e5f51521d4ee024f95d34e7cf"
+    },
+    {
+      "aliases": [
+        "py_042"
+      ],
+      "canonical_task_id": "legacy_0f43f44b8b1c8dad9bf4",
+      "domain": "python",
+      "specification_sha256": "0f43f44b8b1c8dad9bf4018269d182d35e937b071ddffdf01c95b19dc8bdeffb"
+    },
+    {
+      "aliases": [
+        "py_061"
+      ],
+      "canonical_task_id": "legacy_0fd86e118567ad2f4c6c",
+      "domain": "python",
+      "specification_sha256": "0fd86e118567ad2f4c6cdcb0527d18bcca4da46e0407c573c594f0c919564698"
+    },
+    {
+      "aliases": [
+        "py_053"
+      ],
+      "canonical_task_id": "legacy_102bf24212905e9cf4ab",
+      "domain": "python",
+      "specification_sha256": "102bf24212905e9cf4abb6fb28747ea6608a88e544546bc0e2bc265952039883"
+    },
+    {
+      "aliases": [
+        "py_116"
+      ],
+      "canonical_task_id": "legacy_106dc4fb227a484b36e9",
+      "domain": "python",
+      "specification_sha256": "106dc4fb227a484b36e937838553db7e58d3e7a1e39f24d73faf098c1d3a84fe"
+    },
+    {
+      "aliases": [
+        "iac_024",
+        "iac_084",
+        "iac_144"
+      ],
+      "canonical_task_id": "legacy_11530245b32c59470732",
+      "domain": "iac",
+      "specification_sha256": "11530245b32c594707327c717531a0662ad107dbb63a81e1931479448117feac"
+    },
+    {
+      "aliases": [
+        "py_164"
+      ],
+      "canonical_task_id": "legacy_11f76bcffaaf87de785d",
+      "domain": "python",
+      "specification_sha256": "11f76bcffaaf87de785dd684d298bda65bb33dfd573ae22ed94f74a0d6bb463e"
+    },
+    {
+      "aliases": [
+        "sql_021",
+        "sql_045",
+        "sql_069",
+        "sql_093",
+        "sql_117",
+        "sql_141",
+        "sql_165",
+        "sql_189"
+      ],
+      "canonical_task_id": "legacy_12f35c7d4dc9a0e5feee",
+      "domain": "sql",
+      "specification_sha256": "12f35c7d4dc9a0e5feee686ab97adda228b4376f8f9e0e5e707e871743f0a46f"
+    },
+    {
+      "aliases": [
+        "py_063"
+      ],
+      "canonical_task_id": "legacy_13048c7f2017310d5421",
+      "domain": "python",
+      "specification_sha256": "13048c7f2017310d5421e49e89a10b3061b68b18dcb692cdc7fda06bc72984fc"
+    },
+    {
+      "aliases": [
+        "py_155"
+      ],
+      "canonical_task_id": "legacy_135a08f0b01780d2627c",
+      "domain": "python",
+      "specification_sha256": "135a08f0b01780d2627c2b04350e361a6ab99ba214b8f297afd95277620fb008"
+    },
+    {
+      "aliases": [
+        "py_190"
+      ],
+      "canonical_task_id": "legacy_141050c626f6f2961a73",
+      "domain": "python",
+      "specification_sha256": "141050c626f6f2961a733fcaf1e74d2e198e9a730d340ddaefe23bc3b39537df"
+    },
+    {
+      "aliases": [
+        "py_108"
+      ],
+      "canonical_task_id": "legacy_15ef5d749edf98b45f79",
+      "domain": "python",
+      "specification_sha256": "15ef5d749edf98b45f79f3a36d9deff2cb0ed0282157271ccf6cf669f0369da1"
+    },
+    {
+      "aliases": [
+        "iac_028",
+        "iac_088",
+        "iac_148"
+      ],
+      "canonical_task_id": "legacy_16a252bdff7b633f9151",
+      "domain": "iac",
+      "specification_sha256": "16a252bdff7b633f9151e407a0501b1e5d1e6c6f2a0c135f269c671773b77d15"
+    },
+    {
+      "aliases": [
+        "iac_005",
+        "iac_065",
+        "iac_125",
+        "iac_185"
+      ],
+      "canonical_task_id": "legacy_16d4f567753294c0712b",
+      "domain": "iac",
+      "specification_sha256": "16d4f567753294c0712b4a5c712ffafc66c22793c8bf73d9c1412abb64c89339"
+    },
+    {
+      "aliases": [
+        "iac_036",
+        "iac_096",
+        "iac_156"
+      ],
+      "canonical_task_id": "legacy_1708f66cb84036ae6e4c",
+      "domain": "iac",
+      "specification_sha256": "1708f66cb84036ae6e4cd32782b72873fe5a6e63856a59c30cb3f8fb85d4e500"
+    },
+    {
+      "aliases": [
+        "py_172"
+      ],
+      "canonical_task_id": "legacy_190748816587f8a941a6",
+      "domain": "python",
+      "specification_sha256": "190748816587f8a941a6028475c2ea42bb8959b61885a637bd09290504456a08"
+    },
+    {
+      "aliases": [
+        "py_093"
+      ],
+      "canonical_task_id": "legacy_1920e6de237133d3cf69",
+      "domain": "python",
+      "specification_sha256": "1920e6de237133d3cf692d291eae52c473a1abb88e4c2a0f885e7f9e87f342a6"
+    },
+    {
+      "aliases": [
+        "py_173"
+      ],
+      "canonical_task_id": "legacy_19d3b18466d9edaee762",
+      "domain": "python",
+      "specification_sha256": "19d3b18466d9edaee762608580739e2af98067e9d1601ef8476b0e942beefe6e"
+    },
+    {
+      "aliases": [
+        "py_128"
+      ],
+      "canonical_task_id": "legacy_19efa53e23babecea583",
+      "domain": "python",
+      "specification_sha256": "19efa53e23babecea5836f84a5500c7128f018ea32800d245877e77431ef952b"
+    },
+    {
+      "aliases": [
+        "sql_002",
+        "sql_010",
+        "sql_026",
+        "sql_034",
+        "sql_050",
+        "sql_058",
+        "sql_074",
+        "sql_082",
+        "sql_098",
+        "sql_106",
+        "sql_122",
+        "sql_130",
+        "sql_146",
+        "sql_154",
+        "sql_170",
+        "sql_178",
+        "sql_194"
+      ],
+      "canonical_task_id": "legacy_1b6f528f663e7838429d",
+      "domain": "sql",
+      "specification_sha256": "1b6f528f663e7838429d4e227bf5c8f96a1adb970a8f0fa8692f5a0ad52f833f"
+    },
+    {
+      "aliases": [
+        "py_067"
+      ],
+      "canonical_task_id": "legacy_1bd25a1697f66d0e0816",
+      "domain": "python",
+      "specification_sha256": "1bd25a1697f66d0e08165de53f45e61b9a0f605702dce7dcfddf54a961f0a073"
+    },
+    {
+      "aliases": [
+        "py_060"
+      ],
+      "canonical_task_id": "legacy_1d15b9e7761ccdf7fd08",
+      "domain": "python",
+      "specification_sha256": "1d15b9e7761ccdf7fd08302056ca6a5ef8451986104fb6b26d28c8d275bb9456"
+    },
+    {
+      "aliases": [
+        "sql_007",
+        "sql_023",
+        "sql_031",
+        "sql_047",
+        "sql_055",
+        "sql_071",
+        "sql_079",
+        "sql_095",
+        "sql_103",
+        "sql_119",
+        "sql_127",
+        "sql_143",
+        "sql_151",
+        "sql_167",
+        "sql_175",
+        "sql_191",
+        "sql_199"
+      ],
+      "canonical_task_id": "legacy_1dc430d1cc4cbee35905",
+      "domain": "sql",
+      "specification_sha256": "1dc430d1cc4cbee35905f41591bd16f68de5371b4f7271503dd7ffd3fd3c1567"
+    },
+    {
+      "aliases": [
+        "py_165"
+      ],
+      "canonical_task_id": "legacy_1dda7015500ef1c0b6b9",
+      "domain": "python",
+      "specification_sha256": "1dda7015500ef1c0b6b94a3091c3e1ba31c9bd56cebe39638ea19a43389979b5"
+    },
+    {
+      "aliases": [
+        "py_080"
+      ],
+      "canonical_task_id": "legacy_1e1be8abcc79a70d89f0",
+      "domain": "python",
+      "specification_sha256": "1e1be8abcc79a70d89f04d94d07c22a03705225bbf44bf9e7ca4fb5e9ec9423b"
+    },
+    {
+      "aliases": [
+        "py_024"
+      ],
+      "canonical_task_id": "legacy_200fa50aa1b4ec315871",
+      "domain": "python",
+      "specification_sha256": "200fa50aa1b4ec315871f59209aefd9193ab9f5fd6514c716093dc0ab0c166ea"
+    },
+    {
+      "aliases": [
+        "py_090"
+      ],
+      "canonical_task_id": "legacy_2151cb0b3840a4fbecf5",
+      "domain": "python",
+      "specification_sha256": "2151cb0b3840a4fbecf5e9b2c5685969018c4186248c313c89bca29f021a27eb"
+    },
+    {
+      "aliases": [
+        "iac_038",
+        "iac_098",
+        "iac_158"
+      ],
+      "canonical_task_id": "legacy_218819f5101e0c4663a7",
+      "domain": "iac",
+      "specification_sha256": "218819f5101e0c4663a714fbd0c26abd5914dad2e247d0d2ed077a34b0b8d896"
+    },
+    {
+      "aliases": [
+        "py_125"
+      ],
+      "canonical_task_id": "legacy_218ce0d3999dc5a74cf8",
+      "domain": "python",
+      "specification_sha256": "218ce0d3999dc5a74cf8e36bc36eafccf88d8a7b64b8c0e75de28fd8a4a9d5e1"
+    },
+    {
+      "aliases": [
+        "py_021"
+      ],
+      "canonical_task_id": "legacy_219943a2c82d1ddd1aef",
+      "domain": "python",
+      "specification_sha256": "219943a2c82d1ddd1aef75bc99590b96cea2f65170be3a1623b1818f4fdd906d"
+    },
+    {
+      "aliases": [
+        "py_003"
+      ],
+      "canonical_task_id": "legacy_21ceb29267f230abcf6b",
+      "domain": "python",
+      "specification_sha256": "21ceb29267f230abcf6b93fd4935c5504e8fbf1f25e1a50561a9021dc6ca8025"
+    },
+    {
+      "aliases": [
+        "iac_056",
+        "iac_116",
+        "iac_176"
+      ],
+      "canonical_task_id": "legacy_22aadc043d2eef3fede6",
+      "domain": "iac",
+      "specification_sha256": "22aadc043d2eef3fede66201478caf3bbe61332716ead2f031e01831eb3d6853"
+    },
+    {
+      "aliases": [
+        "py_047"
+      ],
+      "canonical_task_id": "legacy_22d1500d1e82f24a4b74",
+      "domain": "python",
+      "specification_sha256": "22d1500d1e82f24a4b74199bd25b1a91a87955d0c7b9349133af56fbd63e2edf"
+    },
+    {
+      "aliases": [
+        "py_035"
+      ],
+      "canonical_task_id": "legacy_243e7e536e55e12a1fd6",
+      "domain": "python",
+      "specification_sha256": "243e7e536e55e12a1fd69e2015869424541185678cd8da6ffbb92871c7acb9f6"
+    },
+    {
+      "aliases": [
+        "sql_006",
+        "sql_030",
+        "sql_054",
+        "sql_078",
+        "sql_102",
+        "sql_126",
+        "sql_150",
+        "sql_174",
+        "sql_198"
+      ],
+      "canonical_task_id": "legacy_246c4518ed1e88e2487a",
+      "domain": "sql",
+      "specification_sha256": "246c4518ed1e88e2487a779754c96d4f16c8e984b8298679f84150185bc73b1b"
+    },
+    {
+      "aliases": [
+        "py_168"
+      ],
+      "canonical_task_id": "legacy_249c61e7e377f5ed2675",
+      "domain": "python",
+      "specification_sha256": "249c61e7e377f5ed2675c46d281627e6f38bdb526e1e5f0affeaf53a0b350e9d"
+    },
+    {
+      "aliases": [
+        "py_065"
+      ],
+      "canonical_task_id": "legacy_2545c333e7e2df5479e7",
+      "domain": "python",
+      "specification_sha256": "2545c333e7e2df5479e7da4e767e8788ba0990e827a0b98a5433a05fa605d877"
+    },
+    {
+      "aliases": [
+        "py_147"
+      ],
+      "canonical_task_id": "legacy_25ab6faf6f302d90d732",
+      "domain": "python",
+      "specification_sha256": "25ab6faf6f302d90d73217922e0c99cd35061c8142dc82ba2eae498e50723f74"
+    },
+    {
+      "aliases": [
+        "iac_045",
+        "iac_105",
+        "iac_165"
+      ],
+      "canonical_task_id": "legacy_2824ce4225be59e345ad",
+      "domain": "iac",
+      "specification_sha256": "2824ce4225be59e345adaede14dab9cb0cb08134dcbdc9d691167219199d8d60"
+    },
+    {
+      "aliases": [
+        "py_002"
+      ],
+      "canonical_task_id": "legacy_29a42d58986f527a0310",
+      "domain": "python",
+      "specification_sha256": "29a42d58986f527a0310a623988fa2aa46237be315ed6557403e3d1f8f1bd3a5"
+    },
+    {
+      "aliases": [
+        "py_171"
+      ],
+      "canonical_task_id": "legacy_29ffd7b651812832f282",
+      "domain": "python",
+      "specification_sha256": "29ffd7b651812832f2822779ae931524fc21c0e5548b24df8b83496f2aee9b2d"
+    },
+    {
+      "aliases": [
+        "py_170"
+      ],
+      "canonical_task_id": "legacy_2a24a9a4dc291bb137db",
+      "domain": "python",
+      "specification_sha256": "2a24a9a4dc291bb137dbebce17ac6b4ca53c14244cfd208e7ed5ffd03894f032"
+    },
+    {
+      "aliases": [
+        "py_198"
+      ],
+      "canonical_task_id": "legacy_2b4b98f21bc5649a1dbd",
+      "domain": "python",
+      "specification_sha256": "2b4b98f21bc5649a1dbd95ab1c115c97ac57426004b80d4b57a71e98af0455ad"
+    },
+    {
+      "aliases": [
+        "iac_044",
+        "iac_104",
+        "iac_164"
+      ],
+      "canonical_task_id": "legacy_2d6dacb6b58b0aa0405c",
+      "domain": "iac",
+      "specification_sha256": "2d6dacb6b58b0aa0405cead7b8d3b9994a6a644178098dbb9431fa2eb8272959"
+    },
+    {
+      "aliases": [
+        "iac_021",
+        "iac_081",
+        "iac_141"
+      ],
+      "canonical_task_id": "legacy_2e28b5d3fa91e48810dc",
+      "domain": "iac",
+      "specification_sha256": "2e28b5d3fa91e48810dcdb22fa742a8da084a33adace5c265a2f695d2a8d4863"
+    },
+    {
+      "aliases": [
+        "py_085"
+      ],
+      "canonical_task_id": "legacy_2e5cf437b2b154087629",
+      "domain": "python",
+      "specification_sha256": "2e5cf437b2b15408762913ec4b85acf87861efd5c39476c3a4147e81711e5270"
+    },
+    {
+      "aliases": [
+        "py_014"
+      ],
+      "canonical_task_id": "legacy_320fba382667fca95199",
+      "domain": "python",
+      "specification_sha256": "320fba382667fca951997d5616d878351d5706de62d5a12b3a329245609f41bb"
+    },
+    {
+      "aliases": [
+        "py_057"
+      ],
+      "canonical_task_id": "legacy_339b5c86f7dcd7c80269",
+      "domain": "python",
+      "specification_sha256": "339b5c86f7dcd7c80269791e9ecd6ccfe198679e4c830ef11dc0b808260543ff"
+    },
+    {
+      "aliases": [
+        "iac_033",
+        "iac_093",
+        "iac_153"
+      ],
+      "canonical_task_id": "legacy_34685c1a971071289d3b",
+      "domain": "iac",
+      "specification_sha256": "34685c1a971071289d3b7dff32fdd7abe1b0c63b4cd6f5242ed7d9ec31abd593"
+    },
+    {
+      "aliases": [
+        "iac_000",
+        "iac_060",
+        "iac_120",
+        "iac_180"
+      ],
+      "canonical_task_id": "legacy_34f6362cd878f1dd4bc3",
+      "domain": "iac",
+      "specification_sha256": "34f6362cd878f1dd4bc39df3884ee7c3771c556b62bd0bbcf6c6d7f2711a3fc6"
+    },
+    {
+      "aliases": [
+        "py_176"
+      ],
+      "canonical_task_id": "legacy_365dbe68e88bca2822d8",
+      "domain": "python",
+      "specification_sha256": "365dbe68e88bca2822d84d4a6803250bb47fe32ac84c42b6ee2eb9e7456d4cc1"
+    },
+    {
+      "aliases": [
+        "py_111"
+      ],
+      "canonical_task_id": "legacy_3805937e75bcd129d96a",
+      "domain": "python",
+      "specification_sha256": "3805937e75bcd129d96a26ff631ee8bf01fbb1d9a88ba1dd95635f4843058fe9"
+    },
+    {
+      "aliases": [
+        "iac_051",
+        "iac_111",
+        "iac_171"
+      ],
+      "canonical_task_id": "legacy_390971306f6e909f1525",
+      "domain": "iac",
+      "specification_sha256": "390971306f6e909f15252d48d477d73f1fbd848f6b7643b0b65bdbc691160504"
+    },
+    {
+      "aliases": [
+        "py_180"
+      ],
+      "canonical_task_id": "legacy_39ab2c8e9bcb4530bd4b",
+      "domain": "python",
+      "specification_sha256": "39ab2c8e9bcb4530bd4b1d810c5729a51fd2ab870873493ba0342ba73b57f863"
+    },
+    {
+      "aliases": [
+        "py_186"
+      ],
+      "canonical_task_id": "legacy_3a37c29fda5c4ad2211d",
+      "domain": "python",
+      "specification_sha256": "3a37c29fda5c4ad2211ddcf18ac59a4f7cf5d332ecc3c0c974558da83da8f6be"
+    },
+    {
+      "aliases": [
+        "py_120"
+      ],
+      "canonical_task_id": "legacy_3ab047b49aeb750e6ecb",
+      "domain": "python",
+      "specification_sha256": "3ab047b49aeb750e6ecb69d0cff3120e8020b25757873456a692873b1a0bfa1e"
+    },
+    {
+      "aliases": [
+        "py_008"
+      ],
+      "canonical_task_id": "legacy_3b9779ec5963ee4af463",
+      "domain": "python",
+      "specification_sha256": "3b9779ec5963ee4af4639c4d5a178a528fe420039723ba69cf0c0f6161d34090"
+    },
+    {
+      "aliases": [
+        "py_192"
+      ],
+      "canonical_task_id": "legacy_3c04acc3a1d6cba1e47b",
+      "domain": "python",
+      "specification_sha256": "3c04acc3a1d6cba1e47bc49a02667c2f4e82f838f6ff9a1c7197078085ebaccf"
+    },
+    {
+      "aliases": [
+        "py_115"
+      ],
+      "canonical_task_id": "legacy_3e7708e2190142172b32",
+      "domain": "python",
+      "specification_sha256": "3e7708e2190142172b321e188f221de2c577298e701237dc9242f41036a4804b"
+    },
+    {
+      "aliases": [
+        "py_075"
+      ],
+      "canonical_task_id": "legacy_3e9558c49ea776199e26",
+      "domain": "python",
+      "specification_sha256": "3e9558c49ea776199e268c3d5417f3f761f53e762db37fcf66624d35becf9428"
+    },
+    {
+      "aliases": [
+        "py_191"
+      ],
+      "canonical_task_id": "legacy_3e9a55978f91225d1aee",
+      "domain": "python",
+      "specification_sha256": "3e9a55978f91225d1aee7bcbc117be1161f65e9aa1766d363db47be0b52a5ea7"
+    },
+    {
+      "aliases": [
+        "py_033"
+      ],
+      "canonical_task_id": "legacy_3eb30dc8d213e29898bb",
+      "domain": "python",
+      "specification_sha256": "3eb30dc8d213e29898bb1accd8b2981334cf0242b5cacb016420ddb6c64b7235"
+    },
+    {
+      "aliases": [
+        "py_044"
+      ],
+      "canonical_task_id": "legacy_3ef5cbc342b1f72213d4",
+      "domain": "python",
+      "specification_sha256": "3ef5cbc342b1f72213d402360f54d4a4e7f25269343af8812f9c42c134ef7003"
+    },
+    {
+      "aliases": [
+        "py_118"
+      ],
+      "canonical_task_id": "legacy_3fea9155f32b15246b2a",
+      "domain": "python",
+      "specification_sha256": "3fea9155f32b15246b2a716e1539d59ad3489170262bd8fe1e97fb005aa9cd5e"
+    },
+    {
+      "aliases": [
+        "py_123"
+      ],
+      "canonical_task_id": "legacy_41308355a3d39f0f5273",
+      "domain": "python",
+      "specification_sha256": "41308355a3d39f0f5273009cac0615f0195e1edffc579c959df1a9805b9c877d"
+    },
+    {
+      "aliases": [
+        "py_187"
+      ],
+      "canonical_task_id": "legacy_416b25d79051293f649a",
+      "domain": "python",
+      "specification_sha256": "416b25d79051293f649a8a9f84311667d34f2077249227dbd320debc1becccf6"
+    },
+    {
+      "aliases": [
+        "py_027"
+      ],
+      "canonical_task_id": "legacy_4199cdfb232a51e28286",
+      "domain": "python",
+      "specification_sha256": "4199cdfb232a51e28286f8ca031ad68532050273782f2922597134e556303365"
+    },
+    {
+      "aliases": [
+        "py_131"
+      ],
+      "canonical_task_id": "legacy_46d9be413e4c0611531d",
+      "domain": "python",
+      "specification_sha256": "46d9be413e4c0611531dc1b8cb7a8e5f31297b465e2fca3df9114cb7ca4f45b7"
+    },
+    {
+      "aliases": [
+        "py_149"
+      ],
+      "canonical_task_id": "legacy_48c1c6637498a83c5ebc",
+      "domain": "python",
+      "specification_sha256": "48c1c6637498a83c5ebc2acb73033850b96c44e28c5c6a2e06c23d7df989a64f"
+    },
+    {
+      "aliases": [
+        "sql_015",
+        "sql_039",
+        "sql_063",
+        "sql_087",
+        "sql_111",
+        "sql_135",
+        "sql_159",
+        "sql_183"
+      ],
+      "canonical_task_id": "legacy_4a5bc41214387cd7ece9",
+      "domain": "sql",
+      "specification_sha256": "4a5bc41214387cd7ece9bfbb8bdd0ed3c80cc90634ed5e1e89f469f949709684"
+    },
+    {
+      "aliases": [
+        "py_066"
+      ],
+      "canonical_task_id": "legacy_4affb7a875c4da3c8c4a",
+      "domain": "python",
+      "specification_sha256": "4affb7a875c4da3c8c4a51ee89fc8915ce8a6af312ef08338d7366b01b3c704c"
+    },
+    {
+      "aliases": [
+        "py_146"
+      ],
+      "canonical_task_id": "legacy_4bfc3a57bb47ad438ec7",
+      "domain": "python",
+      "specification_sha256": "4bfc3a57bb47ad438ec77801d3fae661b664bdf09172f91be314bdef488ad9c1"
+    },
+    {
+      "aliases": [
+        "py_087"
+      ],
+      "canonical_task_id": "legacy_4c1ba2df40c0d396b3a4",
+      "domain": "python",
+      "specification_sha256": "4c1ba2df40c0d396b3a46654d16daef023c7b3b18b9ccdab67a9b10122921a39"
+    },
+    {
+      "aliases": [
+        "iac_026",
+        "iac_086",
+        "iac_146"
+      ],
+      "canonical_task_id": "legacy_4c519894c3e4baed37c7",
+      "domain": "iac",
+      "specification_sha256": "4c519894c3e4baed37c7817bab3f8dec9384424be02c0cf699d48cc5a20326b9"
+    },
+    {
+      "aliases": [
+        "py_126"
+      ],
+      "canonical_task_id": "legacy_4e322cf2d83eaaa38941",
+      "domain": "python",
+      "specification_sha256": "4e322cf2d83eaaa38941858b99b9ef38737b6166d051e39b535d6c1c456704ef"
+    },
+    {
+      "aliases": [
+        "py_031"
+      ],
+      "canonical_task_id": "legacy_4e9ef413507529375751",
+      "domain": "python",
+      "specification_sha256": "4e9ef41350752937575158734f773c4902417e474de7f37a50eff65c2cf17cbc"
+    },
+    {
+      "aliases": [
+        "py_162"
+      ],
+      "canonical_task_id": "legacy_4f06205dd35e19975d05",
+      "domain": "python",
+      "specification_sha256": "4f06205dd35e19975d0575bb778e0fe70874414867e0c62797643a630520149f"
+    },
+    {
+      "aliases": [
+        "py_055"
+      ],
+      "canonical_task_id": "legacy_4f981089dec0481d4475",
+      "domain": "python",
+      "specification_sha256": "4f981089dec0481d447521f31ab0bf735f90ccf91833c7bb93e013ce552c1476"
+    },
+    {
+      "aliases": [
+        "py_051"
+      ],
+      "canonical_task_id": "legacy_507869b9a41c0f5567c4",
+      "domain": "python",
+      "specification_sha256": "507869b9a41c0f5567c4722625b99de6f994b54738e415c71036d745d64c59ef"
+    },
+    {
+      "aliases": [
+        "py_117"
+      ],
+      "canonical_task_id": "legacy_509b26bf2e0da8134997",
+      "domain": "python",
+      "specification_sha256": "509b26bf2e0da8134997a1f36f5f6305182880d1a7ab0725f17dd08264c0bffd"
+    },
+    {
+      "aliases": [
+        "py_184"
+      ],
+      "canonical_task_id": "legacy_50ca903a584f8a8edc3a",
+      "domain": "python",
+      "specification_sha256": "50ca903a584f8a8edc3a70d11216a7f3f91e939fb3a5cd773c992bdd6e6ff6d3"
+    },
+    {
+      "aliases": [
+        "py_072"
+      ],
+      "canonical_task_id": "legacy_52625b7256a6adbf7dff",
+      "domain": "python",
+      "specification_sha256": "52625b7256a6adbf7dffe3bec76a8cb6fea52caf2f9fc0bdb34bc6c7fcb63352"
+    },
+    {
+      "aliases": [
+        "iac_041",
+        "iac_101",
+        "iac_161"
+      ],
+      "canonical_task_id": "legacy_5496512880f80fc8636d",
+      "domain": "iac",
+      "specification_sha256": "5496512880f80fc8636daac78628c991b6030cc2baa337da58d24a143d780a35"
+    },
+    {
+      "aliases": [
+        "py_074"
+      ],
+      "canonical_task_id": "legacy_550680f37f0b04abf2ac",
+      "domain": "python",
+      "specification_sha256": "550680f37f0b04abf2ac30c8f13d41b0a461a29330920f2b6c03a442b2f2a05a"
+    },
+    {
+      "aliases": [
+        "py_102"
+      ],
+      "canonical_task_id": "legacy_557859e3f1862f508794",
+      "domain": "python",
+      "specification_sha256": "557859e3f1862f50879472c461d6cc5b7219cb553631276e5d9d25d4fc89ab12"
+    },
+    {
+      "aliases": [
+        "py_095"
+      ],
+      "canonical_task_id": "legacy_5616e45afea6bd949117",
+      "domain": "python",
+      "specification_sha256": "5616e45afea6bd94911718913797764f9ba464067ac01c8d10c0a60c180f9f91"
+    },
+    {
+      "aliases": [
+        "py_142"
+      ],
+      "canonical_task_id": "legacy_562e03d66393cda5125d",
+      "domain": "python",
+      "specification_sha256": "562e03d66393cda5125d519e9e4e773cf99725a695f74880d80b87bf5093cb0c"
+    },
+    {
+      "aliases": [
+        "iac_055",
+        "iac_115",
+        "iac_175"
+      ],
+      "canonical_task_id": "legacy_56a0dc0919dc64682625",
+      "domain": "iac",
+      "specification_sha256": "56a0dc0919dc64682625611c69fb2237a1c368a9d90d64e942456edda5c02ab3"
+    },
+    {
+      "aliases": [
+        "iac_019",
+        "iac_079",
+        "iac_139",
+        "iac_199"
+      ],
+      "canonical_task_id": "legacy_56b48b61a53fb98f61d1",
+      "domain": "iac",
+      "specification_sha256": "56b48b61a53fb98f61d1ecf847901d418abb7ac3a278543acdca8c5acfca0163"
+    },
+    {
+      "aliases": [
+        "py_182"
+      ],
+      "canonical_task_id": "legacy_57560958c02e708de5e9",
+      "domain": "python",
+      "specification_sha256": "57560958c02e708de5e96189a9192cdde90ca944f14408bc232f031da2f605a0"
+    },
+    {
+      "aliases": [
+        "py_064"
+      ],
+      "canonical_task_id": "legacy_5aaa3e0d3ab18590f4f7",
+      "domain": "python",
+      "specification_sha256": "5aaa3e0d3ab18590f4f7b43c95b5b8c30aad79389162a8409308a7773a952c19"
+    },
+    {
+      "aliases": [
+        "py_129"
+      ],
+      "canonical_task_id": "legacy_5aef275c6d77076743ed",
+      "domain": "python",
+      "specification_sha256": "5aef275c6d77076743edac7a1efdb1bf70b99fd3f335d4c947521066025bd0cb"
+    },
+    {
+      "aliases": [
+        "iac_015",
+        "iac_075",
+        "iac_135",
+        "iac_195"
+      ],
+      "canonical_task_id": "legacy_5ba07739e6b213b0f10a",
+      "domain": "iac",
+      "specification_sha256": "5ba07739e6b213b0f10a981cf8ccddc1a9fe8d222d65a32cded45902c4a01979"
+    },
+    {
+      "aliases": [
+        "py_056"
+      ],
+      "canonical_task_id": "legacy_5bfddfdf821516e7bb9a",
+      "domain": "python",
+      "specification_sha256": "5bfddfdf821516e7bb9a0d74be0bf301b7346ced3560e75c5e11602dbd6faa2e"
+    },
+    {
+      "aliases": [
+        "py_084"
+      ],
+      "canonical_task_id": "legacy_5d7d5a1228c31cab78f4",
+      "domain": "python",
+      "specification_sha256": "5d7d5a1228c31cab78f4cc4d394cd6f45255a8bf1418f3b576122d7062301dfb"
+    },
+    {
+      "aliases": [
+        "py_132"
+      ],
+      "canonical_task_id": "legacy_5e7101c8d17be7e998ea",
+      "domain": "python",
+      "specification_sha256": "5e7101c8d17be7e998ea572e292ec612132497008a0c478c40be546471488660"
+    },
+    {
+      "aliases": [
+        "py_156"
+      ],
+      "canonical_task_id": "legacy_5fe5bfebc11544723b69",
+      "domain": "python",
+      "specification_sha256": "5fe5bfebc11544723b69568810c66514c8bc4e1a288419235a3d77ba16c1d52a"
+    },
+    {
+      "aliases": [
+        "sql_018",
+        "sql_042",
+        "sql_066",
+        "sql_090",
+        "sql_114",
+        "sql_138",
+        "sql_162",
+        "sql_186"
+      ],
+      "canonical_task_id": "legacy_5ffbf59bcb339d749f01",
+      "domain": "sql",
+      "specification_sha256": "5ffbf59bcb339d749f0158c09661d4f39124f01c6b688d582fcf781fc32c268c"
+    },
+    {
+      "aliases": [
+        "py_007"
+      ],
+      "canonical_task_id": "legacy_60a423a7efaac0003793",
+      "domain": "python",
+      "specification_sha256": "60a423a7efaac0003793d392b53e6f4c53c45b8ee20b0ab4990aa535f952e404"
+    },
+    {
+      "aliases": [
+        "iac_011",
+        "iac_071",
+        "iac_131",
+        "iac_191"
+      ],
+      "canonical_task_id": "legacy_62835a751e6d3db3548a",
+      "domain": "iac",
+      "specification_sha256": "62835a751e6d3db3548a1da2909085717bfee1e86fbc56649b757ac04cdb6bb9"
+    },
+    {
+      "aliases": [
+        "py_150"
+      ],
+      "canonical_task_id": "legacy_6432842fd09e69891b34",
+      "domain": "python",
+      "specification_sha256": "6432842fd09e69891b344535384abbd66f5a6d20da64541588762715c66c80c7"
+    },
+    {
+      "aliases": [
+        "py_004"
+      ],
+      "canonical_task_id": "legacy_6643d2e0033559495db8",
+      "domain": "python",
+      "specification_sha256": "6643d2e0033559495db8b6aecf06f4311a71dc68a76556606954ea6add34ba3e"
+    },
+    {
+      "aliases": [
+        "py_040"
+      ],
+      "canonical_task_id": "legacy_66572a14420efb0fdbc3",
+      "domain": "python",
+      "specification_sha256": "66572a14420efb0fdbc37df463884160439b1effd697dc65d9ebf7b9e587c92e"
+    },
+    {
+      "aliases": [
+        "py_058"
+      ],
+      "canonical_task_id": "legacy_66e00776acaec6dbe131",
+      "domain": "python",
+      "specification_sha256": "66e00776acaec6dbe1310dbbf363301ff259788fb7bf2029eb8dad89f3b1c16a"
+    },
+    {
+      "aliases": [
+        "py_178"
+      ],
+      "canonical_task_id": "legacy_67f5e7e6bf9c2cef33de",
+      "domain": "python",
+      "specification_sha256": "67f5e7e6bf9c2cef33de04bbdf42eb16ca151367fe70bdc663598399005060a9"
+    },
+    {
+      "aliases": [
+        "sql_012",
+        "sql_036",
+        "sql_060",
+        "sql_084",
+        "sql_108",
+        "sql_132",
+        "sql_156",
+        "sql_180"
+      ],
+      "canonical_task_id": "legacy_6824e9d40f06d70795b7",
+      "domain": "sql",
+      "specification_sha256": "6824e9d40f06d70795b79bb8b25ab742fd3b32737b3b8a4c4bab768e826fa4cb"
+    },
+    {
+      "aliases": [
+        "py_018"
+      ],
+      "canonical_task_id": "legacy_6b9ef48ac14d03282086",
+      "domain": "python",
+      "specification_sha256": "6b9ef48ac14d03282086978d4ea40b935366194a9ee0561eb3cdcb0f310ecbb7"
+    },
+    {
+      "aliases": [
+        "py_016"
+      ],
+      "canonical_task_id": "legacy_6bef6d07df8ee266b92e",
+      "domain": "python",
+      "specification_sha256": "6bef6d07df8ee266b92ea9c52ca4686e67a66df97962e6d8ef74ddcc99ab3f4d"
+    },
+    {
+      "aliases": [
+        "py_159"
+      ],
+      "canonical_task_id": "legacy_6c2c262b415b2495dbef",
+      "domain": "python",
+      "specification_sha256": "6c2c262b415b2495dbeff77dab41aa6025c0994285474d26f6a29db4ccec654e"
+    },
+    {
+      "aliases": [
+        "py_110"
+      ],
+      "canonical_task_id": "legacy_6c83722ae3140217d64a",
+      "domain": "python",
+      "specification_sha256": "6c83722ae3140217d64aa886f1a775c78a3abccf27c1a429d6ceee1385f35e93"
+    },
+    {
+      "aliases": [
+        "py_153"
+      ],
+      "canonical_task_id": "legacy_6d148ed8941fe69e37ba",
+      "domain": "python",
+      "specification_sha256": "6d148ed8941fe69e37baef73c1bcaf5500d1b14739058fb3e3910c0e6ef44a2b"
+    },
+    {
+      "aliases": [
+        "py_068"
+      ],
+      "canonical_task_id": "legacy_7277d83a9d792fcf2ef3",
+      "domain": "python",
+      "specification_sha256": "7277d83a9d792fcf2ef34762592780872f35af045fe3e79a2953b389cce6f751"
+    },
+    {
+      "aliases": [
+        "iac_030",
+        "iac_090",
+        "iac_150"
+      ],
+      "canonical_task_id": "legacy_73c891bbeb924af2d06e",
+      "domain": "iac",
+      "specification_sha256": "73c891bbeb924af2d06ee3cd3879dc6498e75975fab0226e4131fac2c51a5b57"
+    },
+    {
+      "aliases": [
+        "py_112"
+      ],
+      "canonical_task_id": "legacy_75a6fedd01e690fa9a9f",
+      "domain": "python",
+      "specification_sha256": "75a6fedd01e690fa9a9f8215d6d645a7c20f98efd78a258ca1815105178080b3"
+    },
+    {
+      "aliases": [
+        "py_096"
+      ],
+      "canonical_task_id": "legacy_770acb130e889be599f3",
+      "domain": "python",
+      "specification_sha256": "770acb130e889be599f381e0639f3ec03a297a47c94d47ab001e8cdd3dc89d16"
+    },
+    {
+      "aliases": [
+        "iac_037",
+        "iac_097",
+        "iac_157"
+      ],
+      "canonical_task_id": "legacy_7737be5bf62f2a710a38",
+      "domain": "iac",
+      "specification_sha256": "7737be5bf62f2a710a38a3bc28ddc7a1b1db59a6684a651fae8171b59e1270b6"
+    },
+    {
+      "aliases": [
+        "iac_048",
+        "iac_108",
+        "iac_168"
+      ],
+      "canonical_task_id": "legacy_77885312a3cea279410f",
+      "domain": "iac",
+      "specification_sha256": "77885312a3cea279410f68cd16d4755a31a80b48116968b5697af495203cd439"
+    },
+    {
+      "aliases": [
+        "py_041"
+      ],
+      "canonical_task_id": "legacy_783e067ff82d0a04f99c",
+      "domain": "python",
+      "specification_sha256": "783e067ff82d0a04f99c5d510ed2b1d2630f65d5ef31fe9f5d4c4738715ae296"
+    },
+    {
+      "aliases": [
+        "iac_025",
+        "iac_085",
+        "iac_145"
+      ],
+      "canonical_task_id": "legacy_7992eb8a0fa4d8700222",
+      "domain": "iac",
+      "specification_sha256": "7992eb8a0fa4d870022253516b4f22391aa75d77e6c62da89a58249b295b5179"
+    },
+    {
+      "aliases": [
+        "iac_031",
+        "iac_091",
+        "iac_151"
+      ],
+      "canonical_task_id": "legacy_79985a95f09517b1fa32",
+      "domain": "iac",
+      "specification_sha256": "79985a95f09517b1fa325ae4e4b7e2b27cb75358b222220ab73e466c12d996e2"
+    },
+    {
+      "aliases": [
+        "iac_016",
+        "iac_076",
+        "iac_136",
+        "iac_196"
+      ],
+      "canonical_task_id": "legacy_7b01a1d5c150e32ebfc3",
+      "domain": "iac",
+      "specification_sha256": "7b01a1d5c150e32ebfc3fe0dc24ac4bdadef5f0716d0df60b7379749430c360f"
+    },
+    {
+      "aliases": [
+        "py_050"
+      ],
+      "canonical_task_id": "legacy_7cf98917ebdd3f6cfc6a",
+      "domain": "python",
+      "specification_sha256": "7cf98917ebdd3f6cfc6aa1646d43e10f692887888dab9f648719c1715b21bedd"
+    },
+    {
+      "aliases": [
+        "py_015"
+      ],
+      "canonical_task_id": "legacy_7dc42f72c27d76975dda",
+      "domain": "python",
+      "specification_sha256": "7dc42f72c27d76975dda165bf95ae64c5bf630e5824484c7bd67d75cc897f7a7"
+    },
+    {
+      "aliases": [
+        "py_025"
+      ],
+      "canonical_task_id": "legacy_7eb28e720d2c8614be0e",
+      "domain": "python",
+      "specification_sha256": "7eb28e720d2c8614be0ec6d8cd246aa1d8ea616faa14344b93be51695b21566f"
+    },
+    {
+      "aliases": [
+        "py_114"
+      ],
+      "canonical_task_id": "legacy_7ec07dd65b308e744efd",
+      "domain": "python",
+      "specification_sha256": "7ec07dd65b308e744efdac9a51c12d47aca8d02603e0050e3a747f8386d91ca5"
+    },
+    {
+      "aliases": [
+        "sql_004",
+        "sql_020",
+        "sql_028",
+        "sql_044",
+        "sql_052",
+        "sql_068",
+        "sql_076",
+        "sql_092",
+        "sql_100",
+        "sql_116",
+        "sql_124",
+        "sql_140",
+        "sql_148",
+        "sql_164",
+        "sql_172",
+        "sql_188",
+        "sql_196"
+      ],
+      "canonical_task_id": "legacy_7fc65fd30ed73b42b95a",
+      "domain": "sql",
+      "specification_sha256": "7fc65fd30ed73b42b95a35e3f0b50ed49e9f37a286192e4d30c3fee494078341"
+    },
+    {
+      "aliases": [
+        "py_052"
+      ],
+      "canonical_task_id": "legacy_800127ae6245c8cea04b",
+      "domain": "python",
+      "specification_sha256": "800127ae6245c8cea04bd67ad7d23263b2c04c0f2f954ce6a6fde23e843b79ab"
+    },
+    {
+      "aliases": [
+        "sql_003",
+        "sql_027",
+        "sql_051",
+        "sql_075",
+        "sql_099",
+        "sql_123",
+        "sql_147",
+        "sql_171",
+        "sql_195"
+      ],
+      "canonical_task_id": "legacy_803becc9d7b2b6f1b04e",
+      "domain": "sql",
+      "specification_sha256": "803becc9d7b2b6f1b04ed6f7fe9a102c803102f09782485476df7713632eab6f"
+    },
+    {
+      "aliases": [
+        "py_158"
+      ],
+      "canonical_task_id": "legacy_8109b018a74d04db1a6a",
+      "domain": "python",
+      "specification_sha256": "8109b018a74d04db1a6a4705bdfe55b6523de052a2c7ac6376f2748f2ebacc0b"
+    },
+    {
+      "aliases": [
+        "py_076"
+      ],
+      "canonical_task_id": "legacy_8115b0ec6c6f15664019",
+      "domain": "python",
+      "specification_sha256": "8115b0ec6c6f156640197e00cb12b5f20d90509e0489fa66e184fe3b8e0a41d4"
+    },
+    {
+      "aliases": [
+        "iac_007",
+        "iac_067",
+        "iac_127",
+        "iac_187"
+      ],
+      "canonical_task_id": "legacy_838a88eec6c2d51078f7",
+      "domain": "iac",
+      "specification_sha256": "838a88eec6c2d51078f7414e442a462577ba340f18b19a16f97c825cfb023839"
+    },
+    {
+      "aliases": [
+        "iac_006",
+        "iac_066",
+        "iac_126",
+        "iac_186"
+      ],
+      "canonical_task_id": "legacy_83eced4d4b96577575f3",
+      "domain": "iac",
+      "specification_sha256": "83eced4d4b96577575f3e1fc98f2798812300eb34565aeb99f4955146eca8632"
+    },
+    {
+      "aliases": [
+        "py_138"
+      ],
+      "canonical_task_id": "legacy_84338b300c8486805cf8",
+      "domain": "python",
+      "specification_sha256": "84338b300c8486805cf8d93fbfbb7e2c953588ceae766c16e018dd5173c80105"
+    },
+    {
+      "aliases": [
+        "py_013"
+      ],
+      "canonical_task_id": "legacy_84ef052a35713301f7f0",
+      "domain": "python",
+      "specification_sha256": "84ef052a35713301f7f06adb21587964fa8d4508ea6b5c2cea2feeacd653185a"
+    },
+    {
+      "aliases": [
+        "py_077"
+      ],
+      "canonical_task_id": "legacy_864852f8ae120568c428",
+      "domain": "python",
+      "specification_sha256": "864852f8ae120568c428a2966b56403cc63e344624b5404fe26255c0e8122078"
+    },
+    {
+      "aliases": [
+        "py_109"
+      ],
+      "canonical_task_id": "legacy_8689b07a7c745f1efa6a",
+      "domain": "python",
+      "specification_sha256": "8689b07a7c745f1efa6a96da8ea323dfc73573ae0302fc87391fc59f7c1ba875"
+    },
+    {
+      "aliases": [
+        "py_046"
+      ],
+      "canonical_task_id": "legacy_86a864a2accc77a55367",
+      "domain": "python",
+      "specification_sha256": "86a864a2accc77a553676b0a16d2f3c8f5695b1bca067b9d7f1a121051bfa39d"
+    },
+    {
+      "aliases": [
+        "iac_009",
+        "iac_069",
+        "iac_129",
+        "iac_189"
+      ],
+      "canonical_task_id": "legacy_88100acbb4aecbc12b5e",
+      "domain": "iac",
+      "specification_sha256": "88100acbb4aecbc12b5e3c6c535afbbb53a11e8cda2703567ab5ce806b72cb9d"
+    },
+    {
+      "aliases": [
+        "iac_032",
+        "iac_092",
+        "iac_152"
+      ],
+      "canonical_task_id": "legacy_8865a55aa7e6ded23b7a",
+      "domain": "iac",
+      "specification_sha256": "8865a55aa7e6ded23b7a2d749fc8babc9a0f3ecb0ad0449038073c2992d4ac35"
+    },
+    {
+      "aliases": [
+        "py_175"
+      ],
+      "canonical_task_id": "legacy_88e994ccff0013030dd2",
+      "domain": "python",
+      "specification_sha256": "88e994ccff0013030dd21b3b6557e08bc083ea02ecd5259b178945c4d4da6e2f"
+    },
+    {
+      "aliases": [
+        "iac_022",
+        "iac_082",
+        "iac_142"
+      ],
+      "canonical_task_id": "legacy_8960e5ada37b149d1778",
+      "domain": "iac",
+      "specification_sha256": "8960e5ada37b149d17787391ecd9fa533184b22cab5d0008b783ba7b267a8dac"
+    },
+    {
+      "aliases": [
+        "py_026"
+      ],
+      "canonical_task_id": "legacy_8acb874bd0c0d3c39525",
+      "domain": "python",
+      "specification_sha256": "8acb874bd0c0d3c395254fd0ef8714c1795612cda7fde18d52e2414963988de6"
+    },
+    {
+      "aliases": [
+        "py_169"
+      ],
+      "canonical_task_id": "legacy_8af1abc985f459f2638d",
+      "domain": "python",
+      "specification_sha256": "8af1abc985f459f2638d53a010a4d155d8f29c3cc29546071bbe8754ea5669ce"
+    },
+    {
+      "aliases": [
+        "py_161"
+      ],
+      "canonical_task_id": "legacy_8b0e6b1846e89322c38c",
+      "domain": "python",
+      "specification_sha256": "8b0e6b1846e89322c38cd3965c7810fa843f076c8dcb419adde86df41f2f3373"
+    },
+    {
+      "aliases": [
+        "py_137"
+      ],
+      "canonical_task_id": "legacy_8b747111afc44080065f",
+      "domain": "python",
+      "specification_sha256": "8b747111afc44080065f5cf4494877353e0f3f9776bb75f1ac9cca660d5bb44d"
+    },
+    {
+      "aliases": [
+        "iac_057",
+        "iac_117",
+        "iac_177"
+      ],
+      "canonical_task_id": "legacy_8db363e0db62e28cd2f6",
+      "domain": "iac",
+      "specification_sha256": "8db363e0db62e28cd2f6d8c8128e28c2ab8255c4c541105b29672dd765001062"
+    },
+    {
+      "aliases": [
+        "iac_003",
+        "iac_063",
+        "iac_123",
+        "iac_183"
+      ],
+      "canonical_task_id": "legacy_8ef6b46ed9fdeb2270db",
+      "domain": "iac",
+      "specification_sha256": "8ef6b46ed9fdeb2270db8aefab0f6fd98561da986b90e2792f38ab31b2d0d4d9"
+    },
+    {
+      "aliases": [
+        "py_001"
+      ],
+      "canonical_task_id": "legacy_8f3aee173be8d8905c34",
+      "domain": "python",
+      "specification_sha256": "8f3aee173be8d8905c346837c8f4f501dfb6287b96965bce1b956dcc538bf09a"
+    },
+    {
+      "aliases": [
+        "iac_029",
+        "iac_089",
+        "iac_149"
+      ],
+      "canonical_task_id": "legacy_8f766ecb2bd005752c20",
+      "domain": "iac",
+      "specification_sha256": "8f766ecb2bd005752c201b3c4a3025a3afd8163a90fb376275d7cbfb58ab941d"
+    },
+    {
+      "aliases": [
+        "iac_050",
+        "iac_110",
+        "iac_170"
+      ],
+      "canonical_task_id": "legacy_8fa4cac9d5fce0f6ec7d",
+      "domain": "iac",
+      "specification_sha256": "8fa4cac9d5fce0f6ec7df3c8a4428339512a8940ce40aca9d31fb719223e8541"
+    },
+    {
+      "aliases": [
+        "py_023"
+      ],
+      "canonical_task_id": "legacy_8ffb3d229f0ba924186d",
+      "domain": "python",
+      "specification_sha256": "8ffb3d229f0ba924186d1caa0bb9183bb50f5162e9c8cb0c8f4d0894723d9772"
+    },
+    {
+      "aliases": [
+        "iac_004",
+        "iac_064",
+        "iac_124",
+        "iac_184"
+      ],
+      "canonical_task_id": "legacy_91aac2b0bea8ffd5030b",
+      "domain": "iac",
+      "specification_sha256": "91aac2b0bea8ffd5030b2188254a821e8222d2b79123e5b4a43c07409b0de2b5"
+    },
+    {
+      "aliases": [
+        "iac_043",
+        "iac_103",
+        "iac_163"
+      ],
+      "canonical_task_id": "legacy_926cefdfff62e68e772b",
+      "domain": "iac",
+      "specification_sha256": "926cefdfff62e68e772b9f2aa2399c5fe1239c1dfea0a20cd12f5036d9dae5bd"
+    },
+    {
+      "aliases": [
+        "py_086"
+      ],
+      "canonical_task_id": "legacy_934f5942d3158c3e32d8",
+      "domain": "python",
+      "specification_sha256": "934f5942d3158c3e32d8bfb73dbb8a9ce3c5d361ddb7dc5e36d1f293a28b6baf"
+    },
+    {
+      "aliases": [
+        "py_045"
+      ],
+      "canonical_task_id": "legacy_993d02d98f62801dca8a",
+      "domain": "python",
+      "specification_sha256": "993d02d98f62801dca8af64e11f3eec64afe5b0bd39edf5ed59b5360e38fbff4"
+    },
+    {
+      "aliases": [
+        "iac_053",
+        "iac_113",
+        "iac_173"
+      ],
+      "canonical_task_id": "legacy_9a0f429855a3d151fbef",
+      "domain": "iac",
+      "specification_sha256": "9a0f429855a3d151fbefda03cdb32d7ee43e3e35d0aaad3cbfbf9ceb0534ff47"
+    },
+    {
+      "aliases": [
+        "py_034"
+      ],
+      "canonical_task_id": "legacy_9b49db4fdd39ad0966bb",
+      "domain": "python",
+      "specification_sha256": "9b49db4fdd39ad0966bb18aa60741503de7f41672a8f596bc140fa4a5951e48b"
+    },
+    {
+      "aliases": [
+        "py_048"
+      ],
+      "canonical_task_id": "legacy_9c127bb19e14fa4b438c",
+      "domain": "python",
+      "specification_sha256": "9c127bb19e14fa4b438c39695a6db4ec05e328bd24e3668a6212e0b61dc3040e"
+    },
+    {
+      "aliases": [
+        "py_113"
+      ],
+      "canonical_task_id": "legacy_9f602700755887c1703f",
+      "domain": "python",
+      "specification_sha256": "9f602700755887c1703fbcd20486cd962af91bd61c47dfcc2667f043dca65f39"
+    },
+    {
+      "aliases": [
+        "py_092"
+      ],
+      "canonical_task_id": "legacy_9fbcd48e54bb6df8c67f",
+      "domain": "python",
+      "specification_sha256": "9fbcd48e54bb6df8c67f4c0ad307ba418885e2323a78d96103347a452dd9033f"
+    },
+    {
+      "aliases": [
+        "iac_054",
+        "iac_114",
+        "iac_174"
+      ],
+      "canonical_task_id": "legacy_9ff030c9bb42ac654cbc",
+      "domain": "iac",
+      "specification_sha256": "9ff030c9bb42ac654cbc7879673cdeaa3a80e6b4fb37a7b7b2707b426a766616"
+    },
+    {
+      "aliases": [
+        "py_141"
+      ],
+      "canonical_task_id": "legacy_a0e285f8a40dd06579ce",
+      "domain": "python",
+      "specification_sha256": "a0e285f8a40dd06579ceda9f1d7f4c81b0ba41c4d1c709dfad44c52141aca70d"
+    },
+    {
+      "aliases": [
+        "py_081"
+      ],
+      "canonical_task_id": "legacy_a48975c0d86dae038aee",
+      "domain": "python",
+      "specification_sha256": "a48975c0d86dae038aee545665e3c5356d7e094d629ad98e2add6e89ba655b3f"
+    },
+    {
+      "aliases": [
+        "py_049"
+      ],
+      "canonical_task_id": "legacy_a575275b1c72ea6b35d9",
+      "domain": "python",
+      "specification_sha256": "a575275b1c72ea6b35d988aa9b8411a9736602fef0028fa6ec8e12dbba766a9c"
+    },
+    {
+      "aliases": [
+        "py_145"
+      ],
+      "canonical_task_id": "legacy_a59ea20cb4ade2388de4",
+      "domain": "python",
+      "specification_sha256": "a59ea20cb4ade2388de404bbf79e3805d75e3986c31688fbd1f8f07af5bfc9e8"
+    },
+    {
+      "aliases": [
+        "py_179"
+      ],
+      "canonical_task_id": "legacy_a600385dded4b471ae87",
+      "domain": "python",
+      "specification_sha256": "a600385dded4b471ae87d2e82afb7a4552bd2fb1d3c347687b7a1cc1fd8c7637"
+    },
+    {
+      "aliases": [
+        "sql_005",
+        "sql_013",
+        "sql_029",
+        "sql_037",
+        "sql_053",
+        "sql_061",
+        "sql_077",
+        "sql_085",
+        "sql_101",
+        "sql_109",
+        "sql_125",
+        "sql_133",
+        "sql_149",
+        "sql_157",
+        "sql_173",
+        "sql_181",
+        "sql_197"
+      ],
+      "canonical_task_id": "legacy_a7494283427896bac0bd",
+      "domain": "sql",
+      "specification_sha256": "a7494283427896bac0bd1f3ea0e7fd6300ef7e4750ed32d6b6f963969a2c939e"
+    },
+    {
+      "aliases": [
+        "py_144"
+      ],
+      "canonical_task_id": "legacy_a8839d76712fe1eff374",
+      "domain": "python",
+      "specification_sha256": "a8839d76712fe1eff37450e58e78b38adb4ad0db5dcef92a3b7118befc86fb50"
+    },
+    {
+      "aliases": [
+        "py_160"
+      ],
+      "canonical_task_id": "legacy_a8d14c36e3e6883a0cca",
+      "domain": "python",
+      "specification_sha256": "a8d14c36e3e6883a0ccaa1165ccfe73a0db3ea3127cd4dc1fd888b1d7e4625d8"
+    },
+    {
+      "aliases": [
+        "py_130"
+      ],
+      "canonical_task_id": "legacy_a8d2f684027a225a3dd0",
+      "domain": "python",
+      "specification_sha256": "a8d2f684027a225a3dd00e01bfb92dcebf51f82bbe84b0a763ac30507d999ca7"
+    },
+    {
+      "aliases": [
+        "py_098"
+      ],
+      "canonical_task_id": "legacy_aa600502c7a0b9bc4bdc",
+      "domain": "python",
+      "specification_sha256": "aa600502c7a0b9bc4bdc2acf60d8e3d1fe6acf10040d9fe16c2c2438d1a19c70"
+    },
+    {
+      "aliases": [
+        "py_043"
+      ],
+      "canonical_task_id": "legacy_aa7ba7d5d948fd3a3073",
+      "domain": "python",
+      "specification_sha256": "aa7ba7d5d948fd3a30730511fff4ae8e9aed733a499d23b65173227cfe3101a1"
+    },
+    {
+      "aliases": [
+        "iac_020",
+        "iac_080",
+        "iac_140"
+      ],
+      "canonical_task_id": "legacy_ab9e4f80acfbd78db028",
+      "domain": "iac",
+      "specification_sha256": "ab9e4f80acfbd78db0286c1fc772f38d90b3ca467bef17f649ff294a76b91306"
+    },
+    {
+      "aliases": [
+        "py_094"
+      ],
+      "canonical_task_id": "legacy_abbe71fd2e0f3dd4ba38",
+      "domain": "python",
+      "specification_sha256": "abbe71fd2e0f3dd4ba38a129d804726a682b93bece450e571f896da54856cb78"
+    },
+    {
+      "aliases": [
+        "py_166"
+      ],
+      "canonical_task_id": "legacy_ac899e9e85ceba38b7f7",
+      "domain": "python",
+      "specification_sha256": "ac899e9e85ceba38b7f7becea818227802f6b1344ee772e0925ae108e59575ff"
+    },
+    {
+      "aliases": [
+        "py_062"
+      ],
+      "canonical_task_id": "legacy_aeecad30e8db2833ca37",
+      "domain": "python",
+      "specification_sha256": "aeecad30e8db2833ca37f3507f4a0c95fe3039230eb1b0cd8638a605064c1cb1"
+    },
+    {
+      "aliases": [
+        "py_139"
+      ],
+      "canonical_task_id": "legacy_b0096c03326d5a8bfd09",
+      "domain": "python",
+      "specification_sha256": "b0096c03326d5a8bfd097630a1f5c0c84a9456d9fcc374a6d86a2560ba60432a"
+    },
+    {
+      "aliases": [
+        "py_127"
+      ],
+      "canonical_task_id": "legacy_b2726baaa9357715c8ea",
+      "domain": "python",
+      "specification_sha256": "b2726baaa9357715c8eaeaf5b0d7ded78ee27b1781219773b5d7cf2b656247a9"
+    },
+    {
+      "aliases": [
+        "py_197"
+      ],
+      "canonical_task_id": "legacy_b525bafdfb24bc7967e1",
+      "domain": "python",
+      "specification_sha256": "b525bafdfb24bc7967e1c75e4bf667034f6c19ff5f0ad72f906d7cf8992c3ec7"
+    },
+    {
+      "aliases": [
+        "py_134"
+      ],
+      "canonical_task_id": "legacy_b6584fbe3f3bf7ac1c28",
+      "domain": "python",
+      "specification_sha256": "b6584fbe3f3bf7ac1c28a2b56ceba03893f96a9f4672ef9aa2c5eca57d7c4f2d"
+    },
+    {
+      "aliases": [
+        "py_163"
+      ],
+      "canonical_task_id": "legacy_b8ec15dffe2d8401e1a5",
+      "domain": "python",
+      "specification_sha256": "b8ec15dffe2d8401e1a536096722e082d81ca6b6031d727638c957612d7c206d"
+    },
+    {
+      "aliases": [
+        "sql_001",
+        "sql_017",
+        "sql_025",
+        "sql_041",
+        "sql_049",
+        "sql_065",
+        "sql_073",
+        "sql_089",
+        "sql_097",
+        "sql_113",
+        "sql_121",
+        "sql_137",
+        "sql_145",
+        "sql_161",
+        "sql_169",
+        "sql_185",
+        "sql_193"
+      ],
+      "canonical_task_id": "legacy_b90c8d5c45803552ac08",
+      "domain": "sql",
+      "specification_sha256": "b90c8d5c45803552ac08c048ec4a01465bce6226eb5ce6d486791e5d1a190928"
+    },
+    {
+      "aliases": [
+        "py_070"
+      ],
+      "canonical_task_id": "legacy_ba0d07cd7f520a81240d",
+      "domain": "python",
+      "specification_sha256": "ba0d07cd7f520a81240db4cac41e4baf35ed9adffb9f506d2b498c129ced29f2"
+    },
+    {
+      "aliases": [
+        "py_039"
+      ],
+      "canonical_task_id": "legacy_ba5ddcc0d7b27b527a87",
+      "domain": "python",
+      "specification_sha256": "ba5ddcc0d7b27b527a87a57bb0999abad056ae5c3fca4bf5c17e3a3e443fe077"
+    },
+    {
+      "aliases": [
+        "py_154"
+      ],
+      "canonical_task_id": "legacy_bbcb114afb2471d435bc",
+      "domain": "python",
+      "specification_sha256": "bbcb114afb2471d435bcc44b604d3bcd8cf1fbc01674bce1414885d126948633"
+    },
+    {
+      "aliases": [
+        "py_011"
+      ],
+      "canonical_task_id": "legacy_bd06b4b258970099474c",
+      "domain": "python",
+      "specification_sha256": "bd06b4b258970099474cdc0585c3832956b9c0c6bcc1b0a5218589ad65c196b4"
+    },
+    {
+      "aliases": [
+        "py_010"
+      ],
+      "canonical_task_id": "legacy_bd7defdf52718610d72f",
+      "domain": "python",
+      "specification_sha256": "bd7defdf52718610d72f2054008f6da1c188a459bfc580797593efb1c6b4235f"
+    },
+    {
+      "aliases": [
+        "py_006"
+      ],
+      "canonical_task_id": "legacy_bdc4b37670a0a4a04a43",
+      "domain": "python",
+      "specification_sha256": "bdc4b37670a0a4a04a43bf875f0649d54d3a3130c5efcf09d5880bb8a0411c9d"
+    },
+    {
+      "aliases": [
+        "py_135"
+      ],
+      "canonical_task_id": "legacy_bdc52c7ee9f6518dc206",
+      "domain": "python",
+      "specification_sha256": "bdc52c7ee9f6518dc2060b32895088f08ff8f48769f371d497456dfd9238234a"
+    },
+    {
+      "aliases": [
+        "py_167"
+      ],
+      "canonical_task_id": "legacy_c005dea4a1c927a3afa6",
+      "domain": "python",
+      "specification_sha256": "c005dea4a1c927a3afa625deea351ba8719f4268cc2685b9a68d45798794a06b"
+    },
+    {
+      "aliases": [
+        "py_022"
+      ],
+      "canonical_task_id": "legacy_c087be397d871baa151d",
+      "domain": "python",
+      "specification_sha256": "c087be397d871baa151d091a4eae0838c1351b7c14053d2288be355ee2912a20"
+    },
+    {
+      "aliases": [
+        "py_012"
+      ],
+      "canonical_task_id": "legacy_c0ff47b2a0689e5c0086",
+      "domain": "python",
+      "specification_sha256": "c0ff47b2a0689e5c00862ab154ab9688920dbc0727adcba1da5e0386cd43e668"
+    },
+    {
+      "aliases": [
+        "py_083"
+      ],
+      "canonical_task_id": "legacy_c131eb9f9c6186fb3ed0",
+      "domain": "python",
+      "specification_sha256": "c131eb9f9c6186fb3ed05279f2e345e501eb9fc928e92224806dc56e4f82f4f2"
+    },
+    {
+      "aliases": [
+        "py_119"
+      ],
+      "canonical_task_id": "legacy_c2d0e02d62ef2d9c6c0e",
+      "domain": "python",
+      "specification_sha256": "c2d0e02d62ef2d9c6c0eaabddb64e53a5af693a0d3fb0d53c7dcb4bb08d0295d"
+    },
+    {
+      "aliases": [
+        "iac_035",
+        "iac_095",
+        "iac_155"
+      ],
+      "canonical_task_id": "legacy_c3381b6a51c3c9ece3a0",
+      "domain": "iac",
+      "specification_sha256": "c3381b6a51c3c9ece3a0ec04c3d1ba7b5a34a57cdd2b12f4616131d50fbaf2ff"
+    },
+    {
+      "aliases": [
+        "iac_058",
+        "iac_118",
+        "iac_178"
+      ],
+      "canonical_task_id": "legacy_c33b1d558f88b93ed72d",
+      "domain": "iac",
+      "specification_sha256": "c33b1d558f88b93ed72d9db35a04fcba3b0f1638807ab8c38dcc44600d21d4f4"
+    },
+    {
+      "aliases": [
+        "py_097"
+      ],
+      "canonical_task_id": "legacy_c36934dd018185674a3d",
+      "domain": "python",
+      "specification_sha256": "c36934dd018185674a3de3797164434b0c5fdcc3771635d03a75d30bad0a0802"
+    },
+    {
+      "aliases": [
+        "py_106"
+      ],
+      "canonical_task_id": "legacy_c3b8f4f9c69b442b0b19",
+      "domain": "python",
+      "specification_sha256": "c3b8f4f9c69b442b0b1919747c1e6365d9ef053da2dae83550e805e936c5e459"
+    },
+    {
+      "aliases": [
+        "iac_059",
+        "iac_119",
+        "iac_179"
+      ],
+      "canonical_task_id": "legacy_c62ce0ad15f6cc39be0f",
+      "domain": "iac",
+      "specification_sha256": "c62ce0ad15f6cc39be0f41ff179d8567f5bea1ed934b04c91b403e90d3074861"
+    },
+    {
+      "aliases": [
+        "py_133"
+      ],
+      "canonical_task_id": "legacy_c7a4ffb3854994ac18c1",
+      "domain": "python",
+      "specification_sha256": "c7a4ffb3854994ac18c12eba619ad9fff78e749d4f271e850e20eb1f72521b39"
+    },
+    {
+      "aliases": [
+        "iac_034",
+        "iac_094",
+        "iac_154"
+      ],
+      "canonical_task_id": "legacy_c8894b83fb8f34c4d389",
+      "domain": "iac",
+      "specification_sha256": "c8894b83fb8f34c4d389e3f3730b7c3235fb95a71b2b2957004834684ccbac42"
+    },
+    {
+      "aliases": [
+        "py_009"
+      ],
+      "canonical_task_id": "legacy_cae3b0385c1be1ea2a25",
+      "domain": "python",
+      "specification_sha256": "cae3b0385c1be1ea2a2561d1e90881811daa9b6218a86105a4c7beac3373fd31"
+    },
+    {
+      "aliases": [
+        "iac_012",
+        "iac_072",
+        "iac_132",
+        "iac_192"
+      ],
+      "canonical_task_id": "legacy_cbb518d3a808ddadb88a",
+      "domain": "iac",
+      "specification_sha256": "cbb518d3a808ddadb88a84ed1a4e6a90d11dccab45eb968d104f02d4998c5ff3"
+    },
+    {
+      "aliases": [
+        "iac_039",
+        "iac_099",
+        "iac_159"
+      ],
+      "canonical_task_id": "legacy_cc4c96e12761a0c114eb",
+      "domain": "iac",
+      "specification_sha256": "cc4c96e12761a0c114ebe7ad6a67d5d7e1fee51ec9ce30e8f79c3c05bca734f0"
+    },
+    {
+      "aliases": [
+        "py_143"
+      ],
+      "canonical_task_id": "legacy_cd41208c4f3dc27f91a1",
+      "domain": "python",
+      "specification_sha256": "cd41208c4f3dc27f91a1d49b7e602c99695a57af1a0572609cc13ca2154a11b3"
+    },
+    {
+      "aliases": [
+        "py_100"
+      ],
+      "canonical_task_id": "legacy_cd8bd5fb0ab24cf708ce",
+      "domain": "python",
+      "specification_sha256": "cd8bd5fb0ab24cf708ce679610c69613f5d01d5aaf54f0d321ca4d5ff9503c59"
+    },
+    {
+      "aliases": [
+        "py_107"
+      ],
+      "canonical_task_id": "legacy_cded6d2bcc55c0761401",
+      "domain": "python",
+      "specification_sha256": "cded6d2bcc55c07614019dd395250db458593c6c3d51794263b19a5916d6702b"
+    },
+    {
+      "aliases": [
+        "sql_014",
+        "sql_022",
+        "sql_038",
+        "sql_046",
+        "sql_062",
+        "sql_070",
+        "sql_086",
+        "sql_094",
+        "sql_110",
+        "sql_118",
+        "sql_134",
+        "sql_142",
+        "sql_158",
+        "sql_166",
+        "sql_182",
+        "sql_190"
+      ],
+      "canonical_task_id": "legacy_cdfa5d5ca481883a5633",
+      "domain": "sql",
+      "specification_sha256": "cdfa5d5ca481883a5633455f25ecf9ead35e99826c03f74a0b48b4dd70c8850e"
+    },
+    {
+      "aliases": [
+        "iac_023",
+        "iac_083",
+        "iac_143"
+      ],
+      "canonical_task_id": "legacy_cedd416eff47ffe893ce",
+      "domain": "iac",
+      "specification_sha256": "cedd416eff47ffe893ceef547f4f73049b346472d7ae8948632b513598b6f899"
+    },
+    {
+      "aliases": [
+        "py_136"
+      ],
+      "canonical_task_id": "legacy_d15b6f56e4975544b705",
+      "domain": "python",
+      "specification_sha256": "d15b6f56e4975544b70501ecbaeb24bca80c9c1548c4b08722d46765fbfa3579"
+    },
+    {
+      "aliases": [
+        "py_193"
+      ],
+      "canonical_task_id": "legacy_d18a7d6cd816bac0724e",
+      "domain": "python",
+      "specification_sha256": "d18a7d6cd816bac0724e80af948aa17f6c0be77ceeb485ecdf4bb0a668d6a2fc"
+    },
+    {
+      "aliases": [
+        "iac_002",
+        "iac_062",
+        "iac_122",
+        "iac_182"
+      ],
+      "canonical_task_id": "legacy_d1fd42788477d95b75b0",
+      "domain": "iac",
+      "specification_sha256": "d1fd42788477d95b75b04b17ec3f46c87bfc30ad0114adeed94ff3e1cb82d84f"
+    },
+    {
+      "aliases": [
+        "py_082"
+      ],
+      "canonical_task_id": "legacy_d2eb0cc8bac569ab4601",
+      "domain": "python",
+      "specification_sha256": "d2eb0cc8bac569ab4601e1293bb1ea3ed9648d6c67ef47e317ff923dbfde3204"
+    },
+    {
+      "aliases": [
+        "iac_014",
+        "iac_074",
+        "iac_134",
+        "iac_194"
+      ],
+      "canonical_task_id": "legacy_d30e1bf65dc7af15249e",
+      "domain": "iac",
+      "specification_sha256": "d30e1bf65dc7af15249efc57b189b0c10269e64d842739c067a2f2fa1a53fcdf"
+    },
+    {
+      "aliases": [
+        "py_122"
+      ],
+      "canonical_task_id": "legacy_d445708a7d31cec8f335",
+      "domain": "python",
+      "specification_sha256": "d445708a7d31cec8f33544ca433b6853dd00cbf9f01c573948f99c1317d404c4"
+    },
+    {
+      "aliases": [
+        "sql_000",
+        "sql_024",
+        "sql_048",
+        "sql_072",
+        "sql_096",
+        "sql_120",
+        "sql_144",
+        "sql_168",
+        "sql_192"
+      ],
+      "canonical_task_id": "legacy_d67b4a6c290dc0a9f8bf",
+      "domain": "sql",
+      "specification_sha256": "d67b4a6c290dc0a9f8bf4551dabc5e7ffcf1cabb55535f474888929cc6ae3e35"
+    },
+    {
+      "aliases": [
+        "py_148"
+      ],
+      "canonical_task_id": "legacy_d83c53a930976b625c3d",
+      "domain": "python",
+      "specification_sha256": "d83c53a930976b625c3dbdebb707bb205669f4672a83c3c8e3d20648d1a91396"
+    },
+    {
+      "aliases": [
+        "py_099"
+      ],
+      "canonical_task_id": "legacy_d9825eb394e6d21fe975",
+      "domain": "python",
+      "specification_sha256": "d9825eb394e6d21fe975de409f0c2d1793211e49005ecf4c91a56ff57e892c5a"
+    },
+    {
+      "aliases": [
+        "iac_013",
+        "iac_073",
+        "iac_133",
+        "iac_193"
+      ],
+      "canonical_task_id": "legacy_da7415be4cd963ab3839",
+      "domain": "iac",
+      "specification_sha256": "da7415be4cd963ab38399c01c405ded8e987e03373e15b519b20351c4ca771c9"
+    },
+    {
+      "aliases": [
+        "iac_049",
+        "iac_109",
+        "iac_169"
+      ],
+      "canonical_task_id": "legacy_dc583bb7314b89b26d6d",
+      "domain": "iac",
+      "specification_sha256": "dc583bb7314b89b26d6d6ef20606728f35f31321804129b6c529ff5a3285ac4f"
+    },
+    {
+      "aliases": [
+        "py_189"
+      ],
+      "canonical_task_id": "legacy_dcaf32d9fa21297c00c2",
+      "domain": "python",
+      "specification_sha256": "dcaf32d9fa21297c00c2d66c4f2de786bc17a48f3d3351dff4b66ed52bdc9b16"
+    },
+    {
+      "aliases": [
+        "py_017"
+      ],
+      "canonical_task_id": "legacy_dcd88e865e75cc4955e5",
+      "domain": "python",
+      "specification_sha256": "dcd88e865e75cc4955e54b8579d4fa78e22159333a2b35b784362a95cd58cb4f"
+    },
+    {
+      "aliases": [
+        "py_028"
+      ],
+      "canonical_task_id": "legacy_dd8c41a0a15f78d6f569",
+      "domain": "python",
+      "specification_sha256": "dd8c41a0a15f78d6f56918a2bc0d7b189a229023646ce19b30929c26309b5754"
+    },
+    {
+      "aliases": [
+        "py_005"
+      ],
+      "canonical_task_id": "legacy_deced7137801971f7fb9",
+      "domain": "python",
+      "specification_sha256": "deced7137801971f7fb965f8ee43a90958518db669fa9308ce112a365d136189"
+    },
+    {
+      "aliases": [
+        "py_088"
+      ],
+      "canonical_task_id": "legacy_dffed2dbee4e4718b550",
+      "domain": "python",
+      "specification_sha256": "dffed2dbee4e4718b5507ff0c3e3766cc9d786dc5d304ced0cf276579f032789"
+    },
+    {
+      "aliases": [
+        "py_152"
+      ],
+      "canonical_task_id": "legacy_e045cca73f5634595213",
+      "domain": "python",
+      "specification_sha256": "e045cca73f5634595213385c0f4399521d1b2df4c437c4cc27e937529e815b51"
+    },
+    {
+      "aliases": [
+        "iac_010",
+        "iac_070",
+        "iac_130",
+        "iac_190"
+      ],
+      "canonical_task_id": "legacy_e1b8f30b60f739e3d561",
+      "domain": "iac",
+      "specification_sha256": "e1b8f30b60f739e3d56146404a1dfa52303d75a4f5f203f27f20542aa52b3afa"
+    },
+    {
+      "aliases": [
+        "py_124"
+      ],
+      "canonical_task_id": "legacy_e20a385d8023d8528aa3",
+      "domain": "python",
+      "specification_sha256": "e20a385d8023d8528aa3e05779a2bad7fed25d396434696a845c750986319482"
+    },
+    {
+      "aliases": [
+        "py_032"
+      ],
+      "canonical_task_id": "legacy_e2b7daee007a549ac90a",
+      "domain": "python",
+      "specification_sha256": "e2b7daee007a549ac90aab67fc4d1fa9b100b250e36ec0301d4f9e6285ec5d38"
+    },
+    {
+      "aliases": [
+        "py_181"
+      ],
+      "canonical_task_id": "legacy_e2d2aac815bc2dc513e7",
+      "domain": "python",
+      "specification_sha256": "e2d2aac815bc2dc513e7623673ef48c5549b8ee53493f8fed50c5bf3ebc7edf5"
+    },
+    {
+      "aliases": [
+        "iac_018",
+        "iac_078",
+        "iac_138",
+        "iac_198"
+      ],
+      "canonical_task_id": "legacy_e4872c70844fbaed872d",
+      "domain": "iac",
+      "specification_sha256": "e4872c70844fbaed872d518945a332d9a57be3e1207a3c67a24bc027d4a76897"
+    },
+    {
+      "aliases": [
+        "py_000"
+      ],
+      "canonical_task_id": "legacy_e59a81ce5d4df4147cbe",
+      "domain": "python",
+      "specification_sha256": "e59a81ce5d4df4147cbe75cb66df04dd42644b2e91db75ce1ad9f66c800fc33f"
+    },
+    {
+      "aliases": [
+        "py_105"
+      ],
+      "canonical_task_id": "legacy_e730017613be35523882",
+      "domain": "python",
+      "specification_sha256": "e730017613be355238823daf53a146cf3c00c1e03bcde27355be6ab99ab96312"
+    },
+    {
+      "aliases": [
+        "py_188"
+      ],
+      "canonical_task_id": "legacy_e7653ffb8ff7e0125f9e",
+      "domain": "python",
+      "specification_sha256": "e7653ffb8ff7e0125f9ed6a2c94ef74f5e841dd6589cc0b2a57ea4c60fe479a4"
+    },
+    {
+      "aliases": [
+        "py_157"
+      ],
+      "canonical_task_id": "legacy_e8d3f7bc91b8a9b10d8e",
+      "domain": "python",
+      "specification_sha256": "e8d3f7bc91b8a9b10d8e74dea950916aa837f532ff7ed642c494fee92236b878"
+    },
+    {
+      "aliases": [
+        "py_174"
+      ],
+      "canonical_task_id": "legacy_ea9d2ecba2b008b8c1c2",
+      "domain": "python",
+      "specification_sha256": "ea9d2ecba2b008b8c1c2fa5d990e0fd2083d5129dd8a91440c52f37051e95168"
+    },
+    {
+      "aliases": [
+        "py_020"
+      ],
+      "canonical_task_id": "legacy_eb3885f4138e4ed0b3ee",
+      "domain": "python",
+      "specification_sha256": "eb3885f4138e4ed0b3ee73d38cc4207f5897af1415ea12654c3b3097f559b104"
+    },
+    {
+      "aliases": [
+        "py_195"
+      ],
+      "canonical_task_id": "legacy_ebc2f05d08e916ebae63",
+      "domain": "python",
+      "specification_sha256": "ebc2f05d08e916ebae6310b7e1251bba5744847ab692a51104017fbf9abf36d6"
+    },
+    {
+      "aliases": [
+        "iac_017",
+        "iac_077",
+        "iac_137",
+        "iac_197"
+      ],
+      "canonical_task_id": "legacy_ec06baec0be0af798198",
+      "domain": "iac",
+      "specification_sha256": "ec06baec0be0af79819859aeb5095c39bdd49eb6d95e59bc9fc1f85c93839501"
+    },
+    {
+      "aliases": [
+        "py_071"
+      ],
+      "canonical_task_id": "legacy_ec4dca4bcf94d3ed634b",
+      "domain": "python",
+      "specification_sha256": "ec4dca4bcf94d3ed634b55491033884d2245d7e567cae0adfd2aa6abd1ece10c"
+    },
+    {
+      "aliases": [
+        "iac_040",
+        "iac_100",
+        "iac_160"
+      ],
+      "canonical_task_id": "legacy_ee5583e2793694c4309e",
+      "domain": "iac",
+      "specification_sha256": "ee5583e2793694c4309eb9c908cac6174c62df3fded61f58b476e91b5a3f607c"
+    },
+    {
+      "aliases": [
+        "iac_046",
+        "iac_106",
+        "iac_166"
+      ],
+      "canonical_task_id": "legacy_ee644b672e2d5568706d",
+      "domain": "iac",
+      "specification_sha256": "ee644b672e2d5568706db7cb18baa564953c8e1bfbd5edb82c8c5114afbd97e0"
+    },
+    {
+      "aliases": [
+        "sql_008",
+        "sql_016",
+        "sql_032",
+        "sql_040",
+        "sql_056",
+        "sql_064",
+        "sql_080",
+        "sql_088",
+        "sql_104",
+        "sql_112",
+        "sql_128",
+        "sql_136",
+        "sql_152",
+        "sql_160",
+        "sql_176",
+        "sql_184"
+      ],
+      "canonical_task_id": "legacy_f02e0f5e447dcd58eec4",
+      "domain": "sql",
+      "specification_sha256": "f02e0f5e447dcd58eec41241fb280252e5272aa60fb7a6643a0b4aab05960f51"
+    },
+    {
+      "aliases": [
+        "py_054"
+      ],
+      "canonical_task_id": "legacy_f0571da13012ac266e84",
+      "domain": "python",
+      "specification_sha256": "f0571da13012ac266e84a0569e67d4512377062a604e4bb3993b212138674b30"
+    },
+    {
+      "aliases": [
+        "py_079"
+      ],
+      "canonical_task_id": "legacy_f1e910b77d27decb76ad",
+      "domain": "python",
+      "specification_sha256": "f1e910b77d27decb76ad8719e47d40614bd835fe9d74ce8d2f2299a8e1c88d18"
+    },
+    {
+      "aliases": [
+        "py_091"
+      ],
+      "canonical_task_id": "legacy_f489d85a2c3b542e99b9",
+      "domain": "python",
+      "specification_sha256": "f489d85a2c3b542e99b929b671a43f69b44d561a9c5da31080bf4c738afc7195"
+    },
+    {
+      "aliases": [
+        "py_104"
+      ],
+      "canonical_task_id": "legacy_f4c3abe33ae18cd01bf0",
+      "domain": "python",
+      "specification_sha256": "f4c3abe33ae18cd01bf0b52cd6191cc4931db3d7fa0011eda3287078eeacb4f9"
+    },
+    {
+      "aliases": [
+        "py_151"
+      ],
+      "canonical_task_id": "legacy_f4f1cb677e0b480cdea9",
+      "domain": "python",
+      "specification_sha256": "f4f1cb677e0b480cdea9704dffae8b13ba1f56ff27d6c3d92bbca8d626669436"
+    },
+    {
+      "aliases": [
+        "py_121"
+      ],
+      "canonical_task_id": "legacy_f64cea177cd1e7c1d3ec",
+      "domain": "python",
+      "specification_sha256": "f64cea177cd1e7c1d3ec43a690168caa61a99a0fa6f84dcb4a49e3b5ef57d937"
+    },
+    {
+      "aliases": [
+        "py_069"
+      ],
+      "canonical_task_id": "legacy_f6a4c9b165d9d61fdc3b",
+      "domain": "python",
+      "specification_sha256": "f6a4c9b165d9d61fdc3b8477ad72539aeb7dd20958bf28ba797a85c68b73c111"
+    },
+    {
+      "aliases": [
+        "py_194"
+      ],
+      "canonical_task_id": "legacy_f6f9746e77aed8479aae",
+      "domain": "python",
+      "specification_sha256": "f6f9746e77aed8479aae69d7747a48d9c47ed619c80b506a77ff5f9d3765eabc"
+    },
+    {
+      "aliases": [
+        "py_185"
+      ],
+      "canonical_task_id": "legacy_f82d59faebb4721b1d81",
+      "domain": "python",
+      "specification_sha256": "f82d59faebb4721b1d811610e2b8cbe97f6c228711cf70cde07ece6b382b96af"
+    },
+    {
+      "aliases": [
+        "iac_042",
+        "iac_102",
+        "iac_162"
+      ],
+      "canonical_task_id": "legacy_f8612e4f79a8c2beb6b1",
+      "domain": "iac",
+      "specification_sha256": "f8612e4f79a8c2beb6b1415c0b19cb3828ccfed374511a3f8629287ef14f6a8f"
+    },
+    {
+      "aliases": [
+        "iac_047",
+        "iac_107",
+        "iac_167"
+      ],
+      "canonical_task_id": "legacy_f88b8b83334668dc38d1",
+      "domain": "iac",
+      "specification_sha256": "f88b8b83334668dc38d1c72c8ca0cb5ed1f836cf197aa3df2ab17b0f45e46587"
+    },
+    {
+      "aliases": [
+        "py_140"
+      ],
+      "canonical_task_id": "legacy_f9491f0b6f62844f3760",
+      "domain": "python",
+      "specification_sha256": "f9491f0b6f62844f37609f481fd1b79ad3bc337b8f84bf75e4fcf3a8358784aa"
+    },
+    {
+      "aliases": [
+        "py_101"
+      ],
+      "canonical_task_id": "legacy_fa54b81c56bf3bbfb70c",
+      "domain": "python",
+      "specification_sha256": "fa54b81c56bf3bbfb70c72d4ecf99bd6b931f48ab9613be580a05eac4c62d6be"
+    },
+    {
+      "aliases": [
+        "py_019"
+      ],
+      "canonical_task_id": "legacy_fbd9396b76b3ed0f7e5d",
+      "domain": "python",
+      "specification_sha256": "fbd9396b76b3ed0f7e5d686100b37df924088531792482b3f6d09a0c34392b09"
+    },
+    {
+      "aliases": [
+        "py_078"
+      ],
+      "canonical_task_id": "legacy_fd031d87ba569b1c4437",
+      "domain": "python",
+      "specification_sha256": "fd031d87ba569b1c44375e1e9e52fe83d71621a3d03250e870fb535b7c129467"
+    },
+    {
+      "aliases": [
+        "py_089"
+      ],
+      "canonical_task_id": "legacy_fe430740dc728dd56869",
+      "domain": "python",
+      "specification_sha256": "fe430740dc728dd56869e1e04146436e567b6d2e8c0ee6b9e2d36586f1cb78a2"
+    },
+    {
+      "aliases": [
+        "py_038"
+      ],
+      "canonical_task_id": "legacy_fe725bf79d14e4ba1808",
+      "domain": "python",
+      "specification_sha256": "fe725bf79d14e4ba1808e63687cb973a8f6322601eee37254755f1ab71133b72"
+    }
+  ],
+  "independent_template_groups": 3,
+  "raw_entries": 600,
+  "warning": "Numeric or wording variants are not independent engineering projects."
+}

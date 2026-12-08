@@ -1,0 +1,1993 @@
+{
+  "dataset_revision": "3c07f38b1f9385f3214fcea94d4664c79df0d36a",
+  "dataset_url": "https://huggingface.co/datasets/nuprl/CanItEdit/resolve/3c07f38b1f9385f3214fcea94d4664c79df0d36a/data/test-00000-of-00001.parquet",
+  "instruction_views": 210,
+  "license_note": "Pinned dataset card declares MIT. Current upstream code license is BSD-3-Clause with a no-training restriction. Evaluation only; upstream notice retained separately.",
+  "parquet_sha256": "9f78b1a2378b96b24d158a6fe83d69aa18e43a360ae3b7d0891c02f660cc6222",
+  "preservation_metric": "unchanged top-level unit AST, a structural proxy; not semantic equivalence",
+  "program_details": [
+    {
+      "eligible": true,
+      "gold_units": [
+        "CSVParser"
+      ],
+      "group_id": "canitedit_10",
+      "imports": [],
+      "name": "csv_parser",
+      "reason": "existing_top_level_unit_edit",
+      "taxonomy": {
+        "change_kind": "adaptive",
+        "libraries": [],
+        "topic": "Language"
+      },
+      "unchanged_units": []
+    },
+    {
+      "eligible": true,
+      "gold_units": [
+        "Fib"
+      ],
+      "group_id": "canitedit_11",
+      "imports": [],
+      "name": "fibonacci",
+      "reason": "existing_top_level_unit_edit",
+      "taxonomy": {
+        "change_kind": "adaptive",
+        "libraries": [],
+        "topic": "DSA"
+      },
+      "unchanged_units": []
+    },
+    {
+      "eligible": true,
+      "gold_units": [
+        "Maze"
+      ],
+      "group_id": "canitedit_13",
+      "imports": [
+        "queue",
+        "typing"
+      ],
+      "name": "maze_solver",
+      "reason": "existing_top_level_unit_edit",
+      "taxonomy": {
+        "change_kind": "perfective",
+        "libraries": [],
+        "topic": "DSA"
+      },
+      "unchanged_units": []
+    },
+    {
+      "eligible": true,
+      "gold_units": [
+        "Matrix"
+      ],
+      "group_id": "canitedit_14",
+      "imports": [],
+      "name": "matrix_operations",
+      "reason": "existing_top_level_unit_edit",
+      "taxonomy": {
+        "change_kind": "perfective",
+        "libraries": [],
+        "topic": "Math"
+      },
+      "unchanged_units": []
+    },
+    {
+      "eligible": true,
+      "gold_units": [
+        "GradeManipulator"
+      ],
+      "group_id": "canitedit_15",
+      "imports": [
+        "pandas",
+        "random",
+        "string"
+      ],
+      "name": "pandas_random_data",
+      "reason": "existing_top_level_unit_edit",
+      "taxonomy": {
+        "change_kind": "adaptive",
+        "libraries": [
+          "pandas"
+        ],
+        "topic": "Math"
+      },
+      "unchanged_units": []
+    },
+    {
+      "eligible": false,
+      "gold_units": [],
+      "group_id": "canitedit_16",
+      "imports": [
+        "abc"
+      ],
+      "name": "interpreter",
+      "reason": "module_statement_or_import_change",
+      "taxonomy": {
+        "change_kind": "adaptive",
+        "libraries": [],
+        "topic": "Language"
+      }
+    },
+    {
+      "eligible": true,
+      "gold_units": [
+        "Quiz"
+      ],
+      "group_id": "canitedit_17",
+      "imports": [],
+      "name": "quiz",
+      "reason": "existing_top_level_unit_edit",
+      "taxonomy": {
+        "change_kind": "adaptive",
+        "libraries": [],
+        "topic": "Misc"
+      },
+      "unchanged_units": []
+    },
+    {
+      "eligible": true,
+      "gold_units": [
+        "Deck",
+        "Player"
+      ],
+      "group_id": "canitedit_18",
+      "imports": [
+        "random"
+      ],
+      "name": "deck_of_cards",
+      "reason": "existing_top_level_unit_edit",
+      "taxonomy": {
+        "change_kind": "adaptive",
+        "libraries": [],
+        "topic": "Misc"
+      },
+      "unchanged_units": [
+        "Card",
+        "Game"
+      ]
+    },
+    {
+      "eligible": false,
+      "gold_units": [],
+      "group_id": "canitedit_19",
+      "imports": [
+        "abc",
+        "typing"
+      ],
+      "name": "traffic_analysis",
+      "reason": "module_statement_or_import_change",
+      "taxonomy": {
+        "change_kind": "adaptive",
+        "libraries": [],
+        "topic": "DSA"
+      }
+    },
+    {
+      "eligible": true,
+      "gold_units": [
+        "Cipher"
+      ],
+      "group_id": "canitedit_1",
+      "imports": [],
+      "name": "cipher",
+      "reason": "existing_top_level_unit_edit",
+      "taxonomy": {
+        "change_kind": "adaptive",
+        "libraries": [],
+        "topic": "DSA"
+      },
+      "unchanged_units": []
+    },
+    {
+      "eligible": false,
+      "gold_units": [],
+      "group_id": "canitedit_20",
+      "imports": [
+        "re",
+        "typing"
+      ],
+      "name": "html_parser",
+      "reason": "top_level_unit_addition_or_removal",
+      "taxonomy": {
+        "change_kind": "adaptive",
+        "libraries": [],
+        "topic": "Language"
+      }
+    },
+    {
+      "eligible": false,
+      "gold_units": [],
+      "group_id": "canitedit_21",
+      "imports": [
+        "heapq"
+      ],
+      "name": "dijkstra_bellman",
+      "reason": "module_statement_or_import_change",
+      "taxonomy": {
+        "change_kind": "perfective",
+        "libraries": [],
+        "topic": "DSA"
+      }
+    },
+    {
+      "eligible": false,
+      "gold_units": [],
+      "group_id": "canitedit_22",
+      "imports": [
+        "typing"
+      ],
+      "name": "diff_format",
+      "reason": "top_level_unit_addition_or_removal",
+      "taxonomy": {
+        "change_kind": "perfective",
+        "libraries": [],
+        "topic": "Language"
+      }
+    },
+    {
+      "eligible": true,
+      "gold_units": [
+        "BPETokenizerTrainer"
+      ],
+      "group_id": "canitedit_23",
+      "imports": [
+        "typing"
+      ],
+      "name": "bpe_tokenizer",
+      "reason": "existing_top_level_unit_edit",
+      "taxonomy": {
+        "change_kind": "perfective",
+        "libraries": [],
+        "topic": "Math"
+      },
+      "unchanged_units": []
+    },
+    {
+      "eligible": true,
+      "gold_units": [
+        "Node",
+        "Leaf"
+      ],
+      "group_id": "canitedit_24",
+      "imports": [
+        "abc"
+      ],
+      "name": "tree_abstractions",
+      "reason": "existing_top_level_unit_edit",
+      "taxonomy": {
+        "change_kind": "perfective",
+        "libraries": [],
+        "topic": "DSA"
+      },
+      "unchanged_units": [
+        "Tree"
+      ]
+    },
+    {
+      "eligible": true,
+      "gold_units": [
+        "assert_uniq",
+        "check_valid"
+      ],
+      "group_id": "canitedit_25",
+      "imports": [
+        "typing",
+        "z3"
+      ],
+      "name": "sudoku_solver",
+      "reason": "existing_top_level_unit_edit",
+      "taxonomy": {
+        "change_kind": "corrective",
+        "libraries": [
+          "z3"
+        ],
+        "topic": "DSA"
+      },
+      "unchanged_units": [
+        "make_9x9_z3_board",
+        "print_board",
+        "solve"
+      ]
+    },
+    {
+      "eligible": true,
+      "gold_units": [
+        "kl_div"
+      ],
+      "group_id": "canitedit_26",
+      "imports": [
+        "torch"
+      ],
+      "name": "kl_divergence",
+      "reason": "existing_top_level_unit_edit",
+      "taxonomy": {
+        "change_kind": "perfective",
+        "libraries": [
+          "torch"
+        ],
+        "topic": "Math"
+      },
+      "unchanged_units": []
+    },
+    {
+      "eligible": false,
+      "gold_units": [],
+      "group_id": "canitedit_28",
+      "imports": [],
+      "name": "password_strength_checker",
+      "reason": "top_level_unit_addition_or_removal",
+      "taxonomy": {
+        "change_kind": "adaptive",
+        "libraries": [],
+        "topic": "Language"
+      }
+    },
+    {
+      "eligible": true,
+      "gold_units": [
+        "crossover"
+      ],
+      "group_id": "canitedit_29",
+      "imports": [
+        "math",
+        "numpy",
+        "random"
+      ],
+      "name": "genetic_algorithm",
+      "reason": "existing_top_level_unit_edit",
+      "taxonomy": {
+        "change_kind": "corrective",
+        "libraries": [
+          "numpy"
+        ],
+        "topic": "DSA"
+      },
+      "unchanged_units": [
+        "City",
+        "calculate_fitness",
+        "distance",
+        "generate_cities",
+        "generate_population",
+        "get_crossing_point",
+        "mutate",
+        "next_generation",
+        "tournament_selection"
+      ]
+    },
+    {
+      "eligible": true,
+      "gold_units": [
+        "cross_correlation"
+      ],
+      "group_id": "canitedit_30",
+      "imports": [
+        "numpy",
+        "torch"
+      ],
+      "name": "cross_correlation",
+      "reason": "existing_top_level_unit_edit",
+      "taxonomy": {
+        "change_kind": "perfective",
+        "libraries": [
+          "numpy"
+        ],
+        "topic": "Math"
+      },
+      "unchanged_units": []
+    },
+    {
+      "eligible": true,
+      "gold_units": [
+        "Store"
+      ],
+      "group_id": "canitedit_31",
+      "imports": [],
+      "name": "bookkeeping",
+      "reason": "existing_top_level_unit_edit",
+      "taxonomy": {
+        "change_kind": "adaptive",
+        "libraries": [],
+        "topic": "Misc"
+      },
+      "unchanged_units": [
+        "BankAccount",
+        "WareHouse",
+        "Yarn"
+      ]
+    },
+    {
+      "eligible": false,
+      "gold_units": [],
+      "group_id": "canitedit_32",
+      "imports": [
+        "numpy",
+        "typing"
+      ],
+      "name": "markov_transition",
+      "reason": "module_statement_or_import_change",
+      "taxonomy": {
+        "change_kind": "adaptive",
+        "libraries": [
+          "numpy"
+        ],
+        "topic": "DSA"
+      }
+    },
+    {
+      "eligible": true,
+      "gold_units": [
+        "mutate"
+      ],
+      "group_id": "canitedit_33",
+      "imports": [
+        "math",
+        "numpy",
+        "random"
+      ],
+      "name": "genetic_algorithm_2",
+      "reason": "existing_top_level_unit_edit",
+      "taxonomy": {
+        "change_kind": "perfective",
+        "libraries": [
+          "numpy"
+        ],
+        "topic": "DSA"
+      },
+      "unchanged_units": [
+        "City",
+        "calculate_fitness",
+        "crossover",
+        "distance",
+        "generate_cities",
+        "generate_population",
+        "get_crossing_point",
+        "next_generation",
+        "tournament_selection"
+      ]
+    },
+    {
+      "eligible": false,
+      "gold_units": [],
+      "group_id": "canitedit_34",
+      "imports": [
+        "abc"
+      ],
+      "name": "oop_refactor",
+      "reason": "top_level_unit_addition_or_removal",
+      "taxonomy": {
+        "change_kind": "perfective",
+        "libraries": [],
+        "topic": "Language"
+      }
+    },
+    {
+      "eligible": true,
+      "gold_units": [
+        "Node",
+        "Graph"
+      ],
+      "group_id": "canitedit_35",
+      "imports": [
+        "typing"
+      ],
+      "name": "topological_sort",
+      "reason": "existing_top_level_unit_edit",
+      "taxonomy": {
+        "change_kind": "corrective",
+        "libraries": [],
+        "topic": "DSA"
+      },
+      "unchanged_units": []
+    },
+    {
+      "eligible": false,
+      "gold_units": [],
+      "group_id": "canitedit_36",
+      "imports": [
+        "typing"
+      ],
+      "name": "strongly_connected",
+      "reason": "module_statement_or_import_change",
+      "taxonomy": {
+        "change_kind": "adaptive",
+        "libraries": [],
+        "topic": "DSA"
+      }
+    },
+    {
+      "eligible": true,
+      "gold_units": [
+        "Edge",
+        "Graph"
+      ],
+      "group_id": "canitedit_37",
+      "imports": [
+        "typing"
+      ],
+      "name": "dijkstras",
+      "reason": "existing_top_level_unit_edit",
+      "taxonomy": {
+        "change_kind": "adaptive",
+        "libraries": [],
+        "topic": "DSA"
+      },
+      "unchanged_units": [
+        "Node"
+      ]
+    },
+    {
+      "eligible": false,
+      "gold_units": [],
+      "group_id": "canitedit_38",
+      "imports": [
+        "functools",
+        "inspect",
+        "numpy",
+        "sys"
+      ],
+      "name": "high_order",
+      "reason": "module_statement_or_import_change",
+      "taxonomy": {
+        "change_kind": "corrective",
+        "libraries": [
+          "numpy"
+        ],
+        "topic": "Language"
+      }
+    },
+    {
+      "eligible": false,
+      "gold_units": [],
+      "group_id": "canitedit_39",
+      "imports": [
+        "string"
+      ],
+      "name": "vowel_count",
+      "reason": "top_level_unit_addition_or_removal",
+      "taxonomy": {
+        "change_kind": "perfective",
+        "libraries": [],
+        "topic": "Language"
+      }
+    },
+    {
+      "eligible": true,
+      "gold_units": [
+        "hello_world"
+      ],
+      "group_id": "canitedit_3",
+      "imports": [],
+      "name": "hello_world",
+      "reason": "existing_top_level_unit_edit",
+      "taxonomy": {
+        "change_kind": "perfective",
+        "libraries": [],
+        "topic": "Language"
+      },
+      "unchanged_units": []
+    },
+    {
+      "eligible": false,
+      "gold_units": [],
+      "group_id": "canitedit_40",
+      "imports": [
+        "typing"
+      ],
+      "name": "adjacency",
+      "reason": "module_statement_or_import_change",
+      "taxonomy": {
+        "change_kind": "adaptive",
+        "libraries": [],
+        "topic": "DSA"
+      }
+    },
+    {
+      "eligible": false,
+      "gold_units": [],
+      "group_id": "canitedit_41",
+      "imports": [
+        "numpy",
+        "torch"
+      ],
+      "name": "group_theory",
+      "reason": "top_level_unit_addition_or_removal",
+      "taxonomy": {
+        "change_kind": "perfective",
+        "libraries": [
+          "torch",
+          "numpy"
+        ],
+        "topic": "Math"
+      }
+    },
+    {
+      "eligible": true,
+      "gold_units": [
+        "translate_html_to_markdown"
+      ],
+      "group_id": "canitedit_44",
+      "imports": [
+        "re",
+        "typing"
+      ],
+      "name": "html_to_markdown",
+      "reason": "existing_top_level_unit_edit",
+      "taxonomy": {
+        "change_kind": "perfective",
+        "libraries": [],
+        "topic": "Language"
+      },
+      "unchanged_units": [
+        "HTMLElement",
+        "get_attributes",
+        "get_tag_name",
+        "is_end_tag",
+        "is_start_tag",
+        "parse",
+        "tokenize"
+      ]
+    },
+    {
+      "eligible": true,
+      "gold_units": [
+        "double_consonant"
+      ],
+      "group_id": "canitedit_45",
+      "imports": [
+        "string"
+      ],
+      "name": "double_consonant",
+      "reason": "existing_top_level_unit_edit",
+      "taxonomy": {
+        "change_kind": "perfective",
+        "libraries": [],
+        "topic": "Language"
+      },
+      "unchanged_units": [
+        "prepare_string"
+      ]
+    },
+    {
+      "eligible": true,
+      "gold_units": [
+        "consonant_within"
+      ],
+      "group_id": "canitedit_46",
+      "imports": [
+        "string"
+      ],
+      "name": "consonants_within",
+      "reason": "existing_top_level_unit_edit",
+      "taxonomy": {
+        "change_kind": "perfective",
+        "libraries": [],
+        "topic": "Language"
+      },
+      "unchanged_units": [
+        "prepare_string"
+      ]
+    },
+    {
+      "eligible": true,
+      "gold_units": [
+        "merge_sort"
+      ],
+      "group_id": "canitedit_47",
+      "imports": [
+        "timeit",
+        "typing"
+      ],
+      "name": "merge_sort",
+      "reason": "existing_top_level_unit_edit",
+      "taxonomy": {
+        "change_kind": "perfective",
+        "libraries": [],
+        "topic": "DSA"
+      },
+      "unchanged_units": []
+    },
+    {
+      "eligible": false,
+      "gold_units": [],
+      "group_id": "canitedit_48",
+      "imports": [
+        "typing"
+      ],
+      "name": "max_sum_subarray",
+      "reason": "module_statement_or_import_change",
+      "taxonomy": {
+        "change_kind": "perfective",
+        "libraries": [],
+        "topic": "DSA"
+      }
+    },
+    {
+      "eligible": true,
+      "gold_units": [
+        "binary_search"
+      ],
+      "group_id": "canitedit_49",
+      "imports": [
+        "typing"
+      ],
+      "name": "binary_search",
+      "reason": "existing_top_level_unit_edit",
+      "taxonomy": {
+        "change_kind": "perfective",
+        "libraries": [],
+        "topic": "DSA"
+      },
+      "unchanged_units": []
+    },
+    {
+      "eligible": true,
+      "gold_units": [
+        "Tensor"
+      ],
+      "group_id": "canitedit_4",
+      "imports": [],
+      "name": "tensor_operations",
+      "reason": "existing_top_level_unit_edit",
+      "taxonomy": {
+        "change_kind": "perfective",
+        "libraries": [],
+        "topic": "Math"
+      },
+      "unchanged_units": []
+    },
+    {
+      "eligible": false,
+      "gold_units": [],
+      "group_id": "canitedit_50",
+      "imports": [
+        "string"
+      ],
+      "name": "syllable_count",
+      "reason": "top_level_unit_addition_or_removal",
+      "taxonomy": {
+        "change_kind": "adaptive",
+        "libraries": [],
+        "topic": "Language"
+      }
+    },
+    {
+      "eligible": true,
+      "gold_units": [
+        "Manager"
+      ],
+      "group_id": "canitedit_51",
+      "imports": [
+        "typing"
+      ],
+      "name": "managers_manager",
+      "reason": "existing_top_level_unit_edit",
+      "taxonomy": {
+        "change_kind": "perfective",
+        "libraries": [],
+        "topic": "DSA"
+      },
+      "unchanged_units": [
+        "IC"
+      ]
+    },
+    {
+      "eligible": true,
+      "gold_units": [
+        "magic_square"
+      ],
+      "group_id": "canitedit_52",
+      "imports": [
+        "typing",
+        "z3"
+      ],
+      "name": "magic_square",
+      "reason": "existing_top_level_unit_edit",
+      "taxonomy": {
+        "change_kind": "perfective",
+        "libraries": [
+          "z3"
+        ],
+        "topic": "DSA"
+      },
+      "unchanged_units": []
+    },
+    {
+      "eligible": true,
+      "gold_units": [
+        "ConnectNGame"
+      ],
+      "group_id": "canitedit_53",
+      "imports": [
+        "copy",
+        "typing"
+      ],
+      "name": "minimax_to_alphabeta",
+      "reason": "existing_top_level_unit_edit",
+      "taxonomy": {
+        "change_kind": "perfective",
+        "libraries": [],
+        "topic": "DSA"
+      },
+      "unchanged_units": []
+    },
+    {
+      "eligible": true,
+      "gold_units": [
+        "BM25"
+      ],
+      "group_id": "canitedit_55",
+      "imports": [
+        "math",
+        "timeit",
+        "typing"
+      ],
+      "name": "bm25",
+      "reason": "existing_top_level_unit_edit",
+      "taxonomy": {
+        "change_kind": "perfective",
+        "libraries": [],
+        "topic": "DSA"
+      },
+      "unchanged_units": []
+    },
+    {
+      "eligible": false,
+      "gold_units": [],
+      "group_id": "canitedit_56",
+      "imports": [
+        "abc",
+        "typing"
+      ],
+      "name": "interference_vars",
+      "reason": "top_level_unit_addition_or_removal",
+      "taxonomy": {
+        "change_kind": "adaptive",
+        "libraries": [],
+        "topic": "Language"
+      }
+    },
+    {
+      "eligible": false,
+      "gold_units": [],
+      "group_id": "canitedit_57",
+      "imports": [],
+      "name": "string_formatter",
+      "reason": "top_level_unit_addition_or_removal",
+      "taxonomy": {
+        "change_kind": "perfective",
+        "libraries": [],
+        "topic": "Language"
+      }
+    },
+    {
+      "eligible": true,
+      "gold_units": [
+        "PackageVersion",
+        "Package"
+      ],
+      "group_id": "canitedit_58",
+      "imports": [
+        "typing"
+      ],
+      "name": "dependency_solver",
+      "reason": "existing_top_level_unit_edit",
+      "taxonomy": {
+        "change_kind": "perfective",
+        "libraries": [],
+        "topic": "DSA"
+      },
+      "unchanged_units": [
+        "Semver",
+        "SemverConstraint"
+      ]
+    },
+    {
+      "eligible": true,
+      "gold_units": [
+        "find_non_pair"
+      ],
+      "group_id": "canitedit_60",
+      "imports": [
+        "random",
+        "timeit",
+        "typing"
+      ],
+      "name": "unique_number",
+      "reason": "existing_top_level_unit_edit",
+      "taxonomy": {
+        "change_kind": "perfective",
+        "libraries": [],
+        "topic": "DSA"
+      },
+      "unchanged_units": []
+    },
+    {
+      "eligible": true,
+      "gold_units": [
+        "MyBox",
+        "LockedMyBox"
+      ],
+      "group_id": "canitedit_6",
+      "imports": [
+        "typing"
+      ],
+      "name": "locked_box",
+      "reason": "existing_top_level_unit_edit",
+      "taxonomy": {
+        "change_kind": "adaptive",
+        "libraries": [],
+        "topic": "Misc"
+      },
+      "unchanged_units": []
+    },
+    {
+      "eligible": false,
+      "gold_units": [],
+      "group_id": "canitedit_7",
+      "imports": [],
+      "name": "temperature_converter",
+      "reason": "top_level_unit_addition_or_removal",
+      "taxonomy": {
+        "change_kind": "adaptive",
+        "libraries": [],
+        "topic": "Math"
+      }
+    },
+    {
+      "eligible": false,
+      "gold_units": [],
+      "group_id": "canitedit_8",
+      "imports": [
+        "abc",
+        "math"
+      ],
+      "name": "vector_lib",
+      "reason": "top_level_unit_addition_or_removal",
+      "taxonomy": {
+        "change_kind": "adaptive",
+        "libraries": [],
+        "topic": "Math"
+      }
+    },
+    {
+      "eligible": true,
+      "gold_units": [
+        "Sorter"
+      ],
+      "group_id": "canitedit_9",
+      "imports": [],
+      "name": "sorting",
+      "reason": "existing_top_level_unit_edit",
+      "taxonomy": {
+        "change_kind": "perfective",
+        "libraries": [],
+        "topic": "DSA"
+      },
+      "unchanged_units": []
+    },
+    {
+      "eligible": true,
+      "gold_units": [
+        "standardize_data",
+        "build"
+      ],
+      "group_id": "canitedit_59",
+      "imports": [
+        "pandas",
+        "sklearn"
+      ],
+      "name": "standard_scaling",
+      "reason": "existing_top_level_unit_edit",
+      "taxonomy": {
+        "change_kind": "perfective",
+        "libraries": [
+          "pandas",
+          "scikit-learn"
+        ],
+        "topic": "Data Science"
+      },
+      "unchanged_units": [
+        "construct_classification"
+      ]
+    },
+    {
+      "eligible": false,
+      "gold_units": [],
+      "group_id": "canitedit_61",
+      "imports": [
+        "numpy",
+        "pandas",
+        "sklearn"
+      ],
+      "name": "ridge_regression",
+      "reason": "module_statement_or_import_change",
+      "taxonomy": {
+        "change_kind": "perfective",
+        "libraries": [
+          "numpy",
+          "scikit-learn"
+        ],
+        "topic": "Data Science"
+      }
+    },
+    {
+      "eligible": true,
+      "gold_units": [
+        "Player",
+        "TournamentTreeNode"
+      ],
+      "group_id": "canitedit_65",
+      "imports": [
+        "inspect",
+        "typing"
+      ],
+      "name": "tournament_tree",
+      "reason": "existing_top_level_unit_edit",
+      "taxonomy": {
+        "change_kind": "perfective",
+        "libraries": [],
+        "topic": "DSA"
+      },
+      "unchanged_units": []
+    },
+    {
+      "eligible": true,
+      "gold_units": [
+        "KNaryTree",
+        "Node",
+        "Leaf"
+      ],
+      "group_id": "canitedit_63",
+      "imports": [
+        "abc"
+      ],
+      "name": "knary_trees",
+      "reason": "existing_top_level_unit_edit",
+      "taxonomy": {
+        "change_kind": "adaptive",
+        "libraries": [],
+        "topic": "DSA"
+      },
+      "unchanged_units": []
+    },
+    {
+      "eligible": false,
+      "gold_units": [],
+      "group_id": "canitedit_66",
+      "imports": [
+        "io",
+        "pandas"
+      ],
+      "name": "product_analysis",
+      "reason": "module_statement_or_import_change",
+      "taxonomy": {
+        "change_kind": "perfective",
+        "libraries": [
+          "pandas"
+        ],
+        "topic": "Data Science"
+      }
+    },
+    {
+      "eligible": false,
+      "gold_units": [],
+      "group_id": "canitedit_68",
+      "imports": [
+        "itertools",
+        "typing"
+      ],
+      "name": "prime_numbers_problem",
+      "reason": "top_level_unit_addition_or_removal",
+      "taxonomy": {
+        "change_kind": "perfective",
+        "libraries": [],
+        "topic": "DSA"
+      }
+    },
+    {
+      "eligible": false,
+      "gold_units": [],
+      "group_id": "canitedit_67",
+      "imports": [],
+      "name": "test_invariants",
+      "reason": "top_level_unit_addition_or_removal",
+      "taxonomy": {
+        "change_kind": "perfective",
+        "libraries": [],
+        "topic": "Misc"
+      }
+    },
+    {
+      "eligible": true,
+      "gold_units": [
+        "Cons",
+        "Empty"
+      ],
+      "group_id": "canitedit_12",
+      "imports": [
+        "abc"
+      ],
+      "name": "linkedlist_sort",
+      "reason": "existing_top_level_unit_edit",
+      "taxonomy": {
+        "change_kind": "adaptive",
+        "libraries": [],
+        "topic": "DSA"
+      },
+      "unchanged_units": [
+        "LinkedList"
+      ]
+    },
+    {
+      "eligible": true,
+      "gold_units": [
+        "find_primes"
+      ],
+      "group_id": "canitedit_70",
+      "imports": [],
+      "name": "sieve_of_eratosthenes",
+      "reason": "existing_top_level_unit_edit",
+      "taxonomy": {
+        "change_kind": "corrective",
+        "libraries": [],
+        "topic": "Math"
+      },
+      "unchanged_units": []
+    },
+    {
+      "eligible": true,
+      "gold_units": [
+        "gcd"
+      ],
+      "group_id": "canitedit_71",
+      "imports": [],
+      "name": "euclidean_algorithm",
+      "reason": "existing_top_level_unit_edit",
+      "taxonomy": {
+        "change_kind": "corrective",
+        "libraries": [],
+        "topic": "Math"
+      },
+      "unchanged_units": [
+        "lcm"
+      ]
+    },
+    {
+      "eligible": true,
+      "gold_units": [
+        "find_cycles"
+      ],
+      "group_id": "canitedit_72",
+      "imports": [],
+      "name": "disjoint_cycles",
+      "reason": "existing_top_level_unit_edit",
+      "taxonomy": {
+        "change_kind": "corrective",
+        "libraries": [],
+        "topic": "Math"
+      },
+      "unchanged_units": []
+    },
+    {
+      "eligible": true,
+      "gold_units": [
+        "permutation_equality"
+      ],
+      "group_id": "canitedit_73",
+      "imports": [],
+      "name": "permutation_equality",
+      "reason": "existing_top_level_unit_edit",
+      "taxonomy": {
+        "change_kind": "corrective",
+        "libraries": [],
+        "topic": "DSA"
+      },
+      "unchanged_units": [
+        "cycle_equality"
+      ]
+    },
+    {
+      "eligible": true,
+      "gold_units": [
+        "MemoryAllocation"
+      ],
+      "group_id": "canitedit_76",
+      "imports": [
+        "typing"
+      ],
+      "name": "memory_alloc",
+      "reason": "existing_top_level_unit_edit",
+      "taxonomy": {
+        "change_kind": "corrective",
+        "libraries": [],
+        "topic": "Misc"
+      },
+      "unchanged_units": [
+        "Free",
+        "MemoryAllocator"
+      ]
+    },
+    {
+      "eligible": true,
+      "gold_units": [
+        "StepCounter"
+      ],
+      "group_id": "canitedit_77",
+      "imports": [],
+      "name": "step_counter",
+      "reason": "existing_top_level_unit_edit",
+      "taxonomy": {
+        "change_kind": "corrective",
+        "libraries": [],
+        "topic": "Misc"
+      },
+      "unchanged_units": [
+        "FitnessTracker"
+      ]
+    },
+    {
+      "eligible": true,
+      "gold_units": [
+        "Inferencer"
+      ],
+      "group_id": "canitedit_78",
+      "imports": [
+        "flask",
+        "threading",
+        "vllm"
+      ],
+      "name": "llm_inference",
+      "reason": "existing_top_level_unit_edit",
+      "taxonomy": {
+        "change_kind": "corrective",
+        "libraries": [
+          "vllm",
+          "flask"
+        ],
+        "topic": "Data Science"
+      },
+      "unchanged_units": [
+        "after_request",
+        "predict"
+      ]
+    },
+    {
+      "eligible": true,
+      "gold_units": [
+        "UpperAlphaNumericEncoder"
+      ],
+      "group_id": "canitedit_79",
+      "imports": [
+        "abc"
+      ],
+      "name": "int_to_key",
+      "reason": "existing_top_level_unit_edit",
+      "taxonomy": {
+        "change_kind": "corrective",
+        "libraries": [],
+        "topic": "Language"
+      },
+      "unchanged_units": [
+        "Encoder",
+        "LowerAlphaEncoder",
+        "UpperAlphaEncoder"
+      ]
+    },
+    {
+      "eligible": true,
+      "gold_units": [
+        "CircularQueue"
+      ],
+      "group_id": "canitedit_80",
+      "imports": [],
+      "name": "circular_queue",
+      "reason": "existing_top_level_unit_edit",
+      "taxonomy": {
+        "change_kind": "corrective",
+        "libraries": [],
+        "topic": "DSA"
+      },
+      "unchanged_units": []
+    },
+    {
+      "eligible": true,
+      "gold_units": [
+        "LinkedList"
+      ],
+      "group_id": "canitedit_81",
+      "imports": [],
+      "name": "linked_list_debug",
+      "reason": "existing_top_level_unit_edit",
+      "taxonomy": {
+        "change_kind": "corrective",
+        "libraries": [],
+        "topic": "DSA"
+      },
+      "unchanged_units": [
+        "Node"
+      ]
+    },
+    {
+      "eligible": true,
+      "gold_units": [
+        "DPLLSolver"
+      ],
+      "group_id": "canitedit_85",
+      "imports": [
+        "copy",
+        "typing"
+      ],
+      "name": "dpll",
+      "reason": "existing_top_level_unit_edit",
+      "taxonomy": {
+        "change_kind": "corrective",
+        "libraries": [],
+        "topic": "DSA"
+      },
+      "unchanged_units": []
+    },
+    {
+      "eligible": true,
+      "gold_units": [
+        "UsageCounter"
+      ],
+      "group_id": "canitedit_86",
+      "imports": [
+        "ast"
+      ],
+      "name": "pyast",
+      "reason": "existing_top_level_unit_edit",
+      "taxonomy": {
+        "change_kind": "corrective",
+        "libraries": [],
+        "topic": "Language"
+      },
+      "unchanged_units": []
+    },
+    {
+      "eligible": true,
+      "gold_units": [
+        "build_documentation"
+      ],
+      "group_id": "canitedit_87",
+      "imports": [
+        "ast",
+        "typing"
+      ],
+      "name": "documentation",
+      "reason": "existing_top_level_unit_edit",
+      "taxonomy": {
+        "change_kind": "corrective",
+        "libraries": [],
+        "topic": "Language"
+      },
+      "unchanged_units": []
+    },
+    {
+      "eligible": true,
+      "gold_units": [
+        "FeatureSelector"
+      ],
+      "group_id": "canitedit_88",
+      "imports": [
+        "numpy",
+        "pandas",
+        "scipy"
+      ],
+      "name": "correlation_clustering",
+      "reason": "existing_top_level_unit_edit",
+      "taxonomy": {
+        "change_kind": "corrective",
+        "libraries": [
+          "scipy",
+          "pandas",
+          "numpy"
+        ],
+        "topic": "Data Science"
+      },
+      "unchanged_units": []
+    },
+    {
+      "eligible": true,
+      "gold_units": [
+        "reverseString"
+      ],
+      "group_id": "canitedit_89",
+      "imports": [],
+      "name": "palindrome_detector",
+      "reason": "existing_top_level_unit_edit",
+      "taxonomy": {
+        "change_kind": "corrective",
+        "libraries": [],
+        "topic": "Language"
+      },
+      "unchanged_units": [
+        "isPalindrome"
+      ]
+    },
+    {
+      "eligible": true,
+      "gold_units": [
+        "transcribe"
+      ],
+      "group_id": "canitedit_90",
+      "imports": [],
+      "name": "dna_transcriber",
+      "reason": "existing_top_level_unit_edit",
+      "taxonomy": {
+        "change_kind": "corrective",
+        "libraries": [],
+        "topic": "Misc"
+      },
+      "unchanged_units": [
+        "dnaToRna"
+      ]
+    },
+    {
+      "eligible": true,
+      "gold_units": [
+        "compoundInterest"
+      ],
+      "group_id": "canitedit_91",
+      "imports": [],
+      "name": "interest_calculator",
+      "reason": "existing_top_level_unit_edit",
+      "taxonomy": {
+        "change_kind": "corrective",
+        "libraries": [],
+        "topic": "Misc"
+      },
+      "unchanged_units": [
+        "simpleInterest"
+      ]
+    },
+    {
+      "eligible": true,
+      "gold_units": [
+        "heronArea"
+      ],
+      "group_id": "canitedit_92",
+      "imports": [
+        "math"
+      ],
+      "name": "heron_area",
+      "reason": "existing_top_level_unit_edit",
+      "taxonomy": {
+        "change_kind": "corrective",
+        "libraries": [],
+        "topic": "Math"
+      },
+      "unchanged_units": []
+    },
+    {
+      "eligible": false,
+      "gold_units": [],
+      "group_id": "canitedit_94",
+      "imports": [
+        "math",
+        "typing"
+      ],
+      "name": "knn",
+      "reason": "module_statement_or_import_change",
+      "taxonomy": {
+        "change_kind": "corrective",
+        "libraries": [],
+        "topic": "Data Science"
+      }
+    },
+    {
+      "eligible": true,
+      "gold_units": [
+        "DBSCAN"
+      ],
+      "group_id": "canitedit_95",
+      "imports": [
+        "collections",
+        "numpy",
+        "scipy"
+      ],
+      "name": "dbscan",
+      "reason": "existing_top_level_unit_edit",
+      "taxonomy": {
+        "change_kind": "corrective",
+        "libraries": [
+          "numpy",
+          "scipy"
+        ],
+        "topic": "Data Science"
+      },
+      "unchanged_units": []
+    },
+    {
+      "eligible": true,
+      "gold_units": [
+        "GMM"
+      ],
+      "group_id": "canitedit_96",
+      "imports": [
+        "numpy",
+        "scipy"
+      ],
+      "name": "distribution_clustering",
+      "reason": "existing_top_level_unit_edit",
+      "taxonomy": {
+        "change_kind": "corrective",
+        "libraries": [
+          "numpy",
+          "scipy"
+        ],
+        "topic": "Data Science"
+      },
+      "unchanged_units": []
+    },
+    {
+      "eligible": true,
+      "gold_units": [
+        "House"
+      ],
+      "group_id": "canitedit_101",
+      "imports": [
+        "typing"
+      ],
+      "name": "house_prices",
+      "reason": "existing_top_level_unit_edit",
+      "taxonomy": {
+        "change_kind": "adaptive",
+        "libraries": [],
+        "topic": "Math"
+      },
+      "unchanged_units": []
+    },
+    {
+      "eligible": false,
+      "gold_units": [],
+      "group_id": "canitedit_102",
+      "imports": [
+        "typing"
+      ],
+      "name": "nfa",
+      "reason": "top_level_unit_addition_or_removal",
+      "taxonomy": {
+        "change_kind": "adaptive",
+        "libraries": [],
+        "topic": "Language"
+      }
+    },
+    {
+      "eligible": true,
+      "gold_units": [
+        "Probability"
+      ],
+      "group_id": "canitedit_2",
+      "imports": [],
+      "name": "cov_corr",
+      "reason": "existing_top_level_unit_edit",
+      "taxonomy": {
+        "change_kind": "adaptive",
+        "libraries": [],
+        "topic": "Math"
+      },
+      "unchanged_units": []
+    },
+    {
+      "eligible": true,
+      "gold_units": [
+        "Game"
+      ],
+      "group_id": "canitedit_97",
+      "imports": [
+        "typing"
+      ],
+      "name": "nash_equilibrium",
+      "reason": "existing_top_level_unit_edit",
+      "taxonomy": {
+        "change_kind": "adaptive",
+        "libraries": [],
+        "topic": "DSA"
+      },
+      "unchanged_units": [
+        "Cell"
+      ]
+    },
+    {
+      "eligible": false,
+      "gold_units": [],
+      "group_id": "canitedit_98",
+      "imports": [
+        "abc",
+        "torch",
+        "typing"
+      ],
+      "name": "encoder_decoder_dataset",
+      "reason": "top_level_unit_addition_or_removal",
+      "taxonomy": {
+        "change_kind": "adaptive",
+        "libraries": [
+          "torch"
+        ],
+        "topic": "Data Science"
+      }
+    },
+    {
+      "eligible": true,
+      "gold_units": [
+        "KeyValueCache"
+      ],
+      "group_id": "canitedit_99",
+      "imports": [
+        "typing"
+      ],
+      "name": "secondary_keys",
+      "reason": "existing_top_level_unit_edit",
+      "taxonomy": {
+        "change_kind": "adaptive",
+        "libraries": [],
+        "topic": "DSA"
+      },
+      "unchanged_units": []
+    },
+    {
+      "eligible": true,
+      "gold_units": [
+        "PostfixParser"
+      ],
+      "group_id": "canitedit_103",
+      "imports": [
+        "typing"
+      ],
+      "name": "postfix",
+      "reason": "existing_top_level_unit_edit",
+      "taxonomy": {
+        "change_kind": "perfective",
+        "libraries": [],
+        "topic": "Language"
+      },
+      "unchanged_units": []
+    },
+    {
+      "eligible": true,
+      "gold_units": [
+        "Directory"
+      ],
+      "group_id": "canitedit_104",
+      "imports": [
+        "abc",
+        "typing"
+      ],
+      "name": "filesystem",
+      "reason": "existing_top_level_unit_edit",
+      "taxonomy": {
+        "change_kind": "corrective",
+        "libraries": [],
+        "topic": "Misc"
+      },
+      "unchanged_units": [
+        "File",
+        "RegularFile"
+      ]
+    },
+    {
+      "eligible": true,
+      "gold_units": [
+        "descent"
+      ],
+      "group_id": "canitedit_105",
+      "imports": [
+        "autograd",
+        "numpy",
+        "typing"
+      ],
+      "name": "descent_methods",
+      "reason": "existing_top_level_unit_edit",
+      "taxonomy": {
+        "change_kind": "corrective",
+        "libraries": [
+          "numpy",
+          "autograd"
+        ],
+        "topic": "Math"
+      },
+      "unchanged_units": []
+    },
+    {
+      "eligible": true,
+      "gold_units": [
+        "ConwaysGameOfLife"
+      ],
+      "group_id": "canitedit_106",
+      "imports": [
+        "typing"
+      ],
+      "name": "conways_game",
+      "reason": "existing_top_level_unit_edit",
+      "taxonomy": {
+        "change_kind": "corrective",
+        "libraries": [],
+        "topic": "DSA"
+      },
+      "unchanged_units": []
+    },
+    {
+      "eligible": true,
+      "gold_units": [
+        "Comparators"
+      ],
+      "group_id": "canitedit_107",
+      "imports": [],
+      "name": "multiindex_sort",
+      "reason": "existing_top_level_unit_edit",
+      "taxonomy": {
+        "change_kind": "adaptive",
+        "libraries": [],
+        "topic": "DSA"
+      },
+      "unchanged_units": []
+    },
+    {
+      "eligible": false,
+      "gold_units": [],
+      "group_id": "canitedit_54",
+      "imports": [
+        "abc",
+        "inspect",
+        "typing"
+      ],
+      "name": "strategy",
+      "reason": "top_level_unit_addition_or_removal",
+      "taxonomy": {
+        "change_kind": "adaptive",
+        "libraries": [],
+        "topic": "DSA"
+      }
+    },
+    {
+      "eligible": true,
+      "gold_units": [
+        "integrator"
+      ],
+      "group_id": "canitedit_110",
+      "imports": [
+        "autograd",
+        "math",
+        "numpy",
+        "typing"
+      ],
+      "name": "integration",
+      "reason": "existing_top_level_unit_edit",
+      "taxonomy": {
+        "change_kind": "adaptive",
+        "libraries": [
+          "numpy",
+          "autograd"
+        ],
+        "topic": "Math"
+      },
+      "unchanged_units": []
+    },
+    {
+      "eligible": true,
+      "gold_units": [
+        "calculate_all_properties",
+        "multi_apply"
+      ],
+      "group_id": "canitedit_100",
+      "imports": [
+        "pandas"
+      ],
+      "name": "pandas_apply",
+      "reason": "existing_top_level_unit_edit",
+      "taxonomy": {
+        "change_kind": "corrective",
+        "libraries": [
+          "pandas"
+        ],
+        "topic": "Data Science"
+      },
+      "unchanged_units": [
+        "StringOperations"
+      ]
+    },
+    {
+      "eligible": false,
+      "gold_units": [],
+      "group_id": "canitedit_111",
+      "imports": [
+        "math"
+      ],
+      "name": "coprime_euler",
+      "reason": "top_level_unit_addition_or_removal",
+      "taxonomy": {
+        "change_kind": "adaptive",
+        "libraries": [],
+        "topic": "DSA"
+      }
+    },
+    {
+      "eligible": true,
+      "gold_units": [
+        "EllipticCurve"
+      ],
+      "group_id": "canitedit_112",
+      "imports": [
+        "random"
+      ],
+      "name": "elliptic_curves",
+      "reason": "existing_top_level_unit_edit",
+      "taxonomy": {
+        "change_kind": "adaptive",
+        "libraries": [],
+        "topic": "Math"
+      },
+      "unchanged_units": [
+        "is_prime"
+      ]
+    },
+    {
+      "eligible": false,
+      "gold_units": [],
+      "group_id": "canitedit_113",
+      "imports": [
+        "hashlib",
+        "typing"
+      ],
+      "name": "schnorr_zk",
+      "reason": "top_level_unit_addition_or_removal",
+      "taxonomy": {
+        "change_kind": "adaptive",
+        "libraries": [],
+        "topic": "Math"
+      }
+    },
+    {
+      "eligible": true,
+      "gold_units": [
+        "value_iteration"
+      ],
+      "group_id": "canitedit_114",
+      "imports": [
+        "json",
+        "typing"
+      ],
+      "name": "grid_world_dp",
+      "reason": "existing_top_level_unit_edit",
+      "taxonomy": {
+        "change_kind": "corrective",
+        "libraries": [],
+        "topic": "DSA"
+      },
+      "unchanged_units": [
+        "init_policy",
+        "init_state_value",
+        "next_state",
+        "policy_str"
+      ]
+    },
+    {
+      "eligible": true,
+      "gold_units": [
+        "combination_unlimited_rep"
+      ],
+      "group_id": "canitedit_115",
+      "imports": [
+        "math"
+      ],
+      "name": "arrangement_selections",
+      "reason": "existing_top_level_unit_edit",
+      "taxonomy": {
+        "change_kind": "corrective",
+        "libraries": [],
+        "topic": "Math"
+      },
+      "unchanged_units": [
+        "arrangement_restricted_rep",
+        "arrangement_unlimited_rep",
+        "combination",
+        "permutation"
+      ]
+    },
+    {
+      "eligible": false,
+      "gold_units": [],
+      "group_id": "canitedit_116",
+      "imports": [
+        "typing"
+      ],
+      "name": "cfg",
+      "reason": "module_statement_or_import_change",
+      "taxonomy": {
+        "change_kind": "adaptive",
+        "libraries": [],
+        "topic": "Math"
+      }
+    },
+    {
+      "eligible": true,
+      "gold_units": [
+        "Matrix"
+      ],
+      "group_id": "canitedit_117",
+      "imports": [
+        "typing"
+      ],
+      "name": "matrix",
+      "reason": "existing_top_level_unit_edit",
+      "taxonomy": {
+        "change_kind": "corrective",
+        "libraries": [],
+        "topic": "Math"
+      },
+      "unchanged_units": []
+    },
+    {
+      "eligible": false,
+      "gold_units": [],
+      "group_id": "canitedit_118",
+      "imports": [
+        "numpy",
+        "pandas",
+        "sklearn"
+      ],
+      "name": "principal_component_analysis",
+      "reason": "module_statement_or_import_change",
+      "taxonomy": {
+        "change_kind": "corrective",
+        "libraries": [
+          "pandas",
+          "numpy",
+          "scikit-learn"
+        ],
+        "topic": "Math"
+      }
+    },
+    {
+      "eligible": true,
+      "gold_units": [
+        "PollardsRhoFactorization"
+      ],
+      "group_id": "canitedit_119",
+      "imports": [
+        "math"
+      ],
+      "name": "pollards_rho_factorization",
+      "reason": "existing_top_level_unit_edit",
+      "taxonomy": {
+        "change_kind": "corrective",
+        "libraries": [],
+        "topic": "Math"
+      },
+      "unchanged_units": []
+    },
+    {
+      "eligible": true,
+      "gold_units": [
+        "quartile"
+      ],
+      "group_id": "canitedit_120",
+      "imports": [
+        "math"
+      ],
+      "name": "summary_statistics",
+      "reason": "existing_top_level_unit_edit",
+      "taxonomy": {
+        "change_kind": "corrective",
+        "libraries": [],
+        "topic": "Math"
+      },
+      "unchanged_units": [
+        "calculate_range",
+        "mean",
+        "median",
+        "mode"
+      ]
+    }
+  ],
+  "programs": 105,
+  "reasons": {
+    "existing_top_level_unit_edit": 74,
+    "module_statement_or_import_change": 13,
+    "top_level_unit_addition_or_removal": 18
+  },
+  "structurally_eligible_programs": 74
+}

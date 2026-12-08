@@ -68,6 +68,8 @@ def extract_python_pdg(source: str) -> ProgramDependenceGraph:
     for node in tree.body:
         if isinstance(node, (ast.FunctionDef, ast.AsyncFunctionDef, ast.ClassDef)):
             uid = node.name
+            if uid in units:
+                raise ValueError(f"Duplicate top-level declaration is unsupported: {uid}")
             start_line = node.lineno - 1
             if node.decorator_list:
                 start_line = min(d.lineno - 1 for d in node.decorator_list)
@@ -80,6 +82,16 @@ def extract_python_pdg(source: str) -> ProgramDependenceGraph:
                 arg_names = [a.arg for a in node.args.args]
                 defaults_cnt = len(node.args.defaults)
                 sig_repr = f"{uid}({','.join(arg_names)};defaults={defaults_cnt})"
+                if node.args.posonlyargs:
+                    sig_repr += ";posonly=" + ",".join(a.arg for a in node.args.posonlyargs)
+                if node.args.kwonlyargs:
+                    sig_repr += ";kwonly=" + ",".join(a.arg for a in node.args.kwonlyargs)
+                    sig_repr += ";kwrequired=" + ",".join(
+                        a.arg for a, default in zip(node.args.kwonlyargs, node.args.kw_defaults) if default is None)
+                if node.args.vararg:
+                    sig_repr += ";vararg=" + node.args.vararg.arg
+                if node.args.kwarg:
+                    sig_repr += ";kwarg=" + node.args.kwarg.arg
                 ret_keys: List[str] = []
                 for sub in ast.walk(node):
                     if isinstance(sub, ast.Return) and isinstance(sub.value, ast.Dict):

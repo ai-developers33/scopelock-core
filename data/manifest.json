@@ -1,0 +1,67 @@
+{
+  "canitedit": {
+    "dataset_revision": "3c07f38b1f9385f3214fcea94d4664c79df0d36a",
+    "dataset_url": "https://huggingface.co/datasets/nuprl/CanItEdit/resolve/3c07f38b1f9385f3214fcea94d4664c79df0d36a/data/test-00000-of-00001.parquet",
+    "instruction_views": 210,
+    "license_note": "Pinned dataset card declares MIT. Current upstream code license is BSD-3-Clause with a no-training restriction. Evaluation only; upstream notice retained separately.",
+    "parquet_sha256": "9f78b1a2378b96b24d158a6fe83d69aa18e43a360ae3b7d0891c02f660cc6222",
+    "preservation_metric": "unchanged top-level unit AST, a structural proxy; not semantic equivalence",
+    "programs": 105,
+    "reasons": {
+      "existing_top_level_unit_edit": 74,
+      "module_statement_or_import_change": 13,
+      "top_level_unit_addition_or_removal": 18
+    },
+    "structurally_eligible_programs": 74
+  },
+  "environment": {
+    "packages": {
+      "accelerate": null,
+      "autograd": null,
+      "bitsandbytes": null,
+      "matplotlib": "3.10.8",
+      "numpy": "2.3.5",
+      "pandas": "2.2.3",
+      "pyarrow": "22.0.0",
+      "python-hcl2": "7.3.1",
+      "scikit-learn": "1.8.0",
+      "scipy": "1.17.0",
+      "torch": null,
+      "transformers": null,
+      "z3-solver": null
+    },
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "python": "3.12.16"
+  },
+  "file_sha256": {
+    "canitedit/eligibility.json": "cf1db93cf92043097261fc9e525e839ac6fcccd9c1e8c2a8f21db3194a4897ac",
+    "canitedit/evaluator.json": "f0112cdbf0b0bfa85b0d0a3a292e45db259f0e94f0b16666835c2c8bd263b5e3",
+    "canitedit/tasks.jsonl": "e72c51c3ffda1c945d8d88ad4b1e8a8a7c24e40ae2e64b24e92bda7d33d3178b",
+    "legacy/duplicates.json": "f17f6ae97f7de645b93dad5018b3d2b4b5a256efc99cd268287607045e7adffc",
+    "legacy/evaluator.json": "d398af3cda4e656f3276355bed9f1b1bca49460eb642c563e3eee852649accf4",
+    "legacy/tasks.jsonl": "660c72566b2b5bb47db7572ef4816bbf4d010f22bdd5f0f14cab81125ef0c38a"
+  },
+  "legacy": {
+    "all_legacy_tasks_are_development": true,
+    "by_domain": {
+      "iac": 60,
+      "python": 200,
+      "sql": 16
+    },
+    "distinct_specifications": 276,
+    "fingerprint_fields": [
+      "domain",
+      "is_interface_edit",
+      "prompt_style",
+      "original_source",
+      "edit_instruction",
+      "gold_seed_unit",
+      "gold_closed_units",
+      "gold_unit_edits",
+      "collateral_mutations"
+    ],
+    "independent_template_groups": 3,
+    "raw_entries": 600,
+    "warning": "Numeric or wording variants are not independent engineering projects."
+  }
+}

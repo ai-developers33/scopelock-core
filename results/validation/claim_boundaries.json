@@ -1,0 +1,69 @@
+{
+  "cases": [
+    {
+      "boundary_validity": {
+        "0": true
+      },
+      "candidate": "state = {\"value\": 1}\n\ndef update_state():\n    state[\"value\"] = 3\n\ndef read_state():\n    return state[\"value\"]\n",
+      "conclusion": "Copying a function verbatim does not preserve its behavior when edited code changes shared mutable state omitted from this dependency graph.",
+      "name": "shared_mutable_global_state",
+      "observation_after": 3,
+      "observation_before": 2,
+      "original_source": "state = {\"value\": 1}\n\ndef update_state():\n    state[\"value\"] = 2\n\ndef read_state():\n    return state[\"value\"]\n",
+      "read_state_bytes_preserved": true,
+      "read_state_outside_reported_reach": true,
+      "relation_to_manuscript": "Outside Theorem 1 explicit no-unmodeled-mutable-state assumption; an applicability limit, not a disproof of that conditional theorem.",
+      "reported_dependents": {
+        "read_state": [],
+        "update_state": []
+      },
+      "selected_units": [
+        "update_state"
+      ]
+    },
+    {
+      "alpha_result": 5,
+      "candidate": "def alpha(x, y):\n    return x + y\n\ndef name_label():\n    return alpha.__name__\n",
+      "computed_closed_region": [
+        "alpha",
+        "name_label"
+      ],
+      "conclusion": "A generic AST Load edge need not be an incompatible call-site dependency. Least-fixed-point minimality under the chosen operator does not establish globally minimal required edits.",
+      "instruction": "Add required parameter y to alpha and return x + y.",
+      "name": "reference_without_signature_use",
+      "original_source": "def alpha(x):\n    return x\n\ndef name_label():\n    return alpha.__name__\n",
+      "sufficient_edited_region": [
+        "alpha"
+      ],
+      "unchanged_consumer_result": "alpha"
+    }
+  ],
+  "conditional_theory_requirement": "A semantic non-interference theorem additionally needs a sound dependency model, state/alias assumptions, and an explicit observation model.",
+  "evidence_kind": "deterministic_claim_counterexample",
+  "not_model_accuracy": true,
+  "source": {
+    "commit": "2a607d36487bf1460de1275534cfb4e187f8c5f9",
+    "dirty": true,
+    "files": {
+      "scopelock/__init__.py": "13da9988132a8a2530397a1e2cdbe4a1a05dacae52f12fbae476254458686b84",
+      "scopelock/automaton.py": "2f76a95268da1b0937d4f7f3ef83bf963b632ca0f796ee924b2b74d5b4e7f535",
+      "scopelock/benchmarks.py": "e9ec0220c46df798809334ecd5236ce63bd4a08a2193d4a2bcf4c72594fe7986",
+      "scopelock/closure.py": "d263937ebef71d12e8b1adfd8c90b801edc6749c57b841ea6185a2b678abd3cc",
+      "scopelock/evaluate.py": "0dc3a9583bf6421a254f98687cd68ec92d26b04837aed9a97c5363167903cf10",
+      "scopelock/experiments/__init__.py": "22091c667bfca9b618f0d69ac04d7c21b3d6a081283aa0496ebe432593db11c3",
+      "scopelock/experiments/analyze.py": "cc49420f9a32e46c01f09805e11e6033710e48401801c340a08f4838eea6bd9d",
+      "scopelock/experiments/audit_repositories.py": "e6ed637289e6dd97d7efe8974b1eee5fd6bfda7f3fcbb676c6efefa8ed83f8fd",
+      "scopelock/experiments/common.py": "5d21c5987219fe6787259cd52c106ad957c818ca27d3fb7112d4ac74be0cb192",
+      "scopelock/experiments/editing.py": "90f0d4ef5c36ccff6000dc38b48c263a84873bfc2ddab337f031e82bb710c388",
+      "scopelock/experiments/live.py": "d73914d79bf04c922ab7c600d02e8c6580368cfd395f3e3b030b65d7e7c4936c",
+      "scopelock/experiments/prepare.py": "f23b4fdaf2cab43682ab91ca61b3515e21fa08d2f4bcffefbf1354080b0f5332",
+      "scopelock/experiments/sandbox.py": "6a032a1b80e3bcc2f36c159a25f9e3d23d295a135c43825b532f94208b99da98",
+      "scopelock/experiments/validate.py": "5a4fc92c22dc3db3f27218fcfe7f3652bc10d42846a2aa0974c7e85ba3d25b04",
+      "scopelock/experiments/worker.py": "3a7e9dc8090c0d36c97e9df0f001da992f1f39f3a87460f926f46bda6327db98",
+      "scopelock/hf_processor.py": "52b1f3ddfba4d27847c003eaf3bdb2c53291e096bedd1d08d0c22ffd3f60561a",
+      "scopelock/pdg.py": "4abd3bcdd5c092afd89138349f98ef57a60a26f7d1f945128a8e473f55439c7e"
+    },
+    "source_sha256": "df59da6760e985c0362fb277cf1b759e5052398a5d90258585887949ed607a5e"
+  },
+  "supported_guarantee": "Frozen source spans are copied byte-for-byte by deterministic splicing."
+}

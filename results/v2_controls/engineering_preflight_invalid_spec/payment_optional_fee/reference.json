@@ -1,0 +1,1917 @@
+{
+  "abstention_reason": null,
+  "accepted": true,
+  "adaptive": {
+    "abstention_reason": null,
+    "accepted": true,
+    "candidate": "def price(amount, fee=5):\n    return amount + fee\n\n\ndef quote(amount):\n    return price(amount)\n\n\ndef receipt(amount):\n    return amount\n",
+    "generation_attempts": 1,
+    "history": [
+      {
+        "attempt": 1,
+        "event": "generation",
+        "minimality_status": "CERTIFIED_OPTIMAL",
+        "model_digest": "fc4d3c295c3dad1531252c979cc7e472f41d6105efced9c9cca6147303687507",
+        "region": [
+          "price"
+        ]
+      },
+      {
+        "attempt": 1,
+        "candidate_digest": "4102c2ee1737fe0782f47c5b5cd87cd9eadc10b0c3b1034093e6f40f5a11f1ff",
+        "event": "validation",
+        "outcome": {
+          "accepted": true,
+          "counterexamples": [],
+          "evidence": {
+            "accepted": true,
+            "counterexamples": [],
+            "decoding_membership": {
+              "holes": {
+                "price": {
+                  "grammar": {
+                    "assumptions": [
+                      "XGrammar token-byte matching is correct",
+                      "Original unit belongs to the declared restricted fragment",
+                      "One greedy sequence; no beam search or speculative decoding",
+                      "No semantic equivalence follows from grammar membership"
+                    ],
+                    "constraints": {
+                      "allowed_call_signatures": {},
+                      "grammar_only": false,
+                      "python_header": "def price(amount, fee=5):\n"
+                    },
+                    "constraints_sha256": "0caaae5e3188b54206c27d9764dc05caae9fd66fda80c6539b89e5385e688910",
+                    "domain": "python",
+                    "ebnf": "identifier ::= \"amount\" | \"fee\" | \"price\" | \"v0\" | \"v1\" | \"v2\" | \"v3\" | \"v4\" | \"v5\" | \"v6\" | \"v7\"\nroot ::= \"def price(amount, fee=5):\\n\" block1\n\nexpr ::= bool-expr (\" if \" bool-expr \" else \" expr)?\nbool-expr ::= comparison ((\" and \" | \" or \") comparison)*\ncomparison ::= sum ((\" == \" | \" != \" | \" <= \" | \" >= \" | \" < \" | \" > \" | \" is \" | \" is not \" | \" in \" | \" not in \") sum)*\nsum ::= product ((\" + \" | \" - \") product)*\nproduct ::= unary ((\" * \" | \" / \" | \" // \" | \" % \" | \" ** \") unary)*\nunary ::= (\"+\" | \"-\" | \"not \")? atom\natom ::= primary (\"[\" expr \"]\")*\nprimary ::= number | string | \"True\" | \"False\" | \"None\" | identifier | \"(\" expr \")\" | \"[\" (expr (\", \" expr)* \",\"?)? \"]\" | \"{\" (expr \": \" expr (\", \" expr \": \" expr)* \",\"?)? \"}\" | \"(\" expr \",\" (\" \" expr (\", \" expr)* \",\"?)? \")\"\nnumber ::= (\"0\" | [1-9] [0-9]*) (\".\" [0-9]+)?\nstring ::= \"\\\"\" ([^\"\\\\\\n\\r\\x00-\\x1f] | \"\\\\\" [\"\\\\nrt])* \"\\\"\" | \"'\" ([^'\\\\\\n\\r\\x00-\\x1f] | \"\\\\\" ['\\\\nrt])* \"'\"\n\nstatement1 ::= \"    return\" (\" \" expr)? \"\\n\" | \"    \" identifier \" = \" expr \"\\n\" | \"    \" identifier (\" += \" | \" -= \" | \" *= \" | \" /= \" | \" //= \" | \" %= \" | \" **= \") expr \"\\n\" | \"    pass\\n\" | \"    if \" expr \":\\n\" block2 (\"    else:\\n\" block2)?\nblock1 ::= statement1+\nstatement2 ::= \"        return\" (\" \" expr)? \"\\n\" | \"        \" identifier \" = \" expr \"\\n\" | \"        \" identifier (\" += \" | \" -= \" | \" *= \" | \" /= \" | \" //= \" | \" %= \" | \" **= \") expr \"\\n\" | \"        pass\\n\" | \"        if \" expr \":\\n\" block3 (\"        else:\\n\" block3)?\nblock2 ::= statement2+\nstatement3 ::= \"            return\" (\" \" expr)? \"\\n\" | \"            \" identifier \" = \" expr \"\\n\" | \"            \" identifier (\" += \" | \" -= \" | \" *= \" | \" /= \" | \" //= \" | \" %= \" | \" **= \") expr \"\\n\" | \"            pass\\n\" | \"            if \" expr \":\\n\" block4 (\"            else:\\n\" block4)?\nblock3 ::= statement3+\nstatement4 ::= \"                return\" (\" \" expr)? \"\\n\" | \"                \" identifier \" = \" expr \"\\n\" | \"                \" identifier (\" += \" | \" -= \" | \" *= \" | \" /= \" | \" //= \" | \" %= \" | \" **= \") expr \"\\n\" | \"                pass\\n\"\nblock4 ::= statement4+",
+                    "grammar_sha256": "8ddf9e53122aabaa6048e4ff10c47b491162d0ca1748dd854e6cad4bdf4f6e0b",
+                    "historical_mask_application": "telemetry_only",
+                    "parser_versions": {
+                      "python_ast_and_compile": "3.12.16",
+                      "xgrammar": "0.2.9"
+                    },
+                    "post_generation_obligations": [
+                      "Full artifact parse and authorized-unit identity",
+                      "Behavioral contracts and relational preservation",
+                      "Cross-unit obligations not supplied as supported decoding constraints"
+                    ],
+                    "unit_ids": [
+                      "price"
+                    ]
+                  },
+                  "historical_mask_application": "UNKNOWN",
+                  "property": "declared_grammar_membership_and_unit_identity",
+                  "semantic_preservation": "UNKNOWN",
+                  "status": "PROVED"
+                }
+              },
+              "property": "Reconstructed grammar membership and declared unit constraints, not historical proof that logits were masked.",
+              "required": true,
+              "status": "PROVED"
+            },
+            "graph_unresolved_count": 0,
+            "interface": {
+              "assumptions": [
+                "Protected declaration interfaces and statically resolved in-module call bindings only.",
+                "Unresolved/external calls and dynamic argument expansions are not silently treated as compatible."
+              ],
+              "counterexamples": [],
+              "evidence": {
+                "changed_interfaces": [],
+                "incompatible_calls": [],
+                "protected_units": [
+                  "quote",
+                  "receipt"
+                ],
+                "unresolved": []
+              },
+              "method": "declared_static_interface_checks",
+              "status": "PROVED"
+            },
+            "repairs": {
+              "assumptions": [],
+              "counterexamples": [],
+              "evidence": {},
+              "method": "no_supplied_repair_contracts",
+              "status": "PROVED"
+            },
+            "semantic": {
+              "assumptions": [
+                "Exact mathematical integers and Booleans; no floats or machine overflow.",
+                "Only the documented pure, acyclic AST fragment is modeled; no mutable state, aliasing, reflection, external calls or nondeterminism.",
+                "Only the named function's return value on the declared input domain is observed; timing and resource use are excluded.",
+                "The AST-to-SMT translation and the installed Z3 solver are trusted; verification reruns the solver, not a proof-trace checker."
+              ],
+              "counterexamples": [],
+              "evidence": {
+                "contract_count": 2,
+                "results": [
+                  {
+                    "assumptions": [
+                      "Exact mathematical integers and Booleans; no floats or machine overflow.",
+                      "Only the documented pure, acyclic AST fragment is modeled; no mutable state, aliasing, reflection, external calls or nondeterminism.",
+                      "The AST-to-SMT translation and the installed Z3 solver are trusted; verification reruns the solver, not a proof-trace checker.",
+                      "Only the named function's return value on the declared input domain is observed; timing and resource use are excluded."
+                    ],
+                    "counterexamples": [],
+                    "evidence": {
+                      "contract_id": "quote_stable",
+                      "domain": {
+                        "amount": {
+                          "max": 1000000,
+                          "min": 0,
+                          "type": "int"
+                        }
+                      },
+                      "query_sha256": "40f71ed1ee5366e66da4a3ece9bd7e28d088b319ddcd7b470b055f5b55cbe2b6",
+                      "result": "unsat",
+                      "role": "preservation",
+                      "smt2": "; benchmark generated from python API\n(set-info :status unknown)\n(declare-fun amount () Int)\n(assert\n (>= amount 0))\n(assert\n (<= amount 1000000))\n(assert\n (let ((?x27 (+ amount 5)))\n(and (distinct ?x27 ?x27) true)))\n(check-sat)\n",
+                      "solver": "z3",
+                      "solver_version": "4.15.4"
+                    },
+                    "method": "bounded_integer_smt",
+                    "status": "PROVED"
+                  },
+                  {
+                    "assumptions": [
+                      "Exact mathematical integers and Booleans; no floats or machine overflow.",
+                      "Only the documented pure, acyclic AST fragment is modeled; no mutable state, aliasing, reflection, external calls or nondeterminism.",
+                      "The AST-to-SMT translation and the installed Z3 solver are trusted; verification reruns the solver, not a proof-trace checker.",
+                      "Only the named function's return value on the declared input domain is observed; timing and resource use are excluded."
+                    ],
+                    "counterexamples": [],
+                    "evidence": {
+                      "contract_id": "receipt_stable",
+                      "domain": {
+                        "amount": {
+                          "max": 1000000,
+                          "min": 0,
+                          "type": "int"
+                        }
+                      },
+                      "query_sha256": "10b9b651c9ab7859d545ebacab9298d19d8185596c2e46d60da71bbae82b8ea1",
+                      "result": "unsat",
+                      "role": "preservation",
+                      "smt2": "; benchmark generated from python API\n(set-info :status unknown)\n(declare-fun amount () Int)\n(assert\n (>= amount 0))\n(assert\n (<= amount 1000000))\n(assert\n (and (distinct amount amount) true))\n(check-sat)\n",
+                      "solver": "z3",
+                      "solver_version": "4.15.4"
+                    },
+                    "method": "bounded_integer_smt",
+                    "status": "PROVED"
+                  }
+                ]
+              },
+              "method": "declared_protected_observations",
+              "status": "PROVED"
+            },
+            "structural": {
+              "assumptions": [
+                "UTF-8 text artifacts and stable extracted unit identities; renamed/removed units are outside this certificate schema.",
+                "A byte-preservation proof is not a behavioral-equivalence proof."
+              ],
+              "counterexamples": [],
+              "evidence": {
+                "actual_changed_units": [
+                  "price"
+                ],
+                "errors": [],
+                "protected_bytes": 87,
+                "protected_span_count": 2
+              },
+              "method": "exact_span_reconstruction",
+              "status": "PROVED"
+            },
+            "target": {
+              "assumptions": [
+                "Exact mathematical integers and Booleans; no floats or machine overflow.",
+                "Only the documented pure, acyclic AST fragment is modeled; no mutable state, aliasing, reflection, external calls or nondeterminism.",
+                "Only the named function's return value on the declared input domain is observed; timing and resource use are excluded.",
+                "The AST-to-SMT translation and the installed Z3 solver are trusted; verification reruns the solver, not a proof-trace checker."
+              ],
+              "counterexamples": [],
+              "evidence": {
+                "contract_count": 1,
+                "results": [
+                  {
+                    "assumptions": [
+                      "Exact mathematical integers and Booleans; no floats or machine overflow.",
+                      "Only the documented pure, acyclic AST fragment is modeled; no mutable state, aliasing, reflection, external calls or nondeterminism.",
+                      "The AST-to-SMT translation and the installed Z3 solver are trusted; verification reruns the solver, not a proof-trace checker.",
+                      "Only the named function's return value on the declared input domain is observed; timing and resource use are excluded."
+                    ],
+                    "counterexamples": [],
+                    "evidence": {
+                      "contract_id": "price_extended",
+                      "domain": {
+                        "amount": {
+                          "max": 1000000,
+                          "min": 0,
+                          "type": "int"
+                        },
+                        "fee": {
+                          "max": 10000,
+                          "min": 0,
+                          "type": "int"
+                        }
+                      },
+                      "query_sha256": "0398fcbd52d33ae001008bd5ea964791cc4fb468407d4ccec3a184af6c1c5aa2",
+                      "result": "unsat",
+                      "role": "target",
+                      "smt2": "; benchmark generated from python API\n(set-info :status unknown)\n(declare-fun amount () Int)\n(declare-fun fee () Int)\n(assert\n (>= amount 0))\n(assert\n (<= amount 1000000))\n(assert\n (>= fee 0))\n(assert\n (<= fee 10000))\n(assert\n (let (($x16 (and (= (+ amount fee) (+ amount fee)))))\n(not $x16)))\n(check-sat)\n",
+                      "solver": "z3",
+                      "solver_version": "4.15.4"
+                    },
+                    "method": "bounded_integer_smt",
+                    "status": "PROVED"
+                  }
+                ]
+              },
+              "method": "declared_target_behavior",
+              "status": "PROVED"
+            }
+          },
+          "interface_status": "PROVED",
+          "semantic_status": "PROVED",
+          "structural_status": "PROVED"
+        }
+      }
+    ],
+    "model": {
+      "assumptions": [
+        "Artifact-unit granularity; no external-module body analysis",
+        "Reflection, dynamic dispatch and alias mutation are unresolved",
+        "External specification permits keeping the consumer frozen only if the named realization contracts pass."
+      ],
+      "cost_metadata": {},
+      "costs": {
+        "source_bytes": {
+          "price": 41,
+          "quote": 44,
+          "receipt": 39
+        }
+      },
+      "forbidden": [],
+      "graph_digest": "e29751798b00be61f84af54e3bd21451cceaef20124d10e9d05d105e976cab65",
+      "mandatory": [],
+      "repairs": [
+        {
+          "active": true,
+          "choices": [
+            {
+              "contract_ids": [
+                "price_extended",
+                "quote_stable"
+              ],
+              "description": "",
+              "forbidden_units": [],
+              "id": "compatible_interface",
+              "required_units": [
+                "price"
+              ]
+            },
+            {
+              "contract_ids": [
+                "price_extended",
+                "quote_stable"
+              ],
+              "description": "",
+              "forbidden_units": [],
+              "id": "update_consumer",
+              "required_units": [
+                "price",
+                "quote"
+              ]
+            }
+          ],
+          "id": "declared_compatibility_alternative",
+          "provenance": "",
+          "trigger_units": [
+            "price"
+          ]
+        }
+      ],
+      "schema": "scopelock.finite-repair.v1",
+      "seeds": [
+        "price"
+      ],
+      "units": [
+        "price",
+        "quote",
+        "receipt"
+      ]
+    },
+    "note": "VALIDATED is not an independent end-to-end certificate; run the separate certificate verifier",
+    "optimization_certificate": {
+      "activated_obligations": [
+        "declared_compatibility_alternative"
+      ],
+      "evidence": {
+        "checked_subsets": 8,
+        "feasible_subsets": 4,
+        "independent_recheck_required": true,
+        "kind": "exhaustive_enumeration",
+        "variable_order": [
+          "price",
+          "quote",
+          "receipt"
+        ]
+      },
+      "graph_digest": "e29751798b00be61f84af54e3bd21451cceaef20124d10e9d05d105e976cab65",
+      "level": "B",
+      "mandatory_seeds": [
+        "price"
+      ],
+      "model_digest": "fc4d3c295c3dad1531252c979cc7e472f41d6105efced9c9cca6147303687507",
+      "optimization": {
+        "cost": 1,
+        "objective": "units",
+        "tie_break": [
+          "minimum_unit_count",
+          "lexicographic_sorted_unit_ids"
+        ]
+      },
+      "rejected_alternatives": [
+        {
+          "choice_id": "update_consumer",
+          "missing_required_units": [
+            "quote"
+          ],
+          "obligation_id": "declared_compatibility_alternative",
+          "permission_feasible": false,
+          "reason": "permission_constraints_unsatisfied",
+          "unlocked_forbidden_units": []
+        }
+      ],
+      "schema": "scopelock.region.v1",
+      "scope": "finite_permission_model_only; realized_repair_contracts_require_separate_verification",
+      "selected_alternatives": [
+        {
+          "choice_id": "compatible_interface",
+          "contract_ids": [
+            "price_extended",
+            "quote_stable"
+          ],
+          "forbidden_units": [],
+          "obligation_id": "declared_compatibility_alternative",
+          "required_units": [
+            "price"
+          ]
+        }
+      ],
+      "selected_units": [
+        "price"
+      ],
+      "status": "CERTIFIED_OPTIMAL",
+      "witness_paths": {
+        "price": []
+      }
+    },
+    "refinements": 0,
+    "region": [
+      "price"
+    ],
+    "status": "VALIDATED",
+    "validation": {
+      "accepted": true,
+      "counterexamples": [],
+      "evidence": {
+        "accepted": true,
+        "counterexamples": [],
+        "decoding_membership": {
+          "holes": {
+            "price": {
+              "grammar": {
+                "assumptions": [
+                  "XGrammar token-byte matching is correct",
+                  "Original unit belongs to the declared restricted fragment",
+                  "One greedy sequence; no beam search or speculative decoding",
+                  "No semantic equivalence follows from grammar membership"
+                ],
+                "constraints": {
+                  "allowed_call_signatures": {},
+                  "grammar_only": false,
+                  "python_header": "def price(amount, fee=5):\n"
+                },
+                "constraints_sha256": "0caaae5e3188b54206c27d9764dc05caae9fd66fda80c6539b89e5385e688910",
+                "domain": "python",
+                "ebnf": "identifier ::= \"amount\" | \"fee\" | \"price\" | \"v0\" | \"v1\" | \"v2\" | \"v3\" | \"v4\" | \"v5\" | \"v6\" | \"v7\"\nroot ::= \"def price(amount, fee=5):\\n\" block1\n\nexpr ::= bool-expr (\" if \" bool-expr \" else \" expr)?\nbool-expr ::= comparison ((\" and \" | \" or \") comparison)*\ncomparison ::= sum ((\" == \" | \" != \" | \" <= \" | \" >= \" | \" < \" | \" > \" | \" is \" | \" is not \" | \" in \" | \" not in \") sum)*\nsum ::= product ((\" + \" | \" - \") product)*\nproduct ::= unary ((\" * \" | \" / \" | \" // \" | \" % \" | \" ** \") unary)*\nunary ::= (\"+\" | \"-\" | \"not \")? atom\natom ::= primary (\"[\" expr \"]\")*\nprimary ::= number | string | \"True\" | \"False\" | \"None\" | identifier | \"(\" expr \")\" | \"[\" (expr (\", \" expr)* \",\"?)? \"]\" | \"{\" (expr \": \" expr (\", \" expr \": \" expr)* \",\"?)? \"}\" | \"(\" expr \",\" (\" \" expr (\", \" expr)* \",\"?)? \")\"\nnumber ::= (\"0\" | [1-9] [0-9]*) (\".\" [0-9]+)?\nstring ::= \"\\\"\" ([^\"\\\\\\n\\r\\x00-\\x1f] | \"\\\\\" [\"\\\\nrt])* \"\\\"\" | \"'\" ([^'\\\\\\n\\r\\x00-\\x1f] | \"\\\\\" ['\\\\nrt])* \"'\"\n\nstatement1 ::= \"    return\" (\" \" expr)? \"\\n\" | \"    \" identifier \" = \" expr \"\\n\" | \"    \" identifier (\" += \" | \" -= \" | \" *= \" | \" /= \" | \" //= \" | \" %= \" | \" **= \") expr \"\\n\" | \"    pass\\n\" | \"    if \" expr \":\\n\" block2 (\"    else:\\n\" block2)?\nblock1 ::= statement1+\nstatement2 ::= \"        return\" (\" \" expr)? \"\\n\" | \"        \" identifier \" = \" expr \"\\n\" | \"        \" identifier (\" += \" | \" -= \" | \" *= \" | \" /= \" | \" //= \" | \" %= \" | \" **= \") expr \"\\n\" | \"        pass\\n\" | \"        if \" expr \":\\n\" block3 (\"        else:\\n\" block3)?\nblock2 ::= statement2+\nstatement3 ::= \"            return\" (\" \" expr)? \"\\n\" | \"            \" identifier \" = \" expr \"\\n\" | \"            \" identifier (\" += \" | \" -= \" | \" *= \" | \" /= \" | \" //= \" | \" %= \" | \" **= \") expr \"\\n\" | \"            pass\\n\" | \"            if \" expr \":\\n\" block4 (\"            else:\\n\" block4)?\nblock3 ::= statement3+\nstatement4 ::= \"                return\" (\" \" expr)? \"\\n\" | \"                \" identifier \" = \" expr \"\\n\" | \"                \" identifier (\" += \" | \" -= \" | \" *= \" | \" /= \" | \" //= \" | \" %= \" | \" **= \") expr \"\\n\" | \"                pass\\n\"\nblock4 ::= statement4+",
+                "grammar_sha256": "8ddf9e53122aabaa6048e4ff10c47b491162d0ca1748dd854e6cad4bdf4f6e0b",
+                "historical_mask_application": "telemetry_only",
+                "parser_versions": {
+                  "python_ast_and_compile": "3.12.16",
+                  "xgrammar": "0.2.9"
+                },
+                "post_generation_obligations": [
+                  "Full artifact parse and authorized-unit identity",
+                  "Behavioral contracts and relational preservation",
+                  "Cross-unit obligations not supplied as supported decoding constraints"
+                ],
+                "unit_ids": [
+                  "price"
+                ]
+              },
+              "historical_mask_application": "UNKNOWN",
+              "property": "declared_grammar_membership_and_unit_identity",
+              "semantic_preservation": "UNKNOWN",
+              "status": "PROVED"
+            }
+          },
+          "property": "Reconstructed grammar membership and declared unit constraints, not historical proof that logits were masked.",
+          "required": true,
+          "status": "PROVED"
+        },
+        "graph_unresolved_count": 0,
+        "interface": {
+          "assumptions": [
+            "Protected declaration interfaces and statically resolved in-module call bindings only.",
+            "Unresolved/external calls and dynamic argument expansions are not silently treated as compatible."
+          ],
+          "counterexamples": [],
+          "evidence": {
+            "changed_interfaces": [],
+            "incompatible_calls": [],
+            "protected_units": [
+              "quote",
+              "receipt"
+            ],
+            "unresolved": []
+          },
+          "method": "declared_static_interface_checks",
+          "status": "PROVED"
+        },
+        "repairs": {
+          "assumptions": [],
+          "counterexamples": [],
+          "evidence": {},
+          "method": "no_supplied_repair_contracts",
+          "status": "PROVED"
+        },
+        "semantic": {
+          "assumptions": [
+            "Exact mathematical integers and Booleans; no floats or machine overflow.",
+            "Only the documented pure, acyclic AST fragment is modeled; no mutable state, aliasing, reflection, external calls or nondeterminism.",
+            "Only the named function's return value on the declared input domain is observed; timing and resource use are excluded.",
+            "The AST-to-SMT translation and the installed Z3 solver are trusted; verification reruns the solver, not a proof-trace checker."
+          ],
+          "counterexamples": [],
+          "evidence": {
+            "contract_count": 2,
+            "results": [
+              {
+                "assumptions": [
+                  "Exact mathematical integers and Booleans; no floats or machine overflow.",
+                  "Only the documented pure, acyclic AST fragment is modeled; no mutable state, aliasing, reflection, external calls or nondeterminism.",
+                  "The AST-to-SMT translation and the installed Z3 solver are trusted; verification reruns the solver, not a proof-trace checker.",
+                  "Only the named function's return value on the declared input domain is observed; timing and resource use are excluded."
+                ],
+                "counterexamples": [],
+                "evidence": {
+                  "contract_id": "quote_stable",
+                  "domain": {
+                    "amount": {
+                      "max": 1000000,
+                      "min": 0,
+                      "type": "int"
+                    }
+                  },
+                  "query_sha256": "40f71ed1ee5366e66da4a3ece9bd7e28d088b319ddcd7b470b055f5b55cbe2b6",
+                  "result": "unsat",
+                  "role": "preservation",
+                  "smt2": "; benchmark generated from python API\n(set-info :status unknown)\n(declare-fun amount () Int)\n(assert\n (>= amount 0))\n(assert\n (<= amount 1000000))\n(assert\n (let ((?x27 (+ amount 5)))\n(and (distinct ?x27 ?x27) true)))\n(check-sat)\n",
+                  "solver": "z3",
+                  "solver_version": "4.15.4"
+                },
+                "method": "bounded_integer_smt",
+                "status": "PROVED"
+              },
+              {
+                "assumptions": [
+                  "Exact mathematical integers and Booleans; no floats or machine overflow.",
+                  "Only the documented pure, acyclic AST fragment is modeled; no mutable state, aliasing, reflection, external calls or nondeterminism.",
+                  "The AST-to-SMT translation and the installed Z3 solver are trusted; verification reruns the solver, not a proof-trace checker.",
+                  "Only the named function's return value on the declared input domain is observed; timing and resource use are excluded."
+                ],
+                "counterexamples": [],
+                "evidence": {
+                  "contract_id": "receipt_stable",
+                  "domain": {
+                    "amount": {
+                      "max": 1000000,
+                      "min": 0,
+                      "type": "int"
+                    }
+                  },
+                  "query_sha256": "10b9b651c9ab7859d545ebacab9298d19d8185596c2e46d60da71bbae82b8ea1",
+                  "result": "unsat",
+                  "role": "preservation",
+                  "smt2": "; benchmark generated from python API\n(set-info :status unknown)\n(declare-fun amount () Int)\n(assert\n (>= amount 0))\n(assert\n (<= amount 1000000))\n(assert\n (and (distinct amount amount) true))\n(check-sat)\n",
+                  "solver": "z3",
+                  "solver_version": "4.15.4"
+                },
+                "method": "bounded_integer_smt",
+                "status": "PROVED"
+              }
+            ]
+          },
+          "method": "declared_protected_observations",
+          "status": "PROVED"
+        },
+        "structural": {
+          "assumptions": [
+            "UTF-8 text artifacts and stable extracted unit identities; renamed/removed units are outside this certificate schema.",
+            "A byte-preservation proof is not a behavioral-equivalence proof."
+          ],
+          "counterexamples": [],
+          "evidence": {
+            "actual_changed_units": [
+              "price"
+            ],
+            "errors": [],
+            "protected_bytes": 87,
+            "protected_span_count": 2
+          },
+          "method": "exact_span_reconstruction",
+          "status": "PROVED"
+        },
+        "target": {
+          "assumptions": [
+            "Exact mathematical integers and Booleans; no floats or machine overflow.",
+            "Only the documented pure, acyclic AST fragment is modeled; no mutable state, aliasing, reflection, external calls or nondeterminism.",
+            "Only the named function's return value on the declared input domain is observed; timing and resource use are excluded.",
+            "The AST-to-SMT translation and the installed Z3 solver are trusted; verification reruns the solver, not a proof-trace checker."
+          ],
+          "counterexamples": [],
+          "evidence": {
+            "contract_count": 1,
+            "results": [
+              {
+                "assumptions": [
+                  "Exact mathematical integers and Booleans; no floats or machine overflow.",
+                  "Only the documented pure, acyclic AST fragment is modeled; no mutable state, aliasing, reflection, external calls or nondeterminism.",
+                  "The AST-to-SMT translation and the installed Z3 solver are trusted; verification reruns the solver, not a proof-trace checker.",
+                  "Only the named function's return value on the declared input domain is observed; timing and resource use are excluded."
+                ],
+                "counterexamples": [],
+                "evidence": {
+                  "contract_id": "price_extended",
+                  "domain": {
+                    "amount": {
+                      "max": 1000000,
+                      "min": 0,
+                      "type": "int"
+                    },
+                    "fee": {
+                      "max": 10000,
+                      "min": 0,
+                      "type": "int"
+                    }
+                  },
+                  "query_sha256": "0398fcbd52d33ae001008bd5ea964791cc4fb468407d4ccec3a184af6c1c5aa2",
+                  "result": "unsat",
+                  "role": "target",
+                  "smt2": "; benchmark generated from python API\n(set-info :status unknown)\n(declare-fun amount () Int)\n(declare-fun fee () Int)\n(assert\n (>= amount 0))\n(assert\n (<= amount 1000000))\n(assert\n (>= fee 0))\n(assert\n (<= fee 10000))\n(assert\n (let (($x16 (and (= (+ amount fee) (+ amount fee)))))\n(not $x16)))\n(check-sat)\n",
+                  "solver": "z3",
+                  "solver_version": "4.15.4"
+                },
+                "method": "bounded_integer_smt",
+                "status": "PROVED"
+              }
+            ]
+          },
+          "method": "declared_target_behavior",
+          "status": "PROVED"
+        }
+      },
+      "interface_status": "PROVED",
+      "semantic_status": "PROVED",
+      "structural_status": "PROVED"
+    }
+  },
+  "attempts": [
+    {
+      "attempt": 1,
+      "candidate": "def price(amount, fee=5):\n    return amount + fee\n\n\ndef quote(amount):\n    return price(amount)\n\n\ndef receipt(amount):\n    return amount\n",
+      "candidate_sha256": "4102c2ee1737fe0782f47c5b5cd87cd9eadc10b0c3b1034093e6f40f5a11f1ff",
+      "region": [
+        "price"
+      ]
+    }
+  ],
+  "candidate": "def price(amount, fee=5):\n    return amount + fee\n\n\ndef quote(amount):\n    return price(amount)\n\n\ndef receipt(amount):\n    return amount\n",
+  "certificate": {
+    "activated_dependency_constraints": [
+      "declared_compatibility_alternative"
+    ],
+    "actual_changed_units": [
+      "price"
+    ],
+    "authorized_editable_region": [
+      "price"
+    ],
+    "contracts": [
+      {
+        "id": "price_extended",
+        "inputs": {
+          "amount": {
+            "max": 1000000,
+            "min": 0,
+            "type": "int"
+          },
+          "fee": {
+            "max": 10000,
+            "min": 0,
+            "type": "int"
+          }
+        },
+        "kind": "python_smt_property",
+        "postcondition": "result == amount + fee",
+        "role": "target",
+        "unit": "price"
+      },
+      {
+        "id": "quote_stable",
+        "inputs": {
+          "amount": {
+            "max": 1000000,
+            "min": 0,
+            "type": "int"
+          }
+        },
+        "kind": "python_smt_equivalence",
+        "role": "preservation",
+        "unit": "quote"
+      },
+      {
+        "id": "receipt_stable",
+        "inputs": {
+          "amount": {
+            "max": 1000000,
+            "min": 0,
+            "type": "int"
+          }
+        },
+        "kind": "python_smt_equivalence",
+        "role": "preservation",
+        "unit": "receipt"
+      }
+    ],
+    "contracts_sha256": "c92b8ebebf7b89b0e23815884e1cbd43e762b964329e2a363040fe6c5548171d",
+    "counterexample_refinement_history": [
+      {
+        "attempt": 1,
+        "event": "generation",
+        "minimality_status": "CERTIFIED_OPTIMAL",
+        "model_digest": "fc4d3c295c3dad1531252c979cc7e472f41d6105efced9c9cca6147303687507",
+        "region": [
+          "price"
+        ]
+      },
+      {
+        "attempt": 1,
+        "candidate_digest": "4102c2ee1737fe0782f47c5b5cd87cd9eadc10b0c3b1034093e6f40f5a11f1ff",
+        "event": "validation",
+        "outcome": {
+          "accepted": true,
+          "counterexamples": [],
+          "evidence": {
+            "accepted": true,
+            "counterexamples": [],
+            "decoding_membership": {
+              "holes": {
+                "price": {
+                  "grammar": {
+                    "assumptions": [
+                      "XGrammar token-byte matching is correct",
+                      "Original unit belongs to the declared restricted fragment",
+                      "One greedy sequence; no beam search or speculative decoding",
+                      "No semantic equivalence follows from grammar membership"
+                    ],
+                    "constraints": {
+                      "allowed_call_signatures": {},
+                      "grammar_only": false,
+                      "python_header": "def price(amount, fee=5):\n"
+                    },
+                    "constraints_sha256": "0caaae5e3188b54206c27d9764dc05caae9fd66fda80c6539b89e5385e688910",
+                    "domain": "python",
+                    "ebnf": "identifier ::= \"amount\" | \"fee\" | \"price\" | \"v0\" | \"v1\" | \"v2\" | \"v3\" | \"v4\" | \"v5\" | \"v6\" | \"v7\"\nroot ::= \"def price(amount, fee=5):\\n\" block1\n\nexpr ::= bool-expr (\" if \" bool-expr \" else \" expr)?\nbool-expr ::= comparison ((\" and \" | \" or \") comparison)*\ncomparison ::= sum ((\" == \" | \" != \" | \" <= \" | \" >= \" | \" < \" | \" > \" | \" is \" | \" is not \" | \" in \" | \" not in \") sum)*\nsum ::= product ((\" + \" | \" - \") product)*\nproduct ::= unary ((\" * \" | \" / \" | \" // \" | \" % \" | \" ** \") unary)*\nunary ::= (\"+\" | \"-\" | \"not \")? atom\natom ::= primary (\"[\" expr \"]\")*\nprimary ::= number | string | \"True\" | \"False\" | \"None\" | identifier | \"(\" expr \")\" | \"[\" (expr (\", \" expr)* \",\"?)? \"]\" | \"{\" (expr \": \" expr (\", \" expr \": \" expr)* \",\"?)? \"}\" | \"(\" expr \",\" (\" \" expr (\", \" expr)* \",\"?)? \")\"\nnumber ::= (\"0\" | [1-9] [0-9]*) (\".\" [0-9]+)?\nstring ::= \"\\\"\" ([^\"\\\\\\n\\r\\x00-\\x1f] | \"\\\\\" [\"\\\\nrt])* \"\\\"\" | \"'\" ([^'\\\\\\n\\r\\x00-\\x1f] | \"\\\\\" ['\\\\nrt])* \"'\"\n\nstatement1 ::= \"    return\" (\" \" expr)? \"\\n\" | \"    \" identifier \" = \" expr \"\\n\" | \"    \" identifier (\" += \" | \" -= \" | \" *= \" | \" /= \" | \" //= \" | \" %= \" | \" **= \") expr \"\\n\" | \"    pass\\n\" | \"    if \" expr \":\\n\" block2 (\"    else:\\n\" block2)?\nblock1 ::= statement1+\nstatement2 ::= \"        return\" (\" \" expr)? \"\\n\" | \"        \" identifier \" = \" expr \"\\n\" | \"        \" identifier (\" += \" | \" -= \" | \" *= \" | \" /= \" | \" //= \" | \" %= \" | \" **= \") expr \"\\n\" | \"        pass\\n\" | \"        if \" expr \":\\n\" block3 (\"        else:\\n\" block3)?\nblock2 ::= statement2+\nstatement3 ::= \"            return\" (\" \" expr)? \"\\n\" | \"            \" identifier \" = \" expr \"\\n\" | \"            \" identifier (\" += \" | \" -= \" | \" *= \" | \" /= \" | \" //= \" | \" %= \" | \" **= \") expr \"\\n\" | \"            pass\\n\" | \"            if \" expr \":\\n\" block4 (\"            else:\\n\" block4)?\nblock3 ::= statement3+\nstatement4 ::= \"                return\" (\" \" expr)? \"\\n\" | \"                \" identifier \" = \" expr \"\\n\" | \"                \" identifier (\" += \" | \" -= \" | \" *= \" | \" /= \" | \" //= \" | \" %= \" | \" **= \") expr \"\\n\" | \"                pass\\n\"\nblock4 ::= statement4+",
+                    "grammar_sha256": "8ddf9e53122aabaa6048e4ff10c47b491162d0ca1748dd854e6cad4bdf4f6e0b",
+                    "historical_mask_application": "telemetry_only",
+                    "parser_versions": {
+                      "python_ast_and_compile": "3.12.16",
+                      "xgrammar": "0.2.9"
+                    },
+                    "post_generation_obligations": [
+                      "Full artifact parse and authorized-unit identity",
+                      "Behavioral contracts and relational preservation",
+                      "Cross-unit obligations not supplied as supported decoding constraints"
+                    ],
+                    "unit_ids": [
+                      "price"
+                    ]
+                  },
+                  "historical_mask_application": "UNKNOWN",
+                  "property": "declared_grammar_membership_and_unit_identity",
+                  "semantic_preservation": "UNKNOWN",
+                  "status": "PROVED"
+                }
+              },
+              "property": "Reconstructed grammar membership and declared unit constraints, not historical proof that logits were masked.",
+              "required": true,
+              "status": "PROVED"
+            },
+            "graph_unresolved_count": 0,
+            "interface": {
+              "assumptions": [
+                "Protected declaration interfaces and statically resolved in-module call bindings only.",
+                "Unresolved/external calls and dynamic argument expansions are not silently treated as compatible."
+              ],
+              "counterexamples": [],
+              "evidence": {
+                "changed_interfaces": [],
+                "incompatible_calls": [],
+                "protected_units": [
+                  "quote",
+                  "receipt"
+                ],
+                "unresolved": []
+              },
+              "method": "declared_static_interface_checks",
+              "status": "PROVED"
+            },
+            "repairs": {
+              "assumptions": [],
+              "counterexamples": [],
+              "evidence": {},
+              "method": "no_supplied_repair_contracts",
+              "status": "PROVED"
+            },
+            "semantic": {
+              "assumptions": [
+                "Exact mathematical integers and Booleans; no floats or machine overflow.",
+                "Only the documented pure, acyclic AST fragment is modeled; no mutable state, aliasing, reflection, external calls or nondeterminism.",
+                "Only the named function's return value on the declared input domain is observed; timing and resource use are excluded.",
+                "The AST-to-SMT translation and the installed Z3 solver are trusted; verification reruns the solver, not a proof-trace checker."
+              ],
+              "counterexamples": [],
+              "evidence": {
+                "contract_count": 2,
+                "results": [
+                  {
+                    "assumptions": [
+                      "Exact mathematical integers and Booleans; no floats or machine overflow.",
+                      "Only the documented pure, acyclic AST fragment is modeled; no mutable state, aliasing, reflection, external calls or nondeterminism.",
+                      "The AST-to-SMT translation and the installed Z3 solver are trusted; verification reruns the solver, not a proof-trace checker.",
+                      "Only the named function's return value on the declared input domain is observed; timing and resource use are excluded."
+                    ],
+                    "counterexamples": [],
+                    "evidence": {
+                      "contract_id": "quote_stable",
+                      "domain": {
+                        "amount": {
+                          "max": 1000000,
+                          "min": 0,
+                          "type": "int"
+                        }
+                      },
+                      "query_sha256": "40f71ed1ee5366e66da4a3ece9bd7e28d088b319ddcd7b470b055f5b55cbe2b6",
+                      "result": "unsat",
+                      "role": "preservation",
+                      "smt2": "; benchmark generated from python API\n(set-info :status unknown)\n(declare-fun amount () Int)\n(assert\n (>= amount 0))\n(assert\n (<= amount 1000000))\n(assert\n (let ((?x27 (+ amount 5)))\n(and (distinct ?x27 ?x27) true)))\n(check-sat)\n",
+                      "solver": "z3",
+                      "solver_version": "4.15.4"
+                    },
+                    "method": "bounded_integer_smt",
+                    "status": "PROVED"
+                  },
+                  {
+                    "assumptions": [
+                      "Exact mathematical integers and Booleans; no floats or machine overflow.",
+                      "Only the documented pure, acyclic AST fragment is modeled; no mutable state, aliasing, reflection, external calls or nondeterminism.",
+                      "The AST-to-SMT translation and the installed Z3 solver are trusted; verification reruns the solver, not a proof-trace checker.",
+                      "Only the named function's return value on the declared input domain is observed; timing and resource use are excluded."
+                    ],
+                    "counterexamples": [],
+                    "evidence": {
+                      "contract_id": "receipt_stable",
+                      "domain": {
+                        "amount": {
+                          "max": 1000000,
+                          "min": 0,
+                          "type": "int"
+                        }
+                      },
+                      "query_sha256": "10b9b651c9ab7859d545ebacab9298d19d8185596c2e46d60da71bbae82b8ea1",
+                      "result": "unsat",
+                      "role": "preservation",
+                      "smt2": "; benchmark generated from python API\n(set-info :status unknown)\n(declare-fun amount () Int)\n(assert\n (>= amount 0))\n(assert\n (<= amount 1000000))\n(assert\n (and (distinct amount amount) true))\n(check-sat)\n",
+                      "solver": "z3",
+                      "solver_version": "4.15.4"
+                    },
+                    "method": "bounded_integer_smt",
+                    "status": "PROVED"
+                  }
+                ]
+              },
+              "method": "declared_protected_observations",
+              "status": "PROVED"
+            },
+            "structural": {
+              "assumptions": [
+                "UTF-8 text artifacts and stable extracted unit identities; renamed/removed units are outside this certificate schema.",
+                "A byte-preservation proof is not a behavioral-equivalence proof."
+              ],
+              "counterexamples": [],
+              "evidence": {
+                "actual_changed_units": [
+                  "price"
+                ],
+                "errors": [],
+                "protected_bytes": 87,
+                "protected_span_count": 2
+              },
+              "method": "exact_span_reconstruction",
+              "status": "PROVED"
+            },
+            "target": {
+              "assumptions": [
+                "Exact mathematical integers and Booleans; no floats or machine overflow.",
+                "Only the documented pure, acyclic AST fragment is modeled; no mutable state, aliasing, reflection, external calls or nondeterminism.",
+                "Only the named function's return value on the declared input domain is observed; timing and resource use are excluded.",
+                "The AST-to-SMT translation and the installed Z3 solver are trusted; verification reruns the solver, not a proof-trace checker."
+              ],
+              "counterexamples": [],
+              "evidence": {
+                "contract_count": 1,
+                "results": [
+                  {
+                    "assumptions": [
+                      "Exact mathematical integers and Booleans; no floats or machine overflow.",
+                      "Only the documented pure, acyclic AST fragment is modeled; no mutable state, aliasing, reflection, external calls or nondeterminism.",
+                      "The AST-to-SMT translation and the installed Z3 solver are trusted; verification reruns the solver, not a proof-trace checker.",
+                      "Only the named function's return value on the declared input domain is observed; timing and resource use are excluded."
+                    ],
+                    "counterexamples": [],
+                    "evidence": {
+                      "contract_id": "price_extended",
+                      "domain": {
+                        "amount": {
+                          "max": 1000000,
+                          "min": 0,
+                          "type": "int"
+                        },
+                        "fee": {
+                          "max": 10000,
+                          "min": 0,
+                          "type": "int"
+                        }
+                      },
+                      "query_sha256": "0398fcbd52d33ae001008bd5ea964791cc4fb468407d4ccec3a184af6c1c5aa2",
+                      "result": "unsat",
+                      "role": "target",
+                      "smt2": "; benchmark generated from python API\n(set-info :status unknown)\n(declare-fun amount () Int)\n(declare-fun fee () Int)\n(assert\n (>= amount 0))\n(assert\n (<= amount 1000000))\n(assert\n (>= fee 0))\n(assert\n (<= fee 10000))\n(assert\n (let (($x16 (and (= (+ amount fee) (+ amount fee)))))\n(not $x16)))\n(check-sat)\n",
+                      "solver": "z3",
+                      "solver_version": "4.15.4"
+                    },
+                    "method": "bounded_integer_smt",
+                    "status": "PROVED"
+                  }
+                ]
+              },
+              "method": "declared_target_behavior",
+              "status": "PROVED"
+            }
+          },
+          "interface_status": "PROVED",
+          "semantic_status": "PROVED",
+          "structural_status": "PROVED"
+        }
+      }
+    ],
+    "decoding": {},
+    "dependency_graph": {
+      "assumptions": [
+        "Artifact-unit granularity; no external-module body analysis",
+        "Reflection, dynamic dispatch and alias mutation are unresolved"
+      ],
+      "complete_for_fragment": true,
+      "domain": "python",
+      "edges": [
+        {
+          "activation_condition": "effect_changed:price",
+          "confidence": 1.0,
+          "edge_id": "433be37a705dd1928915f39a",
+          "kind": "data_flow",
+          "mandatory": true,
+          "provenance": "Python Name load price in quote",
+          "resolved": true,
+          "source": "price",
+          "target": "quote"
+        },
+        {
+          "activation_condition": "effect_changed:price",
+          "confidence": 1.0,
+          "edge_id": "6346f1fca9d178f6d80ef9b5",
+          "kind": "function_call",
+          "mandatory": true,
+          "provenance": "Python direct call price in quote",
+          "resolved": true,
+          "source": "price",
+          "target": "quote"
+        },
+        {
+          "activation_condition": "interface_changed:price",
+          "confidence": 1.0,
+          "edge_id": "cd7c0f8a04c83b39928b4bfb",
+          "kind": "interface",
+          "mandatory": true,
+          "provenance": "Python call signature price in quote",
+          "resolved": true,
+          "source": "price",
+          "target": "quote"
+        }
+      ],
+      "schema_version": 2,
+      "source_sha256": "8cda77183937c1425af334a7273500a71be6e8cfb4703255386f3f357726ea53",
+      "unit_order": [
+        "price",
+        "quote",
+        "receipt"
+      ],
+      "units": {
+        "price": {
+          "domain": "python",
+          "end_char": 41,
+          "exported_symbols": [
+            "price"
+          ],
+          "referenced_symbols": [
+            "amount"
+          ],
+          "signature_repr": "price(amount;defaults=0)",
+          "source_text": "def price(amount):\n    return amount + 5\n",
+          "start_char": 0,
+          "unit_id": "price"
+        },
+        "quote": {
+          "domain": "python",
+          "end_char": 87,
+          "exported_symbols": [
+            "quote"
+          ],
+          "referenced_symbols": [
+            "amount",
+            "price"
+          ],
+          "signature_repr": "quote(amount;defaults=0)",
+          "source_text": "def quote(amount):\n    return price(amount)\n",
+          "start_char": 43,
+          "unit_id": "quote"
+        },
+        "receipt": {
+          "domain": "python",
+          "end_char": 128,
+          "exported_symbols": [
+            "receipt"
+          ],
+          "referenced_symbols": [
+            "amount"
+          ],
+          "signature_repr": "receipt(amount;defaults=0)",
+          "source_text": "def receipt(amount):\n    return amount\n",
+          "start_char": 89,
+          "unit_id": "receipt"
+        }
+      }
+    },
+    "dependency_graph_sha256": "e29751798b00be61f84af54e3bd21451cceaef20124d10e9d05d105e976cab65",
+    "domain": "python",
+    "edit_instruction_sha256": "75d4f36552373dac257d94d97f62af412fa6bab9e0414c50c9d98f2c2f03d5b4",
+    "edited_artifact_sha256": "4102c2ee1737fe0782f47c5b5cd87cd9eadc10b0c3b1034093e6f40f5a11f1ff",
+    "final_certification_status": "CERTIFIED_MODEL_RELATIVE",
+    "graph_context": {},
+    "history_evidence_scope": "Recorded telemetry, not an independently authenticated history of generation or masking.",
+    "mandatory_seeds": [
+      "price"
+    ],
+    "minimum_cost_evidence": {
+      "activated_obligations": [
+        "declared_compatibility_alternative"
+      ],
+      "evidence": {
+        "checked_subsets": 8,
+        "feasible_subsets": 4,
+        "independent_recheck_required": true,
+        "kind": "exhaustive_enumeration",
+        "variable_order": [
+          "price",
+          "quote",
+          "receipt"
+        ]
+      },
+      "graph_digest": "e29751798b00be61f84af54e3bd21451cceaef20124d10e9d05d105e976cab65",
+      "level": "B",
+      "mandatory_seeds": [
+        "price"
+      ],
+      "model_digest": "fc4d3c295c3dad1531252c979cc7e472f41d6105efced9c9cca6147303687507",
+      "optimization": {
+        "cost": 1,
+        "objective": "units",
+        "tie_break": [
+          "minimum_unit_count",
+          "lexicographic_sorted_unit_ids"
+        ]
+      },
+      "rejected_alternatives": [
+        {
+          "choice_id": "update_consumer",
+          "missing_required_units": [
+            "quote"
+          ],
+          "obligation_id": "declared_compatibility_alternative",
+          "permission_feasible": false,
+          "reason": "permission_constraints_unsatisfied",
+          "unlocked_forbidden_units": []
+        }
+      ],
+      "schema": "scopelock.region.v1",
+      "scope": "finite_permission_model_only; realized_repair_contracts_require_separate_verification",
+      "selected_alternatives": [
+        {
+          "choice_id": "compatible_interface",
+          "contract_ids": [
+            "price_extended",
+            "quote_stable"
+          ],
+          "forbidden_units": [],
+          "obligation_id": "declared_compatibility_alternative",
+          "required_units": [
+            "price"
+          ]
+        }
+      ],
+      "selected_units": [
+        "price"
+      ],
+      "status": "CERTIFIED_OPTIMAL",
+      "witness_paths": {
+        "price": []
+      }
+    },
+    "model_and_tokenizer": {
+      "evidence_kind": "reference_control_no_model"
+    },
+    "original_artifact_sha256": "8cda77183937c1425af334a7273500a71be6e8cfb4703255386f3f357726ea53",
+    "protected_source_spans": [
+      {
+        "end_byte": 0,
+        "end_char": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "start_byte": 0,
+        "start_char": 0
+      },
+      {
+        "end_byte": 128,
+        "end_char": 128,
+        "sha256": "fd733c59492850764814593bd68679680963ea47033abc966494b52252c42d31",
+        "start_byte": 41,
+        "start_char": 41
+      }
+    ],
+    "region_model": {
+      "assumptions": [
+        "Artifact-unit granularity; no external-module body analysis",
+        "Reflection, dynamic dispatch and alias mutation are unresolved",
+        "External specification permits keeping the consumer frozen only if the named realization contracts pass."
+      ],
+      "cost_metadata": {},
+      "costs": {
+        "source_bytes": {
+          "price": 41,
+          "quote": 44,
+          "receipt": 39
+        }
+      },
+      "forbidden": [],
+      "graph_digest": "e29751798b00be61f84af54e3bd21451cceaef20124d10e9d05d105e976cab65",
+      "mandatory": [],
+      "repairs": [
+        {
+          "active": true,
+          "choices": [
+            {
+              "contract_ids": [
+                "price_extended",
+                "quote_stable"
+              ],
+              "description": "",
+              "forbidden_units": [],
+              "id": "compatible_interface",
+              "required_units": [
+                "price"
+              ]
+            },
+            {
+              "contract_ids": [
+                "price_extended",
+                "quote_stable"
+              ],
+              "description": "",
+              "forbidden_units": [],
+              "id": "update_consumer",
+              "required_units": [
+                "price",
+                "quote"
+              ]
+            }
+          ],
+          "id": "declared_compatibility_alternative",
+          "provenance": "",
+          "trigger_units": [
+            "price"
+          ]
+        }
+      ],
+      "schema": "scopelock.finite-repair.v1",
+      "seeds": [
+        "price"
+      ],
+      "units": [
+        "price",
+        "quote",
+        "receipt"
+      ]
+    },
+    "schema": "scopelock.edit-certificate.v2",
+    "specification_sha256": "4585d2e78052302b56c9c113b7211aa36ec225967bfa285a538284dc4e76a628",
+    "unit_replacements": {
+      "price": "def price(amount, fee=5):\n    return amount + fee\n"
+    },
+    "verification": {
+      "decoding_membership": {
+        "holes": {
+          "price": {
+            "grammar": {
+              "assumptions": [
+                "XGrammar token-byte matching is correct",
+                "Original unit belongs to the declared restricted fragment",
+                "One greedy sequence; no beam search or speculative decoding",
+                "No semantic equivalence follows from grammar membership"
+              ],
+              "constraints": {
+                "allowed_call_signatures": {},
+                "grammar_only": false,
+                "python_header": "def price(amount, fee=5):\n"
+              },
+              "constraints_sha256": "0caaae5e3188b54206c27d9764dc05caae9fd66fda80c6539b89e5385e688910",
+              "domain": "python",
+              "ebnf": "identifier ::= \"amount\" | \"fee\" | \"price\" | \"v0\" | \"v1\" | \"v2\" | \"v3\" | \"v4\" | \"v5\" | \"v6\" | \"v7\"\nroot ::= \"def price(amount, fee=5):\\n\" block1\n\nexpr ::= bool-expr (\" if \" bool-expr \" else \" expr)?\nbool-expr ::= comparison ((\" and \" | \" or \") comparison)*\ncomparison ::= sum ((\" == \" | \" != \" | \" <= \" | \" >= \" | \" < \" | \" > \" | \" is \" | \" is not \" | \" in \" | \" not in \") sum)*\nsum ::= product ((\" + \" | \" - \") product)*\nproduct ::= unary ((\" * \" | \" / \" | \" // \" | \" % \" | \" ** \") unary)*\nunary ::= (\"+\" | \"-\" | \"not \")? atom\natom ::= primary (\"[\" expr \"]\")*\nprimary ::= number | string | \"True\" | \"False\" | \"None\" | identifier | \"(\" expr \")\" | \"[\" (expr (\", \" expr)* \",\"?)? \"]\" | \"{\" (expr \": \" expr (\", \" expr \": \" expr)* \",\"?)? \"}\" | \"(\" expr \",\" (\" \" expr (\", \" expr)* \",\"?)? \")\"\nnumber ::= (\"0\" | [1-9] [0-9]*) (\".\" [0-9]+)?\nstring ::= \"\\\"\" ([^\"\\\\\\n\\r\\x00-\\x1f] | \"\\\\\" [\"\\\\nrt])* \"\\\"\" | \"'\" ([^'\\\\\\n\\r\\x00-\\x1f] | \"\\\\\" ['\\\\nrt])* \"'\"\n\nstatement1 ::= \"    return\" (\" \" expr)? \"\\n\" | \"    \" identifier \" = \" expr \"\\n\" | \"    \" identifier (\" += \" | \" -= \" | \" *= \" | \" /= \" | \" //= \" | \" %= \" | \" **= \") expr \"\\n\" | \"    pass\\n\" | \"    if \" expr \":\\n\" block2 (\"    else:\\n\" block2)?\nblock1 ::= statement1+\nstatement2 ::= \"        return\" (\" \" expr)? \"\\n\" | \"        \" identifier \" = \" expr \"\\n\" | \"        \" identifier (\" += \" | \" -= \" | \" *= \" | \" /= \" | \" //= \" | \" %= \" | \" **= \") expr \"\\n\" | \"        pass\\n\" | \"        if \" expr \":\\n\" block3 (\"        else:\\n\" block3)?\nblock2 ::= statement2+\nstatement3 ::= \"            return\" (\" \" expr)? \"\\n\" | \"            \" identifier \" = \" expr \"\\n\" | \"            \" identifier (\" += \" | \" -= \" | \" *= \" | \" /= \" | \" //= \" | \" %= \" | \" **= \") expr \"\\n\" | \"            pass\\n\" | \"            if \" expr \":\\n\" block4 (\"            else:\\n\" block4)?\nblock3 ::= statement3+\nstatement4 ::= \"                return\" (\" \" expr)? \"\\n\" | \"                \" identifier \" = \" expr \"\\n\" | \"                \" identifier (\" += \" | \" -= \" | \" *= \" | \" /= \" | \" //= \" | \" %= \" | \" **= \") expr \"\\n\" | \"                pass\\n\"\nblock4 ::= statement4+",
+              "grammar_sha256": "8ddf9e53122aabaa6048e4ff10c47b491162d0ca1748dd854e6cad4bdf4f6e0b",
+              "historical_mask_application": "telemetry_only",
+              "parser_versions": {
+                "python_ast_and_compile": "3.12.16",
+                "xgrammar": "0.2.9"
+              },
+              "post_generation_obligations": [
+                "Full artifact parse and authorized-unit identity",
+                "Behavioral contracts and relational preservation",
+                "Cross-unit obligations not supplied as supported decoding constraints"
+              ],
+              "unit_ids": [
+                "price"
+              ]
+            },
+            "historical_mask_application": "UNKNOWN",
+            "property": "declared_grammar_membership_and_unit_identity",
+            "semantic_preservation": "UNKNOWN",
+            "status": "PROVED"
+          }
+        },
+        "property": "Reconstructed grammar membership and declared unit constraints, not historical proof that logits were masked.",
+        "required": true,
+        "status": "PROVED"
+      },
+      "dependency_model": {
+        "authority": "external_declared_finite_model",
+        "conservative_edges_overridden_by_external_model": [
+          {
+            "activation_condition": "effect_changed:price",
+            "confidence": 1.0,
+            "edge_id": "433be37a705dd1928915f39a",
+            "kind": "data_flow",
+            "mandatory": true,
+            "provenance": "Python Name load price in quote",
+            "resolved": true,
+            "source": "price",
+            "target": "quote"
+          },
+          {
+            "activation_condition": "effect_changed:price",
+            "confidence": 1.0,
+            "edge_id": "6346f1fca9d178f6d80ef9b5",
+            "kind": "function_call",
+            "mandatory": true,
+            "provenance": "Python direct call price in quote",
+            "resolved": true,
+            "source": "price",
+            "target": "quote"
+          },
+          {
+            "activation_condition": "interface_changed:price",
+            "confidence": 1.0,
+            "edge_id": "cd7c0f8a04c83b39928b4bfb",
+            "kind": "interface",
+            "mandatory": true,
+            "provenance": "Python call signature price in quote",
+            "resolved": true,
+            "source": "price",
+            "target": "quote"
+          }
+        ],
+        "graph_complete_for_declared_fragment": true,
+        "unresolved_count": 0,
+        "unresolved_dependencies": []
+      },
+      "history_and_masking": {
+        "reason": "Generation history and logit-mask telemetry are not authenticated by a final-artifact certificate.",
+        "status": "UNKNOWN"
+      },
+      "interface": {
+        "assumptions": [
+          "Protected declaration interfaces and statically resolved in-module call bindings only.",
+          "Unresolved/external calls and dynamic argument expansions are not silently treated as compatible."
+        ],
+        "counterexamples": [],
+        "evidence": {
+          "changed_interfaces": [],
+          "incompatible_calls": [],
+          "protected_units": [
+            "quote",
+            "receipt"
+          ],
+          "unresolved": []
+        },
+        "method": "declared_static_interface_checks",
+        "status": "PROVED"
+      },
+      "objective_provenance": {
+        "method": "one_per_source_unit",
+        "status": "PROVED"
+      },
+      "realized_repairs": {
+        "assumptions": [
+          "Exact mathematical integers and Booleans; no floats or machine overflow.",
+          "Only the documented pure, acyclic AST fragment is modeled; no mutable state, aliasing, reflection, external calls or nondeterminism.",
+          "Only the named function's return value on the declared input domain is observed; timing and resource use are excluded.",
+          "The AST-to-SMT translation and the installed Z3 solver are trusted; verification reruns the solver, not a proof-trace checker."
+        ],
+        "counterexamples": [],
+        "evidence": {
+          "contract_count": 1,
+          "results": [
+            {
+              "assumptions": [
+                "Exact mathematical integers and Booleans; no floats or machine overflow.",
+                "Only the documented pure, acyclic AST fragment is modeled; no mutable state, aliasing, reflection, external calls or nondeterminism.",
+                "Only the named function's return value on the declared input domain is observed; timing and resource use are excluded.",
+                "The AST-to-SMT translation and the installed Z3 solver are trusted; verification reruns the solver, not a proof-trace checker."
+              ],
+              "counterexamples": [],
+              "evidence": {
+                "choice": {
+                  "choice_id": "compatible_interface",
+                  "contract_ids": [
+                    "price_extended",
+                    "quote_stable"
+                  ],
+                  "forbidden_units": [],
+                  "obligation_id": "declared_compatibility_alternative",
+                  "required_units": [
+                    "price"
+                  ]
+                },
+                "contract_count": 2,
+                "results": [
+                  {
+                    "assumptions": [
+                      "Exact mathematical integers and Booleans; no floats or machine overflow.",
+                      "Only the documented pure, acyclic AST fragment is modeled; no mutable state, aliasing, reflection, external calls or nondeterminism.",
+                      "The AST-to-SMT translation and the installed Z3 solver are trusted; verification reruns the solver, not a proof-trace checker.",
+                      "Only the named function's return value on the declared input domain is observed; timing and resource use are excluded."
+                    ],
+                    "counterexamples": [],
+                    "evidence": {
+                      "contract_id": "price_extended",
+                      "domain": {
+                        "amount": {
+                          "max": 1000000,
+                          "min": 0,
+                          "type": "int"
+                        },
+                        "fee": {
+                          "max": 10000,
+                          "min": 0,
+                          "type": "int"
+                        }
+                      },
+                      "query_sha256": "e073d9f67e0c0beb5d21b11c3c55b231e0da349e841aae6095c613a3fa670fcf",
+                      "result": "unsat",
+                      "role": "target",
+                      "smt2": "; benchmark generated from python API\n(set-info :status unknown)\n(declare-fun amount () Int)\n(declare-fun fee () Int)\n(assert\n (>= amount 0))\n(assert\n (<= amount 1000000))\n(assert\n (>= fee 0))\n(assert\n (<= fee 10000))\n(assert\n (let (($x13 (and (= (+ amount fee) (+ amount fee)))))\n(not $x13)))\n(check-sat)\n",
+                      "solver": "z3",
+                      "solver_version": "4.15.4"
+                    },
+                    "method": "bounded_integer_smt",
+                    "status": "PROVED"
+                  },
+                  {
+                    "assumptions": [
+                      "Exact mathematical integers and Booleans; no floats or machine overflow.",
+                      "Only the documented pure, acyclic AST fragment is modeled; no mutable state, aliasing, reflection, external calls or nondeterminism.",
+                      "The AST-to-SMT translation and the installed Z3 solver are trusted; verification reruns the solver, not a proof-trace checker.",
+                      "Only the named function's return value on the declared input domain is observed; timing and resource use are excluded."
+                    ],
+                    "counterexamples": [],
+                    "evidence": {
+                      "contract_id": "quote_stable",
+                      "domain": {
+                        "amount": {
+                          "max": 1000000,
+                          "min": 0,
+                          "type": "int"
+                        }
+                      },
+                      "query_sha256": "a819c037cee4e44ae536787106c866de685d4af5290a9466f2facb1b53ade01f",
+                      "result": "unsat",
+                      "role": "preservation",
+                      "smt2": "; benchmark generated from python API\n(set-info :status unknown)\n(declare-fun amount () Int)\n(assert\n (>= amount 0))\n(assert\n (<= amount 1000000))\n(assert\n (let ((?x10 (+ amount 5)))\n(and (distinct ?x10 ?x10) true)))\n(check-sat)\n",
+                      "solver": "z3",
+                      "solver_version": "4.15.4"
+                    },
+                    "method": "bounded_integer_smt",
+                    "status": "PROVED"
+                  }
+                ]
+              },
+              "method": "realized_repair_obligation",
+              "status": "PROVED"
+            }
+          ]
+        },
+        "method": "realized_alternative_repairs",
+        "status": "PROVED"
+      },
+      "region": {
+        "errors": [],
+        "status": "CERTIFIED_OPTIMAL",
+        "valid": true
+      },
+      "semantic": {
+        "assumptions": [
+          "Exact mathematical integers and Booleans; no floats or machine overflow.",
+          "Only the documented pure, acyclic AST fragment is modeled; no mutable state, aliasing, reflection, external calls or nondeterminism.",
+          "Only the named function's return value on the declared input domain is observed; timing and resource use are excluded.",
+          "The AST-to-SMT translation and the installed Z3 solver are trusted; verification reruns the solver, not a proof-trace checker."
+        ],
+        "counterexamples": [],
+        "evidence": {
+          "contract_count": 2,
+          "coverage": {
+            "named_protected_units_with_contracts": [
+              "quote",
+              "receipt"
+            ],
+            "named_unit_fraction": 1.0,
+            "protected_unit_count": 2,
+            "scope": "Named observations only; path/query contracts may span multiple units and are not counted as per-unit coverage."
+          },
+          "results": [
+            {
+              "assumptions": [
+                "Exact mathematical integers and Booleans; no floats or machine overflow.",
+                "Only the documented pure, acyclic AST fragment is modeled; no mutable state, aliasing, reflection, external calls or nondeterminism.",
+                "The AST-to-SMT translation and the installed Z3 solver are trusted; verification reruns the solver, not a proof-trace checker.",
+                "Only the named function's return value on the declared input domain is observed; timing and resource use are excluded."
+              ],
+              "counterexamples": [],
+              "evidence": {
+                "contract_id": "quote_stable",
+                "domain": {
+                  "amount": {
+                    "max": 1000000,
+                    "min": 0,
+                    "type": "int"
+                  }
+                },
+                "query_sha256": "a819c037cee4e44ae536787106c866de685d4af5290a9466f2facb1b53ade01f",
+                "result": "unsat",
+                "role": "preservation",
+                "smt2": "; benchmark generated from python API\n(set-info :status unknown)\n(declare-fun amount () Int)\n(assert\n (>= amount 0))\n(assert\n (<= amount 1000000))\n(assert\n (let ((?x10 (+ amount 5)))\n(and (distinct ?x10 ?x10) true)))\n(check-sat)\n",
+                "solver": "z3",
+                "solver_version": "4.15.4"
+              },
+              "method": "bounded_integer_smt",
+              "status": "PROVED"
+            },
+            {
+              "assumptions": [
+                "Exact mathematical integers and Booleans; no floats or machine overflow.",
+                "Only the documented pure, acyclic AST fragment is modeled; no mutable state, aliasing, reflection, external calls or nondeterminism.",
+                "The AST-to-SMT translation and the installed Z3 solver are trusted; verification reruns the solver, not a proof-trace checker.",
+                "Only the named function's return value on the declared input domain is observed; timing and resource use are excluded."
+              ],
+              "counterexamples": [],
+              "evidence": {
+                "contract_id": "receipt_stable",
+                "domain": {
+                  "amount": {
+                    "max": 1000000,
+                    "min": 0,
+                    "type": "int"
+                  }
+                },
+                "query_sha256": "10b9b651c9ab7859d545ebacab9298d19d8185596c2e46d60da71bbae82b8ea1",
+                "result": "unsat",
+                "role": "preservation",
+                "smt2": "; benchmark generated from python API\n(set-info :status unknown)\n(declare-fun amount () Int)\n(assert\n (>= amount 0))\n(assert\n (<= amount 1000000))\n(assert\n (and (distinct amount amount) true))\n(check-sat)\n",
+                "solver": "z3",
+                "solver_version": "4.15.4"
+              },
+              "method": "bounded_integer_smt",
+              "status": "PROVED"
+            }
+          ]
+        },
+        "method": "declared_protected_observations",
+        "status": "PROVED"
+      },
+      "specification_bound": true,
+      "structural": {
+        "assumptions": [
+          "UTF-8 text artifacts and stable extracted unit identities; renamed/removed units are outside this certificate schema.",
+          "A byte-preservation proof is not a behavioral-equivalence proof."
+        ],
+        "counterexamples": [],
+        "evidence": {
+          "actual_changed_units": [
+            "price"
+          ],
+          "errors": [],
+          "protected_bytes": 87,
+          "protected_span_count": 2
+        },
+        "method": "exact_span_reconstruction",
+        "status": "PROVED"
+      },
+      "target": {
+        "assumptions": [
+          "Exact mathematical integers and Booleans; no floats or machine overflow.",
+          "Only the documented pure, acyclic AST fragment is modeled; no mutable state, aliasing, reflection, external calls or nondeterminism.",
+          "Only the named function's return value on the declared input domain is observed; timing and resource use are excluded.",
+          "The AST-to-SMT translation and the installed Z3 solver are trusted; verification reruns the solver, not a proof-trace checker."
+        ],
+        "counterexamples": [],
+        "evidence": {
+          "contract_count": 1,
+          "results": [
+            {
+              "assumptions": [
+                "Exact mathematical integers and Booleans; no floats or machine overflow.",
+                "Only the documented pure, acyclic AST fragment is modeled; no mutable state, aliasing, reflection, external calls or nondeterminism.",
+                "The AST-to-SMT translation and the installed Z3 solver are trusted; verification reruns the solver, not a proof-trace checker.",
+                "Only the named function's return value on the declared input domain is observed; timing and resource use are excluded."
+              ],
+              "counterexamples": [],
+              "evidence": {
+                "contract_id": "price_extended",
+                "domain": {
+                  "amount": {
+                    "max": 1000000,
+                    "min": 0,
+                    "type": "int"
+                  },
+                  "fee": {
+                    "max": 10000,
+                    "min": 0,
+                    "type": "int"
+                  }
+                },
+                "query_sha256": "e073d9f67e0c0beb5d21b11c3c55b231e0da349e841aae6095c613a3fa670fcf",
+                "result": "unsat",
+                "role": "target",
+                "smt2": "; benchmark generated from python API\n(set-info :status unknown)\n(declare-fun amount () Int)\n(declare-fun fee () Int)\n(assert\n (>= amount 0))\n(assert\n (<= amount 1000000))\n(assert\n (>= fee 0))\n(assert\n (<= fee 10000))\n(assert\n (let (($x13 (and (= (+ amount fee) (+ amount fee)))))\n(not $x13)))\n(check-sat)\n",
+                "solver": "z3",
+                "solver_version": "4.15.4"
+              },
+              "method": "bounded_integer_smt",
+              "status": "PROVED"
+            }
+          ]
+        },
+        "method": "declared_target_behavior",
+        "status": "PROVED"
+      }
+    },
+    "verification_assumptions": [
+      "Artifact-unit granularity; no external-module body analysis",
+      "Reflection, dynamic dispatch and alias mutation are unresolved",
+      "Artifact-unit granularity; no external-module body analysis",
+      "Reflection, dynamic dispatch and alias mutation are unresolved",
+      "External specification permits keeping the consumer frozen only if the named realization contracts pass."
+    ],
+    "versions": {
+      "packages": {
+        "python-hcl2": "7.3.1",
+        "torch": "2.9.1+cpu",
+        "transformers": "4.57.3",
+        "xgrammar": "0.2.9",
+        "z3-solver": "4.15.4.0"
+      },
+      "python_ast": "3.12.16"
+    }
+  },
+  "evidence_kind": "reference_control_no_model",
+  "status": "CERTIFIED_MODEL_RELATIVE",
+  "timings": {
+    "adaptive_seconds": 1.8337831969984109,
+    "certificate_generation_seconds": 0.014356720001160284,
+    "independent_verification_seconds": 0.009217539000019315,
+    "total_seconds": 1.8581485189988598
+  },
+  "verification": {
+    "accepted": true,
+    "errors": [],
+    "scope": "Only the externally declared finite permission model and named observations; no global semantic minimality or arbitrary-program non-interference claim.",
+    "status": "CERTIFIED_MODEL_RELATIVE",
+    "valid": true,
+    "verification": {
+      "decoding_membership": {
+        "holes": {
+          "price": {
+            "grammar": {
+              "assumptions": [
+                "XGrammar token-byte matching is correct",
+                "Original unit belongs to the declared restricted fragment",
+                "One greedy sequence; no beam search or speculative decoding",
+                "No semantic equivalence follows from grammar membership"
+              ],
+              "constraints": {
+                "allowed_call_signatures": {},
+                "grammar_only": false,
+                "python_header": "def price(amount, fee=5):\n"
+              },
+              "constraints_sha256": "0caaae5e3188b54206c27d9764dc05caae9fd66fda80c6539b89e5385e688910",
+              "domain": "python",
+              "ebnf": "identifier ::= \"amount\" | \"fee\" | \"price\" | \"v0\" | \"v1\" | \"v2\" | \"v3\" | \"v4\" | \"v5\" | \"v6\" | \"v7\"\nroot ::= \"def price(amount, fee=5):\\n\" block1\n\nexpr ::= bool-expr (\" if \" bool-expr \" else \" expr)?\nbool-expr ::= comparison ((\" and \" | \" or \") comparison)*\ncomparison ::= sum ((\" == \" | \" != \" | \" <= \" | \" >= \" | \" < \" | \" > \" | \" is \" | \" is not \" | \" in \" | \" not in \") sum)*\nsum ::= product ((\" + \" | \" - \") product)*\nproduct ::= unary ((\" * \" | \" / \" | \" // \" | \" % \" | \" ** \") unary)*\nunary ::= (\"+\" | \"-\" | \"not \")? atom\natom ::= primary (\"[\" expr \"]\")*\nprimary ::= number | string | \"True\" | \"False\" | \"None\" | identifier | \"(\" expr \")\" | \"[\" (expr (\", \" expr)* \",\"?)? \"]\" | \"{\" (expr \": \" expr (\", \" expr \": \" expr)* \",\"?)? \"}\" | \"(\" expr \",\" (\" \" expr (\", \" expr)* \",\"?)? \")\"\nnumber ::= (\"0\" | [1-9] [0-9]*) (\".\" [0-9]+)?\nstring ::= \"\\\"\" ([^\"\\\\\\n\\r\\x00-\\x1f] | \"\\\\\" [\"\\\\nrt])* \"\\\"\" | \"'\" ([^'\\\\\\n\\r\\x00-\\x1f] | \"\\\\\" ['\\\\nrt])* \"'\"\n\nstatement1 ::= \"    return\" (\" \" expr)? \"\\n\" | \"    \" identifier \" = \" expr \"\\n\" | \"    \" identifier (\" += \" | \" -= \" | \" *= \" | \" /= \" | \" //= \" | \" %= \" | \" **= \") expr \"\\n\" | \"    pass\\n\" | \"    if \" expr \":\\n\" block2 (\"    else:\\n\" block2)?\nblock1 ::= statement1+\nstatement2 ::= \"        return\" (\" \" expr)? \"\\n\" | \"        \" identifier \" = \" expr \"\\n\" | \"        \" identifier (\" += \" | \" -= \" | \" *= \" | \" /= \" | \" //= \" | \" %= \" | \" **= \") expr \"\\n\" | \"        pass\\n\" | \"        if \" expr \":\\n\" block3 (\"        else:\\n\" block3)?\nblock2 ::= statement2+\nstatement3 ::= \"            return\" (\" \" expr)? \"\\n\" | \"            \" identifier \" = \" expr \"\\n\" | \"            \" identifier (\" += \" | \" -= \" | \" *= \" | \" /= \" | \" //= \" | \" %= \" | \" **= \") expr \"\\n\" | \"            pass\\n\" | \"            if \" expr \":\\n\" block4 (\"            else:\\n\" block4)?\nblock3 ::= statement3+\nstatement4 ::= \"                return\" (\" \" expr)? \"\\n\" | \"                \" identifier \" = \" expr \"\\n\" | \"                \" identifier (\" += \" | \" -= \" | \" *= \" | \" /= \" | \" //= \" | \" %= \" | \" **= \") expr \"\\n\" | \"                pass\\n\"\nblock4 ::= statement4+",
+              "grammar_sha256": "8ddf9e53122aabaa6048e4ff10c47b491162d0ca1748dd854e6cad4bdf4f6e0b",
+              "historical_mask_application": "telemetry_only",
+              "parser_versions": {
+                "python_ast_and_compile": "3.12.16",
+                "xgrammar": "0.2.9"
+              },
+              "post_generation_obligations": [
+                "Full artifact parse and authorized-unit identity",
+                "Behavioral contracts and relational preservation",
+                "Cross-unit obligations not supplied as supported decoding constraints"
+              ],
+              "unit_ids": [
+                "price"
+              ]
+            },
+            "historical_mask_application": "UNKNOWN",
+            "property": "declared_grammar_membership_and_unit_identity",
+            "semantic_preservation": "UNKNOWN",
+            "status": "PROVED"
+          }
+        },
+        "property": "Reconstructed grammar membership and declared unit constraints, not historical proof that logits were masked.",
+        "required": true,
+        "status": "PROVED"
+      },
+      "dependency_model": {
+        "authority": "external_declared_finite_model",
+        "conservative_edges_overridden_by_external_model": [
+          {
+            "activation_condition": "effect_changed:price",
+            "confidence": 1.0,
+            "edge_id": "433be37a705dd1928915f39a",
+            "kind": "data_flow",
+            "mandatory": true,
+            "provenance": "Python Name load price in quote",
+            "resolved": true,
+            "source": "price",
+            "target": "quote"
+          },
+          {
+            "activation_condition": "effect_changed:price",
+            "confidence": 1.0,
+            "edge_id": "6346f1fca9d178f6d80ef9b5",
+            "kind": "function_call",
+            "mandatory": true,
+            "provenance": "Python direct call price in quote",
+            "resolved": true,
+            "source": "price",
+            "target": "quote"
+          },
+          {
+            "activation_condition": "interface_changed:price",
+            "confidence": 1.0,
+            "edge_id": "cd7c0f8a04c83b39928b4bfb",
+            "kind": "interface",
+            "mandatory": true,
+            "provenance": "Python call signature price in quote",
+            "resolved": true,
+            "source": "price",
+            "target": "quote"
+          }
+        ],
+        "graph_complete_for_declared_fragment": true,
+        "unresolved_count": 0,
+        "unresolved_dependencies": []
+      },
+      "history_and_masking": {
+        "reason": "Generation history and logit-mask telemetry are not authenticated by a final-artifact certificate.",
+        "status": "UNKNOWN"
+      },
+      "interface": {
+        "assumptions": [
+          "Protected declaration interfaces and statically resolved in-module call bindings only.",
+          "Unresolved/external calls and dynamic argument expansions are not silently treated as compatible."
+        ],
+        "counterexamples": [],
+        "evidence": {
+          "changed_interfaces": [],
+          "incompatible_calls": [],
+          "protected_units": [
+            "quote",
+            "receipt"
+          ],
+          "unresolved": []
+        },
+        "method": "declared_static_interface_checks",
+        "status": "PROVED"
+      },
+      "objective_provenance": {
+        "method": "one_per_source_unit",
+        "status": "PROVED"
+      },
+      "realized_repairs": {
+        "assumptions": [
+          "Exact mathematical integers and Booleans; no floats or machine overflow.",
+          "Only the documented pure, acyclic AST fragment is modeled; no mutable state, aliasing, reflection, external calls or nondeterminism.",
+          "Only the named function's return value on the declared input domain is observed; timing and resource use are excluded.",
+          "The AST-to-SMT translation and the installed Z3 solver are trusted; verification reruns the solver, not a proof-trace checker."
+        ],
+        "counterexamples": [],
+        "evidence": {
+          "contract_count": 1,
+          "results": [
+            {
+              "assumptions": [
+                "Exact mathematical integers and Booleans; no floats or machine overflow.",
+                "Only the documented pure, acyclic AST fragment is modeled; no mutable state, aliasing, reflection, external calls or nondeterminism.",
+                "Only the named function's return value on the declared input domain is observed; timing and resource use are excluded.",
+                "The AST-to-SMT translation and the installed Z3 solver are trusted; verification reruns the solver, not a proof-trace checker."
+              ],
+              "counterexamples": [],
+              "evidence": {
+                "choice": {
+                  "choice_id": "compatible_interface",
+                  "contract_ids": [
+                    "price_extended",
+                    "quote_stable"
+                  ],
+                  "forbidden_units": [],
+                  "obligation_id": "declared_compatibility_alternative",
+                  "required_units": [
+                    "price"
+                  ]
+                },
+                "contract_count": 2,
+                "results": [
+                  {
+                    "assumptions": [
+                      "Exact mathematical integers and Booleans; no floats or machine overflow.",
+                      "Only the documented pure, acyclic AST fragment is modeled; no mutable state, aliasing, reflection, external calls or nondeterminism.",
+                      "The AST-to-SMT translation and the installed Z3 solver are trusted; verification reruns the solver, not a proof-trace checker.",
+                      "Only the named function's return value on the declared input domain is observed; timing and resource use are excluded."
+                    ],
+                    "counterexamples": [],
+                    "evidence": {
+                      "contract_id": "price_extended",
+                      "domain": {
+                        "amount": {
+                          "max": 1000000,
+                          "min": 0,
+                          "type": "int"
+                        },
+                        "fee": {
+                          "max": 10000,
+                          "min": 0,
+                          "type": "int"
+                        }
+                      },
+                      "query_sha256": "c0a5b4708d4bfc6d8e2a155469da69eec691777f693eedeb60a74b77ed7c1333",
+                      "result": "unsat",
+                      "role": "target",
+                      "smt2": "; benchmark generated from python API\n(set-info :status unknown)\n(declare-fun amount () Int)\n(declare-fun fee () Int)\n(assert\n (>= amount 0))\n(assert\n (<= amount 1000000))\n(assert\n (>= fee 0))\n(assert\n (<= fee 10000))\n(assert\n (let (($x17 (and (= (+ amount fee) (+ amount fee)))))\n(not $x17)))\n(check-sat)\n",
+                      "solver": "z3",
+                      "solver_version": "4.15.4"
+                    },
+                    "method": "bounded_integer_smt",
+                    "status": "PROVED"
+                  },
+                  {
+                    "assumptions": [
+                      "Exact mathematical integers and Booleans; no floats or machine overflow.",
+                      "Only the documented pure, acyclic AST fragment is modeled; no mutable state, aliasing, reflection, external calls or nondeterminism.",
+                      "The AST-to-SMT translation and the installed Z3 solver are trusted; verification reruns the solver, not a proof-trace checker.",
+                      "Only the named function's return value on the declared input domain is observed; timing and resource use are excluded."
+                    ],
+                    "counterexamples": [],
+                    "evidence": {
+                      "contract_id": "quote_stable",
+                      "domain": {
+                        "amount": {
+                          "max": 1000000,
+                          "min": 0,
+                          "type": "int"
+                        }
+                      },
+                      "query_sha256": "40f71ed1ee5366e66da4a3ece9bd7e28d088b319ddcd7b470b055f5b55cbe2b6",
+                      "result": "unsat",
+                      "role": "preservation",
+                      "smt2": "; benchmark generated from python API\n(set-info :status unknown)\n(declare-fun amount () Int)\n(assert\n (>= amount 0))\n(assert\n (<= amount 1000000))\n(assert\n (let ((?x27 (+ amount 5)))\n(and (distinct ?x27 ?x27) true)))\n(check-sat)\n",
+                      "solver": "z3",
+                      "solver_version": "4.15.4"
+                    },
+                    "method": "bounded_integer_smt",
+                    "status": "PROVED"
+                  }
+                ]
+              },
+              "method": "realized_repair_obligation",
+              "status": "PROVED"
+            }
+          ]
+        },
+        "method": "realized_alternative_repairs",
+        "status": "PROVED"
+      },
+      "region": {
+        "errors": [],
+        "status": "CERTIFIED_OPTIMAL",
+        "valid": true
+      },
+      "semantic": {
+        "assumptions": [
+          "Exact mathematical integers and Booleans; no floats or machine overflow.",
+          "Only the documented pure, acyclic AST fragment is modeled; no mutable state, aliasing, reflection, external calls or nondeterminism.",
+          "Only the named function's return value on the declared input domain is observed; timing and resource use are excluded.",
+          "The AST-to-SMT translation and the installed Z3 solver are trusted; verification reruns the solver, not a proof-trace checker."
+        ],
+        "counterexamples": [],
+        "evidence": {
+          "contract_count": 2,
+          "coverage": {
+            "named_protected_units_with_contracts": [
+              "quote",
+              "receipt"
+            ],
+            "named_unit_fraction": 1.0,
+            "protected_unit_count": 2,
+            "scope": "Named observations only; path/query contracts may span multiple units and are not counted as per-unit coverage."
+          },
+          "results": [
+            {
+              "assumptions": [
+                "Exact mathematical integers and Booleans; no floats or machine overflow.",
+                "Only the documented pure, acyclic AST fragment is modeled; no mutable state, aliasing, reflection, external calls or nondeterminism.",
+                "The AST-to-SMT translation and the installed Z3 solver are trusted; verification reruns the solver, not a proof-trace checker.",
+                "Only the named function's return value on the declared input domain is observed; timing and resource use are excluded."
+              ],
+              "counterexamples": [],
+              "evidence": {
+                "contract_id": "quote_stable",
+                "domain": {
+                  "amount": {
+                    "max": 1000000,
+                    "min": 0,
+                    "type": "int"
+                  }
+                },
+                "query_sha256": "40f71ed1ee5366e66da4a3ece9bd7e28d088b319ddcd7b470b055f5b55cbe2b6",
+                "result": "unsat",
+                "role": "preservation",
+                "smt2": "; benchmark generated from python API\n(set-info :status unknown)\n(declare-fun amount () Int)\n(assert\n (>= amount 0))\n(assert\n (<= amount 1000000))\n(assert\n (let ((?x27 (+ amount 5)))\n(and (distinct ?x27 ?x27) true)))\n(check-sat)\n",
+                "solver": "z3",
+                "solver_version": "4.15.4"
+              },
+              "method": "bounded_integer_smt",
+              "status": "PROVED"
+            },
+            {
+              "assumptions": [
+                "Exact mathematical integers and Booleans; no floats or machine overflow.",
+                "Only the documented pure, acyclic AST fragment is modeled; no mutable state, aliasing, reflection, external calls or nondeterminism.",
+                "The AST-to-SMT translation and the installed Z3 solver are trusted; verification reruns the solver, not a proof-trace checker.",
+                "Only the named function's return value on the declared input domain is observed; timing and resource use are excluded."
+              ],
+              "counterexamples": [],
+              "evidence": {
+                "contract_id": "receipt_stable",
+                "domain": {
+                  "amount": {
+                    "max": 1000000,
+                    "min": 0,
+                    "type": "int"
+                  }
+                },
+                "query_sha256": "10b9b651c9ab7859d545ebacab9298d19d8185596c2e46d60da71bbae82b8ea1",
+                "result": "unsat",
+                "role": "preservation",
+                "smt2": "; benchmark generated from python API\n(set-info :status unknown)\n(declare-fun amount () Int)\n(assert\n (>= amount 0))\n(assert\n (<= amount 1000000))\n(assert\n (and (distinct amount amount) true))\n(check-sat)\n",
+                "solver": "z3",
+                "solver_version": "4.15.4"
+              },
+              "method": "bounded_integer_smt",
+              "status": "PROVED"
+            }
+          ]
+        },
+        "method": "declared_protected_observations",
+        "status": "PROVED"
+      },
+      "specification_bound": true,
+      "structural": {
+        "assumptions": [
+          "UTF-8 text artifacts and stable extracted unit identities; renamed/removed units are outside this certificate schema.",
+          "A byte-preservation proof is not a behavioral-equivalence proof."
+        ],
+        "counterexamples": [],
+        "evidence": {
+          "actual_changed_units": [
+            "price"
+          ],
+          "errors": [],
+          "protected_bytes": 87,
+          "protected_span_count": 2
+        },
+        "method": "exact_span_reconstruction",
+        "status": "PROVED"
+      },
+      "target": {
+        "assumptions": [
+          "Exact mathematical integers and Booleans; no floats or machine overflow.",
+          "Only the documented pure, acyclic AST fragment is modeled; no mutable state, aliasing, reflection, external calls or nondeterminism.",
+          "Only the named function's return value on the declared input domain is observed; timing and resource use are excluded.",
+          "The AST-to-SMT translation and the installed Z3 solver are trusted; verification reruns the solver, not a proof-trace checker."
+        ],
+        "counterexamples": [],
+        "evidence": {
+          "contract_count": 1,
+          "results": [
+            {
+              "assumptions": [
+                "Exact mathematical integers and Booleans; no floats or machine overflow.",
+                "Only the documented pure, acyclic AST fragment is modeled; no mutable state, aliasing, reflection, external calls or nondeterminism.",
+                "The AST-to-SMT translation and the installed Z3 solver are trusted; verification reruns the solver, not a proof-trace checker.",
+                "Only the named function's return value on the declared input domain is observed; timing and resource use are excluded."
+              ],
+              "counterexamples": [],
+              "evidence": {
+                "contract_id": "price_extended",
+                "domain": {
+                  "amount": {
+                    "max": 1000000,
+                    "min": 0,
+                    "type": "int"
+                  },
+                  "fee": {
+                    "max": 10000,
+                    "min": 0,
+                    "type": "int"
+                  }
+                },
+                "query_sha256": "c0a5b4708d4bfc6d8e2a155469da69eec691777f693eedeb60a74b77ed7c1333",
+                "result": "unsat",
+                "role": "target",
+                "smt2": "; benchmark generated from python API\n(set-info :status unknown)\n(declare-fun amount () Int)\n(declare-fun fee () Int)\n(assert\n (>= amount 0))\n(assert\n (<= amount 1000000))\n(assert\n (>= fee 0))\n(assert\n (<= fee 10000))\n(assert\n (let (($x17 (and (= (+ amount fee) (+ amount fee)))))\n(not $x17)))\n(check-sat)\n",
+                "solver": "z3",
+                "solver_version": "4.15.4"
+              },
+              "method": "bounded_integer_smt",
+              "status": "PROVED"
+            }
+          ]
+        },
+        "method": "declared_target_behavior",
+        "status": "PROVED"
+      }
+    },
+    "warnings": [
+      "External finite model overrides conservative dependencies; guarantees are conditional on those declared repair obligations."
+    ]
+  }
+}

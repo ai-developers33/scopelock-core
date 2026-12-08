@@ -1,0 +1,24 @@
+{
+  "evidence_kind": "oracle_audit_only",
+  "timing_sensitive_programs": [
+    "canitedit_47",
+    "canitedit_55",
+    "canitedit_60"
+  ],
+  "dependency_missing_programs": {
+    "canitedit_78": "vllm"
+  },
+  "structurally_eligible_programs": 74,
+  "candidate_nontiming_runtime_subset_programs": 70,
+  "selection_status": "proposed; not a frozen model-evaluation protocol",
+  "no_model_results_used_in_eligibility": true,
+  "current_complete_serial_control_file": "final_7d13654/canitedit.jsonl",
+  "parallel_reference_control_variation": {
+    "gold_pass_range": [
+      103,
+      104
+    ],
+    "runs": 2
+  },
+  "note": "Original upstream tests are preserved. Timing-sensitive assertions are not silently removed or changed."
+}

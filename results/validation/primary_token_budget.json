@@ -1,0 +1,1522 @@
+{
+  "config_sha256": "24c7c9097708a7f6120dee851b8717fb76b6d467117189eb9379a096cde46781",
+  "evidence_kind": "tokenizer_preflight_only",
+  "limitation": "Reference input lengths do not guarantee that edited output fits; caps and budget failures are logged during inference.",
+  "model_outputs_used": false,
+  "model_weights_loaded": false,
+  "models": [
+    {
+      "context_budget": 8192,
+      "model": {
+        "id": "Qwen/Qwen2.5-Coder-7B-Instruct",
+        "name": "qwen7b",
+        "revision": "c03e6d358207e414f1eca0bb1891e29f1db0e242",
+        "tokenizer_revision": "c03e6d358207e414f1eca0bb1891e29f1db0e242"
+      },
+      "over_context_count": 0,
+      "rows": [
+        {
+          "full_input_plus_cap": 1542,
+          "largest_hole_input_plus_cap": 1507,
+          "maximum_within_context": true,
+          "task_id": "canitedit_1_descriptive",
+          "units_longer_than_cap": []
+        },
+        {
+          "full_input_plus_cap": 1300,
+          "largest_hole_input_plus_cap": 727,
+          "maximum_within_context": true,
+          "task_id": "canitedit_2_descriptive",
+          "units_longer_than_cap": []
+        },
+        {
+          "full_input_plus_cap": 1180,
+          "largest_hole_input_plus_cap": 313,
+          "maximum_within_context": true,
+          "task_id": "canitedit_3_descriptive",
+          "units_longer_than_cap": []
+        },
+        {
+          "full_input_plus_cap": 1241,
+          "largest_hole_input_plus_cap": 598,
+          "maximum_within_context": true,
+          "task_id": "canitedit_4_descriptive",
+          "units_longer_than_cap": []
+        },
+        {
+          "full_input_plus_cap": 1325,
+          "largest_hole_input_plus_cap": 609,
+          "maximum_within_context": true,
+          "task_id": "canitedit_6_descriptive",
+          "units_longer_than_cap": []
+        },
+        {
+          "full_input_plus_cap": 1272,
+          "largest_hole_input_plus_cap": 633,
+          "maximum_within_context": true,
+          "task_id": "canitedit_9_descriptive",
+          "units_longer_than_cap": []
+        },
+        {
+          "full_input_plus_cap": 1188,
+          "largest_hole_input_plus_cap": 389,
+          "maximum_within_context": true,
+          "task_id": "canitedit_10_descriptive",
+          "units_longer_than_cap": []
+        },
+        {
+          "full_input_plus_cap": 1249,
+          "largest_hole_input_plus_cap": 456,
+          "maximum_within_context": true,
+          "task_id": "canitedit_11_descriptive",
+          "units_longer_than_cap": []
+        },
+        {
+          "full_input_plus_cap": 1301,
+          "largest_hole_input_plus_cap": 551,
+          "maximum_within_context": true,
+          "task_id": "canitedit_12_descriptive",
+          "units_longer_than_cap": []
+        },
+        {
+          "full_input_plus_cap": 1834,
+          "largest_hole_input_plus_cap": 2146,
+          "maximum_within_context": true,
+          "task_id": "canitedit_13_descriptive",
+          "units_longer_than_cap": []
+        },
+        {
+          "full_input_plus_cap": 1334,
+          "largest_hole_input_plus_cap": 879,
+          "maximum_within_context": true,
+          "task_id": "canitedit_14_descriptive",
+          "units_longer_than_cap": []
+        },
+        {
+          "full_input_plus_cap": 1354,
+          "largest_hole_input_plus_cap": 806,
+          "maximum_within_context": true,
+          "task_id": "canitedit_15_descriptive",
+          "units_longer_than_cap": []
+        },
+        {
+          "full_input_plus_cap": 1352,
+          "largest_hole_input_plus_cap": 892,
+          "maximum_within_context": true,
+          "task_id": "canitedit_17_descriptive",
+          "units_longer_than_cap": []
+        },
+        {
+          "full_input_plus_cap": 1483,
+          "largest_hole_input_plus_cap": 805,
+          "maximum_within_context": true,
+          "task_id": "canitedit_18_descriptive",
+          "units_longer_than_cap": []
+        },
+        {
+          "full_input_plus_cap": 1703,
+          "largest_hole_input_plus_cap": 2125,
+          "maximum_within_context": true,
+          "task_id": "canitedit_23_descriptive",
+          "units_longer_than_cap": []
+        },
+        {
+          "full_input_plus_cap": 1489,
+          "largest_hole_input_plus_cap": 949,
+          "maximum_within_context": true,
+          "task_id": "canitedit_24_descriptive",
+          "units_longer_than_cap": []
+        },
+        {
+          "full_input_plus_cap": 1753,
+          "largest_hole_input_plus_cap": 1480,
+          "maximum_within_context": true,
+          "task_id": "canitedit_25_descriptive",
+          "units_longer_than_cap": []
+        },
+        {
+          "full_input_plus_cap": 1187,
+          "largest_hole_input_plus_cap": 341,
+          "maximum_within_context": true,
+          "task_id": "canitedit_26_descriptive",
+          "units_longer_than_cap": []
+        },
+        {
+          "full_input_plus_cap": 1739,
+          "largest_hole_input_plus_cap": 1061,
+          "maximum_within_context": true,
+          "task_id": "canitedit_29_descriptive",
+          "units_longer_than_cap": []
+        },
+        {
+          "full_input_plus_cap": 1257,
+          "largest_hole_input_plus_cap": 604,
+          "maximum_within_context": true,
+          "task_id": "canitedit_30_descriptive",
+          "units_longer_than_cap": []
+        },
+        {
+          "full_input_plus_cap": 1647,
+          "largest_hole_input_plus_cap": 1185,
+          "maximum_within_context": true,
+          "task_id": "canitedit_31_descriptive",
+          "units_longer_than_cap": []
+        },
+        {
+          "full_input_plus_cap": 1804,
+          "largest_hole_input_plus_cap": 1099,
+          "maximum_within_context": true,
+          "task_id": "canitedit_33_descriptive",
+          "units_longer_than_cap": []
+        },
+        {
+          "full_input_plus_cap": 1429,
+          "largest_hole_input_plus_cap": 769,
+          "maximum_within_context": true,
+          "task_id": "canitedit_35_descriptive",
+          "units_longer_than_cap": []
+        },
+        {
+          "full_input_plus_cap": 1512,
+          "largest_hole_input_plus_cap": 817,
+          "maximum_within_context": true,
+          "task_id": "canitedit_37_descriptive",
+          "units_longer_than_cap": []
+        },
+        {
+          "full_input_plus_cap": 2387,
+          "largest_hole_input_plus_cap": 1783,
+          "maximum_within_context": true,
+          "task_id": "canitedit_44_descriptive",
+          "units_longer_than_cap": []
+        },
+        {
+          "full_input_plus_cap": 1359,
+          "largest_hole_input_plus_cap": 899,
+          "maximum_within_context": true,
+          "task_id": "canitedit_45_descriptive",
+          "units_longer_than_cap": []
+        },
+        {
+          "full_input_plus_cap": 1315,
+          "largest_hole_input_plus_cap": 759,
+          "maximum_within_context": true,
+          "task_id": "canitedit_46_descriptive",
+          "units_longer_than_cap": []
+        },
+        {
+          "full_input_plus_cap": 1216,
+          "largest_hole_input_plus_cap": 512,
+          "maximum_within_context": true,
+          "task_id": "canitedit_49_descriptive",
+          "units_longer_than_cap": []
+        },
+        {
+          "full_input_plus_cap": 1424,
+          "largest_hole_input_plus_cap": 1076,
+          "maximum_within_context": true,
+          "task_id": "canitedit_51_descriptive",
+          "units_longer_than_cap": []
+        },
+        {
+          "full_input_plus_cap": 1390,
+          "largest_hole_input_plus_cap": 1028,
+          "maximum_within_context": true,
+          "task_id": "canitedit_52_descriptive",
+          "units_longer_than_cap": []
+        },
+        {
+          "full_input_plus_cap": 4126,
+          "largest_hole_input_plus_cap": 5528,
+          "maximum_within_context": true,
+          "task_id": "canitedit_53_descriptive",
+          "units_longer_than_cap": []
+        },
+        {
+          "full_input_plus_cap": 1846,
+          "largest_hole_input_plus_cap": 1550,
+          "maximum_within_context": true,
+          "task_id": "canitedit_58_descriptive",
+          "units_longer_than_cap": []
+        },
+        {
+          "full_input_plus_cap": 1339,
+          "largest_hole_input_plus_cap": 576,
+          "maximum_within_context": true,
+          "task_id": "canitedit_59_descriptive",
+          "units_longer_than_cap": []
+        },
+        {
+          "full_input_plus_cap": 1362,
+          "largest_hole_input_plus_cap": 684,
+          "maximum_within_context": true,
+          "task_id": "canitedit_63_descriptive",
+          "units_longer_than_cap": []
+        },
+        {
+          "full_input_plus_cap": 1559,
+          "largest_hole_input_plus_cap": 1412,
+          "maximum_within_context": true,
+          "task_id": "canitedit_65_descriptive",
+          "units_longer_than_cap": []
+        },
+        {
+          "full_input_plus_cap": 1241,
+          "largest_hole_input_plus_cap": 583,
+          "maximum_within_context": true,
+          "task_id": "canitedit_70_descriptive",
+          "units_longer_than_cap": []
+        },
+        {
+          "full_input_plus_cap": 1164,
+          "largest_hole_input_plus_cap": 300,
+          "maximum_within_context": true,
+          "task_id": "canitedit_71_descriptive",
+          "units_longer_than_cap": []
+        },
+        {
+          "full_input_plus_cap": 1239,
+          "largest_hole_input_plus_cap": 482,
+          "maximum_within_context": true,
+          "task_id": "canitedit_72_descriptive",
+          "units_longer_than_cap": []
+        },
+        {
+          "full_input_plus_cap": 1362,
+          "largest_hole_input_plus_cap": 701,
+          "maximum_within_context": true,
+          "task_id": "canitedit_73_descriptive",
+          "units_longer_than_cap": []
+        },
+        {
+          "full_input_plus_cap": 1336,
+          "largest_hole_input_plus_cap": 614,
+          "maximum_within_context": true,
+          "task_id": "canitedit_76_descriptive",
+          "units_longer_than_cap": []
+        },
+        {
+          "full_input_plus_cap": 1316,
+          "largest_hole_input_plus_cap": 662,
+          "maximum_within_context": true,
+          "task_id": "canitedit_77_descriptive",
+          "units_longer_than_cap": []
+        },
+        {
+          "full_input_plus_cap": 1413,
+          "largest_hole_input_plus_cap": 751,
+          "maximum_within_context": true,
+          "task_id": "canitedit_79_descriptive",
+          "units_longer_than_cap": []
+        },
+        {
+          "full_input_plus_cap": 1418,
+          "largest_hole_input_plus_cap": 1066,
+          "maximum_within_context": true,
+          "task_id": "canitedit_80_descriptive",
+          "units_longer_than_cap": []
+        },
+        {
+          "full_input_plus_cap": 1335,
+          "largest_hole_input_plus_cap": 812,
+          "maximum_within_context": true,
+          "task_id": "canitedit_81_descriptive",
+          "units_longer_than_cap": []
+        },
+        {
+          "full_input_plus_cap": 2610,
+          "largest_hole_input_plus_cap": 3485,
+          "maximum_within_context": true,
+          "task_id": "canitedit_85_descriptive",
+          "units_longer_than_cap": []
+        },
+        {
+          "full_input_plus_cap": 1396,
+          "largest_hole_input_plus_cap": 1097,
+          "maximum_within_context": true,
+          "task_id": "canitedit_86_descriptive",
+          "units_longer_than_cap": []
+        },
+        {
+          "full_input_plus_cap": 1325,
+          "largest_hole_input_plus_cap": 849,
+          "maximum_within_context": true,
+          "task_id": "canitedit_87_descriptive",
+          "units_longer_than_cap": []
+        },
+        {
+          "full_input_plus_cap": 1380,
+          "largest_hole_input_plus_cap": 968,
+          "maximum_within_context": true,
+          "task_id": "canitedit_88_descriptive",
+          "units_longer_than_cap": []
+        },
+        {
+          "full_input_plus_cap": 1180,
+          "largest_hole_input_plus_cap": 331,
+          "maximum_within_context": true,
+          "task_id": "canitedit_89_descriptive",
+          "units_longer_than_cap": []
+        },
+        {
+          "full_input_plus_cap": 1237,
+          "largest_hole_input_plus_cap": 427,
+          "maximum_within_context": true,
+          "task_id": "canitedit_90_descriptive",
+          "units_longer_than_cap": []
+        },
+        {
+          "full_input_plus_cap": 1187,
+          "largest_hole_input_plus_cap": 335,
+          "maximum_within_context": true,
+          "task_id": "canitedit_91_descriptive",
+          "units_longer_than_cap": []
+        },
+        {
+          "full_input_plus_cap": 1200,
+          "largest_hole_input_plus_cap": 432,
+          "maximum_within_context": true,
+          "task_id": "canitedit_92_descriptive",
+          "units_longer_than_cap": []
+        },
+        {
+          "full_input_plus_cap": 1447,
+          "largest_hole_input_plus_cap": 1188,
+          "maximum_within_context": true,
+          "task_id": "canitedit_95_descriptive",
+          "units_longer_than_cap": []
+        },
+        {
+          "full_input_plus_cap": 1601,
+          "largest_hole_input_plus_cap": 1794,
+          "maximum_within_context": true,
+          "task_id": "canitedit_96_descriptive",
+          "units_longer_than_cap": []
+        },
+        {
+          "full_input_plus_cap": 2642,
+          "largest_hole_input_plus_cap": 3432,
+          "maximum_within_context": true,
+          "task_id": "canitedit_97_descriptive",
+          "units_longer_than_cap": []
+        },
+        {
+          "full_input_plus_cap": 1421,
+          "largest_hole_input_plus_cap": 1067,
+          "maximum_within_context": true,
+          "task_id": "canitedit_99_descriptive",
+          "units_longer_than_cap": []
+        },
+        {
+          "full_input_plus_cap": 1405,
+          "largest_hole_input_plus_cap": 798,
+          "maximum_within_context": true,
+          "task_id": "canitedit_100_descriptive",
+          "units_longer_than_cap": []
+        },
+        {
+          "full_input_plus_cap": 1477,
+          "largest_hole_input_plus_cap": 1247,
+          "maximum_within_context": true,
+          "task_id": "canitedit_101_descriptive",
+          "units_longer_than_cap": []
+        },
+        {
+          "full_input_plus_cap": 1390,
+          "largest_hole_input_plus_cap": 867,
+          "maximum_within_context": true,
+          "task_id": "canitedit_103_descriptive",
+          "units_longer_than_cap": []
+        },
+        {
+          "full_input_plus_cap": 1666,
+          "largest_hole_input_plus_cap": 1191,
+          "maximum_within_context": true,
+          "task_id": "canitedit_104_descriptive",
+          "units_longer_than_cap": []
+        },
+        {
+          "full_input_plus_cap": 2644,
+          "largest_hole_input_plus_cap": 3492,
+          "maximum_within_context": true,
+          "task_id": "canitedit_105_descriptive",
+          "units_longer_than_cap": []
+        },
+        {
+          "full_input_plus_cap": 1582,
+          "largest_hole_input_plus_cap": 1728,
+          "maximum_within_context": true,
+          "task_id": "canitedit_106_descriptive",
+          "units_longer_than_cap": []
+        },
+        {
+          "full_input_plus_cap": 1315,
+          "largest_hole_input_plus_cap": 763,
+          "maximum_within_context": true,
+          "task_id": "canitedit_107_descriptive",
+          "units_longer_than_cap": []
+        },
+        {
+          "full_input_plus_cap": 1698,
+          "largest_hole_input_plus_cap": 2031,
+          "maximum_within_context": true,
+          "task_id": "canitedit_110_descriptive",
+          "units_longer_than_cap": []
+        },
+        {
+          "full_input_plus_cap": 2415,
+          "largest_hole_input_plus_cap": 3038,
+          "maximum_within_context": true,
+          "task_id": "canitedit_112_descriptive",
+          "units_longer_than_cap": []
+        },
+        {
+          "full_input_plus_cap": 2618,
+          "largest_hole_input_plus_cap": 2045,
+          "maximum_within_context": true,
+          "task_id": "canitedit_114_descriptive",
+          "units_longer_than_cap": []
+        },
+        {
+          "full_input_plus_cap": 1337,
+          "largest_hole_input_plus_cap": 497,
+          "maximum_within_context": true,
+          "task_id": "canitedit_115_descriptive",
+          "units_longer_than_cap": []
+        },
+        {
+          "full_input_plus_cap": 1512,
+          "largest_hole_input_plus_cap": 1434,
+          "maximum_within_context": true,
+          "task_id": "canitedit_117_descriptive",
+          "units_longer_than_cap": []
+        },
+        {
+          "full_input_plus_cap": 1340,
+          "largest_hole_input_plus_cap": 792,
+          "maximum_within_context": true,
+          "task_id": "canitedit_119_descriptive",
+          "units_longer_than_cap": []
+        },
+        {
+          "full_input_plus_cap": 1658,
+          "largest_hole_input_plus_cap": 1096,
+          "maximum_within_context": true,
+          "task_id": "canitedit_120_descriptive",
+          "units_longer_than_cap": []
+        }
+      ],
+      "tasks": 70,
+      "units_longer_than_cap_count": 0
+    },
+    {
+      "context_budget": 8192,
+      "model": {
+        "id": "deepseek-ai/deepseek-coder-6.7b-instruct",
+        "name": "deepseek7b",
+        "revision": "e5d64addd26a6a1db0f9b863abf6ee3141936807",
+        "tokenizer_revision": "e5d64addd26a6a1db0f9b863abf6ee3141936807"
+      },
+      "over_context_count": 0,
+      "rows": [
+        {
+          "full_input_plus_cap": 1665,
+          "largest_hole_input_plus_cap": 1791,
+          "maximum_within_context": true,
+          "task_id": "canitedit_1_descriptive",
+          "units_longer_than_cap": []
+        },
+        {
+          "full_input_plus_cap": 1390,
+          "largest_hole_input_plus_cap": 909,
+          "maximum_within_context": true,
+          "task_id": "canitedit_2_descriptive",
+          "units_longer_than_cap": []
+        },
+        {
+          "full_input_plus_cap": 1246,
+          "largest_hole_input_plus_cap": 389,
+          "maximum_within_context": true,
+          "task_id": "canitedit_3_descriptive",
+          "units_longer_than_cap": []
+        },
+        {
+          "full_input_plus_cap": 1350,
+          "largest_hole_input_plus_cap": 844,
+          "maximum_within_context": true,
+          "task_id": "canitedit_4_descriptive",
+          "units_longer_than_cap": []
+        },
+        {
+          "full_input_plus_cap": 1432,
+          "largest_hole_input_plus_cap": 775,
+          "maximum_within_context": true,
+          "task_id": "canitedit_6_descriptive",
+          "units_longer_than_cap": []
+        },
+        {
+          "full_input_plus_cap": 1375,
+          "largest_hole_input_plus_cap": 846,
+          "maximum_within_context": true,
+          "task_id": "canitedit_9_descriptive",
+          "units_longer_than_cap": []
+        },
+        {
+          "full_input_plus_cap": 1264,
+          "largest_hole_input_plus_cap": 526,
+          "maximum_within_context": true,
+          "task_id": "canitedit_10_descriptive",
+          "units_longer_than_cap": []
+        },
+        {
+          "full_input_plus_cap": 1327,
+          "largest_hole_input_plus_cap": 568,
+          "maximum_within_context": true,
+          "task_id": "canitedit_11_descriptive",
+          "units_longer_than_cap": []
+        },
+        {
+          "full_input_plus_cap": 1415,
+          "largest_hole_input_plus_cap": 738,
+          "maximum_within_context": true,
+          "task_id": "canitedit_12_descriptive",
+          "units_longer_than_cap": []
+        },
+        {
+          "full_input_plus_cap": 2282,
+          "largest_hole_input_plus_cap": 2718,
+          "maximum_within_context": true,
+          "task_id": "canitedit_13_descriptive",
+          "units_longer_than_cap": []
+        },
+        {
+          "full_input_plus_cap": 1475,
+          "largest_hole_input_plus_cap": 1238,
+          "maximum_within_context": true,
+          "task_id": "canitedit_14_descriptive",
+          "units_longer_than_cap": []
+        },
+        {
+          "full_input_plus_cap": 1470,
+          "largest_hole_input_plus_cap": 1037,
+          "maximum_within_context": true,
+          "task_id": "canitedit_15_descriptive",
+          "units_longer_than_cap": []
+        },
+        {
+          "full_input_plus_cap": 1479,
+          "largest_hole_input_plus_cap": 1190,
+          "maximum_within_context": true,
+          "task_id": "canitedit_17_descriptive",
+          "units_longer_than_cap": []
+        },
+        {
+          "full_input_plus_cap": 1658,
+          "largest_hole_input_plus_cap": 1098,
+          "maximum_within_context": true,
+          "task_id": "canitedit_18_descriptive",
+          "units_longer_than_cap": []
+        },
+        {
+          "full_input_plus_cap": 2270,
+          "largest_hole_input_plus_cap": 2980,
+          "maximum_within_context": true,
+          "task_id": "canitedit_23_descriptive",
+          "units_longer_than_cap": []
+        },
+        {
+          "full_input_plus_cap": 1702,
+          "largest_hole_input_plus_cap": 1345,
+          "maximum_within_context": true,
+          "task_id": "canitedit_24_descriptive",
+          "units_longer_than_cap": []
+        },
+        {
+          "full_input_plus_cap": 2197,
+          "largest_hole_input_plus_cap": 1894,
+          "maximum_within_context": true,
+          "task_id": "canitedit_25_descriptive",
+          "units_longer_than_cap": []
+        },
+        {
+          "full_input_plus_cap": 1270,
+          "largest_hole_input_plus_cap": 468,
+          "maximum_within_context": true,
+          "task_id": "canitedit_26_descriptive",
+          "units_longer_than_cap": []
+        },
+        {
+          "full_input_plus_cap": 2366,
+          "largest_hole_input_plus_cap": 1490,
+          "maximum_within_context": true,
+          "task_id": "canitedit_29_descriptive",
+          "units_longer_than_cap": []
+        },
+        {
+          "full_input_plus_cap": 1348,
+          "largest_hole_input_plus_cap": 784,
+          "maximum_within_context": true,
+          "task_id": "canitedit_30_descriptive",
+          "units_longer_than_cap": []
+        },
+        {
+          "full_input_plus_cap": 1959,
+          "largest_hole_input_plus_cap": 1554,
+          "maximum_within_context": true,
+          "task_id": "canitedit_31_descriptive",
+          "units_longer_than_cap": []
+        },
+        {
+          "full_input_plus_cap": 2454,
+          "largest_hole_input_plus_cap": 1537,
+          "maximum_within_context": true,
+          "task_id": "canitedit_33_descriptive",
+          "units_longer_than_cap": []
+        },
+        {
+          "full_input_plus_cap": 1541,
+          "largest_hole_input_plus_cap": 951,
+          "maximum_within_context": true,
+          "task_id": "canitedit_35_descriptive",
+          "units_longer_than_cap": []
+        },
+        {
+          "full_input_plus_cap": 1650,
+          "largest_hole_input_plus_cap": 1025,
+          "maximum_within_context": true,
+          "task_id": "canitedit_37_descriptive",
+          "units_longer_than_cap": []
+        },
+        {
+          "full_input_plus_cap": 3278,
+          "largest_hole_input_plus_cap": 2444,
+          "maximum_within_context": true,
+          "task_id": "canitedit_44_descriptive",
+          "units_longer_than_cap": []
+        },
+        {
+          "full_input_plus_cap": 1481,
+          "largest_hole_input_plus_cap": 1140,
+          "maximum_within_context": true,
+          "task_id": "canitedit_45_descriptive",
+          "units_longer_than_cap": []
+        },
+        {
+          "full_input_plus_cap": 1433,
+          "largest_hole_input_plus_cap": 985,
+          "maximum_within_context": true,
+          "task_id": "canitedit_46_descriptive",
+          "units_longer_than_cap": []
+        },
+        {
+          "full_input_plus_cap": 1285,
+          "largest_hole_input_plus_cap": 617,
+          "maximum_within_context": true,
+          "task_id": "canitedit_49_descriptive",
+          "units_longer_than_cap": []
+        },
+        {
+          "full_input_plus_cap": 1580,
+          "largest_hole_input_plus_cap": 1468,
+          "maximum_within_context": true,
+          "task_id": "canitedit_51_descriptive",
+          "units_longer_than_cap": []
+        },
+        {
+          "full_input_plus_cap": 1498,
+          "largest_hole_input_plus_cap": 1268,
+          "maximum_within_context": true,
+          "task_id": "canitedit_52_descriptive",
+          "units_longer_than_cap": []
+        },
+        {
+          "full_input_plus_cap": 5180,
+          "largest_hole_input_plus_cap": 6960,
+          "maximum_within_context": true,
+          "task_id": "canitedit_53_descriptive",
+          "units_longer_than_cap": []
+        },
+        {
+          "full_input_plus_cap": 2297,
+          "largest_hole_input_plus_cap": 1929,
+          "maximum_within_context": true,
+          "task_id": "canitedit_58_descriptive",
+          "units_longer_than_cap": []
+        },
+        {
+          "full_input_plus_cap": 1463,
+          "largest_hole_input_plus_cap": 751,
+          "maximum_within_context": true,
+          "task_id": "canitedit_59_descriptive",
+          "units_longer_than_cap": []
+        },
+        {
+          "full_input_plus_cap": 1482,
+          "largest_hole_input_plus_cap": 870,
+          "maximum_within_context": true,
+          "task_id": "canitedit_63_descriptive",
+          "units_longer_than_cap": []
+        },
+        {
+          "full_input_plus_cap": 1721,
+          "largest_hole_input_plus_cap": 1809,
+          "maximum_within_context": true,
+          "task_id": "canitedit_65_descriptive",
+          "units_longer_than_cap": []
+        },
+        {
+          "full_input_plus_cap": 1323,
+          "largest_hole_input_plus_cap": 744,
+          "maximum_within_context": true,
+          "task_id": "canitedit_70_descriptive",
+          "units_longer_than_cap": []
+        },
+        {
+          "full_input_plus_cap": 1229,
+          "largest_hole_input_plus_cap": 374,
+          "maximum_within_context": true,
+          "task_id": "canitedit_71_descriptive",
+          "units_longer_than_cap": []
+        },
+        {
+          "full_input_plus_cap": 1333,
+          "largest_hole_input_plus_cap": 664,
+          "maximum_within_context": true,
+          "task_id": "canitedit_72_descriptive",
+          "units_longer_than_cap": []
+        },
+        {
+          "full_input_plus_cap": 1460,
+          "largest_hole_input_plus_cap": 868,
+          "maximum_within_context": true,
+          "task_id": "canitedit_73_descriptive",
+          "units_longer_than_cap": []
+        },
+        {
+          "full_input_plus_cap": 1456,
+          "largest_hole_input_plus_cap": 801,
+          "maximum_within_context": true,
+          "task_id": "canitedit_76_descriptive",
+          "units_longer_than_cap": []
+        },
+        {
+          "full_input_plus_cap": 1440,
+          "largest_hole_input_plus_cap": 869,
+          "maximum_within_context": true,
+          "task_id": "canitedit_77_descriptive",
+          "units_longer_than_cap": []
+        },
+        {
+          "full_input_plus_cap": 1529,
+          "largest_hole_input_plus_cap": 925,
+          "maximum_within_context": true,
+          "task_id": "canitedit_79_descriptive",
+          "units_longer_than_cap": []
+        },
+        {
+          "full_input_plus_cap": 1553,
+          "largest_hole_input_plus_cap": 1390,
+          "maximum_within_context": true,
+          "task_id": "canitedit_80_descriptive",
+          "units_longer_than_cap": []
+        },
+        {
+          "full_input_plus_cap": 1439,
+          "largest_hole_input_plus_cap": 1035,
+          "maximum_within_context": true,
+          "task_id": "canitedit_81_descriptive",
+          "units_longer_than_cap": []
+        },
+        {
+          "full_input_plus_cap": 3236,
+          "largest_hole_input_plus_cap": 4334,
+          "maximum_within_context": true,
+          "task_id": "canitedit_85_descriptive",
+          "units_longer_than_cap": []
+        },
+        {
+          "full_input_plus_cap": 1534,
+          "largest_hole_input_plus_cap": 1444,
+          "maximum_within_context": true,
+          "task_id": "canitedit_86_descriptive",
+          "units_longer_than_cap": []
+        },
+        {
+          "full_input_plus_cap": 1448,
+          "largest_hole_input_plus_cap": 1141,
+          "maximum_within_context": true,
+          "task_id": "canitedit_87_descriptive",
+          "units_longer_than_cap": []
+        },
+        {
+          "full_input_plus_cap": 1513,
+          "largest_hole_input_plus_cap": 1262,
+          "maximum_within_context": true,
+          "task_id": "canitedit_88_descriptive",
+          "units_longer_than_cap": []
+        },
+        {
+          "full_input_plus_cap": 1252,
+          "largest_hole_input_plus_cap": 423,
+          "maximum_within_context": true,
+          "task_id": "canitedit_89_descriptive",
+          "units_longer_than_cap": []
+        },
+        {
+          "full_input_plus_cap": 1310,
+          "largest_hole_input_plus_cap": 532,
+          "maximum_within_context": true,
+          "task_id": "canitedit_90_descriptive",
+          "units_longer_than_cap": []
+        },
+        {
+          "full_input_plus_cap": 1249,
+          "largest_hole_input_plus_cap": 406,
+          "maximum_within_context": true,
+          "task_id": "canitedit_91_descriptive",
+          "units_longer_than_cap": []
+        },
+        {
+          "full_input_plus_cap": 1258,
+          "largest_hole_input_plus_cap": 503,
+          "maximum_within_context": true,
+          "task_id": "canitedit_92_descriptive",
+          "units_longer_than_cap": []
+        },
+        {
+          "full_input_plus_cap": 1618,
+          "largest_hole_input_plus_cap": 1628,
+          "maximum_within_context": true,
+          "task_id": "canitedit_95_descriptive",
+          "units_longer_than_cap": []
+        },
+        {
+          "full_input_plus_cap": 1910,
+          "largest_hole_input_plus_cap": 2458,
+          "maximum_within_context": true,
+          "task_id": "canitedit_96_descriptive",
+          "units_longer_than_cap": []
+        },
+        {
+          "full_input_plus_cap": 3241,
+          "largest_hole_input_plus_cap": 4226,
+          "maximum_within_context": true,
+          "task_id": "canitedit_97_descriptive",
+          "units_longer_than_cap": []
+        },
+        {
+          "full_input_plus_cap": 1581,
+          "largest_hole_input_plus_cap": 1463,
+          "maximum_within_context": true,
+          "task_id": "canitedit_99_descriptive",
+          "units_longer_than_cap": []
+        },
+        {
+          "full_input_plus_cap": 1565,
+          "largest_hole_input_plus_cap": 1077,
+          "maximum_within_context": true,
+          "task_id": "canitedit_100_descriptive",
+          "units_longer_than_cap": []
+        },
+        {
+          "full_input_plus_cap": 1613,
+          "largest_hole_input_plus_cap": 1571,
+          "maximum_within_context": true,
+          "task_id": "canitedit_101_descriptive",
+          "units_longer_than_cap": []
+        },
+        {
+          "full_input_plus_cap": 1507,
+          "largest_hole_input_plus_cap": 1112,
+          "maximum_within_context": true,
+          "task_id": "canitedit_103_descriptive",
+          "units_longer_than_cap": []
+        },
+        {
+          "full_input_plus_cap": 1999,
+          "largest_hole_input_plus_cap": 1498,
+          "maximum_within_context": true,
+          "task_id": "canitedit_104_descriptive",
+          "units_longer_than_cap": []
+        },
+        {
+          "full_input_plus_cap": 3564,
+          "largest_hole_input_plus_cap": 4747,
+          "maximum_within_context": true,
+          "task_id": "canitedit_105_descriptive",
+          "units_longer_than_cap": []
+        },
+        {
+          "full_input_plus_cap": 1727,
+          "largest_hole_input_plus_cap": 2089,
+          "maximum_within_context": true,
+          "task_id": "canitedit_106_descriptive",
+          "units_longer_than_cap": []
+        },
+        {
+          "full_input_plus_cap": 1428,
+          "largest_hole_input_plus_cap": 1000,
+          "maximum_within_context": true,
+          "task_id": "canitedit_107_descriptive",
+          "units_longer_than_cap": []
+        },
+        {
+          "full_input_plus_cap": 1974,
+          "largest_hole_input_plus_cap": 2534,
+          "maximum_within_context": true,
+          "task_id": "canitedit_110_descriptive",
+          "units_longer_than_cap": []
+        },
+        {
+          "full_input_plus_cap": 2845,
+          "largest_hole_input_plus_cap": 3598,
+          "maximum_within_context": true,
+          "task_id": "canitedit_112_descriptive",
+          "units_longer_than_cap": []
+        },
+        {
+          "full_input_plus_cap": 3283,
+          "largest_hole_input_plus_cap": 2592,
+          "maximum_within_context": true,
+          "task_id": "canitedit_114_descriptive",
+          "units_longer_than_cap": []
+        },
+        {
+          "full_input_plus_cap": 1459,
+          "largest_hole_input_plus_cap": 656,
+          "maximum_within_context": true,
+          "task_id": "canitedit_115_descriptive",
+          "units_longer_than_cap": []
+        },
+        {
+          "full_input_plus_cap": 1665,
+          "largest_hole_input_plus_cap": 1820,
+          "maximum_within_context": true,
+          "task_id": "canitedit_117_descriptive",
+          "units_longer_than_cap": []
+        },
+        {
+          "full_input_plus_cap": 1444,
+          "largest_hole_input_plus_cap": 1006,
+          "maximum_within_context": true,
+          "task_id": "canitedit_119_descriptive",
+          "units_longer_than_cap": []
+        },
+        {
+          "full_input_plus_cap": 1857,
+          "largest_hole_input_plus_cap": 1423,
+          "maximum_within_context": true,
+          "task_id": "canitedit_120_descriptive",
+          "units_longer_than_cap": []
+        }
+      ],
+      "tasks": 70,
+      "units_longer_than_cap_count": 0
+    },
+    {
+      "context_budget": 8192,
+      "model": {
+        "id": "Qwen/Qwen2.5-Coder-3B-Instruct",
+        "name": "qwen3b",
+        "revision": "488639f1ff808d1d3d0ba301aef8c11461451ec5",
+        "tokenizer_revision": "488639f1ff808d1d3d0ba301aef8c11461451ec5"
+      },
+      "over_context_count": 0,
+      "rows": [
+        {
+          "full_input_plus_cap": 1542,
+          "largest_hole_input_plus_cap": 1507,
+          "maximum_within_context": true,
+          "task_id": "canitedit_1_descriptive",
+          "units_longer_than_cap": []
+        },
+        {
+          "full_input_plus_cap": 1300,
+          "largest_hole_input_plus_cap": 727,
+          "maximum_within_context": true,
+          "task_id": "canitedit_2_descriptive",
+          "units_longer_than_cap": []
+        },
+        {
+          "full_input_plus_cap": 1180,
+          "largest_hole_input_plus_cap": 313,
+          "maximum_within_context": true,
+          "task_id": "canitedit_3_descriptive",
+          "units_longer_than_cap": []
+        },
+        {
+          "full_input_plus_cap": 1241,
+          "largest_hole_input_plus_cap": 598,
+          "maximum_within_context": true,
+          "task_id": "canitedit_4_descriptive",
+          "units_longer_than_cap": []
+        },
+        {
+          "full_input_plus_cap": 1325,
+          "largest_hole_input_plus_cap": 609,
+          "maximum_within_context": true,
+          "task_id": "canitedit_6_descriptive",
+          "units_longer_than_cap": []
+        },
+        {
+          "full_input_plus_cap": 1272,
+          "largest_hole_input_plus_cap": 633,
+          "maximum_within_context": true,
+          "task_id": "canitedit_9_descriptive",
+          "units_longer_than_cap": []
+        },
+        {
+          "full_input_plus_cap": 1188,
+          "largest_hole_input_plus_cap": 389,
+          "maximum_within_context": true,
+          "task_id": "canitedit_10_descriptive",
+          "units_longer_than_cap": []
+        },
+        {
+          "full_input_plus_cap": 1249,
+          "largest_hole_input_plus_cap": 456,
+          "maximum_within_context": true,
+          "task_id": "canitedit_11_descriptive",
+          "units_longer_than_cap": []
+        },
+        {
+          "full_input_plus_cap": 1301,
+          "largest_hole_input_plus_cap": 551,
+          "maximum_within_context": true,
+          "task_id": "canitedit_12_descriptive",
+          "units_longer_than_cap": []
+        },
+        {
+          "full_input_plus_cap": 1834,
+          "largest_hole_input_plus_cap": 2146,
+          "maximum_within_context": true,
+          "task_id": "canitedit_13_descriptive",
+          "units_longer_than_cap": []
+        },
+        {
+          "full_input_plus_cap": 1334,
+          "largest_hole_input_plus_cap": 879,
+          "maximum_within_context": true,
+          "task_id": "canitedit_14_descriptive",
+          "units_longer_than_cap": []
+        },
+        {
+          "full_input_plus_cap": 1354,
+          "largest_hole_input_plus_cap": 806,
+          "maximum_within_context": true,
+          "task_id": "canitedit_15_descriptive",
+          "units_longer_than_cap": []
+        },
+        {
+          "full_input_plus_cap": 1352,
+          "largest_hole_input_plus_cap": 892,
+          "maximum_within_context": true,
+          "task_id": "canitedit_17_descriptive",
+          "units_longer_than_cap": []
+        },
+        {
+          "full_input_plus_cap": 1483,
+          "largest_hole_input_plus_cap": 805,
+          "maximum_within_context": true,
+          "task_id": "canitedit_18_descriptive",
+          "units_longer_than_cap": []
+        },
+        {
+          "full_input_plus_cap": 1703,
+          "largest_hole_input_plus_cap": 2125,
+          "maximum_within_context": true,
+          "task_id": "canitedit_23_descriptive",
+          "units_longer_than_cap": []
+        },
+        {
+          "full_input_plus_cap": 1489,
+          "largest_hole_input_plus_cap": 949,
+          "maximum_within_context": true,
+          "task_id": "canitedit_24_descriptive",
+          "units_longer_than_cap": []
+        },
+        {
+          "full_input_plus_cap": 1753,
+          "largest_hole_input_plus_cap": 1480,
+          "maximum_within_context": true,
+          "task_id": "canitedit_25_descriptive",
+          "units_longer_than_cap": []
+        },
+        {
+          "full_input_plus_cap": 1187,
+          "largest_hole_input_plus_cap": 341,
+          "maximum_within_context": true,
+          "task_id": "canitedit_26_descriptive",
+          "units_longer_than_cap": []
+        },
+        {
+          "full_input_plus_cap": 1739,
+          "largest_hole_input_plus_cap": 1061,
+          "maximum_within_context": true,
+          "task_id": "canitedit_29_descriptive",
+          "units_longer_than_cap": []
+        },
+        {
+          "full_input_plus_cap": 1257,
+          "largest_hole_input_plus_cap": 604,
+          "maximum_within_context": true,
+          "task_id": "canitedit_30_descriptive",
+          "units_longer_than_cap": []
+        },
+        {
+          "full_input_plus_cap": 1647,
+          "largest_hole_input_plus_cap": 1185,
+          "maximum_within_context": true,
+          "task_id": "canitedit_31_descriptive",
+          "units_longer_than_cap": []
+        },
+        {
+          "full_input_plus_cap": 1804,
+          "largest_hole_input_plus_cap": 1099,
+          "maximum_within_context": true,
+          "task_id": "canitedit_33_descriptive",
+          "units_longer_than_cap": []
+        },
+        {
+          "full_input_plus_cap": 1429,
+          "largest_hole_input_plus_cap": 769,
+          "maximum_within_context": true,
+          "task_id": "canitedit_35_descriptive",
+          "units_longer_than_cap": []
+        },
+        {
+          "full_input_plus_cap": 1512,
+          "largest_hole_input_plus_cap": 817,
+          "maximum_within_context": true,
+          "task_id": "canitedit_37_descriptive",
+          "units_longer_than_cap": []
+        },
+        {
+          "full_input_plus_cap": 2387,
+          "largest_hole_input_plus_cap": 1783,
+          "maximum_within_context": true,
+          "task_id": "canitedit_44_descriptive",
+          "units_longer_than_cap": []
+        },
+        {
+          "full_input_plus_cap": 1359,
+          "largest_hole_input_plus_cap": 899,
+          "maximum_within_context": true,
+          "task_id": "canitedit_45_descriptive",
+          "units_longer_than_cap": []
+        },
+        {
+          "full_input_plus_cap": 1315,
+          "largest_hole_input_plus_cap": 759,
+          "maximum_within_context": true,
+          "task_id": "canitedit_46_descriptive",
+          "units_longer_than_cap": []
+        },
+        {
+          "full_input_plus_cap": 1216,
+          "largest_hole_input_plus_cap": 512,
+          "maximum_within_context": true,
+          "task_id": "canitedit_49_descriptive",
+          "units_longer_than_cap": []
+        },
+        {
+          "full_input_plus_cap": 1424,
+          "largest_hole_input_plus_cap": 1076,
+          "maximum_within_context": true,
+          "task_id": "canitedit_51_descriptive",
+          "units_longer_than_cap": []
+        },
+        {
+          "full_input_plus_cap": 1390,
+          "largest_hole_input_plus_cap": 1028,
+          "maximum_within_context": true,
+          "task_id": "canitedit_52_descriptive",
+          "units_longer_than_cap": []
+        },
+        {
+          "full_input_plus_cap": 4126,
+          "largest_hole_input_plus_cap": 5528,
+          "maximum_within_context": true,
+          "task_id": "canitedit_53_descriptive",
+          "units_longer_than_cap": []
+        },
+        {
+          "full_input_plus_cap": 1846,
+          "largest_hole_input_plus_cap": 1550,
+          "maximum_within_context": true,
+          "task_id": "canitedit_58_descriptive",
+          "units_longer_than_cap": []
+        },
+        {
+          "full_input_plus_cap": 1339,
+          "largest_hole_input_plus_cap": 576,
+          "maximum_within_context": true,
+          "task_id": "canitedit_59_descriptive",
+          "units_longer_than_cap": []
+        },
+        {
+          "full_input_plus_cap": 1362,
+          "largest_hole_input_plus_cap": 684,
+          "maximum_within_context": true,
+          "task_id": "canitedit_63_descriptive",
+          "units_longer_than_cap": []
+        },
+        {
+          "full_input_plus_cap": 1559,
+          "largest_hole_input_plus_cap": 1412,
+          "maximum_within_context": true,
+          "task_id": "canitedit_65_descriptive",
+          "units_longer_than_cap": []
+        },
+        {
+          "full_input_plus_cap": 1241,
+          "largest_hole_input_plus_cap": 583,
+          "maximum_within_context": true,
+          "task_id": "canitedit_70_descriptive",
+          "units_longer_than_cap": []
+        },
+        {
+          "full_input_plus_cap": 1164,
+          "largest_hole_input_plus_cap": 300,
+          "maximum_within_context": true,
+          "task_id": "canitedit_71_descriptive",
+          "units_longer_than_cap": []
+        },
+        {
+          "full_input_plus_cap": 1239,
+          "largest_hole_input_plus_cap": 482,
+          "maximum_within_context": true,
+          "task_id": "canitedit_72_descriptive",
+          "units_longer_than_cap": []
+        },
+        {
+          "full_input_plus_cap": 1362,
+          "largest_hole_input_plus_cap": 701,
+          "maximum_within_context": true,
+          "task_id": "canitedit_73_descriptive",
+          "units_longer_than_cap": []
+        },
+        {
+          "full_input_plus_cap": 1336,
+          "largest_hole_input_plus_cap": 614,
+          "maximum_within_context": true,
+          "task_id": "canitedit_76_descriptive",
+          "units_longer_than_cap": []
+        },
+        {
+          "full_input_plus_cap": 1316,
+          "largest_hole_input_plus_cap": 662,
+          "maximum_within_context": true,
+          "task_id": "canitedit_77_descriptive",
+          "units_longer_than_cap": []
+        },
+        {
+          "full_input_plus_cap": 1413,
+          "largest_hole_input_plus_cap": 751,
+          "maximum_within_context": true,
+          "task_id": "canitedit_79_descriptive",
+          "units_longer_than_cap": []
+        },
+        {
+          "full_input_plus_cap": 1418,
+          "largest_hole_input_plus_cap": 1066,
+          "maximum_within_context": true,
+          "task_id": "canitedit_80_descriptive",
+          "units_longer_than_cap": []
+        },
+        {
+          "full_input_plus_cap": 1335,
+          "largest_hole_input_plus_cap": 812,
+          "maximum_within_context": true,
+          "task_id": "canitedit_81_descriptive",
+          "units_longer_than_cap": []
+        },
+        {
+          "full_input_plus_cap": 2610,
+          "largest_hole_input_plus_cap": 3485,
+          "maximum_within_context": true,
+          "task_id": "canitedit_85_descriptive",
+          "units_longer_than_cap": []
+        },
+        {
+          "full_input_plus_cap": 1396,
+          "largest_hole_input_plus_cap": 1097,
+          "maximum_within_context": true,
+          "task_id": "canitedit_86_descriptive",
+          "units_longer_than_cap": []
+        },
+        {
+          "full_input_plus_cap": 1325,
+          "largest_hole_input_plus_cap": 849,
+          "maximum_within_context": true,
+          "task_id": "canitedit_87_descriptive",
+          "units_longer_than_cap": []
+        },
+        {
+          "full_input_plus_cap": 1380,
+          "largest_hole_input_plus_cap": 968,
+          "maximum_within_context": true,
+          "task_id": "canitedit_88_descriptive",
+          "units_longer_than_cap": []
+        },
+        {
+          "full_input_plus_cap": 1180,
+          "largest_hole_input_plus_cap": 331,
+          "maximum_within_context": true,
+          "task_id": "canitedit_89_descriptive",
+          "units_longer_than_cap": []
+        },
+        {
+          "full_input_plus_cap": 1237,
+          "largest_hole_input_plus_cap": 427,
+          "maximum_within_context": true,
+          "task_id": "canitedit_90_descriptive",
+          "units_longer_than_cap": []
+        },
+        {
+          "full_input_plus_cap": 1187,
+          "largest_hole_input_plus_cap": 335,
+          "maximum_within_context": true,
+          "task_id": "canitedit_91_descriptive",
+          "units_longer_than_cap": []
+        },
+        {
+          "full_input_plus_cap": 1200,
+          "largest_hole_input_plus_cap": 432,
+          "maximum_within_context": true,
+          "task_id": "canitedit_92_descriptive",
+          "units_longer_than_cap": []
+        },
+        {
+          "full_input_plus_cap": 1447,
+          "largest_hole_input_plus_cap": 1188,
+          "maximum_within_context": true,
+          "task_id": "canitedit_95_descriptive",
+          "units_longer_than_cap": []
+        },
+        {
+          "full_input_plus_cap": 1601,
+          "largest_hole_input_plus_cap": 1794,
+          "maximum_within_context": true,
+          "task_id": "canitedit_96_descriptive",
+          "units_longer_than_cap": []
+        },
+        {
+          "full_input_plus_cap": 2642,
+          "largest_hole_input_plus_cap": 3432,
+          "maximum_within_context": true,
+          "task_id": "canitedit_97_descriptive",
+          "units_longer_than_cap": []
+        },
+        {
+          "full_input_plus_cap": 1421,
+          "largest_hole_input_plus_cap": 1067,
+          "maximum_within_context": true,
+          "task_id": "canitedit_99_descriptive",
+          "units_longer_than_cap": []
+        },
+        {
+          "full_input_plus_cap": 1405,
+          "largest_hole_input_plus_cap": 798,
+          "maximum_within_context": true,
+          "task_id": "canitedit_100_descriptive",
+          "units_longer_than_cap": []
+        },
+        {
+          "full_input_plus_cap": 1477,
+          "largest_hole_input_plus_cap": 1247,
+          "maximum_within_context": true,
+          "task_id": "canitedit_101_descriptive",
+          "units_longer_than_cap": []
+        },
+        {
+          "full_input_plus_cap": 1390,
+          "largest_hole_input_plus_cap": 867,
+          "maximum_within_context": true,
+          "task_id": "canitedit_103_descriptive",
+          "units_longer_than_cap": []
+        },
+        {
+          "full_input_plus_cap": 1666,
+          "largest_hole_input_plus_cap": 1191,
+          "maximum_within_context": true,
+          "task_id": "canitedit_104_descriptive",
+          "units_longer_than_cap": []
+        },
+        {
+          "full_input_plus_cap": 2644,
+          "largest_hole_input_plus_cap": 3492,
+          "maximum_within_context": true,
+          "task_id": "canitedit_105_descriptive",
+          "units_longer_than_cap": []
+        },
+        {
+          "full_input_plus_cap": 1582,
+          "largest_hole_input_plus_cap": 1728,
+          "maximum_within_context": true,
+          "task_id": "canitedit_106_descriptive",
+          "units_longer_than_cap": []
+        },
+        {
+          "full_input_plus_cap": 1315,
+          "largest_hole_input_plus_cap": 763,
+          "maximum_within_context": true,
+          "task_id": "canitedit_107_descriptive",
+          "units_longer_than_cap": []
+        },
+        {
+          "full_input_plus_cap": 1698,
+          "largest_hole_input_plus_cap": 2031,
+          "maximum_within_context": true,
+          "task_id": "canitedit_110_descriptive",
+          "units_longer_than_cap": []
+        },
+        {
+          "full_input_plus_cap": 2415,
+          "largest_hole_input_plus_cap": 3038,
+          "maximum_within_context": true,
+          "task_id": "canitedit_112_descriptive",
+          "units_longer_than_cap": []
+        },
+        {
+          "full_input_plus_cap": 2618,
+          "largest_hole_input_plus_cap": 2045,
+          "maximum_within_context": true,
+          "task_id": "canitedit_114_descriptive",
+          "units_longer_than_cap": []
+        },
+        {
+          "full_input_plus_cap": 1337,
+          "largest_hole_input_plus_cap": 497,
+          "maximum_within_context": true,
+          "task_id": "canitedit_115_descriptive",
+          "units_longer_than_cap": []
+        },
+        {
+          "full_input_plus_cap": 1512,
+          "largest_hole_input_plus_cap": 1434,
+          "maximum_within_context": true,
+          "task_id": "canitedit_117_descriptive",
+          "units_longer_than_cap": []
+        },
+        {
+          "full_input_plus_cap": 1340,
+          "largest_hole_input_plus_cap": 792,
+          "maximum_within_context": true,
+          "task_id": "canitedit_119_descriptive",
+          "units_longer_than_cap": []
+        },
+        {
+          "full_input_plus_cap": 1658,
+          "largest_hole_input_plus_cap": 1096,
+          "maximum_within_context": true,
+          "task_id": "canitedit_120_descriptive",
+          "units_longer_than_cap": []
+        }
+      ],
+      "tasks": 70,
+      "units_longer_than_cap_count": 0
+    }
+  ],
+  "tasks_sha256": "57e13a14746d367233934f7b371e4cd229be5576ecc29c28a9f65e4c8c985f68"
+}

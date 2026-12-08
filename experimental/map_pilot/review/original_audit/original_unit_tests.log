@@ -1,0 +1,17 @@
+test_01_zero_english_prompt_regex_and_zero_synthetic_generator_audit (test_scopelock_map.TestScopeLockMAPSuite.test_01_zero_english_prompt_regex_and_zero_synthetic_generator_audit)
+Verify across every .py module in scopelock_map that zero English prompt regexes or synthetic generators exist. ... ok
+test_02_theorem1_first_divergence_subtree_envelope_exactness (test_scopelock_map.TestScopeLockMAPSuite.test_02_theorem1_first_divergence_subtree_envelope_exactness)
+Exhaustively verify Theorem 1 over 500 random non-stationary branching trees of depth L=4, |Sigma|=4. ... ok
+test_03_long_function_single_bug_unlocked_under_unit_prior (test_scopelock_map.TestScopeLockMAPSuite.test_03_long_function_single_bug_unlocked_under_unit_prior)
+Verify a 120-token function with a single buggy token (P_copy=0.02 vs P_fix=0.97) is NEVER wrongly frozen. ... ok
+test_04_oop_class_method_partition_and_append_splicing (test_scopelock_map.TestScopeLockMAPSuite.test_04_oop_class_method_partition_and_append_splicing)
+Verify fine-grained OOP class method partitioning (`CanItEdit` CSVParser style) & byte-exact frozen preservation. ... ok
+test_05_sql_cte_schema_diagnostic_suffix_relaxation (test_scopelock_map.TestScopeLockMAPSuite.test_05_sql_cte_schema_diagnostic_suffix_relaxation)
+Verify SQLite EXPLAIN QUERY PLAN schema diagnostic maps broken column rename back to frozen consumer unit. ... ok
+test_06_aider_patcher_and_emnlp26_fidelity_metrics_and_stats (test_scopelock_map.TestScopeLockMAPSuite.test_06_aider_patcher_and_emnlp26_fidelity_metrics_and_stats)
+Verify Aider SEARCH/REPLACE matcher, EMNLP 2026 Excess Edit Distance E_Lev, and paired McNemar/Wilcoxon/Holm. ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 1.653s
+
+OK

@@ -1,0 +1,31 @@
+{
+  "source_sha256": "e4afb2b47a807cc6d0fa8e1b3090226a879b5943ff50863103673327c95163d4",
+  "template_sha256": "6fdbf457b23ce01e89d68f5b49679bdb08a0e5a3f85bac10ee2e74a75e5f503c",
+  "source_unchanged_during_checks": true,
+  "checks": [
+    {
+      "name": "final_supplied_tests",
+      "returncode": 0
+    },
+    {
+      "name": "final_independent_probes",
+      "returncode": 0
+    }
+  ],
+  "model_weights_loaded": false,
+  "candidate_code_executed": false,
+  "approved_source_sha256": "f4eb580463c785fe027c47692f7dea34e844d0cae6a403c9ddb416054c7bfc6d",
+  "post_suite_change": {
+    "only_changed_file": "scripts/build_notebook.py",
+    "kind": "narrowed_unmeasured_initialization_timing_sentence",
+    "prior_inventory_digest_reconstructed_and_verified": true,
+    "runtime_algorithm_files_unchanged": true
+  },
+  "independent_probes_rerun_on_final_source": {
+    "tests": 16,
+    "failures": 0,
+    "errors": 0,
+    "skips": 0,
+    "source_unchanged_during_checks": true
+  }
+}

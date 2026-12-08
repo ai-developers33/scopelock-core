@@ -1,0 +1,87 @@
+{
+  "schema": "scopelock.real-tokenizer-replay.v1",
+  "evidence_kind": "authored_token_sequence_CPU_mask_replay_no_model_weights_no_LLM_results",
+  "versions": {
+    "torch": "2.9.1+cpu",
+    "transformers": "4.57.3",
+    "xgrammar": "0.2.9",
+    "apache-tvm-ffi": "0.1.16"
+  },
+  "results": [
+    {
+      "name": "qwen7b",
+      "model_id": "Qwen/Qwen2.5-Coder-7B-Instruct",
+      "revision": "c03e6d358207e414f1eca0bb1891e29f1db0e242",
+      "status": "passed",
+      "vocab_size": 152064,
+      "tokenizer_length": 151665,
+      "mask_callbacks": 19,
+      "generated_fixture_token_count": 19,
+      "partial_utf8_states_tested": 1,
+      "changed_header_blocked": {
+        "position": 5,
+        "token_id": 7021
+      },
+      "exact_source_reconstructed": true,
+      "tokenizer_files_sha256": {
+        "tokenizer_config.json": "959e7f1d9a1b7641a6d6ce05ca97b75c7894fcb66cbe5a040406458fb1128ee4",
+        "tokenizer.json": "c0382117ea329cdf097041132f6d735924b697924d6f6fc3945713e96ce87539",
+        "config.json": "c0242402ad6a13b331ea320feea8c7e3776ffb7a4eff0757b9cd667e116d9a28",
+        "vocab.json": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910",
+        "merges.txt": "599bab54075088774b1733fde865d5bd747cbcc7a547c5bc12610e874e26f5e3"
+      },
+      "elapsed_seconds": 62.554850965000014
+    },
+    {
+      "name": "deepseek67b",
+      "model_id": "deepseek-ai/deepseek-coder-6.7b-instruct",
+      "revision": "e5d64addd26a6a1db0f9b863abf6ee3141936807",
+      "status": "passed",
+      "vocab_size": 32256,
+      "tokenizer_length": 32022,
+      "mask_callbacks": 24,
+      "generated_fixture_token_count": 24,
+      "partial_utf8_states_tested": 3,
+      "changed_header_blocked": {
+        "position": 6,
+        "token_id": 88
+      },
+      "exact_source_reconstructed": true,
+      "tokenizer_files_sha256": {
+        "tokenizer_config.json": "775f116ff1130a5b5bfc3cfdb594f9fcb5a5dc61d5a11ba92b2a7c078d66b7b7",
+        "tokenizer.json": "ef48ebdc8546c2d8092349d321f1d162de804a1c8900df2b615c7dc8b02ce141",
+        "config.json": "a3a2ce1a623b367d3799fb0c1e1ba12d5b8fa51a8e7abba14d10dd3739cd73e4"
+      },
+      "elapsed_seconds": 18.554933852999966
+    },
+    {
+      "name": "qwen3b",
+      "model_id": "Qwen/Qwen2.5-Coder-3B-Instruct",
+      "revision": "488639f1ff808d1d3d0ba301aef8c11461451ec5",
+      "status": "passed",
+      "vocab_size": 151936,
+      "tokenizer_length": 151665,
+      "mask_callbacks": 19,
+      "generated_fixture_token_count": 19,
+      "partial_utf8_states_tested": 1,
+      "changed_header_blocked": {
+        "position": 5,
+        "token_id": 7021
+      },
+      "exact_source_reconstructed": true,
+      "tokenizer_files_sha256": {
+        "tokenizer_config.json": "959e7f1d9a1b7641a6d6ce05ca97b75c7894fcb66cbe5a040406458fb1128ee4",
+        "tokenizer.json": "c0382117ea329cdf097041132f6d735924b697924d6f6fc3945713e96ce87539",
+        "config.json": "8f85440a3222d18772e964b1ef0b4b1574a1c5e6260c99aa23fcddd05c28b8ae",
+        "vocab.json": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910",
+        "merges.txt": "599bab54075088774b1733fde865d5bd747cbcc7a547c5bc12610e874e26f5e3"
+      },
+      "elapsed_seconds": 57.42711469100004
+    }
+  ],
+  "files_sha256": {
+    "constrained_decoder.py": "fa1dd9df894f96c9536cb3d5f44873537299e7854db0143db844ce725647b0b9",
+    "dev_decode.py": "241902f83e4ce1fdfdd24fb39419bfcb1aad10328602ac7d3e922047a73d5b77"
+  },
+  "source_unchanged_during_probe": true
+}

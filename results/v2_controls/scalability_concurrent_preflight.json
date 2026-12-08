@@ -1,0 +1,6116 @@
+{
+  "alternative_scaling": [
+    {
+      "certificate": {
+        "activated_obligations": [
+          "choice1",
+          "choice3",
+          "choice5"
+        ],
+        "evidence": {
+          "checked_subsets": 256,
+          "feasible_subsets": 54,
+          "independent_recheck_required": true,
+          "kind": "exhaustive_enumeration",
+          "variable_order": [
+            "seed",
+            "u000",
+            "u001",
+            "u002",
+            "u003",
+            "u004",
+            "u005",
+            "u006"
+          ]
+        },
+        "graph_digest": "",
+        "level": "B",
+        "mandatory_seeds": [
+          "seed"
+        ],
+        "model_digest": "ffa712968bc68c8258e1c5dfdc3ff493ca290619dd7b169919958c2ed8e2c227",
+        "optimization": {
+          "cost": 4,
+          "objective": "units",
+          "tie_break": [
+            "minimum_unit_count",
+            "lexicographic_sorted_unit_ids"
+          ]
+        },
+        "rejected_alternatives": [
+          {
+            "choice_id": "consumer",
+            "missing_required_units": [
+              "u001"
+            ],
+            "obligation_id": "choice1",
+            "permission_feasible": false,
+            "reason": "permission_constraints_unsatisfied",
+            "unlocked_forbidden_units": []
+          },
+          {
+            "choice_id": "consumer",
+            "missing_required_units": [
+              "u003"
+            ],
+            "obligation_id": "choice3",
+            "permission_feasible": false,
+            "reason": "permission_constraints_unsatisfied",
+            "unlocked_forbidden_units": []
+          },
+          {
+            "choice_id": "consumer",
+            "missing_required_units": [
+              "u005"
+            ],
+            "obligation_id": "choice5",
+            "permission_feasible": false,
+            "reason": "permission_constraints_unsatisfied",
+            "unlocked_forbidden_units": []
+          }
+        ],
+        "schema": "scopelock.region.v1",
+        "scope": "finite_permission_model_only; realized_repair_contracts_require_separate_verification",
+        "selected_alternatives": [
+          {
+            "choice_id": "adapter",
+            "contract_ids": [],
+            "forbidden_units": [],
+            "obligation_id": "choice1",
+            "required_units": [
+              "u000"
+            ]
+          },
+          {
+            "choice_id": "adapter",
+            "contract_ids": [],
+            "forbidden_units": [],
+            "obligation_id": "choice3",
+            "required_units": [
+              "u002"
+            ]
+          },
+          {
+            "choice_id": "adapter",
+            "contract_ids": [],
+            "forbidden_units": [],
+            "obligation_id": "choice5",
+            "required_units": [
+              "u004"
+            ]
+          }
+        ],
+        "selected_units": [
+          "seed",
+          "u000",
+          "u002",
+          "u004"
+        ],
+        "status": "CERTIFIED_OPTIMAL",
+        "witness_paths": {
+          "seed": []
+        }
+      },
+      "cost": 4,
+      "model_digest": "ffa712968bc68c8258e1c5dfdc3ff493ca290619dd7b169919958c2ed8e2c227",
+      "optimization_seconds": 0.00045683799908147193,
+      "repair_obligations": 3,
+      "repeat": 0,
+      "status": "CERTIFIED_OPTIMAL",
+      "units": 8,
+      "verification_seconds": 0.0006340420004562475
+    },
+    {
+      "certificate": {
+        "activated_obligations": [
+          "choice1",
+          "choice3",
+          "choice5"
+        ],
+        "evidence": {
+          "checked_subsets": 256,
+          "feasible_subsets": 54,
+          "independent_recheck_required": true,
+          "kind": "exhaustive_enumeration",
+          "variable_order": [
+            "seed",
+            "u000",
+            "u001",
+            "u002",
+            "u003",
+            "u004",
+            "u005",
+            "u006"
+          ]
+        },
+        "graph_digest": "",
+        "level": "B",
+        "mandatory_seeds": [
+          "seed"
+        ],
+        "model_digest": "ffa712968bc68c8258e1c5dfdc3ff493ca290619dd7b169919958c2ed8e2c227",
+        "optimization": {
+          "cost": 4,
+          "objective": "units",
+          "tie_break": [
+            "minimum_unit_count",
+            "lexicographic_sorted_unit_ids"
+          ]
+        },
+        "rejected_alternatives": [
+          {
+            "choice_id": "consumer",
+            "missing_required_units": [
+              "u001"
+            ],
+            "obligation_id": "choice1",
+            "permission_feasible": false,
+            "reason": "permission_constraints_unsatisfied",
+            "unlocked_forbidden_units": []
+          },
+          {
+            "choice_id": "consumer",
+            "missing_required_units": [
+              "u003"
+            ],
+            "obligation_id": "choice3",
+            "permission_feasible": false,
+            "reason": "permission_constraints_unsatisfied",
+            "unlocked_forbidden_units": []
+          },
+          {
+            "choice_id": "consumer",
+            "missing_required_units": [
+              "u005"
+            ],
+            "obligation_id": "choice5",
+            "permission_feasible": false,
+            "reason": "permission_constraints_unsatisfied",
+            "unlocked_forbidden_units": []
+          }
+        ],
+        "schema": "scopelock.region.v1",
+        "scope": "finite_permission_model_only; realized_repair_contracts_require_separate_verification",
+        "selected_alternatives": [
+          {
+            "choice_id": "adapter",
+            "contract_ids": [],
+            "forbidden_units": [],
+            "obligation_id": "choice1",
+            "required_units": [
+              "u000"
+            ]
+          },
+          {
+            "choice_id": "adapter",
+            "contract_ids": [],
+            "forbidden_units": [],
+            "obligation_id": "choice3",
+            "required_units": [
+              "u002"
+            ]
+          },
+          {
+            "choice_id": "adapter",
+            "contract_ids": [],
+            "forbidden_units": [],
+            "obligation_id": "choice5",
+            "required_units": [
+              "u004"
+            ]
+          }
+        ],
+        "selected_units": [
+          "seed",
+          "u000",
+          "u002",
+          "u004"
+        ],
+        "status": "CERTIFIED_OPTIMAL",
+        "witness_paths": {
+          "seed": []
+        }
+      },
+      "cost": 4,
+      "model_digest": "ffa712968bc68c8258e1c5dfdc3ff493ca290619dd7b169919958c2ed8e2c227",
+      "optimization_seconds": 0.0003356220004206989,
+      "repair_obligations": 3,
+      "repeat": 1,
+      "status": "CERTIFIED_OPTIMAL",
+      "units": 8,
+      "verification_seconds": 0.000582812001084676
+    },
+    {
+      "certificate": {
+        "activated_obligations": [
+          "choice1",
+          "choice3",
+          "choice5"
+        ],
+        "evidence": {
+          "checked_subsets": 256,
+          "feasible_subsets": 54,
+          "independent_recheck_required": true,
+          "kind": "exhaustive_enumeration",
+          "variable_order": [
+            "seed",
+            "u000",
+            "u001",
+            "u002",
+            "u003",
+            "u004",
+            "u005",
+            "u006"
+          ]
+        },
+        "graph_digest": "",
+        "level": "B",
+        "mandatory_seeds": [
+          "seed"
+        ],
+        "model_digest": "ffa712968bc68c8258e1c5dfdc3ff493ca290619dd7b169919958c2ed8e2c227",
+        "optimization": {
+          "cost": 4,
+          "objective": "units",
+          "tie_break": [
+            "minimum_unit_count",
+            "lexicographic_sorted_unit_ids"
+          ]
+        },
+        "rejected_alternatives": [
+          {
+            "choice_id": "consumer",
+            "missing_required_units": [
+              "u001"
+            ],
+            "obligation_id": "choice1",
+            "permission_feasible": false,
+            "reason": "permission_constraints_unsatisfied",
+            "unlocked_forbidden_units": []
+          },
+          {
+            "choice_id": "consumer",
+            "missing_required_units": [
+              "u003"
+            ],
+            "obligation_id": "choice3",
+            "permission_feasible": false,
+            "reason": "permission_constraints_unsatisfied",
+            "unlocked_forbidden_units": []
+          },
+          {
+            "choice_id": "consumer",
+            "missing_required_units": [
+              "u005"
+            ],
+            "obligation_id": "choice5",
+            "permission_feasible": false,
+            "reason": "permission_constraints_unsatisfied",
+            "unlocked_forbidden_units": []
+          }
+        ],
+        "schema": "scopelock.region.v1",
+        "scope": "finite_permission_model_only; realized_repair_contracts_require_separate_verification",
+        "selected_alternatives": [
+          {
+            "choice_id": "adapter",
+            "contract_ids": [],
+            "forbidden_units": [],
+            "obligation_id": "choice1",
+            "required_units": [
+              "u000"
+            ]
+          },
+          {
+            "choice_id": "adapter",
+            "contract_ids": [],
+            "forbidden_units": [],
+            "obligation_id": "choice3",
+            "required_units": [
+              "u002"
+            ]
+          },
+          {
+            "choice_id": "adapter",
+            "contract_ids": [],
+            "forbidden_units": [],
+            "obligation_id": "choice5",
+            "required_units": [
+              "u004"
+            ]
+          }
+        ],
+        "selected_units": [
+          "seed",
+          "u000",
+          "u002",
+          "u004"
+        ],
+        "status": "CERTIFIED_OPTIMAL",
+        "witness_paths": {
+          "seed": []
+        }
+      },
+      "cost": 4,
+      "model_digest": "ffa712968bc68c8258e1c5dfdc3ff493ca290619dd7b169919958c2ed8e2c227",
+      "optimization_seconds": 0.00040944899956230074,
+      "repair_obligations": 3,
+      "repeat": 2,
+      "status": "CERTIFIED_OPTIMAL",
+      "units": 8,
+      "verification_seconds": 0.0004941289989801589
+    },
+    {
+      "certificate": {
+        "activated_obligations": [
+          "choice1",
+          "choice3",
+          "choice5",
+          "choice7",
+          "choice9"
+        ],
+        "evidence": {
+          "checked_subsets": 4096,
+          "feasible_subsets": 486,
+          "independent_recheck_required": true,
+          "kind": "exhaustive_enumeration",
+          "variable_order": [
+            "seed",
+            "u000",
+            "u001",
+            "u002",
+            "u003",
+            "u004",
+            "u005",
+            "u006",
+            "u007",
+            "u008",
+            "u009",
+            "u010"
+          ]
+        },
+        "graph_digest": "",
+        "level": "B",
+        "mandatory_seeds": [
+          "seed"
+        ],
+        "model_digest": "43843ee4d46635c77cfce00dbb4734f6a4917f3cd1ea68e91fbf1034a59b6d82",
+        "optimization": {
+          "cost": 6,
+          "objective": "units",
+          "tie_break": [
+            "minimum_unit_count",
+            "lexicographic_sorted_unit_ids"
+          ]
+        },
+        "rejected_alternatives": [
+          {
+            "choice_id": "consumer",
+            "missing_required_units": [
+              "u001"
+            ],
+            "obligation_id": "choice1",
+            "permission_feasible": false,
+            "reason": "permission_constraints_unsatisfied",
+            "unlocked_forbidden_units": []
+          },
+          {
+            "choice_id": "consumer",
+            "missing_required_units": [
+              "u003"
+            ],
+            "obligation_id": "choice3",
+            "permission_feasible": false,
+            "reason": "permission_constraints_unsatisfied",
+            "unlocked_forbidden_units": []
+          },
+          {
+            "choice_id": "consumer",
+            "missing_required_units": [
+              "u005"
+            ],
+            "obligation_id": "choice5",
+            "permission_feasible": false,
+            "reason": "permission_constraints_unsatisfied",
+            "unlocked_forbidden_units": []
+          },
+          {
+            "choice_id": "consumer",
+            "missing_required_units": [
+              "u007"
+            ],
+            "obligation_id": "choice7",
+            "permission_feasible": false,
+            "reason": "permission_constraints_unsatisfied",
+            "unlocked_forbidden_units": []
+          },
+          {
+            "choice_id": "consumer",
+            "missing_required_units": [
+              "u009"
+            ],
+            "obligation_id": "choice9",
+            "permission_feasible": false,
+            "reason": "permission_constraints_unsatisfied",
+            "unlocked_forbidden_units": []
+          }
+        ],
+        "schema": "scopelock.region.v1",
+        "scope": "finite_permission_model_only; realized_repair_contracts_require_separate_verification",
+        "selected_alternatives": [
+          {
+            "choice_id": "adapter",
+            "contract_ids": [],
+            "forbidden_units": [],
+            "obligation_id": "choice1",
+            "required_units": [
+              "u000"
+            ]
+          },
+          {
+            "choice_id": "adapter",
+            "contract_ids": [],
+            "forbidden_units": [],
+            "obligation_id": "choice3",
+            "required_units": [
+              "u002"
+            ]
+          },
+          {
+            "choice_id": "adapter",
+            "contract_ids": [],
+            "forbidden_units": [],
+            "obligation_id": "choice5",
+            "required_units": [
+              "u004"
+            ]
+          },
+          {
+            "choice_id": "adapter",
+            "contract_ids": [],
+            "forbidden_units": [],
+            "obligation_id": "choice7",
+            "required_units": [
+              "u006"
+            ]
+          },
+          {
+            "choice_id": "adapter",
+            "contract_ids": [],
+            "forbidden_units": [],
+            "obligation_id": "choice9",
+            "required_units": [
+              "u008"
+            ]
+          }
+        ],
+        "selected_units": [
+          "seed",
+          "u000",
+          "u002",
+          "u004",
+          "u006",
+          "u008"
+        ],
+        "status": "CERTIFIED_OPTIMAL",
+        "witness_paths": {
+          "seed": []
+        }
+      },
+      "cost": 6,
+      "model_digest": "43843ee4d46635c77cfce00dbb4734f6a4917f3cd1ea68e91fbf1034a59b6d82",
+      "optimization_seconds": 0.004546154999843566,
+      "repair_obligations": 5,
+      "repeat": 0,
+      "status": "CERTIFIED_OPTIMAL",
+      "units": 12,
+      "verification_seconds": 0.008743921000132104
+    },
+    {
+      "certificate": {
+        "activated_obligations": [
+          "choice1",
+          "choice3",
+          "choice5",
+          "choice7",
+          "choice9"
+        ],
+        "evidence": {
+          "checked_subsets": 4096,
+          "feasible_subsets": 486,
+          "independent_recheck_required": true,
+          "kind": "exhaustive_enumeration",
+          "variable_order": [
+            "seed",
+            "u000",
+            "u001",
+            "u002",
+            "u003",
+            "u004",
+            "u005",
+            "u006",
+            "u007",
+            "u008",
+            "u009",
+            "u010"
+          ]
+        },
+        "graph_digest": "",
+        "level": "B",
+        "mandatory_seeds": [
+          "seed"
+        ],
+        "model_digest": "43843ee4d46635c77cfce00dbb4734f6a4917f3cd1ea68e91fbf1034a59b6d82",
+        "optimization": {
+          "cost": 6,
+          "objective": "units",
+          "tie_break": [
+            "minimum_unit_count",
+            "lexicographic_sorted_unit_ids"
+          ]
+        },
+        "rejected_alternatives": [
+          {
+            "choice_id": "consumer",
+            "missing_required_units": [
+              "u001"
+            ],
+            "obligation_id": "choice1",
+            "permission_feasible": false,
+            "reason": "permission_constraints_unsatisfied",
+            "unlocked_forbidden_units": []
+          },
+          {
+            "choice_id": "consumer",
+            "missing_required_units": [
+              "u003"
+            ],
+            "obligation_id": "choice3",
+            "permission_feasible": false,
+            "reason": "permission_constraints_unsatisfied",
+            "unlocked_forbidden_units": []
+          },
+          {
+            "choice_id": "consumer",
+            "missing_required_units": [
+              "u005"
+            ],
+            "obligation_id": "choice5",
+            "permission_feasible": false,
+            "reason": "permission_constraints_unsatisfied",
+            "unlocked_forbidden_units": []
+          },
+          {
+            "choice_id": "consumer",
+            "missing_required_units": [
+              "u007"
+            ],
+            "obligation_id": "choice7",
+            "permission_feasible": false,
+            "reason": "permission_constraints_unsatisfied",
+            "unlocked_forbidden_units": []
+          },
+          {
+            "choice_id": "consumer",
+            "missing_required_units": [
+              "u009"
+            ],
+            "obligation_id": "choice9",
+            "permission_feasible": false,
+            "reason": "permission_constraints_unsatisfied",
+            "unlocked_forbidden_units": []
+          }
+        ],
+        "schema": "scopelock.region.v1",
+        "scope": "finite_permission_model_only; realized_repair_contracts_require_separate_verification",
+        "selected_alternatives": [
+          {
+            "choice_id": "adapter",
+            "contract_ids": [],
+            "forbidden_units": [],
+            "obligation_id": "choice1",
+            "required_units": [
+              "u000"
+            ]
+          },
+          {
+            "choice_id": "adapter",
+            "contract_ids": [],
+            "forbidden_units": [],
+            "obligation_id": "choice3",
+            "required_units": [
+              "u002"
+            ]
+          },
+          {
+            "choice_id": "adapter",
+            "contract_ids": [],
+            "forbidden_units": [],
+            "obligation_id": "choice5",
+            "required_units": [
+              "u004"
+            ]
+          },
+          {
+            "choice_id": "adapter",
+            "contract_ids": [],
+            "forbidden_units": [],
+            "obligation_id": "choice7",
+            "required_units": [
+              "u006"
+            ]
+          },
+          {
+            "choice_id": "adapter",
+            "contract_ids": [],
+            "forbidden_units": [],
+            "obligation_id": "choice9",
+            "required_units": [
+              "u008"
+            ]
+          }
+        ],
+        "selected_units": [
+          "seed",
+          "u000",
+          "u002",
+          "u004",
+          "u006",
+          "u008"
+        ],
+        "status": "CERTIFIED_OPTIMAL",
+        "witness_paths": {
+          "seed": []
+        }
+      },
+      "cost": 6,
+      "model_digest": "43843ee4d46635c77cfce00dbb4734f6a4917f3cd1ea68e91fbf1034a59b6d82",
+      "optimization_seconds": 0.0043263830011710525,
+      "repair_obligations": 5,
+      "repeat": 1,
+      "status": "CERTIFIED_OPTIMAL",
+      "units": 12,
+      "verification_seconds": 0.00988402000075439
+    },
+    {
+      "certificate": {
+        "activated_obligations": [
+          "choice1",
+          "choice3",
+          "choice5",
+          "choice7",
+          "choice9"
+        ],
+        "evidence": {
+          "checked_subsets": 4096,
+          "feasible_subsets": 486,
+          "independent_recheck_required": true,
+          "kind": "exhaustive_enumeration",
+          "variable_order": [
+            "seed",
+            "u000",
+            "u001",
+            "u002",
+            "u003",
+            "u004",
+            "u005",
+            "u006",
+            "u007",
+            "u008",
+            "u009",
+            "u010"
+          ]
+        },
+        "graph_digest": "",
+        "level": "B",
+        "mandatory_seeds": [
+          "seed"
+        ],
+        "model_digest": "43843ee4d46635c77cfce00dbb4734f6a4917f3cd1ea68e91fbf1034a59b6d82",
+        "optimization": {
+          "cost": 6,
+          "objective": "units",
+          "tie_break": [
+            "minimum_unit_count",
+            "lexicographic_sorted_unit_ids"
+          ]
+        },
+        "rejected_alternatives": [
+          {
+            "choice_id": "consumer",
+            "missing_required_units": [
+              "u001"
+            ],
+            "obligation_id": "choice1",
+            "permission_feasible": false,
+            "reason": "permission_constraints_unsatisfied",
+            "unlocked_forbidden_units": []
+          },
+          {
+            "choice_id": "consumer",
+            "missing_required_units": [
+              "u003"
+            ],
+            "obligation_id": "choice3",
+            "permission_feasible": false,
+            "reason": "permission_constraints_unsatisfied",
+            "unlocked_forbidden_units": []
+          },
+          {
+            "choice_id": "consumer",
+            "missing_required_units": [
+              "u005"
+            ],
+            "obligation_id": "choice5",
+            "permission_feasible": false,
+            "reason": "permission_constraints_unsatisfied",
+            "unlocked_forbidden_units": []
+          },
+          {
+            "choice_id": "consumer",
+            "missing_required_units": [
+              "u007"
+            ],
+            "obligation_id": "choice7",
+            "permission_feasible": false,
+            "reason": "permission_constraints_unsatisfied",
+            "unlocked_forbidden_units": []
+          },
+          {
+            "choice_id": "consumer",
+            "missing_required_units": [
+              "u009"
+            ],
+            "obligation_id": "choice9",
+            "permission_feasible": false,
+            "reason": "permission_constraints_unsatisfied",
+            "unlocked_forbidden_units": []
+          }
+        ],
+        "schema": "scopelock.region.v1",
+        "scope": "finite_permission_model_only; realized_repair_contracts_require_separate_verification",
+        "selected_alternatives": [
+          {
+            "choice_id": "adapter",
+            "contract_ids": [],
+            "forbidden_units": [],
+            "obligation_id": "choice1",
+            "required_units": [
+              "u000"
+            ]
+          },
+          {
+            "choice_id": "adapter",
+            "contract_ids": [],
+            "forbidden_units": [],
+            "obligation_id": "choice3",
+            "required_units": [
+              "u002"
+            ]
+          },
+          {
+            "choice_id": "adapter",
+            "contract_ids": [],
+            "forbidden_units": [],
+            "obligation_id": "choice5",
+            "required_units": [
+              "u004"
+            ]
+          },
+          {
+            "choice_id": "adapter",
+            "contract_ids": [],
+            "forbidden_units": [],
+            "obligation_id": "choice7",
+            "required_units": [
+              "u006"
+            ]
+          },
+          {
+            "choice_id": "adapter",
+            "contract_ids": [],
+            "forbidden_units": [],
+            "obligation_id": "choice9",
+            "required_units": [
+              "u008"
+            ]
+          }
+        ],
+        "selected_units": [
+          "seed",
+          "u000",
+          "u002",
+          "u004",
+          "u006",
+          "u008"
+        ],
+        "status": "CERTIFIED_OPTIMAL",
+        "witness_paths": {
+          "seed": []
+        }
+      },
+      "cost": 6,
+      "model_digest": "43843ee4d46635c77cfce00dbb4734f6a4917f3cd1ea68e91fbf1034a59b6d82",
+      "optimization_seconds": 0.004254170999047346,
+      "repair_obligations": 5,
+      "repeat": 2,
+      "status": "CERTIFIED_OPTIMAL",
+      "units": 12,
+      "verification_seconds": 0.009871373000351014
+    },
+    {
+      "certificate": {
+        "activated_obligations": [
+          "choice1",
+          "choice11",
+          "choice13",
+          "choice3",
+          "choice5",
+          "choice7",
+          "choice9"
+        ],
+        "evidence": {
+          "checked_subsets": 65536,
+          "feasible_subsets": 4374,
+          "independent_recheck_required": true,
+          "kind": "exhaustive_enumeration",
+          "variable_order": [
+            "seed",
+            "u000",
+            "u001",
+            "u002",
+            "u003",
+            "u004",
+            "u005",
+            "u006",
+            "u007",
+            "u008",
+            "u009",
+            "u010",
+            "u011",
+            "u012",
+            "u013",
+            "u014"
+          ]
+        },
+        "graph_digest": "",
+        "level": "B",
+        "mandatory_seeds": [
+          "seed"
+        ],
+        "model_digest": "2b8b36744bfb868f224023308863f2938dbc7a688385ca2f7493c72bb259843e",
+        "optimization": {
+          "cost": 8,
+          "objective": "units",
+          "tie_break": [
+            "minimum_unit_count",
+            "lexicographic_sorted_unit_ids"
+          ]
+        },
+        "rejected_alternatives": [
+          {
+            "choice_id": "consumer",
+            "missing_required_units": [
+              "u001"
+            ],
+            "obligation_id": "choice1",
+            "permission_feasible": false,
+            "reason": "permission_constraints_unsatisfied",
+            "unlocked_forbidden_units": []
+          },
+          {
+            "choice_id": "consumer",
+            "missing_required_units": [
+              "u011"
+            ],
+            "obligation_id": "choice11",
+            "permission_feasible": false,
+            "reason": "permission_constraints_unsatisfied",
+            "unlocked_forbidden_units": []
+          },
+          {
+            "choice_id": "consumer",
+            "missing_required_units": [
+              "u013"
+            ],
+            "obligation_id": "choice13",
+            "permission_feasible": false,
+            "reason": "permission_constraints_unsatisfied",
+            "unlocked_forbidden_units": []
+          },
+          {
+            "choice_id": "consumer",
+            "missing_required_units": [
+              "u003"
+            ],
+            "obligation_id": "choice3",
+            "permission_feasible": false,
+            "reason": "permission_constraints_unsatisfied",
+            "unlocked_forbidden_units": []
+          },
+          {
+            "choice_id": "consumer",
+            "missing_required_units": [
+              "u005"
+            ],
+            "obligation_id": "choice5",
+            "permission_feasible": false,
+            "reason": "permission_constraints_unsatisfied",
+            "unlocked_forbidden_units": []
+          },
+          {
+            "choice_id": "consumer",
+            "missing_required_units": [
+              "u007"
+            ],
+            "obligation_id": "choice7",
+            "permission_feasible": false,
+            "reason": "permission_constraints_unsatisfied",
+            "unlocked_forbidden_units": []
+          },
+          {
+            "choice_id": "consumer",
+            "missing_required_units": [
+              "u009"
+            ],
+            "obligation_id": "choice9",
+            "permission_feasible": false,
+            "reason": "permission_constraints_unsatisfied",
+            "unlocked_forbidden_units": []
+          }
+        ],
+        "schema": "scopelock.region.v1",
+        "scope": "finite_permission_model_only; realized_repair_contracts_require_separate_verification",
+        "selected_alternatives": [
+          {
+            "choice_id": "adapter",
+            "contract_ids": [],
+            "forbidden_units": [],
+            "obligation_id": "choice1",
+            "required_units": [
+              "u000"
+            ]
+          },
+          {
+            "choice_id": "adapter",
+            "contract_ids": [],
+            "forbidden_units": [],
+            "obligation_id": "choice11",
+            "required_units": [
+              "u010"
+            ]
+          },
+          {
+            "choice_id": "adapter",
+            "contract_ids": [],
+            "forbidden_units": [],
+            "obligation_id": "choice13",
+            "required_units": [
+              "u012"
+            ]
+          },
+          {
+            "choice_id": "adapter",
+            "contract_ids": [],
+            "forbidden_units": [],
+            "obligation_id": "choice3",
+            "required_units": [
+              "u002"
+            ]
+          },
+          {
+            "choice_id": "adapter",
+            "contract_ids": [],
+            "forbidden_units": [],
+            "obligation_id": "choice5",
+            "required_units": [
+              "u004"
+            ]
+          },
+          {
+            "choice_id": "adapter",
+            "contract_ids": [],
+            "forbidden_units": [],
+            "obligation_id": "choice7",
+            "required_units": [
+              "u006"
+            ]
+          },
+          {
+            "choice_id": "adapter",
+            "contract_ids": [],
+            "forbidden_units": [],
+            "obligation_id": "choice9",
+            "required_units": [
+              "u008"
+            ]
+          }
+        ],
+        "selected_units": [
+          "seed",
+          "u000",
+          "u002",
+          "u004",
+          "u006",
+          "u008",
+          "u010",
+          "u012"
+        ],
+        "status": "CERTIFIED_OPTIMAL",
+        "witness_paths": {
+          "seed": []
+        }
+      },
+      "cost": 8,
+      "model_digest": "2b8b36744bfb868f224023308863f2938dbc7a688385ca2f7493c72bb259843e",
+      "optimization_seconds": 0.07013567999820225,
+      "repair_obligations": 7,
+      "repeat": 0,
+      "status": "CERTIFIED_OPTIMAL",
+      "units": 16,
+      "verification_seconds": 0.15990532800060464
+    },
+    {
+      "certificate": {
+        "activated_obligations": [
+          "choice1",
+          "choice11",
+          "choice13",
+          "choice3",
+          "choice5",
+          "choice7",
+          "choice9"
+        ],
+        "evidence": {
+          "checked_subsets": 65536,
+          "feasible_subsets": 4374,
+          "independent_recheck_required": true,
+          "kind": "exhaustive_enumeration",
+          "variable_order": [
+            "seed",
+            "u000",
+            "u001",
+            "u002",
+            "u003",
+            "u004",
+            "u005",
+            "u006",
+            "u007",
+            "u008",
+            "u009",
+            "u010",
+            "u011",
+            "u012",
+            "u013",
+            "u014"
+          ]
+        },
+        "graph_digest": "",
+        "level": "B",
+        "mandatory_seeds": [
+          "seed"
+        ],
+        "model_digest": "2b8b36744bfb868f224023308863f2938dbc7a688385ca2f7493c72bb259843e",
+        "optimization": {
+          "cost": 8,
+          "objective": "units",
+          "tie_break": [
+            "minimum_unit_count",
+            "lexicographic_sorted_unit_ids"
+          ]
+        },
+        "rejected_alternatives": [
+          {
+            "choice_id": "consumer",
+            "missing_required_units": [
+              "u001"
+            ],
+            "obligation_id": "choice1",
+            "permission_feasible": false,
+            "reason": "permission_constraints_unsatisfied",
+            "unlocked_forbidden_units": []
+          },
+          {
+            "choice_id": "consumer",
+            "missing_required_units": [
+              "u011"
+            ],
+            "obligation_id": "choice11",
+            "permission_feasible": false,
+            "reason": "permission_constraints_unsatisfied",
+            "unlocked_forbidden_units": []
+          },
+          {
+            "choice_id": "consumer",
+            "missing_required_units": [
+              "u013"
+            ],
+            "obligation_id": "choice13",
+            "permission_feasible": false,
+            "reason": "permission_constraints_unsatisfied",
+            "unlocked_forbidden_units": []
+          },
+          {
+            "choice_id": "consumer",
+            "missing_required_units": [
+              "u003"
+            ],
+            "obligation_id": "choice3",
+            "permission_feasible": false,
+            "reason": "permission_constraints_unsatisfied",
+            "unlocked_forbidden_units": []
+          },
+          {
+            "choice_id": "consumer",
+            "missing_required_units": [
+              "u005"
+            ],
+            "obligation_id": "choice5",
+            "permission_feasible": false,
+            "reason": "permission_constraints_unsatisfied",
+            "unlocked_forbidden_units": []
+          },
+          {
+            "choice_id": "consumer",
+            "missing_required_units": [
+              "u007"
+            ],
+            "obligation_id": "choice7",
+            "permission_feasible": false,
+            "reason": "permission_constraints_unsatisfied",
+            "unlocked_forbidden_units": []
+          },
+          {
+            "choice_id": "consumer",
+            "missing_required_units": [
+              "u009"
+            ],
+            "obligation_id": "choice9",
+            "permission_feasible": false,
+            "reason": "permission_constraints_unsatisfied",
+            "unlocked_forbidden_units": []
+          }
+        ],
+        "schema": "scopelock.region.v1",
+        "scope": "finite_permission_model_only; realized_repair_contracts_require_separate_verification",
+        "selected_alternatives": [
+          {
+            "choice_id": "adapter",
+            "contract_ids": [],
+            "forbidden_units": [],
+            "obligation_id": "choice1",
+            "required_units": [
+              "u000"
+            ]
+          },
+          {
+            "choice_id": "adapter",
+            "contract_ids": [],
+            "forbidden_units": [],
+            "obligation_id": "choice11",
+            "required_units": [
+              "u010"
+            ]
+          },
+          {
+            "choice_id": "adapter",
+            "contract_ids": [],
+            "forbidden_units": [],
+            "obligation_id": "choice13",
+            "required_units": [
+              "u012"
+            ]
+          },
+          {
+            "choice_id": "adapter",
+            "contract_ids": [],
+            "forbidden_units": [],
+            "obligation_id": "choice3",
+            "required_units": [
+              "u002"
+            ]
+          },
+          {
+            "choice_id": "adapter",
+            "contract_ids": [],
+            "forbidden_units": [],
+            "obligation_id": "choice5",
+            "required_units": [
+              "u004"
+            ]
+          },
+          {
+            "choice_id": "adapter",
+            "contract_ids": [],
+            "forbidden_units": [],
+            "obligation_id": "choice7",
+            "required_units": [
+              "u006"
+            ]
+          },
+          {
+            "choice_id": "adapter",
+            "contract_ids": [],
+            "forbidden_units": [],
+            "obligation_id": "choice9",
+            "required_units": [
+              "u008"
+            ]
+          }
+        ],
+        "selected_units": [
+          "seed",
+          "u000",
+          "u002",
+          "u004",
+          "u006",
+          "u008",
+          "u010",
+          "u012"
+        ],
+        "status": "CERTIFIED_OPTIMAL",
+        "witness_paths": {
+          "seed": []
+        }
+      },
+      "cost": 8,
+      "model_digest": "2b8b36744bfb868f224023308863f2938dbc7a688385ca2f7493c72bb259843e",
+      "optimization_seconds": 0.07237683600033051,
+      "repair_obligations": 7,
+      "repeat": 1,
+      "status": "CERTIFIED_OPTIMAL",
+      "units": 16,
+      "verification_seconds": 0.1471411189995706
+    },
+    {
+      "certificate": {
+        "activated_obligations": [
+          "choice1",
+          "choice11",
+          "choice13",
+          "choice3",
+          "choice5",
+          "choice7",
+          "choice9"
+        ],
+        "evidence": {
+          "checked_subsets": 65536,
+          "feasible_subsets": 4374,
+          "independent_recheck_required": true,
+          "kind": "exhaustive_enumeration",
+          "variable_order": [
+            "seed",
+            "u000",
+            "u001",
+            "u002",
+            "u003",
+            "u004",
+            "u005",
+            "u006",
+            "u007",
+            "u008",
+            "u009",
+            "u010",
+            "u011",
+            "u012",
+            "u013",
+            "u014"
+          ]
+        },
+        "graph_digest": "",
+        "level": "B",
+        "mandatory_seeds": [
+          "seed"
+        ],
+        "model_digest": "2b8b36744bfb868f224023308863f2938dbc7a688385ca2f7493c72bb259843e",
+        "optimization": {
+          "cost": 8,
+          "objective": "units",
+          "tie_break": [
+            "minimum_unit_count",
+            "lexicographic_sorted_unit_ids"
+          ]
+        },
+        "rejected_alternatives": [
+          {
+            "choice_id": "consumer",
+            "missing_required_units": [
+              "u001"
+            ],
+            "obligation_id": "choice1",
+            "permission_feasible": false,
+            "reason": "permission_constraints_unsatisfied",
+            "unlocked_forbidden_units": []
+          },
+          {
+            "choice_id": "consumer",
+            "missing_required_units": [
+              "u011"
+            ],
+            "obligation_id": "choice11",
+            "permission_feasible": false,
+            "reason": "permission_constraints_unsatisfied",
+            "unlocked_forbidden_units": []
+          },
+          {
+            "choice_id": "consumer",
+            "missing_required_units": [
+              "u013"
+            ],
+            "obligation_id": "choice13",
+            "permission_feasible": false,
+            "reason": "permission_constraints_unsatisfied",
+            "unlocked_forbidden_units": []
+          },
+          {
+            "choice_id": "consumer",
+            "missing_required_units": [
+              "u003"
+            ],
+            "obligation_id": "choice3",
+            "permission_feasible": false,
+            "reason": "permission_constraints_unsatisfied",
+            "unlocked_forbidden_units": []
+          },
+          {
+            "choice_id": "consumer",
+            "missing_required_units": [
+              "u005"
+            ],
+            "obligation_id": "choice5",
+            "permission_feasible": false,
+            "reason": "permission_constraints_unsatisfied",
+            "unlocked_forbidden_units": []
+          },
+          {
+            "choice_id": "consumer",
+            "missing_required_units": [
+              "u007"
+            ],
+            "obligation_id": "choice7",
+            "permission_feasible": false,
+            "reason": "permission_constraints_unsatisfied",
+            "unlocked_forbidden_units": []
+          },
+          {
+            "choice_id": "consumer",
+            "missing_required_units": [
+              "u009"
+            ],
+            "obligation_id": "choice9",
+            "permission_feasible": false,
+            "reason": "permission_constraints_unsatisfied",
+            "unlocked_forbidden_units": []
+          }
+        ],
+        "schema": "scopelock.region.v1",
+        "scope": "finite_permission_model_only; realized_repair_contracts_require_separate_verification",
+        "selected_alternatives": [
+          {
+            "choice_id": "adapter",
+            "contract_ids": [],
+            "forbidden_units": [],
+            "obligation_id": "choice1",
+            "required_units": [
+              "u000"
+            ]
+          },
+          {
+            "choice_id": "adapter",
+            "contract_ids": [],
+            "forbidden_units": [],
+            "obligation_id": "choice11",
+            "required_units": [
+              "u010"
+            ]
+          },
+          {
+            "choice_id": "adapter",
+            "contract_ids": [],
+            "forbidden_units": [],
+            "obligation_id": "choice13",
+            "required_units": [
+              "u012"
+            ]
+          },
+          {
+            "choice_id": "adapter",
+            "contract_ids": [],
+            "forbidden_units": [],
+            "obligation_id": "choice3",
+            "required_units": [
+              "u002"
+            ]
+          },
+          {
+            "choice_id": "adapter",
+            "contract_ids": [],
+            "forbidden_units": [],
+            "obligation_id": "choice5",
+            "required_units": [
+              "u004"
+            ]
+          },
+          {
+            "choice_id": "adapter",
+            "contract_ids": [],
+            "forbidden_units": [],
+            "obligation_id": "choice7",
+            "required_units": [
+              "u006"
+            ]
+          },
+          {
+            "choice_id": "adapter",
+            "contract_ids": [],
+            "forbidden_units": [],
+            "obligation_id": "choice9",
+            "required_units": [
+              "u008"
+            ]
+          }
+        ],
+        "selected_units": [
+          "seed",
+          "u000",
+          "u002",
+          "u004",
+          "u006",
+          "u008",
+          "u010",
+          "u012"
+        ],
+        "status": "CERTIFIED_OPTIMAL",
+        "witness_paths": {
+          "seed": []
+        }
+      },
+      "cost": 8,
+      "model_digest": "2b8b36744bfb868f224023308863f2938dbc7a688385ca2f7493c72bb259843e",
+      "optimization_seconds": 0.06926727600148297,
+      "repair_obligations": 7,
+      "repeat": 2,
+      "status": "CERTIFIED_OPTIMAL",
+      "units": 16,
+      "verification_seconds": 0.15721557000142639
+    },
+    {
+      "certificate": {
+        "activated_obligations": [
+          "choice1",
+          "choice11",
+          "choice13",
+          "choice15",
+          "choice17",
+          "choice19",
+          "choice21",
+          "choice3",
+          "choice5",
+          "choice7",
+          "choice9"
+        ],
+        "evidence": {
+          "independently_checked_optimality_proof": false,
+          "kind": "solver_feasible",
+          "solver": "z3.Optimize",
+          "solver_response": "sat",
+          "solver_version": "4.15.4",
+          "timeout_ms": 5000
+        },
+        "graph_digest": "",
+        "level": "B",
+        "mandatory_seeds": [
+          "seed"
+        ],
+        "model_digest": "1d59c78ff7462ef4cc5bd6703bf581f19d2b64537099328ce8d44e12de06ae04",
+        "optimization": {
+          "cost": 12,
+          "objective": "units",
+          "tie_break": [
+            "minimum_unit_count",
+            "lexicographic_sorted_unit_ids"
+          ]
+        },
+        "rejected_alternatives": [
+          {
+            "choice_id": "consumer",
+            "missing_required_units": [
+              "u001"
+            ],
+            "obligation_id": "choice1",
+            "permission_feasible": false,
+            "reason": "permission_constraints_unsatisfied",
+            "unlocked_forbidden_units": []
+          },
+          {
+            "choice_id": "consumer",
+            "missing_required_units": [
+              "u011"
+            ],
+            "obligation_id": "choice11",
+            "permission_feasible": false,
+            "reason": "permission_constraints_unsatisfied",
+            "unlocked_forbidden_units": []
+          },
+          {
+            "choice_id": "consumer",
+            "missing_required_units": [
+              "u013"
+            ],
+            "obligation_id": "choice13",
+            "permission_feasible": false,
+            "reason": "permission_constraints_unsatisfied",
+            "unlocked_forbidden_units": []
+          },
+          {
+            "choice_id": "consumer",
+            "missing_required_units": [
+              "u015"
+            ],
+            "obligation_id": "choice15",
+            "permission_feasible": false,
+            "reason": "permission_constraints_unsatisfied",
+            "unlocked_forbidden_units": []
+          },
+          {
+            "choice_id": "consumer",
+            "missing_required_units": [
+              "u017"
+            ],
+            "obligation_id": "choice17",
+            "permission_feasible": false,
+            "reason": "permission_constraints_unsatisfied",
+            "unlocked_forbidden_units": []
+          },
+          {
+            "choice_id": "consumer",
+            "missing_required_units": [
+              "u019"
+            ],
+            "obligation_id": "choice19",
+            "permission_feasible": false,
+            "reason": "permission_constraints_unsatisfied",
+            "unlocked_forbidden_units": []
+          },
+          {
+            "choice_id": "consumer",
+            "missing_required_units": [
+              "u021"
+            ],
+            "obligation_id": "choice21",
+            "permission_feasible": false,
+            "reason": "permission_constraints_unsatisfied",
+            "unlocked_forbidden_units": []
+          },
+          {
+            "choice_id": "consumer",
+            "missing_required_units": [
+              "u003"
+            ],
+            "obligation_id": "choice3",
+            "permission_feasible": false,
+            "reason": "permission_constraints_unsatisfied",
+            "unlocked_forbidden_units": []
+          },
+          {
+            "choice_id": "consumer",
+            "missing_required_units": [
+              "u005"
+            ],
+            "obligation_id": "choice5",
+            "permission_feasible": false,
+            "reason": "permission_constraints_unsatisfied",
+            "unlocked_forbidden_units": []
+          },
+          {
+            "choice_id": "consumer",
+            "missing_required_units": [
+              "u007"
+            ],
+            "obligation_id": "choice7",
+            "permission_feasible": false,
+            "reason": "permission_constraints_unsatisfied",
+            "unlocked_forbidden_units": []
+          },
+          {
+            "choice_id": "consumer",
+            "missing_required_units": [
+              "u009"
+            ],
+            "obligation_id": "choice9",
+            "permission_feasible": false,
+            "reason": "permission_constraints_unsatisfied",
+            "unlocked_forbidden_units": []
+          }
+        ],
+        "schema": "scopelock.region.v1",
+        "scope": "finite_permission_model_only; realized_repair_contracts_require_separate_verification",
+        "selected_alternatives": [
+          {
+            "choice_id": "adapter",
+            "contract_ids": [],
+            "forbidden_units": [],
+            "obligation_id": "choice1",
+            "required_units": [
+              "u000"
+            ]
+          },
+          {
+            "choice_id": "adapter",
+            "contract_ids": [],
+            "forbidden_units": [],
+            "obligation_id": "choice11",
+            "required_units": [
+              "u010"
+            ]
+          },
+          {
+            "choice_id": "adapter",
+            "contract_ids": [],
+            "forbidden_units": [],
+            "obligation_id": "choice13",
+            "required_units": [
+              "u012"
+            ]
+          },
+          {
+            "choice_id": "adapter",
+            "contract_ids": [],
+            "forbidden_units": [],
+            "obligation_id": "choice15",
+            "required_units": [
+              "u014"
+            ]
+          },
+          {
+            "choice_id": "adapter",
+            "contract_ids": [],
+            "forbidden_units": [],
+            "obligation_id": "choice17",
+            "required_units": [
+              "u016"
+            ]
+          },
+          {
+            "choice_id": "adapter",
+            "contract_ids": [],
+            "forbidden_units": [],
+            "obligation_id": "choice19",
+            "required_units": [
+              "u018"
+            ]
+          },
+          {
+            "choice_id": "adapter",
+            "contract_ids": [],
+            "forbidden_units": [],
+            "obligation_id": "choice21",
+            "required_units": [
+              "u020"
+            ]
+          },
+          {
+            "choice_id": "adapter",
+            "contract_ids": [],
+            "forbidden_units": [],
+            "obligation_id": "choice3",
+            "required_units": [
+              "u002"
+            ]
+          },
+          {
+            "choice_id": "adapter",
+            "contract_ids": [],
+            "forbidden_units": [],
+            "obligation_id": "choice5",
+            "required_units": [
+              "u004"
+            ]
+          },
+          {
+            "choice_id": "adapter",
+            "contract_ids": [],
+            "forbidden_units": [],
+            "obligation_id": "choice7",
+            "required_units": [
+              "u006"
+            ]
+          },
+          {
+            "choice_id": "adapter",
+            "contract_ids": [],
+            "forbidden_units": [],
+            "obligation_id": "choice9",
+            "required_units": [
+              "u008"
+            ]
+          }
+        ],
+        "selected_units": [
+          "seed",
+          "u000",
+          "u002",
+          "u004",
+          "u006",
+          "u008",
+          "u010",
+          "u012",
+          "u014",
+          "u016",
+          "u018",
+          "u020"
+        ],
+        "status": "FEASIBLE",
+        "witness_paths": {
+          "seed": []
+        }
+      },
+      "cost": 12,
+      "model_digest": "1d59c78ff7462ef4cc5bd6703bf581f19d2b64537099328ce8d44e12de06ae04",
+      "optimization_seconds": 0.03296259600028861,
+      "repair_obligations": 11,
+      "repeat": 0,
+      "status": "FEASIBLE",
+      "units": 24,
+      "verification_seconds": 0.00012587399760377593
+    },
+    {
+      "certificate": {
+        "activated_obligations": [
+          "choice1",
+          "choice11",
+          "choice13",
+          "choice15",
+          "choice17",
+          "choice19",
+          "choice21",
+          "choice3",
+          "choice5",
+          "choice7",
+          "choice9"
+        ],
+        "evidence": {
+          "independently_checked_optimality_proof": false,
+          "kind": "solver_feasible",
+          "solver": "z3.Optimize",
+          "solver_response": "sat",
+          "solver_version": "4.15.4",
+          "timeout_ms": 5000
+        },
+        "graph_digest": "",
+        "level": "B",
+        "mandatory_seeds": [
+          "seed"
+        ],
+        "model_digest": "1d59c78ff7462ef4cc5bd6703bf581f19d2b64537099328ce8d44e12de06ae04",
+        "optimization": {
+          "cost": 12,
+          "objective": "units",
+          "tie_break": [
+            "minimum_unit_count",
+            "lexicographic_sorted_unit_ids"
+          ]
+        },
+        "rejected_alternatives": [
+          {
+            "choice_id": "consumer",
+            "missing_required_units": [
+              "u001"
+            ],
+            "obligation_id": "choice1",
+            "permission_feasible": false,
+            "reason": "permission_constraints_unsatisfied",
+            "unlocked_forbidden_units": []
+          },
+          {
+            "choice_id": "consumer",
+            "missing_required_units": [
+              "u011"
+            ],
+            "obligation_id": "choice11",
+            "permission_feasible": false,
+            "reason": "permission_constraints_unsatisfied",
+            "unlocked_forbidden_units": []
+          },
+          {
+            "choice_id": "consumer",
+            "missing_required_units": [
+              "u013"
+            ],
+            "obligation_id": "choice13",
+            "permission_feasible": false,
+            "reason": "permission_constraints_unsatisfied",
+            "unlocked_forbidden_units": []
+          },
+          {
+            "choice_id": "consumer",
+            "missing_required_units": [
+              "u015"
+            ],
+            "obligation_id": "choice15",
+            "permission_feasible": false,
+            "reason": "permission_constraints_unsatisfied",
+            "unlocked_forbidden_units": []
+          },
+          {
+            "choice_id": "consumer",
+            "missing_required_units": [
+              "u017"
+            ],
+            "obligation_id": "choice17",
+            "permission_feasible": false,
+            "reason": "permission_constraints_unsatisfied",
+            "unlocked_forbidden_units": []
+          },
+          {
+            "choice_id": "consumer",
+            "missing_required_units": [
+              "u019"
+            ],
+            "obligation_id": "choice19",
+            "permission_feasible": false,
+            "reason": "permission_constraints_unsatisfied",
+            "unlocked_forbidden_units": []
+          },
+          {
+            "choice_id": "consumer",
+            "missing_required_units": [
+              "u021"
+            ],
+            "obligation_id": "choice21",
+            "permission_feasible": false,
+            "reason": "permission_constraints_unsatisfied",
+            "unlocked_forbidden_units": []
+          },
+          {
+            "choice_id": "consumer",
+            "missing_required_units": [
+              "u003"
+            ],
+            "obligation_id": "choice3",
+            "permission_feasible": false,
+            "reason": "permission_constraints_unsatisfied",
+            "unlocked_forbidden_units": []
+          },
+          {
+            "choice_id": "consumer",
+            "missing_required_units": [
+              "u005"
+            ],
+            "obligation_id": "choice5",
+            "permission_feasible": false,
+            "reason": "permission_constraints_unsatisfied",
+            "unlocked_forbidden_units": []
+          },
+          {
+            "choice_id": "consumer",
+            "missing_required_units": [
+              "u007"
+            ],
+            "obligation_id": "choice7",
+            "permission_feasible": false,
+            "reason": "permission_constraints_unsatisfied",
+            "unlocked_forbidden_units": []
+          },
+          {
+            "choice_id": "consumer",
+            "missing_required_units": [
+              "u009"
+            ],
+            "obligation_id": "choice9",
+            "permission_feasible": false,
+            "reason": "permission_constraints_unsatisfied",
+            "unlocked_forbidden_units": []
+          }
+        ],
+        "schema": "scopelock.region.v1",
+        "scope": "finite_permission_model_only; realized_repair_contracts_require_separate_verification",
+        "selected_alternatives": [
+          {
+            "choice_id": "adapter",
+            "contract_ids": [],
+            "forbidden_units": [],
+            "obligation_id": "choice1",
+            "required_units": [
+              "u000"
+            ]
+          },
+          {
+            "choice_id": "adapter",
+            "contract_ids": [],
+            "forbidden_units": [],
+            "obligation_id": "choice11",
+            "required_units": [
+              "u010"
+            ]
+          },
+          {
+            "choice_id": "adapter",
+            "contract_ids": [],
+            "forbidden_units": [],
+            "obligation_id": "choice13",
+            "required_units": [
+              "u012"
+            ]
+          },
+          {
+            "choice_id": "adapter",
+            "contract_ids": [],
+            "forbidden_units": [],
+            "obligation_id": "choice15",
+            "required_units": [
+              "u014"
+            ]
+          },
+          {
+            "choice_id": "adapter",
+            "contract_ids": [],
+            "forbidden_units": [],
+            "obligation_id": "choice17",
+            "required_units": [
+              "u016"
+            ]
+          },
+          {
+            "choice_id": "adapter",
+            "contract_ids": [],
+            "forbidden_units": [],
+            "obligation_id": "choice19",
+            "required_units": [
+              "u018"
+            ]
+          },
+          {
+            "choice_id": "adapter",
+            "contract_ids": [],
+            "forbidden_units": [],
+            "obligation_id": "choice21",
+            "required_units": [
+              "u020"
+            ]
+          },
+          {
+            "choice_id": "adapter",
+            "contract_ids": [],
+            "forbidden_units": [],
+            "obligation_id": "choice3",
+            "required_units": [
+              "u002"
+            ]
+          },
+          {
+            "choice_id": "adapter",
+            "contract_ids": [],
+            "forbidden_units": [],
+            "obligation_id": "choice5",
+            "required_units": [
+              "u004"
+            ]
+          },
+          {
+            "choice_id": "adapter",
+            "contract_ids": [],
+            "forbidden_units": [],
+            "obligation_id": "choice7",
+            "required_units": [
+              "u006"
+            ]
+          },
+          {
+            "choice_id": "adapter",
+            "contract_ids": [],
+            "forbidden_units": [],
+            "obligation_id": "choice9",
+            "required_units": [
+              "u008"
+            ]
+          }
+        ],
+        "selected_units": [
+          "seed",
+          "u000",
+          "u002",
+          "u004",
+          "u006",
+          "u008",
+          "u010",
+          "u012",
+          "u014",
+          "u016",
+          "u018",
+          "u020"
+        ],
+        "status": "FEASIBLE",
+        "witness_paths": {
+          "seed": []
+        }
+      },
+      "cost": 12,
+      "model_digest": "1d59c78ff7462ef4cc5bd6703bf581f19d2b64537099328ce8d44e12de06ae04",
+      "optimization_seconds": 0.007586739000544185,
+      "repair_obligations": 11,
+      "repeat": 1,
+      "status": "FEASIBLE",
+      "units": 24,
+      "verification_seconds": 0.00012270700244698673
+    },
+    {
+      "certificate": {
+        "activated_obligations": [
+          "choice1",
+          "choice11",
+          "choice13",
+          "choice15",
+          "choice17",
+          "choice19",
+          "choice21",
+          "choice3",
+          "choice5",
+          "choice7",
+          "choice9"
+        ],
+        "evidence": {
+          "independently_checked_optimality_proof": false,
+          "kind": "solver_feasible",
+          "solver": "z3.Optimize",
+          "solver_response": "sat",
+          "solver_version": "4.15.4",
+          "timeout_ms": 5000
+        },
+        "graph_digest": "",
+        "level": "B",
+        "mandatory_seeds": [
+          "seed"
+        ],
+        "model_digest": "1d59c78ff7462ef4cc5bd6703bf581f19d2b64537099328ce8d44e12de06ae04",
+        "optimization": {
+          "cost": 12,
+          "objective": "units",
+          "tie_break": [
+            "minimum_unit_count",
+            "lexicographic_sorted_unit_ids"
+          ]
+        },
+        "rejected_alternatives": [
+          {
+            "choice_id": "consumer",
+            "missing_required_units": [
+              "u001"
+            ],
+            "obligation_id": "choice1",
+            "permission_feasible": false,
+            "reason": "permission_constraints_unsatisfied",
+            "unlocked_forbidden_units": []
+          },
+          {
+            "choice_id": "consumer",
+            "missing_required_units": [
+              "u011"
+            ],
+            "obligation_id": "choice11",
+            "permission_feasible": false,
+            "reason": "permission_constraints_unsatisfied",
+            "unlocked_forbidden_units": []
+          },
+          {
+            "choice_id": "consumer",
+            "missing_required_units": [
+              "u013"
+            ],
+            "obligation_id": "choice13",
+            "permission_feasible": false,
+            "reason": "permission_constraints_unsatisfied",
+            "unlocked_forbidden_units": []
+          },
+          {
+            "choice_id": "consumer",
+            "missing_required_units": [
+              "u015"
+            ],
+            "obligation_id": "choice15",
+            "permission_feasible": false,
+            "reason": "permission_constraints_unsatisfied",
+            "unlocked_forbidden_units": []
+          },
+          {
+            "choice_id": "consumer",
+            "missing_required_units": [
+              "u017"
+            ],
+            "obligation_id": "choice17",
+            "permission_feasible": false,
+            "reason": "permission_constraints_unsatisfied",
+            "unlocked_forbidden_units": []
+          },
+          {
+            "choice_id": "consumer",
+            "missing_required_units": [
+              "u019"
+            ],
+            "obligation_id": "choice19",
+            "permission_feasible": false,
+            "reason": "permission_constraints_unsatisfied",
+            "unlocked_forbidden_units": []
+          },
+          {
+            "choice_id": "consumer",
+            "missing_required_units": [
+              "u021"
+            ],
+            "obligation_id": "choice21",
+            "permission_feasible": false,
+            "reason": "permission_constraints_unsatisfied",
+            "unlocked_forbidden_units": []
+          },
+          {
+            "choice_id": "consumer",
+            "missing_required_units": [
+              "u003"
+            ],
+            "obligation_id": "choice3",
+            "permission_feasible": false,
+            "reason": "permission_constraints_unsatisfied",
+            "unlocked_forbidden_units": []
+          },
+          {
+            "choice_id": "consumer",
+            "missing_required_units": [
+              "u005"
+            ],
+            "obligation_id": "choice5",
+            "permission_feasible": false,
+            "reason": "permission_constraints_unsatisfied",
+            "unlocked_forbidden_units": []
+          },
+          {
+            "choice_id": "consumer",
+            "missing_required_units": [
+              "u007"
+            ],
+            "obligation_id": "choice7",
+            "permission_feasible": false,
+            "reason": "permission_constraints_unsatisfied",
+            "unlocked_forbidden_units": []
+          },
+          {
+            "choice_id": "consumer",
+            "missing_required_units": [
+              "u009"
+            ],
+            "obligation_id": "choice9",
+            "permission_feasible": false,
+            "reason": "permission_constraints_unsatisfied",
+            "unlocked_forbidden_units": []
+          }
+        ],
+        "schema": "scopelock.region.v1",
+        "scope": "finite_permission_model_only; realized_repair_contracts_require_separate_verification",
+        "selected_alternatives": [
+          {
+            "choice_id": "adapter",
+            "contract_ids": [],
+            "forbidden_units": [],
+            "obligation_id": "choice1",
+            "required_units": [
+              "u000"
+            ]
+          },
+          {
+            "choice_id": "adapter",
+            "contract_ids": [],
+            "forbidden_units": [],
+            "obligation_id": "choice11",
+            "required_units": [
+              "u010"
+            ]
+          },
+          {
+            "choice_id": "adapter",
+            "contract_ids": [],
+            "forbidden_units": [],
+            "obligation_id": "choice13",
+            "required_units": [
+              "u012"
+            ]
+          },
+          {
+            "choice_id": "adapter",
+            "contract_ids": [],
+            "forbidden_units": [],
+            "obligation_id": "choice15",
+            "required_units": [
+              "u014"
+            ]
+          },
+          {
+            "choice_id": "adapter",
+            "contract_ids": [],
+            "forbidden_units": [],
+            "obligation_id": "choice17",
+            "required_units": [
+              "u016"
+            ]
+          },
+          {
+            "choice_id": "adapter",
+            "contract_ids": [],
+            "forbidden_units": [],
+            "obligation_id": "choice19",
+            "required_units": [
+              "u018"
+            ]
+          },
+          {
+            "choice_id": "adapter",
+            "contract_ids": [],
+            "forbidden_units": [],
+            "obligation_id": "choice21",
+            "required_units": [
+              "u020"
+            ]
+          },
+          {
+            "choice_id": "adapter",
+            "contract_ids": [],
+            "forbidden_units": [],
+            "obligation_id": "choice3",
+            "required_units": [
+              "u002"
+            ]
+          },
+          {
+            "choice_id": "adapter",
+            "contract_ids": [],
+            "forbidden_units": [],
+            "obligation_id": "choice5",
+            "required_units": [
+              "u004"
+            ]
+          },
+          {
+            "choice_id": "adapter",
+            "contract_ids": [],
+            "forbidden_units": [],
+            "obligation_id": "choice7",
+            "required_units": [
+              "u006"
+            ]
+          },
+          {
+            "choice_id": "adapter",
+            "contract_ids": [],
+            "forbidden_units": [],
+            "obligation_id": "choice9",
+            "required_units": [
+              "u008"
+            ]
+          }
+        ],
+        "selected_units": [
+          "seed",
+          "u000",
+          "u002",
+          "u004",
+          "u006",
+          "u008",
+          "u010",
+          "u012",
+          "u014",
+          "u016",
+          "u018",
+          "u020"
+        ],
+        "status": "FEASIBLE",
+        "witness_paths": {
+          "seed": []
+        }
+      },
+      "cost": 12,
+      "model_digest": "1d59c78ff7462ef4cc5bd6703bf581f19d2b64537099328ce8d44e12de06ae04",
+      "optimization_seconds": 0.006061983000108739,
+      "repair_obligations": 11,
+      "repeat": 2,
+      "status": "FEASIBLE",
+      "units": 24,
+      "verification_seconds": 0.00011453600018285215
+    },
+    {
+      "certificate": {
+        "activated_obligations": [
+          "choice1",
+          "choice11",
+          "choice13",
+          "choice15",
+          "choice17",
+          "choice19",
+          "choice21",
+          "choice23",
+          "choice25",
+          "choice27",
+          "choice29",
+          "choice3",
+          "choice31",
+          "choice33",
+          "choice35",
+          "choice37",
+          "choice39",
+          "choice41",
+          "choice43",
+          "choice45",
+          "choice47",
+          "choice49",
+          "choice5",
+          "choice51",
+          "choice53",
+          "choice55",
+          "choice57",
+          "choice59",
+          "choice61",
+          "choice63",
+          "choice65",
+          "choice67",
+          "choice69",
+          "choice7",
+          "choice71",
+          "choice73",
+          "choice75",
+          "choice77",
+          "choice79",
+          "choice81",
+          "choice83",
+          "choice85",
+          "choice87",
+          "choice89",
+          "choice9",
+          "choice91",
+          "choice93",
+          "choice95",
+          "choice97"
+        ],
+        "evidence": {
+          "independently_checked_optimality_proof": false,
+          "kind": "solver_feasible",
+          "solver": "z3.Optimize",
+          "solver_response": "sat",
+          "solver_version": "4.15.4",
+          "timeout_ms": 5000
+        },
+        "graph_digest": "",
+        "level": "B",
+        "mandatory_seeds": [
+          "seed"
+        ],
+        "model_digest": "89ae1fc0aa2309ed306993c2291e4273ebc6f2f04362d0c2af46648f1ea63380",
+        "optimization": {
+          "cost": 50,
+          "objective": "units",
+          "tie_break": [
+            "minimum_unit_count",
+            "lexicographic_sorted_unit_ids"
+          ]
+        },
+        "rejected_alternatives": [
+          {
+            "choice_id": "consumer",
+            "missing_required_units": [
+              "u001"
+            ],
+            "obligation_id": "choice1",
+            "permission_feasible": false,
+            "reason": "permission_constraints_unsatisfied",
+            "unlocked_forbidden_units": []
+          },
+          {
+            "choice_id": "consumer",
+            "missing_required_units": [
+              "u011"
+            ],
+            "obligation_id": "choice11",
+            "permission_feasible": false,
+            "reason": "permission_constraints_unsatisfied",
+            "unlocked_forbidden_units": []
+          },
+          {
+            "choice_id": "consumer",
+            "missing_required_units": [
+              "u013"
+            ],
+            "obligation_id": "choice13",
+            "permission_feasible": false,
+            "reason": "permission_constraints_unsatisfied",
+            "unlocked_forbidden_units": []
+          },
+          {
+            "choice_id": "consumer",
+            "missing_required_units": [
+              "u015"
+            ],
+            "obligation_id": "choice15",
+            "permission_feasible": false,
+            "reason": "permission_constraints_unsatisfied",
+            "unlocked_forbidden_units": []
+          },
+          {
+            "choice_id": "consumer",
+            "missing_required_units": [
+              "u017"
+            ],
+            "obligation_id": "choice17",
+            "permission_feasible": false,
+            "reason": "permission_constraints_unsatisfied",
+            "unlocked_forbidden_units": []
+          },
+          {
+            "choice_id": "consumer",
+            "missing_required_units": [
+              "u019"
+            ],
+            "obligation_id": "choice19",
+            "permission_feasible": false,
+            "reason": "permission_constraints_unsatisfied",
+            "unlocked_forbidden_units": []
+          },
+          {
+            "choice_id": "consumer",
+            "missing_required_units": [
+              "u021"
+            ],
+            "obligation_id": "choice21",
+            "permission_feasible": false,
+            "reason": "permission_constraints_unsatisfied",
+            "unlocked_forbidden_units": []
+          },
+          {
+            "choice_id": "consumer",
+            "missing_required_units": [
+              "u023"
+            ],
+            "obligation_id": "choice23",
+            "permission_feasible": false,
+            "reason": "permission_constraints_unsatisfied",
+            "unlocked_forbidden_units": []
+          },
+          {
+            "choice_id": "consumer",
+            "missing_required_units": [
+              "u025"
+            ],
+            "obligation_id": "choice25",
+            "permission_feasible": false,
+            "reason": "permission_constraints_unsatisfied",
+            "unlocked_forbidden_units": []
+          },
+          {
+            "choice_id": "consumer",
+            "missing_required_units": [
+              "u027"
+            ],
+            "obligation_id": "choice27",
+            "permission_feasible": false,
+            "reason": "permission_constraints_unsatisfied",
+            "unlocked_forbidden_units": []
+          },
+          {
+            "choice_id": "consumer",
+            "missing_required_units": [
+              "u029"
+            ],
+            "obligation_id": "choice29",
+            "permission_feasible": false,
+            "reason": "permission_constraints_unsatisfied",
+            "unlocked_forbidden_units": []
+          },
+          {
+            "choice_id": "consumer",
+            "missing_required_units": [
+              "u003"
+            ],
+            "obligation_id": "choice3",
+            "permission_feasible": false,
+            "reason": "permission_constraints_unsatisfied",
+            "unlocked_forbidden_units": []
+          },
+          {
+            "choice_id": "consumer",
+            "missing_required_units": [
+              "u031"
+            ],
+            "obligation_id": "choice31",
+            "permission_feasible": false,
+            "reason": "permission_constraints_unsatisfied",
+            "unlocked_forbidden_units": []
+          },
+          {
+            "choice_id": "consumer",
+            "missing_required_units": [
+              "u033"
+            ],
+            "obligation_id": "choice33",
+            "permission_feasible": false,
+            "reason": "permission_constraints_unsatisfied",
+            "unlocked_forbidden_units": []
+          },
+          {
+            "choice_id": "consumer",
+            "missing_required_units": [
+              "u035"
+            ],
+            "obligation_id": "choice35",
+            "permission_feasible": false,
+            "reason": "permission_constraints_unsatisfied",
+            "unlocked_forbidden_units": []
+          },
+          {
+            "choice_id": "consumer",
+            "missing_required_units": [
+              "u037"
+            ],
+            "obligation_id": "choice37",
+            "permission_feasible": false,
+            "reason": "permission_constraints_unsatisfied",
+            "unlocked_forbidden_units": []
+          },
+          {
+            "choice_id": "consumer",
+            "missing_required_units": [
+              "u039"
+            ],
+            "obligation_id": "choice39",
+            "permission_feasible": false,
+            "reason": "permission_constraints_unsatisfied",
+            "unlocked_forbidden_units": []
+          },
+          {
+            "choice_id": "consumer",
+            "missing_required_units": [
+              "u041"
+            ],
+            "obligation_id": "choice41",
+            "permission_feasible": false,
+            "reason": "permission_constraints_unsatisfied",
+            "unlocked_forbidden_units": []
+          },
+          {
+            "choice_id": "consumer",
+            "missing_required_units": [
+              "u043"
+            ],
+            "obligation_id": "choice43",
+            "permission_feasible": false,
+            "reason": "permission_constraints_unsatisfied",
+            "unlocked_forbidden_units": []
+          },
+          {
+            "choice_id": "consumer",
+            "missing_required_units": [
+              "u045"
+            ],
+            "obligation_id": "choice45",
+            "permission_feasible": false,
+            "reason": "permission_constraints_unsatisfied",
+            "unlocked_forbidden_units": []
+          },
+          {
+            "choice_id": "consumer",
+            "missing_required_units": [
+              "u047"
+            ],
+            "obligation_id": "choice47",
+            "permission_feasible": false,
+            "reason": "permission_constraints_unsatisfied",
+            "unlocked_forbidden_units": []
+          },
+          {
+            "choice_id": "consumer",
+            "missing_required_units": [
+              "u049"
+            ],
+            "obligation_id": "choice49",
+            "permission_feasible": false,
+            "reason": "permission_constraints_unsatisfied",
+            "unlocked_forbidden_units": []
+          },
+          {
+            "choice_id": "consumer",
+            "missing_required_units": [
+              "u005"
+            ],
+            "obligation_id": "choice5",
+            "permission_feasible": false,
+            "reason": "permission_constraints_unsatisfied",
+            "unlocked_forbidden_units": []
+          },
+          {
+            "choice_id": "consumer",
+            "missing_required_units": [
+              "u051"
+            ],
+            "obligation_id": "choice51",
+            "permission_feasible": false,
+            "reason": "permission_constraints_unsatisfied",
+            "unlocked_forbidden_units": []
+          },
+          {
+            "choice_id": "consumer",
+            "missing_required_units": [
+              "u053"
+            ],
+            "obligation_id": "choice53",
+            "permission_feasible": false,
+            "reason": "permission_constraints_unsatisfied",
+            "unlocked_forbidden_units": []
+          },
+          {
+            "choice_id": "consumer",
+            "missing_required_units": [
+              "u055"
+            ],
+            "obligation_id": "choice55",
+            "permission_feasible": false,
+            "reason": "permission_constraints_unsatisfied",
+            "unlocked_forbidden_units": []
+          },
+          {
+            "choice_id": "consumer",
+            "missing_required_units": [
+              "u057"
+            ],
+            "obligation_id": "choice57",
+            "permission_feasible": false,
+            "reason": "permission_constraints_unsatisfied",
+            "unlocked_forbidden_units": []
+          },
+          {
+            "choice_id": "consumer",
+            "missing_required_units": [
+              "u059"
+            ],
+            "obligation_id": "choice59",
+            "permission_feasible": false,
+            "reason": "permission_constraints_unsatisfied",
+            "unlocked_forbidden_units": []
+          },
+          {
+            "choice_id": "consumer",
+            "missing_required_units": [
+              "u061"
+            ],
+            "obligation_id": "choice61",
+            "permission_feasible": false,
+            "reason": "permission_constraints_unsatisfied",
+            "unlocked_forbidden_units": []
+          },
+          {
+            "choice_id": "consumer",
+            "missing_required_units": [
+              "u063"
+            ],
+            "obligation_id": "choice63",
+            "permission_feasible": false,
+            "reason": "permission_constraints_unsatisfied",
+            "unlocked_forbidden_units": []
+          },
+          {
+            "choice_id": "consumer",
+            "missing_required_units": [
+              "u065"
+            ],
+            "obligation_id": "choice65",
+            "permission_feasible": false,
+            "reason": "permission_constraints_unsatisfied",
+            "unlocked_forbidden_units": []
+          },
+          {
+            "choice_id": "consumer",
+            "missing_required_units": [
+              "u067"
+            ],
+            "obligation_id": "choice67",
+            "permission_feasible": false,
+            "reason": "permission_constraints_unsatisfied",
+            "unlocked_forbidden_units": []
+          },
+          {
+            "choice_id": "consumer",
+            "missing_required_units": [
+              "u069"
+            ],
+            "obligation_id": "choice69",
+            "permission_feasible": false,
+            "reason": "permission_constraints_unsatisfied",
+            "unlocked_forbidden_units": []
+          },
+          {
+            "choice_id": "consumer",
+            "missing_required_units": [
+              "u007"
+            ],
+            "obligation_id": "choice7",
+            "permission_feasible": false,
+            "reason": "permission_constraints_unsatisfied",
+            "unlocked_forbidden_units": []
+          },
+          {
+            "choice_id": "consumer",
+            "missing_required_units": [
+              "u071"
+            ],
+            "obligation_id": "choice71",
+            "permission_feasible": false,
+            "reason": "permission_constraints_unsatisfied",
+            "unlocked_forbidden_units": []
+          },
+          {
+            "choice_id": "consumer",
+            "missing_required_units": [
+              "u073"
+            ],
+            "obligation_id": "choice73",
+            "permission_feasible": false,
+            "reason": "permission_constraints_unsatisfied",
+            "unlocked_forbidden_units": []
+          },
+          {
+            "choice_id": "consumer",
+            "missing_required_units": [
+              "u075"
+            ],
+            "obligation_id": "choice75",
+            "permission_feasible": false,
+            "reason": "permission_constraints_unsatisfied",
+            "unlocked_forbidden_units": []
+          },
+          {
+            "choice_id": "consumer",
+            "missing_required_units": [
+              "u077"
+            ],
+            "obligation_id": "choice77",
+            "permission_feasible": false,
+            "reason": "permission_constraints_unsatisfied",
+            "unlocked_forbidden_units": []
+          },
+          {
+            "choice_id": "consumer",
+            "missing_required_units": [
+              "u079"
+            ],
+            "obligation_id": "choice79",
+            "permission_feasible": false,
+            "reason": "permission_constraints_unsatisfied",
+            "unlocked_forbidden_units": []
+          },
+          {
+            "choice_id": "consumer",
+            "missing_required_units": [
+              "u081"
+            ],
+            "obligation_id": "choice81",
+            "permission_feasible": false,
+            "reason": "permission_constraints_unsatisfied",
+            "unlocked_forbidden_units": []
+          },
+          {
+            "choice_id": "consumer",
+            "missing_required_units": [
+              "u083"
+            ],
+            "obligation_id": "choice83",
+            "permission_feasible": false,
+            "reason": "permission_constraints_unsatisfied",
+            "unlocked_forbidden_units": []
+          },
+          {
+            "choice_id": "consumer",
+            "missing_required_units": [
+              "u085"
+            ],
+            "obligation_id": "choice85",
+            "permission_feasible": false,
+            "reason": "permission_constraints_unsatisfied",
+            "unlocked_forbidden_units": []
+          },
+          {
+            "choice_id": "consumer",
+            "missing_required_units": [
+              "u087"
+            ],
+            "obligation_id": "choice87",
+            "permission_feasible": false,
+            "reason": "permission_constraints_unsatisfied",
+            "unlocked_forbidden_units": []
+          },
+          {
+            "choice_id": "consumer",
+            "missing_required_units": [
+              "u089"
+            ],
+            "obligation_id": "choice89",
+            "permission_feasible": false,
+            "reason": "permission_constraints_unsatisfied",
+            "unlocked_forbidden_units": []
+          },
+          {
+            "choice_id": "consumer",
+            "missing_required_units": [
+              "u009"
+            ],
+            "obligation_id": "choice9",
+            "permission_feasible": false,
+            "reason": "permission_constraints_unsatisfied",
+            "unlocked_forbidden_units": []
+          },
+          {
+            "choice_id": "consumer",
+            "missing_required_units": [
+              "u091"
+            ],
+            "obligation_id": "choice91",
+            "permission_feasible": false,
+            "reason": "permission_constraints_unsatisfied",
+            "unlocked_forbidden_units": []
+          },
+          {
+            "choice_id": "consumer",
+            "missing_required_units": [
+              "u093"
+            ],
+            "obligation_id": "choice93",
+            "permission_feasible": false,
+            "reason": "permission_constraints_unsatisfied",
+            "unlocked_forbidden_units": []
+          },
+          {
+            "choice_id": "consumer",
+            "missing_required_units": [
+              "u095"
+            ],
+            "obligation_id": "choice95",
+            "permission_feasible": false,
+            "reason": "permission_constraints_unsatisfied",
+            "unlocked_forbidden_units": []
+          },
+          {
+            "choice_id": "consumer",
+            "missing_required_units": [
+              "u097"
+            ],
+            "obligation_id": "choice97",
+            "permission_feasible": false,
+            "reason": "permission_constraints_unsatisfied",
+            "unlocked_forbidden_units": []
+          }
+        ],
+        "schema": "scopelock.region.v1",
+        "scope": "finite_permission_model_only; realized_repair_contracts_require_separate_verification",
+        "selected_alternatives": [
+          {
+            "choice_id": "adapter",
+            "contract_ids": [],
+            "forbidden_units": [],
+            "obligation_id": "choice1",
+            "required_units": [
+              "u000"
+            ]
+          },
+          {
+            "choice_id": "adapter",
+            "contract_ids": [],
+            "forbidden_units": [],
+            "obligation_id": "choice11",
+            "required_units": [
+              "u010"
+            ]
+          },
+          {
+            "choice_id": "adapter",
+            "contract_ids": [],
+            "forbidden_units": [],
+            "obligation_id": "choice13",
+            "required_units": [
+              "u012"
+            ]
+          },
+          {
+            "choice_id": "adapter",
+            "contract_ids": [],
+            "forbidden_units": [],
+            "obligation_id": "choice15",
+            "required_units": [
+              "u014"
+            ]
+          },
+          {
+            "choice_id": "adapter",
+            "contract_ids": [],
+            "forbidden_units": [],
+            "obligation_id": "choice17",
+            "required_units": [
+              "u016"
+            ]
+          },
+          {
+            "choice_id": "adapter",
+            "contract_ids": [],
+            "forbidden_units": [],
+            "obligation_id": "choice19",
+            "required_units": [
+              "u018"
+            ]
+          },
+          {
+            "choice_id": "adapter",
+            "contract_ids": [],
+            "forbidden_units": [],
+            "obligation_id": "choice21",
+            "required_units": [
+              "u020"
+            ]
+          },
+          {
+            "choice_id": "adapter",
+            "contract_ids": [],
+            "forbidden_units": [],
+            "obligation_id": "choice23",
+            "required_units": [
+              "u022"
+            ]
+          },
+          {
+            "choice_id": "adapter",
+            "contract_ids": [],
+            "forbidden_units": [],
+            "obligation_id": "choice25",
+            "required_units": [
+              "u024"
+            ]
+          },
+          {
+            "choice_id": "adapter",
+            "contract_ids": [],
+            "forbidden_units": [],
+            "obligation_id": "choice27",
+            "required_units": [
+              "u026"
+            ]
+          },
+          {
+            "choice_id": "adapter",
+            "contract_ids": [],
+            "forbidden_units": [],
+            "obligation_id": "choice29",
+            "required_units": [
+              "u028"
+            ]
+          },
+          {
+            "choice_id": "adapter",
+            "contract_ids": [],
+            "forbidden_units": [],
+            "obligation_id": "choice3",
+            "required_units": [
+              "u002"
+            ]
+          },
+          {
+            "choice_id": "adapter",
+            "contract_ids": [],
+            "forbidden_units": [],
+            "obligation_id": "choice31",
+            "required_units": [
+              "u030"
+            ]
+          },
+          {
+            "choice_id": "adapter",
+            "contract_ids": [],
+            "forbidden_units": [],
+            "obligation_id": "choice33",
+            "required_units": [
+              "u032"
+            ]
+          },
+          {
+            "choice_id": "adapter",
+            "contract_ids": [],
+            "forbidden_units": [],
+            "obligation_id": "choice35",
+            "required_units": [
+              "u034"
+            ]
+          },
+          {
+            "choice_id": "adapter",
+            "contract_ids": [],
+            "forbidden_units": [],
+            "obligation_id": "choice37",
+            "required_units": [
+              "u036"
+            ]
+          },
+          {
+            "choice_id": "adapter",
+            "contract_ids": [],
+            "forbidden_units": [],
+            "obligation_id": "choice39",
+            "required_units": [
+              "u038"
+            ]
+          },
+          {
+            "choice_id": "adapter",
+            "contract_ids": [],
+            "forbidden_units": [],
+            "obligation_id": "choice41",
+            "required_units": [
+              "u040"
+            ]
+          },
+          {
+            "choice_id": "adapter",
+            "contract_ids": [],
+            "forbidden_units": [],
+            "obligation_id": "choice43",
+            "required_units": [
+              "u042"
+            ]
+          },
+          {
+            "choice_id": "adapter",
+            "contract_ids": [],
+            "forbidden_units": [],
+            "obligation_id": "choice45",
+            "required_units": [
+              "u044"
+            ]
+          },
+          {
+            "choice_id": "adapter",
+            "contract_ids": [],
+            "forbidden_units": [],
+            "obligation_id": "choice47",
+            "required_units": [
+              "u046"
+            ]
+          },
+          {
+            "choice_id": "adapter",
+            "contract_ids": [],
+            "forbidden_units": [],
+            "obligation_id": "choice49",
+            "required_units": [
+              "u048"
+            ]
+          },
+          {
+            "choice_id": "adapter",
+            "contract_ids": [],
+            "forbidden_units": [],
+            "obligation_id": "choice5",
+            "required_units": [
+              "u004"
+            ]
+          },
+          {
+            "choice_id": "adapter",
+            "contract_ids": [],
+            "forbidden_units": [],
+            "obligation_id": "choice51",
+            "required_units": [
+              "u050"
+            ]
+          },
+          {
+            "choice_id": "adapter",
+            "contract_ids": [],
+            "forbidden_units": [],
+            "obligation_id": "choice53",
+            "required_units": [
+              "u052"
+            ]
+          },
+          {
+            "choice_id": "adapter",
+            "contract_ids": [],
+            "forbidden_units": [],
+            "obligation_id": "choice55",
+            "required_units": [
+              "u054"
+            ]
+          },
+          {
+            "choice_id": "adapter",
+            "contract_ids": [],
+            "forbidden_units": [],
+            "obligation_id": "choice57",
+            "required_units": [
+              "u056"
+            ]
+          },
+          {
+            "choice_id": "adapter",
+            "contract_ids": [],
+            "forbidden_units": [],
+            "obligation_id": "choice59",
+            "required_units": [
+              "u058"
+            ]
+          },
+          {
+            "choice_id": "adapter",
+            "contract_ids": [],
+            "forbidden_units": [],
+            "obligation_id": "choice61",
+            "required_units": [
+              "u060"
+            ]
+          },
+          {
+            "choice_id": "adapter",
+            "contract_ids": [],
+            "forbidden_units": [],
+            "obligation_id": "choice63",
+            "required_units": [
+              "u062"
+            ]
+          },
+          {
+            "choice_id": "adapter",
+            "contract_ids": [],
+            "forbidden_units": [],
+            "obligation_id": "choice65",
+            "required_units": [
+              "u064"
+            ]
+          },
+          {
+            "choice_id": "adapter",
+            "contract_ids": [],
+            "forbidden_units": [],
+            "obligation_id": "choice67",
+            "required_units": [
+              "u066"
+            ]
+          },
+          {
+            "choice_id": "adapter",
+            "contract_ids": [],
+            "forbidden_units": [],
+            "obligation_id": "choice69",
+            "required_units": [
+              "u068"
+            ]
+          },
+          {
+            "choice_id": "adapter",
+            "contract_ids": [],
+            "forbidden_units": [],
+            "obligation_id": "choice7",
+            "required_units": [
+              "u006"
+            ]
+          },
+          {
+            "choice_id": "adapter",
+            "contract_ids": [],
+            "forbidden_units": [],
+            "obligation_id": "choice71",
+            "required_units": [
+              "u070"
+            ]
+          },
+          {
+            "choice_id": "adapter",
+            "contract_ids": [],
+            "forbidden_units": [],
+            "obligation_id": "choice73",
+            "required_units": [
+              "u072"
+            ]
+          },
+          {
+            "choice_id": "adapter",
+            "contract_ids": [],
+            "forbidden_units": [],
+            "obligation_id": "choice75",
+            "required_units": [
+              "u074"
+            ]
+          },
+          {
+            "choice_id": "adapter",
+            "contract_ids": [],
+            "forbidden_units": [],
+            "obligation_id": "choice77",
+            "required_units": [
+              "u076"
+            ]
+          },
+          {
+            "choice_id": "adapter",
+            "contract_ids": [],
+            "forbidden_units": [],
+            "obligation_id": "choice79",
+            "required_units": [
+              "u078"
+            ]
+          },
+          {
+            "choice_id": "adapter",
+            "contract_ids": [],
+            "forbidden_units": [],
+            "obligation_id": "choice81",
+            "required_units": [
+              "u080"
+            ]
+          },
+          {
+            "choice_id": "adapter",
+            "contract_ids": [],
+            "forbidden_units": [],
+            "obligation_id": "choice83",
+            "required_units": [
+              "u082"
+            ]
+          },
+          {
+            "choice_id": "adapter",
+            "contract_ids": [],
+            "forbidden_units": [],
+            "obligation_id": "choice85",
+            "required_units": [
+              "u084"
+            ]
+          },
+          {
+            "choice_id": "adapter",
+            "contract_ids": [],
+            "forbidden_units": [],
+            "obligation_id": "choice87",
+            "required_units": [
+              "u086"
+            ]
+          },
+          {
+            "choice_id": "adapter",
+            "contract_ids": [],
+            "forbidden_units": [],
+            "obligation_id": "choice89",
+            "required_units": [
+              "u088"
+            ]
+          },
+          {
+            "choice_id": "adapter",
+            "contract_ids": [],
+            "forbidden_units": [],
+            "obligation_id": "choice9",
+            "required_units": [
+              "u008"
+            ]
+          },
+          {
+            "choice_id": "adapter",
+            "contract_ids": [],
+            "forbidden_units": [],
+            "obligation_id": "choice91",
+            "required_units": [
+              "u090"
+            ]
+          },
+          {
+            "choice_id": "adapter",
+            "contract_ids": [],
+            "forbidden_units": [],
+            "obligation_id": "choice93",
+            "required_units": [
+              "u092"
+            ]
+          },
+          {
+            "choice_id": "adapter",
+            "contract_ids": [],
+            "forbidden_units": [],
+            "obligation_id": "choice95",
+            "required_units": [
+              "u094"
+            ]
+          },
+          {
+            "choice_id": "adapter",
+            "contract_ids": [],
+            "forbidden_units": [],
+            "obligation_id": "choice97",
+            "required_units": [
+              "u096"
+            ]
+          }
+        ],
+        "selected_units": [
+          "seed",
+          "u000",
+          "u002",
+          "u004",
+          "u006",
+          "u008",
+          "u010",
+          "u012",
+          "u014",
+          "u016",
+          "u018",
+          "u020",
+          "u022",
+          "u024",
+          "u026",
+          "u028",
+          "u030",
+          "u032",
+          "u034",
+          "u036",
+          "u038",
+          "u040",
+          "u042",
+          "u044",
+          "u046",
+          "u048",
+          "u050",
+          "u052",
+          "u054",
+          "u056",
+          "u058",
+          "u060",
+          "u062",
+          "u064",
+          "u066",
+          "u068",
+          "u070",
+          "u072",
+          "u074",
+          "u076",
+          "u078",
+          "u080",
+          "u082",
+          "u084",
+          "u086",
+          "u088",
+          "u090",
+          "u092",
+          "u094",
+          "u096"
+        ],
+        "status": "FEASIBLE",
+        "witness_paths": {
+          "seed": []
+        }
+      },
+      "cost": 50,
+      "model_digest": "89ae1fc0aa2309ed306993c2291e4273ebc6f2f04362d0c2af46648f1ea63380",
+      "optimization_seconds": 0.02605306599798496,
+      "repair_obligations": 49,
+      "repeat": 0,
+      "status": "FEASIBLE",
+      "units": 100,
+      "verification_seconds": 0.00038270799996098503
+    },
+    {
+      "certificate": {
+        "activated_obligations": [
+          "choice1",
+          "choice11",
+          "choice13",
+          "choice15",
+          "choice17",
+          "choice19",
+          "choice21",
+          "choice23",
+          "choice25",
+          "choice27",
+          "choice29",
+          "choice3",
+          "choice31",
+          "choice33",
+          "choice35",
+          "choice37",
+          "choice39",
+          "choice41",
+          "choice43",
+          "choice45",
+          "choice47",
+          "choice49",
+          "choice5",
+          "choice51",
+          "choice53",
+          "choice55",
+          "choice57",
+          "choice59",
+          "choice61",
+          "choice63",
+          "choice65",
+          "choice67",
+          "choice69",
+          "choice7",
+          "choice71",
+          "choice73",
+          "choice75",
+          "choice77",
+          "choice79",
+          "choice81",
+          "choice83",
+          "choice85",
+          "choice87",
+          "choice89",
+          "choice9",
+          "choice91",
+          "choice93",
+          "choice95",
+          "choice97"
+        ],
+        "evidence": {
+          "independently_checked_optimality_proof": false,
+          "kind": "solver_feasible",
+          "solver": "z3.Optimize",
+          "solver_response": "sat",
+          "solver_version": "4.15.4",
+          "timeout_ms": 5000
+        },
+        "graph_digest": "",
+        "level": "B",
+        "mandatory_seeds": [
+          "seed"
+        ],
+        "model_digest": "89ae1fc0aa2309ed306993c2291e4273ebc6f2f04362d0c2af46648f1ea63380",
+        "optimization": {
+          "cost": 50,
+          "objective": "units",
+          "tie_break": [
+            "minimum_unit_count",
+            "lexicographic_sorted_unit_ids"
+          ]
+        },
+        "rejected_alternatives": [
+          {
+            "choice_id": "consumer",
+            "missing_required_units": [
+              "u001"
+            ],
+            "obligation_id": "choice1",
+            "permission_feasible": false,
+            "reason": "permission_constraints_unsatisfied",
+            "unlocked_forbidden_units": []
+          },
+          {
+            "choice_id": "consumer",
+            "missing_required_units": [
+              "u011"
+            ],
+            "obligation_id": "choice11",
+            "permission_feasible": false,
+            "reason": "permission_constraints_unsatisfied",
+            "unlocked_forbidden_units": []
+          },
+          {
+            "choice_id": "consumer",
+            "missing_required_units": [
+              "u013"
+            ],
+            "obligation_id": "choice13",
+            "permission_feasible": false,
+            "reason": "permission_constraints_unsatisfied",
+            "unlocked_forbidden_units": []
+          },
+          {
+            "choice_id": "consumer",
+            "missing_required_units": [
+              "u015"
+            ],
+            "obligation_id": "choice15",
+            "permission_feasible": false,
+            "reason": "permission_constraints_unsatisfied",
+            "unlocked_forbidden_units": []
+          },
+          {
+            "choice_id": "consumer",
+            "missing_required_units": [
+              "u017"
+            ],
+            "obligation_id": "choice17",
+            "permission_feasible": false,
+            "reason": "permission_constraints_unsatisfied",
+            "unlocked_forbidden_units": []
+          },
+          {
+            "choice_id": "consumer",
+            "missing_required_units": [
+              "u019"
+            ],
+            "obligation_id": "choice19",
+            "permission_feasible": false,
+            "reason": "permission_constraints_unsatisfied",
+            "unlocked_forbidden_units": []
+          },
+          {
+            "choice_id": "consumer",
+            "missing_required_units": [
+              "u021"
+            ],
+            "obligation_id": "choice21",
+            "permission_feasible": false,
+            "reason": "permission_constraints_unsatisfied",
+            "unlocked_forbidden_units": []
+          },
+          {
+            "choice_id": "consumer",
+            "missing_required_units": [
+              "u023"
+            ],
+            "obligation_id": "choice23",
+            "permission_feasible": false,
+            "reason": "permission_constraints_unsatisfied",
+            "unlocked_forbidden_units": []
+          },
+          {
+            "choice_id": "consumer",
+            "missing_required_units": [
+              "u025"
+            ],
+            "obligation_id": "choice25",
+            "permission_feasible": false,
+            "reason": "permission_constraints_unsatisfied",
+            "unlocked_forbidden_units": []
+          },
+          {
+            "choice_id": "consumer",
+            "missing_required_units": [
+              "u027"
+            ],
+            "obligation_id": "choice27",
+            "permission_feasible": false,
+            "reason": "permission_constraints_unsatisfied",
+            "unlocked_forbidden_units": []
+          },
+          {
+            "choice_id": "consumer",
+            "missing_required_units": [
+              "u029"
+            ],
+            "obligation_id": "choice29",
+            "permission_feasible": false,
+            "reason": "permission_constraints_unsatisfied",
+            "unlocked_forbidden_units": []
+          },
+          {
+            "choice_id": "consumer",
+            "missing_required_units": [
+              "u003"
+            ],
+            "obligation_id": "choice3",
+            "permission_feasible": false,
+            "reason": "permission_constraints_unsatisfied",
+            "unlocked_forbidden_units": []
+          },
+          {
+            "choice_id": "consumer",
+            "missing_required_units": [
+              "u031"
+            ],
+            "obligation_id": "choice31",
+            "permission_feasible": false,
+            "reason": "permission_constraints_unsatisfied",
+            "unlocked_forbidden_units": []
+          },
+          {
+            "choice_id": "consumer",
+            "missing_required_units": [
+              "u033"
+            ],
+            "obligation_id": "choice33",
+            "permission_feasible": false,
+            "reason": "permission_constraints_unsatisfied",
+            "unlocked_forbidden_units": []
+          },
+          {
+            "choice_id": "consumer",
+            "missing_required_units": [
+              "u035"
+            ],
+            "obligation_id": "choice35",
+            "permission_feasible": false,
+            "reason": "permission_constraints_unsatisfied",
+            "unlocked_forbidden_units": []
+          },
+          {
+            "choice_id": "consumer",
+            "missing_required_units": [
+              "u037"
+            ],
+            "obligation_id": "choice37",
+            "permission_feasible": false,
+            "reason": "permission_constraints_unsatisfied",
+            "unlocked_forbidden_units": []
+          },
+          {
+            "choice_id": "consumer",
+            "missing_required_units": [
+              "u039"
+            ],
+            "obligation_id": "choice39",
+            "permission_feasible": false,
+            "reason": "permission_constraints_unsatisfied",
+            "unlocked_forbidden_units": []
+          },
+          {
+            "choice_id": "consumer",
+            "missing_required_units": [
+              "u041"
+            ],
+            "obligation_id": "choice41",
+            "permission_feasible": false,
+            "reason": "permission_constraints_unsatisfied",
+            "unlocked_forbidden_units": []
+          },
+          {
+            "choice_id": "consumer",
+            "missing_required_units": [
+              "u043"
+            ],
+            "obligation_id": "choice43",
+            "permission_feasible": false,
+            "reason": "permission_constraints_unsatisfied",
+            "unlocked_forbidden_units": []
+          },
+          {
+            "choice_id": "consumer",
+            "missing_required_units": [
+              "u045"
+            ],
+            "obligation_id": "choice45",
+            "permission_feasible": false,
+            "reason": "permission_constraints_unsatisfied",
+            "unlocked_forbidden_units": []
+          },
+          {
+            "choice_id": "consumer",
+            "missing_required_units": [
+              "u047"
+            ],
+            "obligation_id": "choice47",
+            "permission_feasible": false,
+            "reason": "permission_constraints_unsatisfied",
+            "unlocked_forbidden_units": []
+          },
+          {
+            "choice_id": "consumer",
+            "missing_required_units": [
+              "u049"
+            ],
+            "obligation_id": "choice49",
+            "permission_feasible": false,
+            "reason": "permission_constraints_unsatisfied",
+            "unlocked_forbidden_units": []
+          },
+          {
+            "choice_id": "consumer",
+            "missing_required_units": [
+              "u005"
+            ],
+            "obligation_id": "choice5",
+            "permission_feasible": false,
+            "reason": "permission_constraints_unsatisfied",
+            "unlocked_forbidden_units": []
+          },
+          {
+            "choice_id": "consumer",
+            "missing_required_units": [
+              "u051"
+            ],
+            "obligation_id": "choice51",
+            "permission_feasible": false,
+            "reason": "permission_constraints_unsatisfied",
+            "unlocked_forbidden_units": []
+          },
+          {
+            "choice_id": "consumer",
+            "missing_required_units": [
+              "u053"
+            ],
+            "obligation_id": "choice53",
+            "permission_feasible": false,
+            "reason": "permission_constraints_unsatisfied",
+            "unlocked_forbidden_units": []
+          },
+          {
+            "choice_id": "consumer",
+            "missing_required_units": [
+              "u055"
+            ],
+            "obligation_id": "choice55",
+            "permission_feasible": false,
+            "reason": "permission_constraints_unsatisfied",
+            "unlocked_forbidden_units": []
+          },
+          {
+            "choice_id": "consumer",
+            "missing_required_units": [
+              "u057"
+            ],
+            "obligation_id": "choice57",
+            "permission_feasible": false,
+            "reason": "permission_constraints_unsatisfied",
+            "unlocked_forbidden_units": []
+          },
+          {
+            "choice_id": "consumer",
+            "missing_required_units": [
+              "u059"
+            ],
+            "obligation_id": "choice59",
+            "permission_feasible": false,
+            "reason": "permission_constraints_unsatisfied",
+            "unlocked_forbidden_units": []
+          },
+          {
+            "choice_id": "consumer",
+            "missing_required_units": [
+              "u061"
+            ],
+            "obligation_id": "choice61",
+            "permission_feasible": false,
+            "reason": "permission_constraints_unsatisfied",
+            "unlocked_forbidden_units": []
+          },
+          {
+            "choice_id": "consumer",
+            "missing_required_units": [
+              "u063"
+            ],
+            "obligation_id": "choice63",
+            "permission_feasible": false,
+            "reason": "permission_constraints_unsatisfied",
+            "unlocked_forbidden_units": []
+          },
+          {
+            "choice_id": "consumer",
+            "missing_required_units": [
+              "u065"
+            ],
+            "obligation_id": "choice65",
+            "permission_feasible": false,
+            "reason": "permission_constraints_unsatisfied",
+            "unlocked_forbidden_units": []
+          },
+          {
+            "choice_id": "consumer",
+            "missing_required_units": [
+              "u067"
+            ],
+            "obligation_id": "choice67",
+            "permission_feasible": false,
+            "reason": "permission_constraints_unsatisfied",
+            "unlocked_forbidden_units": []
+          },
+          {
+            "choice_id": "consumer",
+            "missing_required_units": [
+              "u069"
+            ],
+            "obligation_id": "choice69",
+            "permission_feasible": false,
+            "reason": "permission_constraints_unsatisfied",
+            "unlocked_forbidden_units": []
+          },
+          {
+            "choice_id": "consumer",
+            "missing_required_units": [
+              "u007"
+            ],
+            "obligation_id": "choice7",
+            "permission_feasible": false,
+            "reason": "permission_constraints_unsatisfied",
+            "unlocked_forbidden_units": []
+          },
+          {
+            "choice_id": "consumer",
+            "missing_required_units": [
+              "u071"
+            ],
+            "obligation_id": "choice71",
+            "permission_feasible": false,
+            "reason": "permission_constraints_unsatisfied",
+            "unlocked_forbidden_units": []
+          },
+          {
+            "choice_id": "consumer",
+            "missing_required_units": [
+              "u073"
+            ],
+            "obligation_id": "choice73",
+            "permission_feasible": false,
+            "reason": "permission_constraints_unsatisfied",
+            "unlocked_forbidden_units": []
+          },
+          {
+            "choice_id": "consumer",
+            "missing_required_units": [
+              "u075"
+            ],
+            "obligation_id": "choice75",
+            "permission_feasible": false,
+            "reason": "permission_constraints_unsatisfied",
+            "unlocked_forbidden_units": []
+          },
+          {
+            "choice_id": "consumer",
+            "missing_required_units": [
+              "u077"
+            ],
+            "obligation_id": "choice77",
+            "permission_feasible": false,
+            "reason": "permission_constraints_unsatisfied",
+            "unlocked_forbidden_units": []
+          },
+          {
+            "choice_id": "consumer",
+            "missing_required_units": [
+              "u079"
+            ],
+            "obligation_id": "choice79",
+            "permission_feasible": false,
+            "reason": "permission_constraints_unsatisfied",
+            "unlocked_forbidden_units": []
+          },
+          {
+            "choice_id": "consumer",
+            "missing_required_units": [
+              "u081"
+            ],
+            "obligation_id": "choice81",
+            "permission_feasible": false,
+            "reason": "permission_constraints_unsatisfied",
+            "unlocked_forbidden_units": []
+          },
+          {
+            "choice_id": "consumer",
+            "missing_required_units": [
+              "u083"
+            ],
+            "obligation_id": "choice83",
+            "permission_feasible": false,
+            "reason": "permission_constraints_unsatisfied",
+            "unlocked_forbidden_units": []
+          },
+          {
+            "choice_id": "consumer",
+            "missing_required_units": [
+              "u085"
+            ],
+            "obligation_id": "choice85",
+            "permission_feasible": false,
+            "reason": "permission_constraints_unsatisfied",
+            "unlocked_forbidden_units": []
+          },
+          {
+            "choice_id": "consumer",
+            "missing_required_units": [
+              "u087"
+            ],
+            "obligation_id": "choice87",
+            "permission_feasible": false,
+            "reason": "permission_constraints_unsatisfied",
+            "unlocked_forbidden_units": []
+          },
+          {
+            "choice_id": "consumer",
+            "missing_required_units": [
+              "u089"
+            ],
+            "obligation_id": "choice89",
+            "permission_feasible": false,
+            "reason": "permission_constraints_unsatisfied",
+            "unlocked_forbidden_units": []
+          },
+          {
+            "choice_id": "consumer",
+            "missing_required_units": [
+              "u009"
+            ],
+            "obligation_id": "choice9",
+            "permission_feasible": false,
+            "reason": "permission_constraints_unsatisfied",
+            "unlocked_forbidden_units": []
+          },
+          {
+            "choice_id": "consumer",
+            "missing_required_units": [
+              "u091"
+            ],
+            "obligation_id": "choice91",
+            "permission_feasible": false,
+            "reason": "permission_constraints_unsatisfied",
+            "unlocked_forbidden_units": []
+          },
+          {
+            "choice_id": "consumer",
+            "missing_required_units": [
+              "u093"
+            ],
+            "obligation_id": "choice93",
+            "permission_feasible": false,
+            "reason": "permission_constraints_unsatisfied",
+            "unlocked_forbidden_units": []
+          },
+          {
+            "choice_id": "consumer",
+            "missing_required_units": [
+              "u095"
+            ],
+            "obligation_id": "choice95",
+            "permission_feasible": false,
+            "reason": "permission_constraints_unsatisfied",
+            "unlocked_forbidden_units": []
+          },
+          {
+            "choice_id": "consumer",
+            "missing_required_units": [
+              "u097"
+            ],
+            "obligation_id": "choice97",
+            "permission_feasible": false,
+            "reason": "permission_constraints_unsatisfied",
+            "unlocked_forbidden_units": []
+          }
+        ],
+        "schema": "scopelock.region.v1",
+        "scope": "finite_permission_model_only; realized_repair_contracts_require_separate_verification",
+        "selected_alternatives": [
+          {
+            "choice_id": "adapter",
+            "contract_ids": [],
+            "forbidden_units": [],
+            "obligation_id": "choice1",
+            "required_units": [
+              "u000"
+            ]
+          },
+          {
+            "choice_id": "adapter",
+            "contract_ids": [],
+            "forbidden_units": [],
+            "obligation_id": "choice11",
+            "required_units": [
+              "u010"
+            ]
+          },
+          {
+            "choice_id": "adapter",
+            "contract_ids": [],
+            "forbidden_units": [],
+            "obligation_id": "choice13",
+            "required_units": [
+              "u012"
+            ]
+          },
+          {
+            "choice_id": "adapter",
+            "contract_ids": [],
+            "forbidden_units": [],
+            "obligation_id": "choice15",
+            "required_units": [
+              "u014"
+            ]
+          },
+          {
+            "choice_id": "adapter",
+            "contract_ids": [],
+            "forbidden_units": [],
+            "obligation_id": "choice17",
+            "required_units": [
+              "u016"
+            ]
+          },
+          {
+            "choice_id": "adapter",
+            "contract_ids": [],
+            "forbidden_units": [],
+            "obligation_id": "choice19",
+            "required_units": [
+              "u018"
+            ]
+          },
+          {
+            "choice_id": "adapter",
+            "contract_ids": [],
+            "forbidden_units": [],
+            "obligation_id": "choice21",
+            "required_units": [
+              "u020"
+            ]
+          },
+          {
+            "choice_id": "adapter",
+            "contract_ids": [],
+            "forbidden_units": [],
+            "obligation_id": "choice23",
+            "required_units": [
+              "u022"
+            ]
+          },
+          {
+            "choice_id": "adapter",
+            "contract_ids": [],
+            "forbidden_units": [],
+            "obligation_id": "choice25",
+            "required_units": [
+              "u024"
+            ]
+          },
+          {
+            "choice_id": "adapter",
+            "contract_ids": [],
+            "forbidden_units": [],
+            "obligation_id": "choice27",
+            "required_units": [
+              "u026"
+            ]
+          },
+          {
+            "choice_id": "adapter",
+            "contract_ids": [],
+            "forbidden_units": [],
+            "obligation_id": "choice29",
+            "required_units": [
+              "u028"
+            ]
+          },
+          {
+            "choice_id": "adapter",
+            "contract_ids": [],
+            "forbidden_units": [],
+            "obligation_id": "choice3",
+            "required_units": [
+              "u002"
+            ]
+          },
+          {
+            "choice_id": "adapter",
+            "contract_ids": [],
+            "forbidden_units": [],
+            "obligation_id": "choice31",
+            "required_units": [
+              "u030"
+            ]
+          },
+          {
+            "choice_id": "adapter",
+            "contract_ids": [],
+            "forbidden_units": [],
+            "obligation_id": "choice33",
+            "required_units": [
+              "u032"
+            ]
+          },
+          {
+            "choice_id": "adapter",
+            "contract_ids": [],
+            "forbidden_units": [],
+            "obligation_id": "choice35",
+            "required_units": [
+              "u034"
+            ]
+          },
+          {
+            "choice_id": "adapter",
+            "contract_ids": [],
+            "forbidden_units": [],
+            "obligation_id": "choice37",
+            "required_units": [
+              "u036"
+            ]
+          },
+          {
+            "choice_id": "adapter",
+            "contract_ids": [],
+            "forbidden_units": [],
+            "obligation_id": "choice39",
+            "required_units": [
+              "u038"
+            ]
+          },
+          {
+            "choice_id": "adapter",
+            "contract_ids": [],
+            "forbidden_units": [],
+            "obligation_id": "choice41",
+            "required_units": [
+              "u040"
+            ]
+          },
+          {
+            "choice_id": "adapter",
+            "contract_ids": [],
+            "forbidden_units": [],
+            "obligation_id": "choice43",
+            "required_units": [
+              "u042"
+            ]
+          },
+          {
+            "choice_id": "adapter",
+            "contract_ids": [],
+            "forbidden_units": [],
+            "obligation_id": "choice45",
+            "required_units": [
+              "u044"
+            ]
+          },
+          {
+            "choice_id": "adapter",
+            "contract_ids": [],
+            "forbidden_units": [],
+            "obligation_id": "choice47",
+            "required_units": [
+              "u046"
+            ]
+          },
+          {
+            "choice_id": "adapter",
+            "contract_ids": [],
+            "forbidden_units": [],
+            "obligation_id": "choice49",
+            "required_units": [
+              "u048"
+            ]
+          },
+          {
+            "choice_id": "adapter",
+            "contract_ids": [],
+            "forbidden_units": [],
+            "obligation_id": "choice5",
+            "required_units": [
+              "u004"
+            ]
+          },
+          {
+            "choice_id": "adapter",
+            "contract_ids": [],
+            "forbidden_units": [],
+            "obligation_id": "choice51",
+            "required_units": [
+              "u050"
+            ]
+          },
+          {
+            "choice_id": "adapter",
+            "contract_ids": [],
+            "forbidden_units": [],
+            "obligation_id": "choice53",
+            "required_units": [
+              "u052"
+            ]
+          },
+          {
+            "choice_id": "adapter",
+            "contract_ids": [],
+            "forbidden_units": [],
+            "obligation_id": "choice55",
+            "required_units": [
+              "u054"
+            ]
+          },
+          {
+            "choice_id": "adapter",
+            "contract_ids": [],
+            "forbidden_units": [],
+            "obligation_id": "choice57",
+            "required_units": [
+              "u056"
+            ]
+          },
+          {
+            "choice_id": "adapter",
+            "contract_ids": [],
+            "forbidden_units": [],
+            "obligation_id": "choice59",
+            "required_units": [
+              "u058"
+            ]
+          },
+          {
+            "choice_id": "adapter",
+            "contract_ids": [],
+            "forbidden_units": [],
+            "obligation_id": "choice61",
+            "required_units": [
+              "u060"
+            ]
+          },
+          {
+            "choice_id": "adapter",
+            "contract_ids": [],
+            "forbidden_units": [],
+            "obligation_id": "choice63",
+            "required_units": [
+              "u062"
+            ]
+          },
+          {
+            "choice_id": "adapter",
+            "contract_ids": [],
+            "forbidden_units": [],
+            "obligation_id": "choice65",
+            "required_units": [
+              "u064"
+            ]
+          },
+          {
+            "choice_id": "adapter",
+            "contract_ids": [],
+            "forbidden_units": [],
+            "obligation_id": "choice67",
+            "required_units": [
+              "u066"
+            ]
+          },
+          {
+            "choice_id": "adapter",
+            "contract_ids": [],
+            "forbidden_units": [],
+            "obligation_id": "choice69",
+            "required_units": [
+              "u068"
+            ]
+          },
+          {
+            "choice_id": "adapter",
+            "contract_ids": [],
+            "forbidden_units": [],
+            "obligation_id": "choice7",
+            "required_units": [
+              "u006"
+            ]
+          },
+          {
+            "choice_id": "adapter",
+            "contract_ids": [],
+            "forbidden_units": [],
+            "obligation_id": "choice71",
+            "required_units": [
+              "u070"
+            ]
+          },
+          {
+            "choice_id": "adapter",
+            "contract_ids": [],
+            "forbidden_units": [],
+            "obligation_id": "choice73",
+            "required_units": [
+              "u072"
+            ]
+          },
+          {
+            "choice_id": "adapter",
+            "contract_ids": [],
+            "forbidden_units": [],
+            "obligation_id": "choice75",
+            "required_units": [
+              "u074"
+            ]
+          },
+          {
+            "choice_id": "adapter",
+            "contract_ids": [],
+            "forbidden_units": [],
+            "obligation_id": "choice77",
+            "required_units": [
+              "u076"
+            ]
+          },
+          {
+            "choice_id": "adapter",
+            "contract_ids": [],
+            "forbidden_units": [],
+            "obligation_id": "choice79",
+            "required_units": [
+              "u078"
+            ]
+          },
+          {
+            "choice_id": "adapter",
+            "contract_ids": [],
+            "forbidden_units": [],
+            "obligation_id": "choice81",
+            "required_units": [
+              "u080"
+            ]
+          },
+          {
+            "choice_id": "adapter",
+            "contract_ids": [],
+            "forbidden_units": [],
+            "obligation_id": "choice83",
+            "required_units": [
+              "u082"
+            ]
+          },
+          {
+            "choice_id": "adapter",
+            "contract_ids": [],
+            "forbidden_units": [],
+            "obligation_id": "choice85",
+            "required_units": [
+              "u084"
+            ]
+          },
+          {
+            "choice_id": "adapter",
+            "contract_ids": [],
+            "forbidden_units": [],
+            "obligation_id": "choice87",
+            "required_units": [
+              "u086"
+            ]
+          },
+          {
+            "choice_id": "adapter",
+            "contract_ids": [],
+            "forbidden_units": [],
+            "obligation_id": "choice89",
+            "required_units": [
+              "u088"
+            ]
+          },
+          {
+            "choice_id": "adapter",
+            "contract_ids": [],
+            "forbidden_units": [],
+            "obligation_id": "choice9",
+            "required_units": [
+              "u008"
+            ]
+          },
+          {
+            "choice_id": "adapter",
+            "contract_ids": [],
+            "forbidden_units": [],
+            "obligation_id": "choice91",
+            "required_units": [
+              "u090"
+            ]
+          },
+          {
+            "choice_id": "adapter",
+            "contract_ids": [],
+            "forbidden_units": [],
+            "obligation_id": "choice93",
+            "required_units": [
+              "u092"
+            ]
+          },
+          {
+            "choice_id": "adapter",
+            "contract_ids": [],
+            "forbidden_units": [],
+            "obligation_id": "choice95",
+            "required_units": [
+              "u094"
+            ]
+          },
+          {
+            "choice_id": "adapter",
+            "contract_ids": [],
+            "forbidden_units": [],
+            "obligation_id": "choice97",
+            "required_units": [
+              "u096"
+            ]
+          }
+        ],
+        "selected_units": [
+          "seed",
+          "u000",
+          "u002",
+          "u004",
+          "u006",
+          "u008",
+          "u010",
+          "u012",
+          "u014",
+          "u016",
+          "u018",
+          "u020",
+          "u022",
+          "u024",
+          "u026",
+          "u028",
+          "u030",
+          "u032",
+          "u034",
+          "u036",
+          "u038",
+          "u040",
+          "u042",
+          "u044",
+          "u046",
+          "u048",
+          "u050",
+          "u052",
+          "u054",
+          "u056",
+          "u058",
+          "u060",
+          "u062",
+          "u064",
+          "u066",
+          "u068",
+          "u070",
+          "u072",
+          "u074",
+          "u076",
+          "u078",
+          "u080",
+          "u082",
+          "u084",
+          "u086",
+          "u088",
+          "u090",
+          "u092",
+          "u094",
+          "u096"
+        ],
+        "status": "FEASIBLE",
+        "witness_paths": {
+          "seed": []
+        }
+      },
+      "cost": 50,
+      "model_digest": "89ae1fc0aa2309ed306993c2291e4273ebc6f2f04362d0c2af46648f1ea63380",
+      "optimization_seconds": 0.023903949000668945,
+      "repair_obligations": 49,
+      "repeat": 1,
+      "status": "FEASIBLE",
+      "units": 100,
+      "verification_seconds": 0.0003831249996437691
+    },
+    {
+      "certificate": {
+        "activated_obligations": [
+          "choice1",
+          "choice11",
+          "choice13",
+          "choice15",
+          "choice17",
+          "choice19",
+          "choice21",
+          "choice23",
+          "choice25",
+          "choice27",
+          "choice29",
+          "choice3",
+          "choice31",
+          "choice33",
+          "choice35",
+          "choice37",
+          "choice39",
+          "choice41",
+          "choice43",
+          "choice45",
+          "choice47",
+          "choice49",
+          "choice5",
+          "choice51",
+          "choice53",
+          "choice55",
+          "choice57",
+          "choice59",
+          "choice61",
+          "choice63",
+          "choice65",
+          "choice67",
+          "choice69",
+          "choice7",
+          "choice71",
+          "choice73",
+          "choice75",
+          "choice77",
+          "choice79",
+          "choice81",
+          "choice83",
+          "choice85",
+          "choice87",
+          "choice89",
+          "choice9",
+          "choice91",
+          "choice93",
+          "choice95",
+          "choice97"
+        ],
+        "evidence": {
+          "independently_checked_optimality_proof": false,
+          "kind": "solver_feasible",
+          "solver": "z3.Optimize",
+          "solver_response": "sat",
+          "solver_version": "4.15.4",
+          "timeout_ms": 5000
+        },
+        "graph_digest": "",
+        "level": "B",
+        "mandatory_seeds": [
+          "seed"
+        ],
+        "model_digest": "89ae1fc0aa2309ed306993c2291e4273ebc6f2f04362d0c2af46648f1ea63380",
+        "optimization": {
+          "cost": 50,
+          "objective": "units",
+          "tie_break": [
+            "minimum_unit_count",
+            "lexicographic_sorted_unit_ids"
+          ]
+        },
+        "rejected_alternatives": [
+          {
+            "choice_id": "consumer",
+            "missing_required_units": [
+              "u001"
+            ],
+            "obligation_id": "choice1",
+            "permission_feasible": false,
+            "reason": "permission_constraints_unsatisfied",
+            "unlocked_forbidden_units": []
+          },
+          {
+            "choice_id": "consumer",
+            "missing_required_units": [
+              "u011"
+            ],
+            "obligation_id": "choice11",
+            "permission_feasible": false,
+            "reason": "permission_constraints_unsatisfied",
+            "unlocked_forbidden_units": []
+          },
+          {
+            "choice_id": "consumer",
+            "missing_required_units": [
+              "u013"
+            ],
+            "obligation_id": "choice13",
+            "permission_feasible": false,
+            "reason": "permission_constraints_unsatisfied",
+            "unlocked_forbidden_units": []
+          },
+          {
+            "choice_id": "consumer",
+            "missing_required_units": [
+              "u015"
+            ],
+            "obligation_id": "choice15",
+            "permission_feasible": false,
+            "reason": "permission_constraints_unsatisfied",
+            "unlocked_forbidden_units": []
+          },
+          {
+            "choice_id": "consumer",
+            "missing_required_units": [
+              "u017"
+            ],
+            "obligation_id": "choice17",
+            "permission_feasible": false,
+            "reason": "permission_constraints_unsatisfied",
+            "unlocked_forbidden_units": []
+          },
+          {
+            "choice_id": "consumer",
+            "missing_required_units": [
+              "u019"
+            ],
+            "obligation_id": "choice19",
+            "permission_feasible": false,
+            "reason": "permission_constraints_unsatisfied",
+            "unlocked_forbidden_units": []
+          },
+          {
+            "choice_id": "consumer",
+            "missing_required_units": [
+              "u021"
+            ],
+            "obligation_id": "choice21",
+            "permission_feasible": false,
+            "reason": "permission_constraints_unsatisfied",
+            "unlocked_forbidden_units": []
+          },
+          {
+            "choice_id": "consumer",
+            "missing_required_units": [
+              "u023"
+            ],
+            "obligation_id": "choice23",
+            "permission_feasible": false,
+            "reason": "permission_constraints_unsatisfied",
+            "unlocked_forbidden_units": []
+          },
+          {
+            "choice_id": "consumer",
+            "missing_required_units": [
+              "u025"
+            ],
+            "obligation_id": "choice25",
+            "permission_feasible": false,
+            "reason": "permission_constraints_unsatisfied",
+            "unlocked_forbidden_units": []
+          },
+          {
+            "choice_id": "consumer",
+            "missing_required_units": [
+              "u027"
+            ],
+            "obligation_id": "choice27",
+            "permission_feasible": false,
+            "reason": "permission_constraints_unsatisfied",
+            "unlocked_forbidden_units": []
+          },
+          {
+            "choice_id": "consumer",
+            "missing_required_units": [
+              "u029"
+            ],
+            "obligation_id": "choice29",
+            "permission_feasible": false,
+            "reason": "permission_constraints_unsatisfied",
+            "unlocked_forbidden_units": []
+          },
+          {
+            "choice_id": "consumer",
+            "missing_required_units": [
+              "u003"
+            ],
+            "obligation_id": "choice3",
+            "permission_feasible": false,
+            "reason": "permission_constraints_unsatisfied",
+            "unlocked_forbidden_units": []
+          },
+          {
+            "choice_id": "consumer",
+            "missing_required_units": [
+              "u031"
+            ],
+            "obligation_id": "choice31",
+            "permission_feasible": false,
+            "reason": "permission_constraints_unsatisfied",
+            "unlocked_forbidden_units": []
+          },
+          {
+            "choice_id": "consumer",
+            "missing_required_units": [
+              "u033"
+            ],
+            "obligation_id": "choice33",
+            "permission_feasible": false,
+            "reason": "permission_constraints_unsatisfied",
+            "unlocked_forbidden_units": []
+          },
+          {
+            "choice_id": "consumer",
+            "missing_required_units": [
+              "u035"
+            ],
+            "obligation_id": "choice35",
+            "permission_feasible": false,
+            "reason": "permission_constraints_unsatisfied",
+            "unlocked_forbidden_units": []
+          },
+          {
+            "choice_id": "consumer",
+            "missing_required_units": [
+              "u037"
+            ],
+            "obligation_id": "choice37",
+            "permission_feasible": false,
+            "reason": "permission_constraints_unsatisfied",
+            "unlocked_forbidden_units": []
+          },
+          {
+            "choice_id": "consumer",
+            "missing_required_units": [
+              "u039"
+            ],
+            "obligation_id": "choice39",
+            "permission_feasible": false,
+            "reason": "permission_constraints_unsatisfied",
+            "unlocked_forbidden_units": []
+          },
+          {
+            "choice_id": "consumer",
+            "missing_required_units": [
+              "u041"
+            ],
+            "obligation_id": "choice41",
+            "permission_feasible": false,
+            "reason": "permission_constraints_unsatisfied",
+            "unlocked_forbidden_units": []
+          },
+          {
+            "choice_id": "consumer",
+            "missing_required_units": [
+              "u043"
+            ],
+            "obligation_id": "choice43",
+            "permission_feasible": false,
+            "reason": "permission_constraints_unsatisfied",
+            "unlocked_forbidden_units": []
+          },
+          {
+            "choice_id": "consumer",
+            "missing_required_units": [
+              "u045"
+            ],
+            "obligation_id": "choice45",
+            "permission_feasible": false,
+            "reason": "permission_constraints_unsatisfied",
+            "unlocked_forbidden_units": []
+          },
+          {
+            "choice_id": "consumer",
+            "missing_required_units": [
+              "u047"
+            ],
+            "obligation_id": "choice47",
+            "permission_feasible": false,
+            "reason": "permission_constraints_unsatisfied",
+            "unlocked_forbidden_units": []
+          },
+          {
+            "choice_id": "consumer",
+            "missing_required_units": [
+              "u049"
+            ],
+            "obligation_id": "choice49",
+            "permission_feasible": false,
+            "reason": "permission_constraints_unsatisfied",
+            "unlocked_forbidden_units": []
+          },
+          {
+            "choice_id": "consumer",
+            "missing_required_units": [
+              "u005"
+            ],
+            "obligation_id": "choice5",
+            "permission_feasible": false,
+            "reason": "permission_constraints_unsatisfied",
+            "unlocked_forbidden_units": []
+          },
+          {
+            "choice_id": "consumer",
+            "missing_required_units": [
+              "u051"
+            ],
+            "obligation_id": "choice51",
+            "permission_feasible": false,
+            "reason": "permission_constraints_unsatisfied",
+            "unlocked_forbidden_units": []
+          },
+          {
+            "choice_id": "consumer",
+            "missing_required_units": [
+              "u053"
+            ],
+            "obligation_id": "choice53",
+            "permission_feasible": false,
+            "reason": "permission_constraints_unsatisfied",
+            "unlocked_forbidden_units": []
+          },
+          {
+            "choice_id": "consumer",
+            "missing_required_units": [
+              "u055"
+            ],
+            "obligation_id": "choice55",
+            "permission_feasible": false,
+            "reason": "permission_constraints_unsatisfied",
+            "unlocked_forbidden_units": []
+          },
+          {
+            "choice_id": "consumer",
+            "missing_required_units": [
+              "u057"
+            ],
+            "obligation_id": "choice57",
+            "permission_feasible": false,
+            "reason": "permission_constraints_unsatisfied",
+            "unlocked_forbidden_units": []
+          },
+          {
+            "choice_id": "consumer",
+            "missing_required_units": [
+              "u059"
+            ],
+            "obligation_id": "choice59",
+            "permission_feasible": false,
+            "reason": "permission_constraints_unsatisfied",
+            "unlocked_forbidden_units": []
+          },
+          {
+            "choice_id": "consumer",
+            "missing_required_units": [
+              "u061"
+            ],
+            "obligation_id": "choice61",
+            "permission_feasible": false,
+            "reason": "permission_constraints_unsatisfied",
+            "unlocked_forbidden_units": []
+          },
+          {
+            "choice_id": "consumer",
+            "missing_required_units": [
+              "u063"
+            ],
+            "obligation_id": "choice63",
+            "permission_feasible": false,
+            "reason": "permission_constraints_unsatisfied",
+            "unlocked_forbidden_units": []
+          },
+          {
+            "choice_id": "consumer",
+            "missing_required_units": [
+              "u065"
+            ],
+            "obligation_id": "choice65",
+            "permission_feasible": false,
+            "reason": "permission_constraints_unsatisfied",
+            "unlocked_forbidden_units": []
+          },
+          {
+            "choice_id": "consumer",
+            "missing_required_units": [
+              "u067"
+            ],
+            "obligation_id": "choice67",
+            "permission_feasible": false,
+            "reason": "permission_constraints_unsatisfied",
+            "unlocked_forbidden_units": []
+          },
+          {
+            "choice_id": "consumer",
+            "missing_required_units": [
+              "u069"
+            ],
+            "obligation_id": "choice69",
+            "permission_feasible": false,
+            "reason": "permission_constraints_unsatisfied",
+            "unlocked_forbidden_units": []
+          },
+          {
+            "choice_id": "consumer",
+            "missing_required_units": [
+              "u007"
+            ],
+            "obligation_id": "choice7",
+            "permission_feasible": false,
+            "reason": "permission_constraints_unsatisfied",
+            "unlocked_forbidden_units": []
+          },
+          {
+            "choice_id": "consumer",
+            "missing_required_units": [
+              "u071"
+            ],
+            "obligation_id": "choice71",
+            "permission_feasible": false,
+            "reason": "permission_constraints_unsatisfied",
+            "unlocked_forbidden_units": []
+          },
+          {
+            "choice_id": "consumer",
+            "missing_required_units": [
+              "u073"
+            ],
+            "obligation_id": "choice73",
+            "permission_feasible": false,
+            "reason": "permission_constraints_unsatisfied",
+            "unlocked_forbidden_units": []
+          },
+          {
+            "choice_id": "consumer",
+            "missing_required_units": [
+              "u075"
+            ],
+            "obligation_id": "choice75",
+            "permission_feasible": false,
+            "reason": "permission_constraints_unsatisfied",
+            "unlocked_forbidden_units": []
+          },
+          {
+            "choice_id": "consumer",
+            "missing_required_units": [
+              "u077"
+            ],
+            "obligation_id": "choice77",
+            "permission_feasible": false,
+            "reason": "permission_constraints_unsatisfied",
+            "unlocked_forbidden_units": []
+          },
+          {
+            "choice_id": "consumer",
+            "missing_required_units": [
+              "u079"
+            ],
+            "obligation_id": "choice79",
+            "permission_feasible": false,
+            "reason": "permission_constraints_unsatisfied",
+            "unlocked_forbidden_units": []
+          },
+          {
+            "choice_id": "consumer",
+            "missing_required_units": [
+              "u081"
+            ],
+            "obligation_id": "choice81",
+            "permission_feasible": false,
+            "reason": "permission_constraints_unsatisfied",
+            "unlocked_forbidden_units": []
+          },
+          {
+            "choice_id": "consumer",
+            "missing_required_units": [
+              "u083"
+            ],
+            "obligation_id": "choice83",
+            "permission_feasible": false,
+            "reason": "permission_constraints_unsatisfied",
+            "unlocked_forbidden_units": []
+          },
+          {
+            "choice_id": "consumer",
+            "missing_required_units": [
+              "u085"
+            ],
+            "obligation_id": "choice85",
+            "permission_feasible": false,
+            "reason": "permission_constraints_unsatisfied",
+            "unlocked_forbidden_units": []
+          },
+          {
+            "choice_id": "consumer",
+            "missing_required_units": [
+              "u087"
+            ],
+            "obligation_id": "choice87",
+            "permission_feasible": false,
+            "reason": "permission_constraints_unsatisfied",
+            "unlocked_forbidden_units": []
+          },
+          {
+            "choice_id": "consumer",
+            "missing_required_units": [
+              "u089"
+            ],
+            "obligation_id": "choice89",
+            "permission_feasible": false,
+            "reason": "permission_constraints_unsatisfied",
+            "unlocked_forbidden_units": []
+          },
+          {
+            "choice_id": "consumer",
+            "missing_required_units": [
+              "u009"
+            ],
+            "obligation_id": "choice9",
+            "permission_feasible": false,
+            "reason": "permission_constraints_unsatisfied",
+            "unlocked_forbidden_units": []
+          },
+          {
+            "choice_id": "consumer",
+            "missing_required_units": [
+              "u091"
+            ],
+            "obligation_id": "choice91",
+            "permission_feasible": false,
+            "reason": "permission_constraints_unsatisfied",
+            "unlocked_forbidden_units": []
+          },
+          {
+            "choice_id": "consumer",
+            "missing_required_units": [
+              "u093"
+            ],
+            "obligation_id": "choice93",
+            "permission_feasible": false,
+            "reason": "permission_constraints_unsatisfied",
+            "unlocked_forbidden_units": []
+          },
+          {
+            "choice_id": "consumer",
+            "missing_required_units": [
+              "u095"
+            ],
+            "obligation_id": "choice95",
+            "permission_feasible": false,
+            "reason": "permission_constraints_unsatisfied",
+            "unlocked_forbidden_units": []
+          },
+          {
+            "choice_id": "consumer",
+            "missing_required_units": [
+              "u097"
+            ],
+            "obligation_id": "choice97",
+            "permission_feasible": false,
+            "reason": "permission_constraints_unsatisfied",
+            "unlocked_forbidden_units": []
+          }
+        ],
+        "schema": "scopelock.region.v1",
+        "scope": "finite_permission_model_only; realized_repair_contracts_require_separate_verification",
+        "selected_alternatives": [
+          {
+            "choice_id": "adapter",
+            "contract_ids": [],
+            "forbidden_units": [],
+            "obligation_id": "choice1",
+            "required_units": [
+              "u000"
+            ]
+          },
+          {
+            "choice_id": "adapter",
+            "contract_ids": [],
+            "forbidden_units": [],
+            "obligation_id": "choice11",
+            "required_units": [
+              "u010"
+            ]
+          },
+          {
+            "choice_id": "adapter",
+            "contract_ids": [],
+            "forbidden_units": [],
+            "obligation_id": "choice13",
+            "required_units": [
+              "u012"
+            ]
+          },
+          {
+            "choice_id": "adapter",
+            "contract_ids": [],
+            "forbidden_units": [],
+            "obligation_id": "choice15",
+            "required_units": [
+              "u014"
+            ]
+          },
+          {
+            "choice_id": "adapter",
+            "contract_ids": [],
+            "forbidden_units": [],
+            "obligation_id": "choice17",
+            "required_units": [
+              "u016"
+            ]
+          },
+          {
+            "choice_id": "adapter",
+            "contract_ids": [],
+            "forbidden_units": [],
+            "obligation_id": "choice19",
+            "required_units": [
+              "u018"
+            ]
+          },
+          {
+            "choice_id": "adapter",
+            "contract_ids": [],
+            "forbidden_units": [],
+            "obligation_id": "choice21",
+            "required_units": [
+              "u020"
+            ]
+          },
+          {
+            "choice_id": "adapter",
+            "contract_ids": [],
+            "forbidden_units": [],
+            "obligation_id": "choice23",
+            "required_units": [
+              "u022"
+            ]
+          },
+          {
+            "choice_id": "adapter",
+            "contract_ids": [],
+            "forbidden_units": [],
+            "obligation_id": "choice25",
+            "required_units": [
+              "u024"
+            ]
+          },
+          {
+            "choice_id": "adapter",
+            "contract_ids": [],
+            "forbidden_units": [],
+            "obligation_id": "choice27",
+            "required_units": [
+              "u026"
+            ]
+          },
+          {
+            "choice_id": "adapter",
+            "contract_ids": [],
+            "forbidden_units": [],
+            "obligation_id": "choice29",
+            "required_units": [
+              "u028"
+            ]
+          },
+          {
+            "choice_id": "adapter",
+            "contract_ids": [],
+            "forbidden_units": [],
+            "obligation_id": "choice3",
+            "required_units": [
+              "u002"
+            ]
+          },
+          {
+            "choice_id": "adapter",
+            "contract_ids": [],
+            "forbidden_units": [],
+            "obligation_id": "choice31",
+            "required_units": [
+              "u030"
+            ]
+          },
+          {
+            "choice_id": "adapter",
+            "contract_ids": [],
+            "forbidden_units": [],
+            "obligation_id": "choice33",
+            "required_units": [
+              "u032"
+            ]
+          },
+          {
+            "choice_id": "adapter",
+            "contract_ids": [],
+            "forbidden_units": [],
+            "obligation_id": "choice35",
+            "required_units": [
+              "u034"
+            ]
+          },
+          {
+            "choice_id": "adapter",
+            "contract_ids": [],
+            "forbidden_units": [],
+            "obligation_id": "choice37",
+            "required_units": [
+              "u036"
+            ]
+          },
+          {
+            "choice_id": "adapter",
+            "contract_ids": [],
+            "forbidden_units": [],
+            "obligation_id": "choice39",
+            "required_units": [
+              "u038"
+            ]
+          },
+          {
+            "choice_id": "adapter",
+            "contract_ids": [],
+            "forbidden_units": [],
+            "obligation_id": "choice41",
+            "required_units": [
+              "u040"
+            ]
+          },
+          {
+            "choice_id": "adapter",
+            "contract_ids": [],
+            "forbidden_units": [],
+            "obligation_id": "choice43",
+            "required_units": [
+              "u042"
+            ]
+          },
+          {
+            "choice_id": "adapter",
+            "contract_ids": [],
+            "forbidden_units": [],
+            "obligation_id": "choice45",
+            "required_units": [
+              "u044"
+            ]
+          },
+          {
+            "choice_id": "adapter",
+            "contract_ids": [],
+            "forbidden_units": [],
+            "obligation_id": "choice47",
+            "required_units": [
+              "u046"
+            ]
+          },
+          {
+            "choice_id": "adapter",
+            "contract_ids": [],
+            "forbidden_units": [],
+            "obligation_id": "choice49",
+            "required_units": [
+              "u048"
+            ]
+          },
+          {
+            "choice_id": "adapter",
+            "contract_ids": [],
+            "forbidden_units": [],
+            "obligation_id": "choice5",
+            "required_units": [
+              "u004"
+            ]
+          },
+          {
+            "choice_id": "adapter",
+            "contract_ids": [],
+            "forbidden_units": [],
+            "obligation_id": "choice51",
+            "required_units": [
+              "u050"
+            ]
+          },
+          {
+            "choice_id": "adapter",
+            "contract_ids": [],
+            "forbidden_units": [],
+            "obligation_id": "choice53",
+            "required_units": [
+              "u052"
+            ]
+          },
+          {
+            "choice_id": "adapter",
+            "contract_ids": [],
+            "forbidden_units": [],
+            "obligation_id": "choice55",
+            "required_units": [
+              "u054"
+            ]
+          },
+          {
+            "choice_id": "adapter",
+            "contract_ids": [],
+            "forbidden_units": [],
+            "obligation_id": "choice57",
+            "required_units": [
+              "u056"
+            ]
+          },
+          {
+            "choice_id": "adapter",
+            "contract_ids": [],
+            "forbidden_units": [],
+            "obligation_id": "choice59",
+            "required_units": [
+              "u058"
+            ]
+          },
+          {
+            "choice_id": "adapter",
+            "contract_ids": [],
+            "forbidden_units": [],
+            "obligation_id": "choice61",
+            "required_units": [
+              "u060"
+            ]
+          },
+          {
+            "choice_id": "adapter",
+            "contract_ids": [],
+            "forbidden_units": [],
+            "obligation_id": "choice63",
+            "required_units": [
+              "u062"
+            ]
+          },
+          {
+            "choice_id": "adapter",
+            "contract_ids": [],
+            "forbidden_units": [],
+            "obligation_id": "choice65",
+            "required_units": [
+              "u064"
+            ]
+          },
+          {
+            "choice_id": "adapter",
+            "contract_ids": [],
+            "forbidden_units": [],
+            "obligation_id": "choice67",
+            "required_units": [
+              "u066"
+            ]
+          },
+          {
+            "choice_id": "adapter",
+            "contract_ids": [],
+            "forbidden_units": [],
+            "obligation_id": "choice69",
+            "required_units": [
+              "u068"
+            ]
+          },
+          {
+            "choice_id": "adapter",
+            "contract_ids": [],
+            "forbidden_units": [],
+            "obligation_id": "choice7",
+            "required_units": [
+              "u006"
+            ]
+          },
+          {
+            "choice_id": "adapter",
+            "contract_ids": [],
+            "forbidden_units": [],
+            "obligation_id": "choice71",
+            "required_units": [
+              "u070"
+            ]
+          },
+          {
+            "choice_id": "adapter",
+            "contract_ids": [],
+            "forbidden_units": [],
+            "obligation_id": "choice73",
+            "required_units": [
+              "u072"
+            ]
+          },
+          {
+            "choice_id": "adapter",
+            "contract_ids": [],
+            "forbidden_units": [],
+            "obligation_id": "choice75",
+            "required_units": [
+              "u074"
+            ]
+          },
+          {
+            "choice_id": "adapter",
+            "contract_ids": [],
+            "forbidden_units": [],
+            "obligation_id": "choice77",
+            "required_units": [
+              "u076"
+            ]
+          },
+          {
+            "choice_id": "adapter",
+            "contract_ids": [],
+            "forbidden_units": [],
+            "obligation_id": "choice79",
+            "required_units": [
+              "u078"
+            ]
+          },
+          {
+            "choice_id": "adapter",
+            "contract_ids": [],
+            "forbidden_units": [],
+            "obligation_id": "choice81",
+            "required_units": [
+              "u080"
+            ]
+          },
+          {
+            "choice_id": "adapter",
+            "contract_ids": [],
+            "forbidden_units": [],
+            "obligation_id": "choice83",
+            "required_units": [
+              "u082"
+            ]
+          },
+          {
+            "choice_id": "adapter",
+            "contract_ids": [],
+            "forbidden_units": [],
+            "obligation_id": "choice85",
+            "required_units": [
+              "u084"
+            ]
+          },
+          {
+            "choice_id": "adapter",
+            "contract_ids": [],
+            "forbidden_units": [],
+            "obligation_id": "choice87",
+            "required_units": [
+              "u086"
+            ]
+          },
+          {
+            "choice_id": "adapter",
+            "contract_ids": [],
+            "forbidden_units": [],
+            "obligation_id": "choice89",
+            "required_units": [
+              "u088"
+            ]
+          },
+          {
+            "choice_id": "adapter",
+            "contract_ids": [],
+            "forbidden_units": [],
+            "obligation_id": "choice9",
+            "required_units": [
+              "u008"
+            ]
+          },
+          {
+            "choice_id": "adapter",
+            "contract_ids": [],
+            "forbidden_units": [],
+            "obligation_id": "choice91",
+            "required_units": [
+              "u090"
+            ]
+          },
+          {
+            "choice_id": "adapter",
+            "contract_ids": [],
+            "forbidden_units": [],
+            "obligation_id": "choice93",
+            "required_units": [
+              "u092"
+            ]
+          },
+          {
+            "choice_id": "adapter",
+            "contract_ids": [],
+            "forbidden_units": [],
+            "obligation_id": "choice95",
+            "required_units": [
+              "u094"
+            ]
+          },
+          {
+            "choice_id": "adapter",
+            "contract_ids": [],
+            "forbidden_units": [],
+            "obligation_id": "choice97",
+            "required_units": [
+              "u096"
+            ]
+          }
+        ],
+        "selected_units": [
+          "seed",
+          "u000",
+          "u002",
+          "u004",
+          "u006",
+          "u008",
+          "u010",
+          "u012",
+          "u014",
+          "u016",
+          "u018",
+          "u020",
+          "u022",
+          "u024",
+          "u026",
+          "u028",
+          "u030",
+          "u032",
+          "u034",
+          "u036",
+          "u038",
+          "u040",
+          "u042",
+          "u044",
+          "u046",
+          "u048",
+          "u050",
+          "u052",
+          "u054",
+          "u056",
+          "u058",
+          "u060",
+          "u062",
+          "u064",
+          "u066",
+          "u068",
+          "u070",
+          "u072",
+          "u074",
+          "u076",
+          "u078",
+          "u080",
+          "u082",
+          "u084",
+          "u086",
+          "u088",
+          "u090",
+          "u092",
+          "u094",
+          "u096"
+        ],
+        "status": "FEASIBLE",
+        "witness_paths": {
+          "seed": []
+        }
+      },
+      "cost": 50,
+      "model_digest": "89ae1fc0aa2309ed306993c2291e4273ebc6f2f04362d0c2af46648f1ea63380",
+      "optimization_seconds": 0.025617226998292608,
+      "repair_obligations": 49,
+      "repeat": 2,
+      "status": "FEASIBLE",
+      "units": 100,
+      "verification_seconds": 0.00045844100168324076
+    }
+  ],
+  "complete": true,
+  "density_scaling": [
+    {
+      "actual_edges": 0,
+      "certificate_bytes": 484,
+      "closure_certificate_seconds": 8.340500062331557e-05,
+      "edge_probability": 0.0,
+      "model_digest": "193a989beb25118e1e960e96d60fcb5f499ad8ab44101c8bdb7632ca65470aa5",
+      "random_seed": 20261207,
+      "repeat": 0,
+      "selected_units": 1,
+      "units": 100,
+      "valid": true,
+      "verification_seconds": 9.039600263349712e-05
+    },
+    {
+      "actual_edges": 0,
+      "certificate_bytes": 484,
+      "closure_certificate_seconds": 5.736299863201566e-05,
+      "edge_probability": 0.0,
+      "model_digest": "193a989beb25118e1e960e96d60fcb5f499ad8ab44101c8bdb7632ca65470aa5",
+      "random_seed": 20261207,
+      "repeat": 1,
+      "selected_units": 1,
+      "units": 100,
+      "valid": true,
+      "verification_seconds": 2.8032998670823872e-05
+    },
+    {
+      "actual_edges": 0,
+      "certificate_bytes": 484,
+      "closure_certificate_seconds": 4.71399980597198e-05,
+      "edge_probability": 0.0,
+      "model_digest": "193a989beb25118e1e960e96d60fcb5f499ad8ab44101c8bdb7632ca65470aa5",
+      "random_seed": 20261207,
+      "repeat": 2,
+      "selected_units": 1,
+      "units": 100,
+      "valid": true,
+      "verification_seconds": 2.72109973593615e-05
+    },
+    {
+      "actual_edges": 203,
+      "certificate_bytes": 7374,
+      "closure_certificate_seconds": 0.0004258500011928845,
+      "edge_probability": 0.02,
+      "model_digest": "5725a91f873c6b0615e224caef74a71b6e3d58657bc59eb2a68091919517478d",
+      "random_seed": 20261207,
+      "repeat": 0,
+      "selected_units": 80,
+      "units": 100,
+      "valid": true,
+      "verification_seconds": 0.00043876899871975183
+    },
+    {
+      "actual_edges": 203,
+      "certificate_bytes": 7374,
+      "closure_certificate_seconds": 0.0005594210015260614,
+      "edge_probability": 0.02,
+      "model_digest": "5725a91f873c6b0615e224caef74a71b6e3d58657bc59eb2a68091919517478d",
+      "random_seed": 20261207,
+      "repeat": 1,
+      "selected_units": 80,
+      "units": 100,
+      "valid": true,
+      "verification_seconds": 0.00046485399798257276
+    },
+    {
+      "actual_edges": 203,
+      "certificate_bytes": 7374,
+      "closure_certificate_seconds": 0.0005278720018395688,
+      "edge_probability": 0.02,
+      "model_digest": "5725a91f873c6b0615e224caef74a71b6e3d58657bc59eb2a68091919517478d",
+      "random_seed": 20261207,
+      "repeat": 2,
+      "selected_units": 80,
+      "units": 100,
+      "valid": true,
+      "verification_seconds": 0.0004637060010281857
+    },
+    {
+      "actual_edges": 1003,
+      "certificate_bytes": 14108,
+      "closure_certificate_seconds": 0.001835678001953056,
+      "edge_probability": 0.1,
+      "model_digest": "bc67c7938a82b1b31bce078fd2c60603403949b76c3a89e5c5267a07b42dee80",
+      "random_seed": 20261207,
+      "repeat": 0,
+      "selected_units": 100,
+      "units": 100,
+      "valid": true,
+      "verification_seconds": 0.001484892000007676
+    },
+    {
+      "actual_edges": 1003,
+      "certificate_bytes": 14108,
+      "closure_certificate_seconds": 0.0031943119975039735,
+      "edge_probability": 0.1,
+      "model_digest": "bc67c7938a82b1b31bce078fd2c60603403949b76c3a89e5c5267a07b42dee80",
+      "random_seed": 20261207,
+      "repeat": 1,
+      "selected_units": 100,
+      "units": 100,
+      "valid": true,
+      "verification_seconds": 0.0020572489993355703
+    },
+    {
+      "actual_edges": 1003,
+      "certificate_bytes": 14108,
+      "closure_certificate_seconds": 0.0020795820018975064,
+      "edge_probability": 0.1,
+      "model_digest": "bc67c7938a82b1b31bce078fd2c60603403949b76c3a89e5c5267a07b42dee80",
+      "random_seed": 20261207,
+      "repeat": 2,
+      "selected_units": 100,
+      "units": 100,
+      "valid": true,
+      "verification_seconds": 0.001830610999604687
+    },
+    {
+      "actual_edges": 3028,
+      "certificate_bytes": 33479,
+      "closure_certificate_seconds": 0.005890366999665275,
+      "edge_probability": 0.3,
+      "model_digest": "d3ff2f3f24634916072149d5d08d5045daedd1c4350b1f01e0939c722df1ea9e",
+      "random_seed": 20261207,
+      "repeat": 0,
+      "selected_units": 100,
+      "units": 100,
+      "valid": true,
+      "verification_seconds": 0.005115570002089953
+    },
+    {
+      "actual_edges": 3028,
+      "certificate_bytes": 33479,
+      "closure_certificate_seconds": 0.00565629000266199,
+      "edge_probability": 0.3,
+      "model_digest": "d3ff2f3f24634916072149d5d08d5045daedd1c4350b1f01e0939c722df1ea9e",
+      "random_seed": 20261207,
+      "repeat": 1,
+      "selected_units": 100,
+      "units": 100,
+      "valid": true,
+      "verification_seconds": 0.004940056998748332
+    },
+    {
+      "actual_edges": 3028,
+      "certificate_bytes": 33479,
+      "closure_certificate_seconds": 0.005519860998902004,
+      "edge_probability": 0.3,
+      "model_digest": "d3ff2f3f24634916072149d5d08d5045daedd1c4350b1f01e0939c722df1ea9e",
+      "random_seed": 20261207,
+      "repeat": 2,
+      "selected_units": 100,
+      "units": 100,
+      "valid": true,
+      "verification_seconds": 0.004646643999876687
+    },
+    {
+      "actual_edges": 7906,
+      "certificate_bytes": 80742,
+      "closure_certificate_seconds": 0.013292154002556344,
+      "edge_probability": 0.8,
+      "model_digest": "83909c5947192a14d6fff6a6272c5054262b7c8520a1baf64ad263bde28593a5",
+      "random_seed": 20261207,
+      "repeat": 0,
+      "selected_units": 100,
+      "units": 100,
+      "valid": true,
+      "verification_seconds": 0.01235588000054122
+    },
+    {
+      "actual_edges": 7906,
+      "certificate_bytes": 80742,
+      "closure_certificate_seconds": 0.015150542996707372,
+      "edge_probability": 0.8,
+      "model_digest": "83909c5947192a14d6fff6a6272c5054262b7c8520a1baf64ad263bde28593a5",
+      "random_seed": 20261207,
+      "repeat": 1,
+      "selected_units": 100,
+      "units": 100,
+      "valid": true,
+      "verification_seconds": 0.012384810001094593
+    },
+    {
+      "actual_edges": 7906,
+      "certificate_bytes": 80742,
+      "closure_certificate_seconds": 0.013710401999560418,
+      "edge_probability": 0.8,
+      "model_digest": "83909c5947192a14d6fff6a6272c5054262b7c8520a1baf64ad263bde28593a5",
+      "random_seed": 20261207,
+      "repeat": 2,
+      "selected_units": 100,
+      "units": 100,
+      "valid": true,
+      "verification_seconds": 0.011071868000726681
+    }
+  ],
+  "environment": {
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "python": "3.12.16"
+  },
+  "evidence_kind": "executed_synthetic_mechanism_controls",
+  "graph_scaling": [
+    {
+      "certificate_bytes": 7742,
+      "closure_certificate_seconds": 0.0001598330018168781,
+      "edges": 57,
+      "lines": 100,
+      "model_seconds": 0.0007113350002327934,
+      "parse_seconds": 0.005153433001396479,
+      "repeat": 0,
+      "scc_count": 20,
+      "scc_seconds": 5.6346998462686315e-05,
+      "source_bytes": 895,
+      "source_sha256": "4d9827d144a8eb088ce918e7e9279cce4253f8455ae6b3aa88298a7dbcfc5240",
+      "units": 20,
+      "unresolved_dependencies": 0,
+      "valid": true,
+      "verification_seconds": 0.0002051860028586816
+    },
+    {
+      "certificate_bytes": 7742,
+      "closure_certificate_seconds": 0.00018171599731431343,
+      "edges": 57,
+      "lines": 100,
+      "model_seconds": 0.0009131150000030175,
+      "parse_seconds": 0.003969392000726657,
+      "repeat": 1,
+      "scc_count": 20,
+      "scc_seconds": 4.892399738309905e-05,
+      "source_bytes": 895,
+      "source_sha256": "4d9827d144a8eb088ce918e7e9279cce4253f8455ae6b3aa88298a7dbcfc5240",
+      "units": 20,
+      "unresolved_dependencies": 0,
+      "valid": true,
+      "verification_seconds": 0.0003707569994730875
+    },
+    {
+      "certificate_bytes": 7742,
+      "closure_certificate_seconds": 0.0001539209988550283,
+      "edges": 57,
+      "lines": 100,
+      "model_seconds": 0.000707651000993792,
+      "parse_seconds": 0.004475018999073654,
+      "repeat": 2,
+      "scc_count": 20,
+      "scc_seconds": 5.295300070429221e-05,
+      "source_bytes": 895,
+      "source_sha256": "4d9827d144a8eb088ce918e7e9279cce4253f8455ae6b3aa88298a7dbcfc5240",
+      "units": 20,
+      "unresolved_dependencies": 0,
+      "valid": true,
+      "verification_seconds": 0.00019398199947318062
+    },
+    {
+      "certificate_bytes": 149022,
+      "closure_certificate_seconds": 0.0008400589977100026,
+      "edges": 297,
+      "lines": 500,
+      "model_seconds": 0.0031172830022114795,
+      "parse_seconds": 0.02998509600001853,
+      "repeat": 0,
+      "scc_count": 100,
+      "scc_seconds": 0.0001807629996619653,
+      "source_bytes": 4575,
+      "source_sha256": "fd8c9c8aa3b27955b67101ec4ad46057b6d1d49f8abcb7eab4fb1f80d8133347",
+      "units": 100,
+      "unresolved_dependencies": 0,
+      "valid": true,
+      "verification_seconds": 0.0015009500020823907
+    },
+    {
+      "certificate_bytes": 149022,
+      "closure_certificate_seconds": 0.0012443309969967231,
+      "edges": 297,
+      "lines": 500,
+      "model_seconds": 0.0036422989978746045,
+      "parse_seconds": 0.017625597000005655,
+      "repeat": 1,
+      "scc_count": 100,
+      "scc_seconds": 0.00018154799909098074,
+      "source_bytes": 4575,
+      "source_sha256": "fd8c9c8aa3b27955b67101ec4ad46057b6d1d49f8abcb7eab4fb1f80d8133347",
+      "units": 100,
+      "unresolved_dependencies": 0,
+      "valid": true,
+      "verification_seconds": 0.0015581949992338195
+    },
+    {
+      "certificate_bytes": 149022,
+      "closure_certificate_seconds": 0.0010294929998053703,
+      "edges": 297,
+      "lines": 500,
+      "model_seconds": 0.0037846029990760144,
+      "parse_seconds": 0.01822217299923068,
+      "repeat": 2,
+      "scc_count": 100,
+      "scc_seconds": 0.000180769002326997,
+      "source_bytes": 4575,
+      "source_sha256": "fd8c9c8aa3b27955b67101ec4ad46057b6d1d49f8abcb7eab4fb1f80d8133347",
+      "units": 100,
+      "unresolved_dependencies": 0,
+      "valid": true,
+      "verification_seconds": 0.0018824079998012166
+    },
+    {
+      "certificate_bytes": 577822,
+      "closure_certificate_seconds": 0.002260142999148229,
+      "edges": 597,
+      "lines": 1000,
+      "model_seconds": 0.006477696999354521,
+      "parse_seconds": 0.04379236599925207,
+      "repeat": 0,
+      "scc_count": 200,
+      "scc_seconds": 0.0003334200009703636,
+      "source_bytes": 9374,
+      "source_sha256": "4a2c4c55d54e6f3d860e25654283829feef4c9e9c072cd0a78a672d7af30c76d",
+      "units": 200,
+      "unresolved_dependencies": 0,
+      "valid": true,
+      "verification_seconds": 0.004657016001146985
+    },
+    {
+      "certificate_bytes": 577822,
+      "closure_certificate_seconds": 0.0023354079967248254,
+      "edges": 597,
+      "lines": 1000,
+      "model_seconds": 0.007051024000247708,
+      "parse_seconds": 0.035146541998983594,
+      "repeat": 1,
+      "scc_count": 200,
+      "scc_seconds": 0.0004162920013186522,
+      "source_bytes": 9374,
+      "source_sha256": "4a2c4c55d54e6f3d860e25654283829feef4c9e9c072cd0a78a672d7af30c76d",
+      "units": 200,
+      "unresolved_dependencies": 0,
+      "valid": true,
+      "verification_seconds": 0.00461148600152228
+    },
+    {
+      "certificate_bytes": 577822,
+      "closure_certificate_seconds": 0.0021469860002980568,
+      "edges": 597,
+      "lines": 1000,
+      "model_seconds": 0.006667060002655489,
+      "parse_seconds": 0.047496963998128194,
+      "repeat": 2,
+      "scc_count": 200,
+      "scc_seconds": 0.0003376519998710137,
+      "source_bytes": 9374,
+      "source_sha256": "4a2c4c55d54e6f3d860e25654283829feef4c9e9c072cd0a78a672d7af30c76d",
+      "units": 200,
+      "unresolved_dependencies": 0,
+      "valid": true,
+      "verification_seconds": 0.004412592003063764
+    },
+    {
+      "certificate_bytes": 14088222,
+      "closure_certificate_seconds": 0.02626099999906728,
+      "edges": 2997,
+      "lines": 5000,
+      "model_seconds": 0.04152909600088606,
+      "parse_seconds": 0.22177753999858396,
+      "repeat": 0,
+      "scc_count": 1000,
+      "scc_seconds": 0.0018303020005987491,
+      "source_bytes": 47774,
+      "source_sha256": "672deaf2ec4e1e4d5d336984c89e93b1917dceb8048cdbdfc1215a04f95164fa",
+      "units": 1000,
+      "unresolved_dependencies": 0,
+      "valid": true,
+      "verification_seconds": 0.09317667999857804
+    },
+    {
+      "certificate_bytes": 14088222,
+      "closure_certificate_seconds": 0.03650452200236032,
+      "edges": 2997,
+      "lines": 5000,
+      "model_seconds": 0.035153645996615523,
+      "parse_seconds": 0.23376596399975824,
+      "repeat": 1,
+      "scc_count": 1000,
+      "scc_seconds": 0.0018745599991234485,
+      "source_bytes": 47774,
+      "source_sha256": "672deaf2ec4e1e4d5d336984c89e93b1917dceb8048cdbdfc1215a04f95164fa",
+      "units": 1000,
+      "unresolved_dependencies": 0,
+      "valid": true,
+      "verification_seconds": 0.09150213499742677
+    },
+    {
+      "certificate_bytes": 14088222,
+      "closure_certificate_seconds": 0.029105989000527188,
+      "edges": 2997,
+      "lines": 5000,
+      "model_seconds": 0.04842534699855605,
+      "parse_seconds": 0.20886461600093753,
+      "repeat": 2,
+      "scc_count": 1000,
+      "scc_seconds": 0.0017610750001040287,
+      "source_bytes": 47774,
+      "source_sha256": "672deaf2ec4e1e4d5d336984c89e93b1917dceb8048cdbdfc1215a04f95164fa",
+      "units": 1000,
+      "unresolved_dependencies": 0,
+      "valid": true,
+      "verification_seconds": 0.09280661500088172
+    },
+    {
+      "certificate_bytes": 56178222,
+      "closure_certificate_seconds": 0.12260404799962998,
+      "edges": 5997,
+      "lines": 10000,
+      "model_seconds": 0.07391403099973104,
+      "parse_seconds": 0.5837933889997657,
+      "repeat": 0,
+      "scc_count": 2000,
+      "scc_seconds": 0.0038631079987681005,
+      "source_bytes": 97773,
+      "source_sha256": "21abbbb6129d124d47ef7f3604ccf4051cd97887045f97603110424af0a28b1c",
+      "units": 2000,
+      "unresolved_dependencies": 0,
+      "valid": true,
+      "verification_seconds": 0.4030343960002938
+    },
+    {
+      "certificate_bytes": 56178222,
+      "closure_certificate_seconds": 0.11195741499977885,
+      "edges": 5997,
+      "lines": 10000,
+      "model_seconds": 0.1105533909976657,
+      "parse_seconds": 0.4785366399992199,
+      "repeat": 1,
+      "scc_count": 2000,
+      "scc_seconds": 0.0037876130008953623,
+      "source_bytes": 97773,
+      "source_sha256": "21abbbb6129d124d47ef7f3604ccf4051cd97887045f97603110424af0a28b1c",
+      "units": 2000,
+      "unresolved_dependencies": 0,
+      "valid": true,
+      "verification_seconds": 0.33883913599856896
+    },
+    {
+      "certificate_bytes": 56178222,
+      "closure_certificate_seconds": 0.0717766349989688,
+      "edges": 5997,
+      "lines": 10000,
+      "model_seconds": 0.0769922969993786,
+      "parse_seconds": 0.3777936599981331,
+      "repeat": 2,
+      "scc_count": 2000,
+      "scc_seconds": 0.0031163980020210147,
+      "source_bytes": 97773,
+      "source_sha256": "21abbbb6129d124d47ef7f3604ccf4051cd97887045f97603110424af0a28b1c",
+      "units": 2000,
+      "unresolved_dependencies": 0,
+      "valid": true,
+      "verification_seconds": 0.26581618999989587
+    }
+  ],
+  "limitations": [
+    "Not LLM inference or industrial validation.",
+    "Chain graphs are generated controls, not independent public tasks.",
+    "Closure witnesses can have quadratic output size on chains.",
+    "Larger solver witnesses are labeled feasible, not independently certified optimal."
+  ],
+  "source": {
+    "commit": "9a65dc406ea1dd3d2bc1c5578317e05b81c5879e",
+    "dirty": true,
+    "files": {
+      "configs/decoder-requirements.lock": "3ef26b6fc50c8e279e0bfc83a632c6f0dd2fd0d048c7b4deed396e4c867f25fd",
+      "configs/gpu-requirements.lock": "8dda4bd214995a8da5a880f136d7601e93a4e4e4d5fc7b0d0331b526e8290a75",
+      "configs/oracle-requirements.lock": "2df119bb8549ae38728e81c192db00a039b9a410bacfc97f62f5dbc55fcbec75",
+      "configs/published_baselines.json": "c217102f60ad25b6d5b0b28232140903c249331e93f6061b1672a9d2e72b6def",
+      "pyproject.toml": "10e9767a57fdf1f331814d13ac828548898d5ffce115d21a895fe3950176c250",
+      "scopelock/__init__.py": "13da9988132a8a2530397a1e2cdbe4a1a05dacae52f12fbae476254458686b84",
+      "scopelock/adaptive_closure.py": "5395545f6f2d40eac8bf1748a6c8903098db569c0c8c194521dddb4ad84191cd",
+      "scopelock/automaton.py": "9608f8d4e5ddf796f6ae8a4cf8b23a0eacdf2352db805d2d7385d468140b8d91",
+      "scopelock/benchmarks.py": "e9ec0220c46df798809334ecd5236ce63bd4a08a2193d4a2bcf4c72594fe7986",
+      "scopelock/certificates.py": "4d130b8b42ee5e6204b28b1dfee9e0dc91f3bece0950aa1af49994d508173e00",
+      "scopelock/closure.py": "bab555e75681ee75cb1b19ee0fd87854259641a33f2104ab60c61e1131b029c2",
+      "scopelock/constrained_decoder.py": "89f697cc69b5b943ea3011ae2ffb7236d56a845a02ab3450fd93f7dc4187a794",
+      "scopelock/counterexamples.py": "a07c3d0404829472922b20b213d09a61426a2f7006687437ccd4c1a17d6d4a8c",
+      "scopelock/dependency_constraints.py": "dcb3ccc4cea41bcb189fb0b191ac2c128a92bf0e7cdfdd3e1bec0586df328b7a",
+      "scopelock/effect_analysis.py": "2363f7054ac17119415878d975fa5d036cb74ec36d041882011f4aa561706827",
+      "scopelock/evaluate.py": "0dc3a9583bf6421a254f98687cd68ec92d26b04837aed9a97c5363167903cf10",
+      "scopelock/experiments/__init__.py": "22091c667bfca9b618f0d69ac04d7c21b3d6a081283aa0496ebe432593db11c3",
+      "scopelock/experiments/analyze.py": "cc49420f9a32e46c01f09805e11e6033710e48401801c340a08f4838eea6bd9d",
+      "scopelock/experiments/audit_repositories.py": "e6ed637289e6dd97d7efe8974b1eee5fd6bfda7f3fcbb676c6efefa8ed83f8fd",
+      "scopelock/experiments/common.py": "4704ae74a1b9308333d7f227c48060d909192c7f3c671a2e28949bde5186391b",
+      "scopelock/experiments/editing.py": "90f0d4ef5c36ccff6000dc38b48c263a84873bfc2ddab337f031e82bb710c388",
+      "scopelock/experiments/live.py": "e075d95e28e1de95e39111f10c0297002ffa0fd0bf64cabce62324976ff162c5",
+      "scopelock/experiments/prepare.py": "f23b4fdaf2cab43682ab91ca61b3515e21fa08d2f4bcffefbf1354080b0f5332",
+      "scopelock/experiments/protocol.py": "59f1dc77ac274827c2bb6afd2ba7e7381b2c6fe328c711aefb8a444081b2c6c2",
+      "scopelock/experiments/public_data.py": "93d264ef21146452b55b82c9063abb69b8d3ade43e8a6dc1a2b3adff8f24cd31",
+      "scopelock/experiments/sandbox.py": "1fb2c157a7ab85707e2b6d744fba3b12501d20b18aaf65c23dd00a22bd9e81ad",
+      "scopelock/experiments/statistics.py": "8cd390e6f35a5cffeb72b24d15b69ac2644966ae67dfaf54fc5c42551f3cee28",
+      "scopelock/experiments/v2_live.py": "7ea268ed608df912040836e40b1c7494a6fa590c6974d1fe6986b85cd0e047af",
+      "scopelock/experiments/validate.py": "5a4fc92c22dc3db3f27218fcfe7f3652bc10d42846a2aa0974c7e85ba3d25b04",
+      "scopelock/experiments/worker.py": "3a7e9dc8090c0d36c97e9df0f001da992f1f39f3a87460f926f46bda6327db98",
+      "scopelock/hf_processor.py": "0d3d74c60376a043093a82f514defdd8e4172228fdf0a3e30ba6d2feb2dc060a",
+      "scopelock/pdg.py": "64ae4ce83e74b5dfa7bf087acb12630a3de74a00886e94f5e801e2e027988156",
+      "scopelock/pipeline.py": "10ed0259aabe4bf0a6dab6b9c73cf5dcb54e56e1e5e118ecbd59264b3bae8b82",
+      "scopelock/refinement_evidence.py": "1be683eda4252202ec0ae15cee68667baa9170b80a3c785576bd4f9074f4438c",
+      "scopelock/region_optimizer.py": "10c671d7c192f3be1ed65345dbae6d4bc6d27033aa03c568a4a65a780479d5d7",
+      "scopelock/semantic_contracts.py": "44a8121fbcf66f7d1fb9d0833c42b1d197c7bd619a3dd533e2a6a3df983a066d",
+      "scopelock/verification/__init__.py": "3d0e0613a009daa095cb4fc0795e1c0ca856653159d7e7f19619bded2e70d3d2",
+      "scopelock/verification/iac_verifier.py": "955812d3a604c4401cded2725a214ce0e5df970009838d22e4d789ce80b9fdac",
+      "scopelock/verification/python_verifier.py": "ac0c98939e15fa4c9073ed46d85e61d0ba9bee8474e5ec1cc3a67f2baa159bf8",
+      "scopelock/verification/sql_verifier.py": "aef62a40914f68d552d0ac58c23c61dbd5768b6d2978d092841f31b5d48011d5",
+      "scopelock/verifier.py": "9baefd7f2195ad62afbe5f742fa5a6f86bc6f06665e7803da0a4d6558bef6c47",
+      "scripts/analyze_primary.py": "1610a83029c7138a99d8ed321ab8c79575741ad37b4f8a8313f6954c14b431dc",
+      "scripts/audit_claim_boundaries.py": "3e51a519313bb2d3e968bb2db1bc6d1fab8a150b093c898e8b280bb875b30c55",
+      "scripts/audit_token_budget.py": "789c32dd21984891d029ac2e1b2def3ea35166731e4be649cf41ebb9907486cf",
+      "scripts/benchmark_v2_objectives.py": "ddfcc94d4c7b833ce9df854b5d85f90494d62c1216d34de0b949aca6e1134efa",
+      "scripts/benchmark_v2_scalability.py": "5826638ed8d5f641ece129a255eb5fc03d145f55b799a960b4bf68d0c86ee283",
+      "scripts/plot_v2_results.py": "fff1d989d6bccf121cd8917171ce285d0add677a5fd2df7ca8e25af7794b795f",
+      "scripts/prepare_canitedit_primary.py": "faede91017eed2b631097e8bf04c343d8b17a0adf3a261fd5b2f50bffe8c1a7f",
+      "scripts/prepare_public_benchmarks.py": "375cb5e5452c25c8945a2ff3d6bea5b6faaacb5e76531c7f9904d27b6718e893",
+      "scripts/prepare_published_baselines.py": "90d69d4c5364011d01e46cd49a769118baa0e116b2513029537da69db4a8866f",
+      "scripts/prepare_v2_engineering_cases.py": "8562a4d4e0b756ea8888912542ce8a9981858d12c022b94f56ed685a93b7aa4e",
+      "scripts/run_published_baseline.py": "5c096ccee6c7bb95ed128e3300e72ad7ef7e76919623d9721bd2d8e99e162d0c",
+      "scripts/run_v2_engineering_controls.py": "a43ec55ab6d678d3ccd46b75516fbc4a7666c407ed2f5bda910bfd4df3a5e8c8",
+      "scripts/run_v2_refinement_control.py": "214ed116e92879feea1790708b3f8920f07d465db7c0e4f5e768ef0cc9d878fb",
+      "tests/test_adaptive_closure.py": "4767c8249be627ebc6c16a7e90cea30b53034b5d73132b7970f891e8732e9a10",
+      "tests/test_constrained_decoder.py": "eba0e9d86fd2b297ae5700cfd4079c0709ee4ed386fd05dd0c48f3c053c1d088",
+      "tests/test_experiment_regressions.py": "226a4770f255d1f1ad418efda28b6a67aea1cf7449b117947749d5397322ac64",
+      "tests/test_independent_audit.py": "b91d04f691e6311cc5437d985df3982e7efbffa52f301f674f2d8b43279b4545",
+      "tests/test_protocol_gate.py": "cda24baee3478943a66df9e33e5d13b263eb403430c3fd5da17ace3f7cd5fefd",
+      "tests/test_public_data.py": "f7f96ab096fbfc7a333fec6f4f1d30124789d3973c147f743f4e8cb73d2226e1",
+      "tests/test_published_baseline_adapter.py": "12aa804d3f5723e60969a963ce7aa6be62538a80db9c55527a454cb85484bf22",
+      "tests/test_refinement_replay.py": "0b9be19a402dd7230c02f914716daf23df4b6594d457f317e2b2f3b94376ec52",
+      "tests/test_region_optimizer.py": "46b401ea7e21354de3c5a59fe5db975769284580f75f8b76eb80ddb9d4ea2729",
+      "tests/test_scopelock.py": "cbe8eb0bf386f162ded6dfa7339ac167a9e38f5d2f1a3b207449877330367a11",
+      "tests/test_statistics.py": "5b039b0f04387c812ecd6da9b0d98d844acbac5f631d53833bb54cc319eb896c",
+      "tests/test_v2_dependencies.py": "782ae4372d5675ced411b2b9747d110234048a3f7c5c0172552da498a22c0269",
+      "tests/test_v2_pipeline.py": "4740f52ef40f563f46981fdaf6b8f4dc141619d491a81cbe407940afda1356db",
+      "tests/test_v2_runner.py": "d81a086cffbc6bcc586257cc66f183387d87af45475612eaa7b87af419416e5f",
+      "tests/test_v2_verification.py": "f9c5e9bed7fb32733ec5433c2803da232799988be46f32fb4c563666a25e9c35"
+    },
+    "source_sha256": "38a74d15a3bb5937ded5b400e49e26daed5ab0a7723b283e29623c313fd66721"
+  },
+  "timing_repeats": 3,
+  "measurement_context": "Preflight overlapped the test suite; retained but excluded from reported timing summary."
+}

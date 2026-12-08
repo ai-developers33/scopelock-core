@@ -1,0 +1,59 @@
+{
+  "collateral_controls": 752,
+  "collateral_detected": 752,
+  "control_runs": 1304,
+  "dataset": "legacy",
+  "environment": {
+    "packages": {
+      "accelerate": "1.12.0",
+      "autograd": "1.8.0",
+      "bitsandbytes": null,
+      "matplotlib": "3.10.8",
+      "numpy": "2.3.5",
+      "pandas": "2.2.3",
+      "pyarrow": "22.0.0",
+      "python-hcl2": "7.3.1",
+      "scikit-learn": "1.7.2",
+      "scipy": "1.17.0",
+      "torch": "2.9.1+cpu",
+      "transformers": "4.57.3",
+      "z3-solver": "4.15.4.0"
+    },
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "python": "3.12.16"
+  },
+  "evaluator_sha256": "d398af3cda4e656f3276355bed9f1b1bca49460eb642c563e3eee852649accf4",
+  "gold_failures": [],
+  "gold_joint_success": 276,
+  "gold_target_pass": 276,
+  "groups_checked": 276,
+  "note": "Oracle controls only. These are not LLM performance measurements.",
+  "source": {
+    "commit": "7d1365476e38cb4c13e3b861853fd7167d0ec48f",
+    "dirty": false,
+    "files": {
+      "scopelock/__init__.py": "13da9988132a8a2530397a1e2cdbe4a1a05dacae52f12fbae476254458686b84",
+      "scopelock/automaton.py": "2f76a95268da1b0937d4f7f3ef83bf963b632ca0f796ee924b2b74d5b4e7f535",
+      "scopelock/benchmarks.py": "e9ec0220c46df798809334ecd5236ce63bd4a08a2193d4a2bcf4c72594fe7986",
+      "scopelock/closure.py": "d263937ebef71d12e8b1adfd8c90b801edc6749c57b841ea6185a2b678abd3cc",
+      "scopelock/evaluate.py": "0dc3a9583bf6421a254f98687cd68ec92d26b04837aed9a97c5363167903cf10",
+      "scopelock/experiments/__init__.py": "22091c667bfca9b618f0d69ac04d7c21b3d6a081283aa0496ebe432593db11c3",
+      "scopelock/experiments/analyze.py": "cc49420f9a32e46c01f09805e11e6033710e48401801c340a08f4838eea6bd9d",
+      "scopelock/experiments/common.py": "5d21c5987219fe6787259cd52c106ad957c818ca27d3fb7112d4ac74be0cb192",
+      "scopelock/experiments/editing.py": "90f0d4ef5c36ccff6000dc38b48c263a84873bfc2ddab337f031e82bb710c388",
+      "scopelock/experiments/live.py": "d73914d79bf04c922ab7c600d02e8c6580368cfd395f3e3b030b65d7e7c4936c",
+      "scopelock/experiments/prepare.py": "f23b4fdaf2cab43682ab91ca61b3515e21fa08d2f4bcffefbf1354080b0f5332",
+      "scopelock/experiments/sandbox.py": "6a032a1b80e3bcc2f36c159a25f9e3d23d295a135c43825b532f94208b99da98",
+      "scopelock/experiments/validate.py": "5a4fc92c22dc3db3f27218fcfe7f3652bc10d42846a2aa0974c7e85ba3d25b04",
+      "scopelock/experiments/worker.py": "3a7e9dc8090c0d36c97e9df0f001da992f1f39f3a87460f926f46bda6327db98",
+      "scopelock/hf_processor.py": "52b1f3ddfba4d27847c003eaf3bdb2c53291e096bedd1d08d0c22ffd3f60561a",
+      "scopelock/pdg.py": "4abd3bcdd5c092afd89138349f98ef57a60a26f7d1f945128a8e473f55439c7e"
+    },
+    "source_sha256": "33e79336ba980115df9d2adbf79aa2be50edefb193724739e9f2bc428462723c"
+  },
+  "statuses": {
+    "ok": 1304
+  },
+  "tasks_sha256": "660c72566b2b5bb47db7572ef4816bbf4d010f22bdd5f0f14cab81125ef0c38a",
+  "unchanged_target_pass": 0
+}

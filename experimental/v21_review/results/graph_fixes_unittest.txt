@@ -1,0 +1,19 @@
+test_cycles_terminate_and_disconnected_units_remain_frozen (test_graph_fixes.GraphFixTests.test_cycles_terminate_and_disconnected_units_remain_frozen) ... ok
+test_deep_chain_extracts_and_propagates_without_recursion (test_graph_fixes.GraphFixTests.test_deep_chain_extracts_and_propagates_without_recursion) ... ok
+test_empty_finite_model_has_empty_optimum (test_graph_fixes.GraphFixTests.test_empty_finite_model_has_empty_optimum) ... ok
+test_graph_digest_and_signature_bind_defaults_and_effects (test_graph_fixes.GraphFixTests.test_graph_digest_and_signature_bind_defaults_and_effects) ... ok
+test_invalid_solver_assignment_is_not_accepted (test_graph_fixes.GraphFixTests.test_invalid_solver_assignment_is_not_accepted) ... ok
+test_large_solver_solution_is_feasible_without_independent_proof (test_graph_fixes.GraphFixTests.test_large_solver_solution_is_feasible_without_independent_proof) ... ok
+test_mandatory_sql_seed_is_never_silently_redirected (test_graph_fixes.GraphFixTests.test_mandatory_sql_seed_is_never_silently_redirected) ... ok
+test_multiple_explicit_targets_and_protected_mentions (test_graph_fixes.GraphFixTests.test_multiple_explicit_targets_and_protected_mentions) ... ok
+test_mutation_aliases_and_scope_syntax_fail_closed (test_graph_fixes.GraphFixTests.test_mutation_aliases_and_scope_syntax_fail_closed) ... ok
+test_optional_edges_do_not_become_mandatory_via_cycle_annotations (test_graph_fixes.GraphFixTests.test_optional_edges_do_not_become_mandatory_via_cycle_annotations) ... ok
+test_timeout_is_unknown_in_optimizer_and_public_wrapper (test_graph_fixes.GraphFixTests.test_timeout_is_unknown_in_optimizer_and_public_wrapper) ... ok
+test_unchanged_intermediate_signature_does_not_trigger_next_conditional_edge (test_graph_fixes.GraphFixTests.test_unchanged_intermediate_signature_does_not_trigger_next_conditional_edge) ... ok
+test_unconditional_obligations_process_new_non_signature_units (test_graph_fixes.GraphFixTests.test_unconditional_obligations_process_new_non_signature_units) ... ok
+test_unknown_activation_propagates_and_abstains (test_graph_fixes.GraphFixTests.test_unknown_activation_propagates_and_abstains) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 0.257s
+
+OK

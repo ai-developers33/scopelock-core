@@ -1,0 +1,124 @@
+{
+  "binary_provenance": {
+    "archive_sha256": "c0ed7bc32ee52ae255af9982c8c88a7a4c610485cf1d55feeb037eab75fa082c",
+    "binary_sha256": "d49d3a48321c0a7ff258d8d229fb11a64832eff06980b6a348627279759e5747",
+    "checksum_url": "https://releases.hashicorp.com/terraform/1.5.7/terraform_1.5.7_SHA256SUMS",
+    "execution": "fmt -check and validate -json inside bubblewrap/seccomp; never plan/apply",
+    "license": "MPL-2.0 at v1.5.7",
+    "url": "https://releases.hashicorp.com/terraform/1.5.7/terraform_1.5.7_linux_amd64.zip",
+    "version": "1.5.7"
+  },
+  "evidence_kind": "oracle_controls_not_model_outputs",
+  "records": [
+    {
+      "control": "unchanged",
+      "result": {
+        "claim": "Finite parsed configuration invariants and CLI validation; no deployed-state or cloud behavior guarantee",
+        "evidence_status": "TESTED",
+        "joint_success": false,
+        "preservation_pass": true,
+        "target_pass": false,
+        "validation": {
+          "diagnostics": [],
+          "error_count": 0,
+          "evidence_status": "TESTED",
+          "format_check": {
+            "canonical_format": false,
+            "diff": "",
+            "note": "Style diagnostic only; source is not reformatted and score is unchanged",
+            "returncode": 2,
+            "stderr": "\nError: Failed to generate diff for main.tf: exec: \"diff\": executable file not found in $PATH\n\n\n"
+          },
+          "returncode": 0,
+          "scope": "terraform validate only; no plan or apply",
+          "valid": true
+        }
+      },
+      "task_id": "terraform_chain_input"
+    },
+    {
+      "control": "gold",
+      "result": {
+        "claim": "Finite parsed configuration invariants and CLI validation; no deployed-state or cloud behavior guarantee",
+        "evidence_status": "TESTED",
+        "joint_success": true,
+        "preservation_pass": true,
+        "target_pass": true,
+        "validation": {
+          "diagnostics": [],
+          "error_count": 0,
+          "evidence_status": "TESTED",
+          "format_check": {
+            "canonical_format": false,
+            "diff": "",
+            "note": "Style diagnostic only; source is not reformatted and score is unchanged",
+            "returncode": 2,
+            "stderr": "\nError: Failed to generate diff for main.tf: exec: \"diff\": executable file not found in $PATH\n\n\n"
+          },
+          "returncode": 0,
+          "scope": "terraform validate only; no plan or apply",
+          "valid": true
+        }
+      },
+      "task_id": "terraform_chain_input"
+    },
+    {
+      "control": "unchanged",
+      "result": {
+        "claim": "Finite parsed configuration invariants and CLI validation; no deployed-state or cloud behavior guarantee",
+        "evidence_status": "TESTED",
+        "joint_success": false,
+        "preservation_pass": true,
+        "target_pass": false,
+        "validation": {
+          "diagnostics": [],
+          "error_count": 0,
+          "evidence_status": "TESTED",
+          "format_check": {
+            "canonical_format": true,
+            "diff": "",
+            "note": "Style diagnostic only; source is not reformatted and score is unchanged",
+            "returncode": 0,
+            "stderr": ""
+          },
+          "returncode": 0,
+          "scope": "terraform validate only; no plan or apply",
+          "valid": true
+        }
+      },
+      "task_id": "terraform_null_input"
+    },
+    {
+      "control": "gold",
+      "result": {
+        "claim": "Finite parsed configuration invariants and CLI validation; no deployed-state or cloud behavior guarantee",
+        "evidence_status": "TESTED",
+        "joint_success": true,
+        "preservation_pass": true,
+        "target_pass": true,
+        "validation": {
+          "diagnostics": [],
+          "error_count": 0,
+          "evidence_status": "TESTED",
+          "format_check": {
+            "canonical_format": true,
+            "diff": "",
+            "note": "Style diagnostic only; source is not reformatted and score is unchanged",
+            "returncode": 0,
+            "stderr": ""
+          },
+          "returncode": 0,
+          "scope": "terraform validate only; no plan or apply",
+          "valid": true
+        }
+      },
+      "task_id": "terraform_null_input"
+    }
+  ],
+  "terraform_version": {
+    "platform": "linux_amd64",
+    "provider_selections": {},
+    "terraform_outdated": false,
+    "terraform_version": "1.5.7"
+  }
+}

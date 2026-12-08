@@ -1,0 +1,23 @@
+test_corrupt_cache_is_not_silently_replaced (test_provenance_fixes.ProvenanceFixes.test_corrupt_cache_is_not_silently_replaced) ... ok
+test_corrupt_download_rejected (test_provenance_fixes.ProvenanceFixes.test_corrupt_download_rejected) ... ok
+test_duplicate_input_rejected (test_provenance_fixes.ProvenanceFixes.test_duplicate_input_rejected) ... ok
+test_exact_download_checksums (test_provenance_fixes.ProvenanceFixes.test_exact_download_checksums) ... ok
+test_group_cross_split_rejected (test_provenance_fixes.ProvenanceFixes.test_group_cross_split_rejected) ... ok
+test_instruction_identity_has_unambiguous_boundaries (test_provenance_fixes.ProvenanceFixes.test_instruction_identity_has_unambiguous_boundaries) ... ok
+test_network_failure_does_not_fallback (test_provenance_fixes.ProvenanceFixes.test_network_failure_does_not_fallback) ... ok
+test_whitespace_group_and_split_invariant (test_provenance_fixes.ProvenanceFixes.test_whitespace_group_and_split_invariant) ... ok
+test_clustered_rows_do_not_get_independent_task_test (test_provenance_fixes.StatisticalFixes.test_clustered_rows_do_not_get_independent_task_test) ... ok
+test_complete_pairs_use_functional_not_certificate_test (test_provenance_fixes.StatisticalFixes.test_complete_pairs_use_functional_not_certificate_test) ... ok
+test_duplicate_terminal_record_rejected (test_provenance_fixes.StatisticalFixes.test_duplicate_terminal_record_rejected) ... ok
+test_empty_interval_is_not_fabricated (test_provenance_fixes.StatisticalFixes.test_empty_interval_is_not_fabricated) ... ok
+test_failure_cannot_claim_functional_pass (test_provenance_fixes.StatisticalFixes.test_failure_cannot_claim_functional_pass) ... ok
+test_missing_expected_job_rejected (test_provenance_fixes.StatisticalFixes.test_missing_expected_job_rejected) ... ok
+test_mixed_config_rejected (test_provenance_fixes.StatisticalFixes.test_mixed_config_rejected) ... ok
+test_mixed_model_revision_rejected (test_provenance_fixes.StatisticalFixes.test_mixed_model_revision_rejected) ... ok
+test_models_are_separate_strata (test_provenance_fixes.StatisticalFixes.test_models_are_separate_strata) ... ok
+test_unpaired_observed_checkpoint_does_not_get_p_value (test_provenance_fixes.StatisticalFixes.test_unpaired_observed_checkpoint_does_not_get_p_value) ... ok
+
+----------------------------------------------------------------------
+Ran 18 tests in 0.685s
+
+OK

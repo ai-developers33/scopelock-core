@@ -1,0 +1,46 @@
+{
+  "record_kind": "ADAPTER_TEST",
+  "official_evaluation": "NOT_RUN",
+  "upstream_commit": "6c3977d87845993bf2c0359b4ac752278d7f3c45",
+  "source_sha256": "b237a066ba6e1d6394bf0c244ca6102d1994d6cdce2d1d61358997cbabce036c",
+  "runner_sha256": "5c096ccee6c7bb95ed128e3300e72ad7ef7e76919623d9721bd2d8e99e162d0c",
+  "config_sha256": "c217102f60ad25b6d5b0b28232140903c249331e93f6061b1672a9d2e72b6def",
+  "parameters": {
+    "top_n": 3,
+    "context_window_source_lines": 10,
+    "max_context_tokens": 8192,
+    "repair_samples": 10,
+    "localization_samples": 1,
+    "repair_output_tokens": 1024,
+    "localization_output_tokens": 300,
+    "sample_temperature": 0.8,
+    "seed": 20261207,
+    "max_request_attempts": 3,
+    "request_timeout_seconds": 180,
+    "stage_timeout_seconds": 1800,
+    "max_concurrent_sequences": 1
+  },
+  "model": {
+    "id": "adapter-test/fixed-responses",
+    "revision": "0000000000000000000000000000000000000000",
+    "tokenizer_revision": "0000000000000000000000000000000000000000",
+    "quantization": "none; no model",
+    "dtype": "none; fixed-response transport test"
+  },
+  "tasks": [
+    {
+      "instance_id": "adapter__fixture-1",
+      "repo": "adapter/fixture",
+      "base_commit": "80eb9f8256375a011a214fb8bb0b39f7999b5139",
+      "problem_statement": "Fix add so it adds its two arguments.",
+      "split": "development",
+      "dataset": "ADAPTER_TEST_NOT_BENCHMARK"
+    }
+  ],
+  "model_metadata_kind": "NO_MODEL_FIXED_RESPONSES",
+  "live_execution_supported": false,
+  "claims_faithful_original_paper_reproduction": false,
+  "planned_records": 2,
+  "endpoint": "http://127.0.0.1:43903/v1",
+  "dry_run": false
+}

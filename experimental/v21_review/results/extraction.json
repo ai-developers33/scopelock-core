@@ -1,0 +1,93 @@
+{
+  "notebook": "ScopeLock_V2_1_Audit_Hardened_Colab_T4.ipynb",
+  "notebook_sha256": "310bec3e3dfd72463d3ad764a12eb26f9f22830a1156e14a93393ae96f9f0711",
+  "cells": 11,
+  "outputs": 0,
+  "files": {
+    "scopelock/__init__.py": {
+      "sha256": "cf2228ce75c3a63d6f7fba495b350bd8c95ca0acb2bb57d2874faa6e6fd946fd",
+      "bytes": 132,
+      "cell": 2
+    },
+    "scopelock/sandbox_runner.py": {
+      "sha256": "3f6b143ccfc99c3da51cd711a090c710c970caa164eb5e6694ae826a71d00894",
+      "bytes": 13974,
+      "cell": 2
+    },
+    "scopelock/pdg.py": {
+      "sha256": "2adb959f59ace3ed2dfad30c5df74439bc993a8ad5cd11c598eb5b69c980bb41",
+      "bytes": 47468,
+      "cell": 2
+    },
+    "scopelock/closure.py": {
+      "sha256": "4369407f131bcde56b39dfbccc8c48691c66d568354e1e53736a5964fa60ba92",
+      "bytes": 16449,
+      "cell": 2
+    },
+    "scopelock/trusted_vc.py": {
+      "sha256": "f7b9e8a7bc05c174b18a853d441915d82d50532b4e12b5420eaaf815316296f1",
+      "bytes": 54178,
+      "cell": 3
+    },
+    "scopelock/region_optimizer.py": {
+      "sha256": "606751001fca216f7d297697a83db24372adf93befedcf68707076b252adce01",
+      "bytes": 38345,
+      "cell": 3
+    },
+    "scopelock/semantic_cut.py": {
+      "sha256": "e405b4db8fc4aff516e36438d8ac9174bdb7f32093117c1cd07dd9f6d12cbe66",
+      "bytes": 14135,
+      "cell": 3
+    },
+    "scopelock/rvc_prover.py": {
+      "sha256": "092bb97cace94ced8fef7afb3b53018a8cf7f7a83f31639b2c4fcdeafd9cb33a",
+      "bytes": 8381,
+      "cell": 3
+    },
+    "scopelock/semantic_contracts.py": {
+      "sha256": "26509cb302bd77790b9d3c185712c526117a955c915ef415bcb59f845272ec64",
+      "bytes": 34634,
+      "cell": 3
+    },
+    "scopelock/constrained_decoder.py": {
+      "sha256": "49bf0ef9860218da75d35f5e7569521a689f1e090363a5f979e124479091cf4b",
+      "bytes": 27163,
+      "cell": 4
+    },
+    "scopelock/pcc_microkernel.py": {
+      "sha256": "6ee234ad429aa13adb6e38012eb66c1c497828b92868e0425add54ed8086b6c6",
+      "bytes": 32944,
+      "cell": 5
+    },
+    "scopelock/adaptive_closure.py": {
+      "sha256": "1e9d2aec1647e96205835c3244a895589698dc25768f95fa0f2aad878bc3092f",
+      "bytes": 27664,
+      "cell": 5
+    },
+    "scopelock/certificates.py": {
+      "sha256": "723a08626340a1fb3470fd81132e906b46e4fb498e56f9b0a3136f1aa701210c",
+      "bytes": 17269,
+      "cell": 5
+    },
+    "scopelock/public_datasets.py": {
+      "sha256": "578051bd19fa86c5930c32970bfa4b03ac61a54b23382bb39f9dce00f1c53d7b",
+      "bytes": 29510,
+      "cell": 6
+    },
+    "scopelock/gpu_baselines_and_runner.py": {
+      "sha256": "1252377500def4861ba5576bedb7c64d8e1f6334892116b928e44f4a26b58275",
+      "bytes": 25742,
+      "cell": 6
+    },
+    "scopelock/stats_analysis.py": {
+      "sha256": "fd5b7c26d354db940de3e685e66f75e559f1ce7b379d8548e274316a0f63e797",
+      "bytes": 9674,
+      "cell": 6
+    },
+    "tests/test_scopelock_v2.py": {
+      "sha256": "b3df7534fbe73df99c4da4212e0e43eabd32c47a4c41c910f4e31428e6f3cbda",
+      "bytes": 51632,
+      "cell": 6
+    }
+  }
+}

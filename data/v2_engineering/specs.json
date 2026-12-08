@@ -1,0 +1,358 @@
+{
+  "payment_optional_fee": {
+    "contracts": [
+      {
+        "id": "price_extended",
+        "inputs": {
+          "amount": {
+            "max": 1000000,
+            "min": 0,
+            "type": "int"
+          },
+          "fee": {
+            "max": 10000,
+            "min": 0,
+            "type": "int"
+          }
+        },
+        "kind": "python_smt_property",
+        "postcondition": "result == amount + fee",
+        "role": "target",
+        "unit": "price"
+      },
+      {
+        "id": "quote_stable",
+        "inputs": {
+          "amount": {
+            "max": 1000000,
+            "min": 0,
+            "type": "int"
+          }
+        },
+        "kind": "python_smt_equivalence",
+        "role": "preservation",
+        "unit": "quote"
+      },
+      {
+        "id": "receipt_stable",
+        "inputs": {
+          "amount": {
+            "max": 1000000,
+            "min": 0,
+            "type": "int"
+          }
+        },
+        "kind": "python_smt_equivalence",
+        "role": "preservation",
+        "unit": "receipt"
+      }
+    ],
+    "decoding_constraints": {
+      "price": {
+        "constraints": {
+          "allowed_call_signatures": {},
+          "python_header": "def price(amount, fee=5):\n"
+        },
+        "grammar_only": false
+      }
+    },
+    "dependency_conditions": {},
+    "domain": "python",
+    "graph_context": {},
+    "mandatory_seeds": [
+      "price"
+    ],
+    "metadata": {
+      "case_id": "payment_optional_fee",
+      "not_claimed": "industrial deployment, universal semantic preservation, or public benchmark performance",
+      "provenance": "original synthetic engineering control"
+    },
+    "objective": "units",
+    "region_model": {
+      "assumptions": [
+        "Artifact-unit granularity; no external-module body analysis",
+        "Reflection, dynamic dispatch and alias mutation are unresolved",
+        "External specification permits keeping the consumer frozen only if the named realization contracts pass."
+      ],
+      "cost_metadata": {},
+      "costs": {
+        "source_bytes": {
+          "price": 41,
+          "quote": 44,
+          "receipt": 39
+        }
+      },
+      "forbidden": [],
+      "graph_digest": "e29751798b00be61f84af54e3bd21451cceaef20124d10e9d05d105e976cab65",
+      "mandatory": [],
+      "repairs": [
+        {
+          "active": true,
+          "choices": [
+            {
+              "contract_ids": [
+                "price_extended",
+                "quote_stable"
+              ],
+              "description": "",
+              "forbidden_units": [],
+              "id": "compatible_interface",
+              "required_units": [
+                "price"
+              ]
+            },
+            {
+              "contract_ids": [
+                "price_extended",
+                "quote_stable"
+              ],
+              "description": "",
+              "forbidden_units": [],
+              "id": "update_consumer",
+              "required_units": [
+                "price",
+                "quote"
+              ]
+            }
+          ],
+          "id": "declared_compatibility_alternative",
+          "provenance": "",
+          "trigger_units": [
+            "price"
+          ]
+        }
+      ],
+      "schema": "scopelock.finite-repair.v1",
+      "seeds": [
+        "price"
+      ],
+      "units": [
+        "price",
+        "quote",
+        "receipt"
+      ]
+    },
+    "schema": "scopelock.specification.v2"
+  },
+  "sql_sales_adjustment": {
+    "contracts": [
+      {
+        "fixtures": [
+          {
+            "setup": "CREATE TABLE orders(amount INTEGER); INSERT INTO orders VALUES (4),(9); CREATE TABLE audit_log(id INTEGER); INSERT INTO audit_log VALUES (7),(8);"
+          }
+        ],
+        "id": "audit_stable",
+        "kind": "sql_equivalence",
+        "ordered": false,
+        "role": "preservation",
+        "unit": "audit"
+      },
+      {
+        "fixtures": [
+          {
+            "expected_columns": [
+              "total"
+            ],
+            "expected_rows": [
+              [
+                8
+              ],
+              [
+                18
+              ]
+            ],
+            "setup": "CREATE TABLE orders(amount INTEGER); INSERT INTO orders VALUES (4),(9); CREATE TABLE audit_log(id INTEGER); INSERT INTO audit_log VALUES (7),(8);"
+          }
+        ],
+        "id": "query_target",
+        "kind": "sql_examples",
+        "ordered": false,
+        "role": "target"
+      },
+      {
+        "columns": [
+          "total"
+        ],
+        "fixtures": [
+          {
+            "setup": "CREATE TABLE orders(amount INTEGER); INSERT INTO orders VALUES (4),(9); CREATE TABLE audit_log(id INTEGER); INSERT INTO audit_log VALUES (7),(8);"
+          }
+        ],
+        "id": "query_schema",
+        "kind": "sql_schema",
+        "role": "repair"
+      }
+    ],
+    "decoding_constraints": {
+      "sales": {
+        "constraints": {
+          "sql_output_columns": [
+            "gross"
+          ]
+        },
+        "grammar_only": false
+      }
+    },
+    "dependency_conditions": {},
+    "domain": "sql",
+    "graph_context": {
+      "external_relations": [
+        "orders",
+        "audit_log"
+      ]
+    },
+    "mandatory_seeds": [
+      "sales"
+    ],
+    "metadata": {
+      "case_id": "sql_sales_adjustment",
+      "not_claimed": "industrial deployment, universal semantic preservation, or public benchmark performance",
+      "provenance": "original synthetic engineering control"
+    },
+    "objective": "units",
+    "region_model": {
+      "assumptions": [
+        "Non-recursive SELECT/CTE fragment; unquoted case-insensitive identifiers",
+        "External relation schemas and contents require declared contracts",
+        "External specification permits keeping the consumer frozen only if the named realization contracts pass."
+      ],
+      "cost_metadata": {},
+      "costs": {
+        "source_bytes": {
+          "audit": 41,
+          "final_select": 34,
+          "sales": 45
+        }
+      },
+      "forbidden": [],
+      "graph_digest": "8dff54b98568ddfe5f21f9c9973b12aa75baab86ac9d1773a330e94be555b053",
+      "mandatory": [],
+      "repairs": [
+        {
+          "active": true,
+          "choices": [
+            {
+              "contract_ids": [
+                "query_schema",
+                "query_target"
+              ],
+              "description": "",
+              "forbidden_units": [],
+              "id": "compatible_interface",
+              "required_units": [
+                "sales"
+              ]
+            },
+            {
+              "contract_ids": [
+                "query_schema",
+                "query_target"
+              ],
+              "description": "",
+              "forbidden_units": [],
+              "id": "update_consumer",
+              "required_units": [
+                "final_select",
+                "sales"
+              ]
+            }
+          ],
+          "id": "declared_compatibility_alternative",
+          "provenance": "",
+          "trigger_units": [
+            "sales"
+          ]
+        }
+      ],
+      "schema": "scopelock.finite-repair.v1",
+      "seeds": [
+        "sales"
+      ],
+      "units": [
+        "audit",
+        "final_select",
+        "sales"
+      ]
+    },
+    "schema": "scopelock.specification.v2"
+  },
+  "terraform_service_input": {
+    "contracts": [
+      {
+        "id": "audit_stable",
+        "kind": "iac_invariant",
+        "path": [
+          "resource",
+          1,
+          "terraform_data",
+          "audit",
+          "input"
+        ],
+        "role": "preservation"
+      },
+      {
+        "expected": 443,
+        "id": "service_target",
+        "kind": "iac_expected",
+        "path": [
+          "resource",
+          0,
+          "terraform_data",
+          "service",
+          "input"
+        ],
+        "role": "target"
+      }
+    ],
+    "decoding_constraints": {
+      "terraform_data.service": {
+        "constraints": {
+          "allowed_attribute_keys": [
+            "input"
+          ],
+          "allowed_resource_references": []
+        },
+        "grammar_only": false
+      }
+    },
+    "dependency_conditions": {},
+    "domain": "iac",
+    "graph_context": {},
+    "mandatory_seeds": [
+      "terraform_data.service"
+    ],
+    "metadata": {
+      "case_id": "terraform_service_input",
+      "not_claimed": "industrial deployment, universal semantic preservation, or public benchmark performance",
+      "provenance": "original synthetic engineering control"
+    },
+    "objective": "units",
+    "region_model": {
+      "assumptions": [
+        "Terraform resource/reference syntax; provider behavior is not modeled",
+        "Variables, modules and data sources require declared external contracts"
+      ],
+      "cost_metadata": {},
+      "costs": {
+        "source_bytes": {
+          "terraform_data.audit": 50,
+          "terraform_data.service": 52
+        }
+      },
+      "forbidden": [],
+      "graph_digest": "feb39a5300d4fbdaf0986d0e1577f882b88deac00041543f7cb987a419f28efb",
+      "mandatory": [],
+      "repairs": [],
+      "schema": "scopelock.finite-repair.v1",
+      "seeds": [
+        "terraform_data.service"
+      ],
+      "units": [
+        "terraform_data.audit",
+        "terraform_data.service"
+      ]
+    },
+    "schema": "scopelock.specification.v2"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "instance_id": "adapter__fixture-1",
+  "repo": "adapter/fixture",
+  "base_commit": "80eb9f8256375a011a214fb8bb0b39f7999b5139",
+  "problem_statement": "Fix add so it adds its two arguments.",
+  "split": "development",
+  "dataset": "ADAPTER_TEST_NOT_BENCHMARK",
+  "structure": {
+    "src": {
+      "mathops.py": {
+        "classes": [],
+        "functions": [
+          {
+            "name": "add",
+            "start_line": 1,
+            "end_line": 2,
+            "text": [
+              "def add(a, b):",
+              "    return a - b"
+            ]
+          },
+          {
+            "name": "total",
+            "start_line": 5,
+            "end_line": 6,
+            "text": [
+              "def total(values):",
+              "    return add(values[0], values[1])"
+            ]
+          }
+        ],
+        "text": [
+          "def add(a, b):",
+          "    return a - b",
+          "",
+          "",
+          "def total(values):",
+          "    return add(values[0], values[1])"
+        ]
+      }
+    }
+  }
+}

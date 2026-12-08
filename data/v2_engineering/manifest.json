@@ -1,0 +1,8 @@
+{
+  "evidence_kind": "prepared_synthetic_development_controls",
+  "gold_visibility": "evaluator only; never model view",
+  "groups": 3,
+  "note": "Three small mechanism demonstrations; not independent public benchmark evaluation.",
+  "tasks_digest": "d51250c834c1cc50728a2bceca521d2bba518c8a755433790af4e52cd3525bcc",
+  "unique_tasks": 3
+}

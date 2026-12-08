@@ -1,0 +1,2729 @@
+{
+  "audit_status": "in_progress_until_V2_independent_review_and_protocol_freeze",
+  "by_dataset": {
+    "canitedit": 105,
+    "codeeditorbench_python_derived_adapter": 1257,
+    "public_terraform_derived": 2,
+    "spider_derived_threshold_edit": 1456,
+    "swe_bench_lite": 323
+  },
+  "by_split": {
+    "development": 1417,
+    "test": 1726
+  },
+  "cross_split_program_groups": [],
+  "duplicate_rows": [
+    {
+      "canonical_task_id": "code_debug_plus_2324",
+      "task_id": "code_debug_plus_2326"
+    },
+    {
+      "canonical_task_id": "code_debug_plus_2161",
+      "task_id": "code_debug_plus_2336"
+    },
+    {
+      "canonical_task_id": "code_debug_plus_2009",
+      "task_id": "code_debug_plus_2359"
+    },
+    {
+      "canonical_task_id": "code_debug_plus_2013",
+      "task_id": "code_debug_plus_2371"
+    },
+    {
+      "canonical_task_id": "code_debug_plus_2302",
+      "task_id": "code_debug_plus_2390"
+    },
+    {
+      "canonical_task_id": "code_debug_plus_2093",
+      "task_id": "code_debug_plus_2397"
+    },
+    {
+      "canonical_task_id": "code_debug_plus_2279",
+      "task_id": "code_debug_plus_2438"
+    },
+    {
+      "canonical_task_id": "code_debug_plus_2452",
+      "task_id": "code_debug_plus_2456"
+    },
+    {
+      "canonical_task_id": "code_debug_plus_2487",
+      "task_id": "code_debug_plus_2511"
+    },
+    {
+      "canonical_task_id": "code_debug_plus_2447",
+      "task_id": "code_debug_plus_2547"
+    },
+    {
+      "canonical_task_id": "code_debug_plus_2444",
+      "task_id": "code_debug_plus_2549"
+    },
+    {
+      "canonical_task_id": "code_debug_plus_2534",
+      "task_id": "code_debug_plus_2559"
+    },
+    {
+      "canonical_task_id": "code_debug_plus_2505",
+      "task_id": "code_debug_plus_2565"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_1005",
+      "task_id": "spider_threshold_development_1006"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_1013",
+      "task_id": "spider_threshold_development_1014"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_1015",
+      "task_id": "spider_threshold_development_1016"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_101",
+      "task_id": "spider_threshold_development_102"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_109",
+      "task_id": "spider_threshold_development_110"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_1100",
+      "task_id": "spider_threshold_development_1101"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_1102",
+      "task_id": "spider_threshold_development_1103"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_1122",
+      "task_id": "spider_threshold_development_1123"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_1140",
+      "task_id": "spider_threshold_development_1141"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_1144",
+      "task_id": "spider_threshold_development_1145"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_1148",
+      "task_id": "spider_threshold_development_1149"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_121",
+      "task_id": "spider_threshold_development_122"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_1224",
+      "task_id": "spider_threshold_development_1225"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_1238",
+      "task_id": "spider_threshold_development_1239"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_1244",
+      "task_id": "spider_threshold_development_1245"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_1262",
+      "task_id": "spider_threshold_development_1263"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_1272",
+      "task_id": "spider_threshold_development_1273"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_131",
+      "task_id": "spider_threshold_development_132"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_1322",
+      "task_id": "spider_threshold_development_1323"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_1342",
+      "task_id": "spider_threshold_development_1343"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_1344",
+      "task_id": "spider_threshold_development_1345"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_1356",
+      "task_id": "spider_threshold_development_1357"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_135",
+      "task_id": "spider_threshold_development_136"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_1366",
+      "task_id": "spider_threshold_development_1367"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_1368",
+      "task_id": "spider_threshold_development_1369"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_137",
+      "task_id": "spider_threshold_development_138"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_1386",
+      "task_id": "spider_threshold_development_1387"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_1388",
+      "task_id": "spider_threshold_development_1389"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_1390",
+      "task_id": "spider_threshold_development_1391"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_1392",
+      "task_id": "spider_threshold_development_1393"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_1396",
+      "task_id": "spider_threshold_development_1397"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_141",
+      "task_id": "spider_threshold_development_142"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_1426",
+      "task_id": "spider_threshold_development_1427"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_1428",
+      "task_id": "spider_threshold_development_1429"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_143",
+      "task_id": "spider_threshold_development_144"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_145",
+      "task_id": "spider_threshold_development_146"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_1466",
+      "task_id": "spider_threshold_development_1467"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_1476",
+      "task_id": "spider_threshold_development_1477"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_1478",
+      "task_id": "spider_threshold_development_1479"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_1480",
+      "task_id": "spider_threshold_development_1481"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_1484",
+      "task_id": "spider_threshold_development_1485"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_1486",
+      "task_id": "spider_threshold_development_1487"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_1513",
+      "task_id": "spider_threshold_development_1514"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_151",
+      "task_id": "spider_threshold_development_152"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_153",
+      "task_id": "spider_threshold_development_154"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_155",
+      "task_id": "spider_threshold_development_156"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_1571",
+      "task_id": "spider_threshold_development_1572"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_157",
+      "task_id": "spider_threshold_development_158"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_1593",
+      "task_id": "spider_threshold_development_1594"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_159",
+      "task_id": "spider_threshold_development_160"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_1609",
+      "task_id": "spider_threshold_development_1610"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_1657",
+      "task_id": "spider_threshold_development_1658"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_1663",
+      "task_id": "spider_threshold_development_1664"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_1665",
+      "task_id": "spider_threshold_development_1666"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_1675",
+      "task_id": "spider_threshold_development_1676"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_167",
+      "task_id": "spider_threshold_development_168"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_1679",
+      "task_id": "spider_threshold_development_1680"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_1681",
+      "task_id": "spider_threshold_development_1682"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_1683",
+      "task_id": "spider_threshold_development_1684"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_1685",
+      "task_id": "spider_threshold_development_1686"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_1687",
+      "task_id": "spider_threshold_development_1688"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_169",
+      "task_id": "spider_threshold_development_170"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_171",
+      "task_id": "spider_threshold_development_172"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_1764",
+      "task_id": "spider_threshold_development_1765"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_1770",
+      "task_id": "spider_threshold_development_1771"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_177",
+      "task_id": "spider_threshold_development_178"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_179",
+      "task_id": "spider_threshold_development_180"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_181",
+      "task_id": "spider_threshold_development_182"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_1862",
+      "task_id": "spider_threshold_development_1863"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_1866",
+      "task_id": "spider_threshold_development_1867"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_1870",
+      "task_id": "spider_threshold_development_1871"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_1874",
+      "task_id": "spider_threshold_development_1875"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_1900",
+      "task_id": "spider_threshold_development_1901"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_193",
+      "task_id": "spider_threshold_development_194"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_1943",
+      "task_id": "spider_threshold_development_1944"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_1956",
+      "task_id": "spider_threshold_development_1957"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_195",
+      "task_id": "spider_threshold_development_196"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_197",
+      "task_id": "spider_threshold_development_198"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_2011",
+      "task_id": "spider_threshold_development_2012"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_2029",
+      "task_id": "spider_threshold_development_2030"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_2031",
+      "task_id": "spider_threshold_development_2032"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_203",
+      "task_id": "spider_threshold_development_204"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_2047",
+      "task_id": "spider_threshold_development_2048"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_205",
+      "task_id": "spider_threshold_development_206"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_2065",
+      "task_id": "spider_threshold_development_2066"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_2075",
+      "task_id": "spider_threshold_development_2076"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_207",
+      "task_id": "spider_threshold_development_208"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_2079",
+      "task_id": "spider_threshold_development_2080"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_2157",
+      "task_id": "spider_threshold_development_2158"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_2161",
+      "task_id": "spider_threshold_development_2162"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_2163",
+      "task_id": "spider_threshold_development_2164"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_2169",
+      "task_id": "spider_threshold_development_2170"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_2171",
+      "task_id": "spider_threshold_development_2172"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_2173",
+      "task_id": "spider_threshold_development_2174"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_2183",
+      "task_id": "spider_threshold_development_2184"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_2185",
+      "task_id": "spider_threshold_development_2186"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_2191",
+      "task_id": "spider_threshold_development_2192"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_2193",
+      "task_id": "spider_threshold_development_2194"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_2195",
+      "task_id": "spider_threshold_development_2196"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_2197",
+      "task_id": "spider_threshold_development_2198"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_2207",
+      "task_id": "spider_threshold_development_2208"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_2209",
+      "task_id": "spider_threshold_development_2210"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_2211",
+      "task_id": "spider_threshold_development_2212"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_2217",
+      "task_id": "spider_threshold_development_2218"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_2219",
+      "task_id": "spider_threshold_development_2220"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_2221",
+      "task_id": "spider_threshold_development_2222"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_2223",
+      "task_id": "spider_threshold_development_2224"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_2225",
+      "task_id": "spider_threshold_development_2226"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_2227",
+      "task_id": "spider_threshold_development_2228"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_2229",
+      "task_id": "spider_threshold_development_2230"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_2241",
+      "task_id": "spider_threshold_development_2242"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_2249",
+      "task_id": "spider_threshold_development_2250"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_2255",
+      "task_id": "spider_threshold_development_2256"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_2291",
+      "task_id": "spider_threshold_development_2292"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_2297",
+      "task_id": "spider_threshold_development_2298"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_2328",
+      "task_id": "spider_threshold_development_2329"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_2330",
+      "task_id": "spider_threshold_development_2331"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_2332",
+      "task_id": "spider_threshold_development_2333"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_2336",
+      "task_id": "spider_threshold_development_2337"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_2338",
+      "task_id": "spider_threshold_development_2339"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_2344",
+      "task_id": "spider_threshold_development_2345"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_2350",
+      "task_id": "spider_threshold_development_2351"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_2352",
+      "task_id": "spider_threshold_development_2353"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_2354",
+      "task_id": "spider_threshold_development_2355"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_2356",
+      "task_id": "spider_threshold_development_2357"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_2358",
+      "task_id": "spider_threshold_development_2359"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_2360",
+      "task_id": "spider_threshold_development_2361"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_2362",
+      "task_id": "spider_threshold_development_2363"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_2368",
+      "task_id": "spider_threshold_development_2369"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_2370",
+      "task_id": "spider_threshold_development_2371"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_2372",
+      "task_id": "spider_threshold_development_2373"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_2374",
+      "task_id": "spider_threshold_development_2375"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_2376",
+      "task_id": "spider_threshold_development_2377"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_2378",
+      "task_id": "spider_threshold_development_2379"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_2380",
+      "task_id": "spider_threshold_development_2381"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_2382",
+      "task_id": "spider_threshold_development_2383"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_2384",
+      "task_id": "spider_threshold_development_2385"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_2386",
+      "task_id": "spider_threshold_development_2387"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_2388",
+      "task_id": "spider_threshold_development_2389"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_2390",
+      "task_id": "spider_threshold_development_2391"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_240",
+      "task_id": "spider_threshold_development_241"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_2410",
+      "task_id": "spider_threshold_development_2411"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_2424",
+      "task_id": "spider_threshold_development_2425"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_2436",
+      "task_id": "spider_threshold_development_2437"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_2438",
+      "task_id": "spider_threshold_development_2439"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_2448",
+      "task_id": "spider_threshold_development_2449"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_2452",
+      "task_id": "spider_threshold_development_2453"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_2454",
+      "task_id": "spider_threshold_development_2455"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_2474",
+      "task_id": "spider_threshold_development_2475"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_2490",
+      "task_id": "spider_threshold_development_2491"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_2492",
+      "task_id": "spider_threshold_development_2493"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_24",
+      "task_id": "spider_threshold_development_25"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_2512",
+      "task_id": "spider_threshold_development_2513"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_2518",
+      "task_id": "spider_threshold_development_2519"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_2520",
+      "task_id": "spider_threshold_development_2521"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_2522",
+      "task_id": "spider_threshold_development_2523"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_2524",
+      "task_id": "spider_threshold_development_2525"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_2526",
+      "task_id": "spider_threshold_development_2527"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_2528",
+      "task_id": "spider_threshold_development_2529"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_2530",
+      "task_id": "spider_threshold_development_2531"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_2544",
+      "task_id": "spider_threshold_development_2545"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_2556",
+      "task_id": "spider_threshold_development_2557"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_2558",
+      "task_id": "spider_threshold_development_2559"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_2568",
+      "task_id": "spider_threshold_development_2569"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_2572",
+      "task_id": "spider_threshold_development_2573"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_2574",
+      "task_id": "spider_threshold_development_2575"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_258",
+      "task_id": "spider_threshold_development_259"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_2604",
+      "task_id": "spider_threshold_development_2605"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_2624",
+      "task_id": "spider_threshold_development_2625"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_2640",
+      "task_id": "spider_threshold_development_2641"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_266",
+      "task_id": "spider_threshold_development_267"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_2676",
+      "task_id": "spider_threshold_development_2677"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_2682",
+      "task_id": "spider_threshold_development_2683"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_2684",
+      "task_id": "spider_threshold_development_2685"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_2698",
+      "task_id": "spider_threshold_development_2699"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_2700",
+      "task_id": "spider_threshold_development_2701"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_2702",
+      "task_id": "spider_threshold_development_2703"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_2720",
+      "task_id": "spider_threshold_development_2721"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_2722",
+      "task_id": "spider_threshold_development_2723"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_2724",
+      "task_id": "spider_threshold_development_2725"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_2728",
+      "task_id": "spider_threshold_development_2729"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_2746",
+      "task_id": "spider_threshold_development_2747"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_2760",
+      "task_id": "spider_threshold_development_2761"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_2762",
+      "task_id": "spider_threshold_development_2763"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_2768",
+      "task_id": "spider_threshold_development_2769"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_2770",
+      "task_id": "spider_threshold_development_2771"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_2786",
+      "task_id": "spider_threshold_development_2787"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_2788",
+      "task_id": "spider_threshold_development_2789"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_2894",
+      "task_id": "spider_threshold_development_2895"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_2896",
+      "task_id": "spider_threshold_development_2897"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_2930",
+      "task_id": "spider_threshold_development_2931"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_2938",
+      "task_id": "spider_threshold_development_2939"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_2942",
+      "task_id": "spider_threshold_development_2943"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_2944",
+      "task_id": "spider_threshold_development_2945"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_2954",
+      "task_id": "spider_threshold_development_2955"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_2974",
+      "task_id": "spider_threshold_development_2975"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_2986",
+      "task_id": "spider_threshold_development_2987"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_2992",
+      "task_id": "spider_threshold_development_2993"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_3024",
+      "task_id": "spider_threshold_development_3025"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_303",
+      "task_id": "spider_threshold_development_304"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_3056",
+      "task_id": "spider_threshold_development_3057"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_3058",
+      "task_id": "spider_threshold_development_3059"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_3062",
+      "task_id": "spider_threshold_development_3063"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_3064",
+      "task_id": "spider_threshold_development_3065"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_3068",
+      "task_id": "spider_threshold_development_3069"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_3074",
+      "task_id": "spider_threshold_development_3075"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_3078",
+      "task_id": "spider_threshold_development_3079"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_313",
+      "task_id": "spider_threshold_development_314"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_3197",
+      "task_id": "spider_threshold_development_3198"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_3203",
+      "task_id": "spider_threshold_development_3204"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_3265",
+      "task_id": "spider_threshold_development_3266"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_331",
+      "task_id": "spider_threshold_development_332"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_3325",
+      "task_id": "spider_threshold_development_3326"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_3329",
+      "task_id": "spider_threshold_development_3330"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_3331",
+      "task_id": "spider_threshold_development_3332"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_333",
+      "task_id": "spider_threshold_development_334"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_3349",
+      "task_id": "spider_threshold_development_3350"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_335",
+      "task_id": "spider_threshold_development_336"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_3363",
+      "task_id": "spider_threshold_development_3364"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_3369",
+      "task_id": "spider_threshold_development_3370"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_3373",
+      "task_id": "spider_threshold_development_3374"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_337",
+      "task_id": "spider_threshold_development_338"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_3381",
+      "task_id": "spider_threshold_development_3382"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_3407",
+      "task_id": "spider_threshold_development_3408"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_341",
+      "task_id": "spider_threshold_development_342"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_3423",
+      "task_id": "spider_threshold_development_3424"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_3431",
+      "task_id": "spider_threshold_development_3432"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_3441",
+      "task_id": "spider_threshold_development_3442"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_3445",
+      "task_id": "spider_threshold_development_3446"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_3449",
+      "task_id": "spider_threshold_development_3450"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_3451",
+      "task_id": "spider_threshold_development_3452"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_3457",
+      "task_id": "spider_threshold_development_3458"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_3459",
+      "task_id": "spider_threshold_development_3460"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_3465",
+      "task_id": "spider_threshold_development_3466"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_3469",
+      "task_id": "spider_threshold_development_3470"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_347",
+      "task_id": "spider_threshold_development_348"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_3459",
+      "task_id": "spider_threshold_development_3485"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_3459",
+      "task_id": "spider_threshold_development_3486"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_3451",
+      "task_id": "spider_threshold_development_3487"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_3451",
+      "task_id": "spider_threshold_development_3488"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_3489",
+      "task_id": "spider_threshold_development_3490"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_3491",
+      "task_id": "spider_threshold_development_3492"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_3511",
+      "task_id": "spider_threshold_development_3512"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_351",
+      "task_id": "spider_threshold_development_352"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_3537",
+      "task_id": "spider_threshold_development_3538"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_3539",
+      "task_id": "spider_threshold_development_3540"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_3555",
+      "task_id": "spider_threshold_development_3556"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_3559",
+      "task_id": "spider_threshold_development_3560"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_3581",
+      "task_id": "spider_threshold_development_3582"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_3587",
+      "task_id": "spider_threshold_development_3588"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_3593",
+      "task_id": "spider_threshold_development_3594"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_3605",
+      "task_id": "spider_threshold_development_3606"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_3607",
+      "task_id": "spider_threshold_development_3608"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_3615",
+      "task_id": "spider_threshold_development_3616"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_3625",
+      "task_id": "spider_threshold_development_3626"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_3627",
+      "task_id": "spider_threshold_development_3628"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_3633",
+      "task_id": "spider_threshold_development_3634"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_3641",
+      "task_id": "spider_threshold_development_3642"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_365",
+      "task_id": "spider_threshold_development_366"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_3661",
+      "task_id": "spider_threshold_development_3662"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_3663",
+      "task_id": "spider_threshold_development_3664"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_3667",
+      "task_id": "spider_threshold_development_3668"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_3669",
+      "task_id": "spider_threshold_development_3670"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_3675",
+      "task_id": "spider_threshold_development_3676"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_3677",
+      "task_id": "spider_threshold_development_3678"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_3679",
+      "task_id": "spider_threshold_development_3680"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_3681",
+      "task_id": "spider_threshold_development_3682"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_3683",
+      "task_id": "spider_threshold_development_3684"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_3689",
+      "task_id": "spider_threshold_development_3690"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_3691",
+      "task_id": "spider_threshold_development_3692"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_3697",
+      "task_id": "spider_threshold_development_3698"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_36",
+      "task_id": "spider_threshold_development_37"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_369",
+      "task_id": "spider_threshold_development_370"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_3701",
+      "task_id": "spider_threshold_development_3702"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_3703",
+      "task_id": "spider_threshold_development_3704"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_3709",
+      "task_id": "spider_threshold_development_3710"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_3808",
+      "task_id": "spider_threshold_development_3809"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_3822",
+      "task_id": "spider_threshold_development_3823"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_3824",
+      "task_id": "spider_threshold_development_3825"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_3838",
+      "task_id": "spider_threshold_development_3839"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_3840",
+      "task_id": "spider_threshold_development_3841"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_3850",
+      "task_id": "spider_threshold_development_3851"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_3852",
+      "task_id": "spider_threshold_development_3853"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_3874",
+      "task_id": "spider_threshold_development_3875"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_3894",
+      "task_id": "spider_threshold_development_3895"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_3906",
+      "task_id": "spider_threshold_development_3907"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_3914",
+      "task_id": "spider_threshold_development_3915"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_3918",
+      "task_id": "spider_threshold_development_3919"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_391",
+      "task_id": "spider_threshold_development_392"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_3922",
+      "task_id": "spider_threshold_development_3923"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_3924",
+      "task_id": "spider_threshold_development_3925"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_3930",
+      "task_id": "spider_threshold_development_3931"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_3936",
+      "task_id": "spider_threshold_development_3937"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_3950",
+      "task_id": "spider_threshold_development_3951"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_395",
+      "task_id": "spider_threshold_development_396"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_3960",
+      "task_id": "spider_threshold_development_3961"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_3962",
+      "task_id": "spider_threshold_development_3963"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_3964",
+      "task_id": "spider_threshold_development_3965"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_3972",
+      "task_id": "spider_threshold_development_3973"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_3980",
+      "task_id": "spider_threshold_development_3981"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_3982",
+      "task_id": "spider_threshold_development_3983"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_3984",
+      "task_id": "spider_threshold_development_3985"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_4014",
+      "task_id": "spider_threshold_development_4015"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_4020",
+      "task_id": "spider_threshold_development_4021"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_4026",
+      "task_id": "spider_threshold_development_4027"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_4030",
+      "task_id": "spider_threshold_development_4031"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_4032",
+      "task_id": "spider_threshold_development_4033"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_4034",
+      "task_id": "spider_threshold_development_4035"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_4038",
+      "task_id": "spider_threshold_development_4039"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_4040",
+      "task_id": "spider_threshold_development_4041"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_4042",
+      "task_id": "spider_threshold_development_4043"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_4044",
+      "task_id": "spider_threshold_development_4045"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_4046",
+      "task_id": "spider_threshold_development_4047"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_4048",
+      "task_id": "spider_threshold_development_4049"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_4050",
+      "task_id": "spider_threshold_development_4051"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_4052",
+      "task_id": "spider_threshold_development_4053"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_4076",
+      "task_id": "spider_threshold_development_4077"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_4078",
+      "task_id": "spider_threshold_development_4079"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_40",
+      "task_id": "spider_threshold_development_41"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_411",
+      "task_id": "spider_threshold_development_412"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_4120",
+      "task_id": "spider_threshold_development_4121"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_4124",
+      "task_id": "spider_threshold_development_4125"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_4132",
+      "task_id": "spider_threshold_development_4133"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_4134",
+      "task_id": "spider_threshold_development_4135"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_4144",
+      "task_id": "spider_threshold_development_4145"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_4154",
+      "task_id": "spider_threshold_development_4155"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_417",
+      "task_id": "spider_threshold_development_418"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_4208",
+      "task_id": "spider_threshold_development_4209"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_4230",
+      "task_id": "spider_threshold_development_4231"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_4300",
+      "task_id": "spider_threshold_development_4301"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_4302",
+      "task_id": "spider_threshold_development_4303"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_4312",
+      "task_id": "spider_threshold_development_4313"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_4328",
+      "task_id": "spider_threshold_development_4329"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_4334",
+      "task_id": "spider_threshold_development_4335"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_4336",
+      "task_id": "spider_threshold_development_4337"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_433",
+      "task_id": "spider_threshold_development_434"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_4340",
+      "task_id": "spider_threshold_development_4341"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_437",
+      "task_id": "spider_threshold_development_438"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_4416",
+      "task_id": "spider_threshold_development_4417"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_4418",
+      "task_id": "spider_threshold_development_4419"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_4428",
+      "task_id": "spider_threshold_development_4429"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_4444",
+      "task_id": "spider_threshold_development_4445"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_4446",
+      "task_id": "spider_threshold_development_4447"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_4450",
+      "task_id": "spider_threshold_development_4451"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_4503",
+      "task_id": "spider_threshold_development_4504"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_4515",
+      "task_id": "spider_threshold_development_4516"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_4531",
+      "task_id": "spider_threshold_development_4532"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_4533",
+      "task_id": "spider_threshold_development_4534"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_4541",
+      "task_id": "spider_threshold_development_4542"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_4563",
+      "task_id": "spider_threshold_development_4564"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_4581",
+      "task_id": "spider_threshold_development_4582"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_4637",
+      "task_id": "spider_threshold_development_4638"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_4639",
+      "task_id": "spider_threshold_development_4640"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_4645",
+      "task_id": "spider_threshold_development_4646"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_4683",
+      "task_id": "spider_threshold_development_4684"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_4693",
+      "task_id": "spider_threshold_development_4694"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_4695",
+      "task_id": "spider_threshold_development_4696"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_4703",
+      "task_id": "spider_threshold_development_4704"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_4715",
+      "task_id": "spider_threshold_development_4716"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_4731",
+      "task_id": "spider_threshold_development_4732"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_4737",
+      "task_id": "spider_threshold_development_4738"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_473",
+      "task_id": "spider_threshold_development_474"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_475",
+      "task_id": "spider_threshold_development_476"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_4761",
+      "task_id": "spider_threshold_development_4762"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_4767",
+      "task_id": "spider_threshold_development_4768"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_4769",
+      "task_id": "spider_threshold_development_4770"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_4771",
+      "task_id": "spider_threshold_development_4772"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_4785",
+      "task_id": "spider_threshold_development_4786"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_4787",
+      "task_id": "spider_threshold_development_4788"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_479",
+      "task_id": "spider_threshold_development_480"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_4809",
+      "task_id": "spider_threshold_development_4810"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_4813",
+      "task_id": "spider_threshold_development_4814"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_4817",
+      "task_id": "spider_threshold_development_4818"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_4829",
+      "task_id": "spider_threshold_development_4830"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_4837",
+      "task_id": "spider_threshold_development_4838"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_4880",
+      "task_id": "spider_threshold_development_4881"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_4894",
+      "task_id": "spider_threshold_development_4895"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_4898",
+      "task_id": "spider_threshold_development_4899"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_4902",
+      "task_id": "spider_threshold_development_4903"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_4906",
+      "task_id": "spider_threshold_development_4907"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_4930",
+      "task_id": "spider_threshold_development_4931"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_4932",
+      "task_id": "spider_threshold_development_4933"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_4950",
+      "task_id": "spider_threshold_development_4951"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_4952",
+      "task_id": "spider_threshold_development_4953"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_4956",
+      "task_id": "spider_threshold_development_4957"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_4974",
+      "task_id": "spider_threshold_development_4975"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_4978",
+      "task_id": "spider_threshold_development_4979"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_5014",
+      "task_id": "spider_threshold_development_5015"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_5024",
+      "task_id": "spider_threshold_development_5025"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_505",
+      "task_id": "spider_threshold_development_506"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_5070",
+      "task_id": "spider_threshold_development_5071"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_5084",
+      "task_id": "spider_threshold_development_5085"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_5088",
+      "task_id": "spider_threshold_development_5089"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_50",
+      "task_id": "spider_threshold_development_51"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_5126",
+      "task_id": "spider_threshold_development_5127"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_5138",
+      "task_id": "spider_threshold_development_5139"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_5142",
+      "task_id": "spider_threshold_development_5143"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_5144",
+      "task_id": "spider_threshold_development_5145"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_5146",
+      "task_id": "spider_threshold_development_5147"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_5176",
+      "task_id": "spider_threshold_development_5177"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_5236",
+      "task_id": "spider_threshold_development_5237"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_52",
+      "task_id": "spider_threshold_development_53"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_5326",
+      "task_id": "spider_threshold_development_5327"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_5332",
+      "task_id": "spider_threshold_development_5333"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_5334",
+      "task_id": "spider_threshold_development_5335"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_5336",
+      "task_id": "spider_threshold_development_5337"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_533",
+      "task_id": "spider_threshold_development_534"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_5344",
+      "task_id": "spider_threshold_development_5345"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_5356",
+      "task_id": "spider_threshold_development_5357"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_5360",
+      "task_id": "spider_threshold_development_5361"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_5406",
+      "task_id": "spider_threshold_development_5407"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_5408",
+      "task_id": "spider_threshold_development_5409"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_5410",
+      "task_id": "spider_threshold_development_5411"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_5412",
+      "task_id": "spider_threshold_development_5413"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_5422",
+      "task_id": "spider_threshold_development_5423"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_5428",
+      "task_id": "spider_threshold_development_5429"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_5430",
+      "task_id": "spider_threshold_development_5431"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_5432",
+      "task_id": "spider_threshold_development_5433"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_5434",
+      "task_id": "spider_threshold_development_5435"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_5436",
+      "task_id": "spider_threshold_development_5437"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_5438",
+      "task_id": "spider_threshold_development_5439"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_5452",
+      "task_id": "spider_threshold_development_5453"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_5454",
+      "task_id": "spider_threshold_development_5455"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_5460",
+      "task_id": "spider_threshold_development_5461"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_5484",
+      "task_id": "spider_threshold_development_5485"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_5502",
+      "task_id": "spider_threshold_development_5503"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_5504",
+      "task_id": "spider_threshold_development_5505"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_5514",
+      "task_id": "spider_threshold_development_5515"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_5534",
+      "task_id": "spider_threshold_development_5535"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_5548",
+      "task_id": "spider_threshold_development_5549"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_5598",
+      "task_id": "spider_threshold_development_5599"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_5670",
+      "task_id": "spider_threshold_development_5671"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_5672",
+      "task_id": "spider_threshold_development_5673"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_5674",
+      "task_id": "spider_threshold_development_5675"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_5698",
+      "task_id": "spider_threshold_development_5699"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_5706",
+      "task_id": "spider_threshold_development_5707"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_5730",
+      "task_id": "spider_threshold_development_5731"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_5738",
+      "task_id": "spider_threshold_development_5739"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_5740",
+      "task_id": "spider_threshold_development_5741"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_5796",
+      "task_id": "spider_threshold_development_5797"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_5830",
+      "task_id": "spider_threshold_development_5831"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_5838",
+      "task_id": "spider_threshold_development_5839"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_5897",
+      "task_id": "spider_threshold_development_5898"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_5913",
+      "task_id": "spider_threshold_development_5914"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_5953",
+      "task_id": "spider_threshold_development_5954"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_5955",
+      "task_id": "spider_threshold_development_5956"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_5991",
+      "task_id": "spider_threshold_development_5992"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_5993",
+      "task_id": "spider_threshold_development_5994"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_5997",
+      "task_id": "spider_threshold_development_5998"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_6015",
+      "task_id": "spider_threshold_development_6016"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_6023",
+      "task_id": "spider_threshold_development_6024"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_6031",
+      "task_id": "spider_threshold_development_6032"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_6045",
+      "task_id": "spider_threshold_development_6046"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_6089",
+      "task_id": "spider_threshold_development_6090"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_6093",
+      "task_id": "spider_threshold_development_6094"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_6095",
+      "task_id": "spider_threshold_development_6096"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_6159",
+      "task_id": "spider_threshold_development_6160"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_6165",
+      "task_id": "spider_threshold_development_6166"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_6171",
+      "task_id": "spider_threshold_development_6172"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_6173",
+      "task_id": "spider_threshold_development_6174"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_6175",
+      "task_id": "spider_threshold_development_6176"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_6185",
+      "task_id": "spider_threshold_development_6186"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_6191",
+      "task_id": "spider_threshold_development_6192"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_6201",
+      "task_id": "spider_threshold_development_6202"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_6224",
+      "task_id": "spider_threshold_development_6225"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_6232",
+      "task_id": "spider_threshold_development_6233"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_6258",
+      "task_id": "spider_threshold_development_6259"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_6272",
+      "task_id": "spider_threshold_development_6273"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_627",
+      "task_id": "spider_threshold_development_628"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_6296",
+      "task_id": "spider_threshold_development_6297"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_6298",
+      "task_id": "spider_threshold_development_6299"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_6306",
+      "task_id": "spider_threshold_development_6307"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_6334",
+      "task_id": "spider_threshold_development_6335"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_637",
+      "task_id": "spider_threshold_development_638"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_6415",
+      "task_id": "spider_threshold_development_6416"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_6421",
+      "task_id": "spider_threshold_development_6422"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_6435",
+      "task_id": "spider_threshold_development_6436"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_6497",
+      "task_id": "spider_threshold_development_6498"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_6529",
+      "task_id": "spider_threshold_development_6530"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_6531",
+      "task_id": "spider_threshold_development_6532"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_6545",
+      "task_id": "spider_threshold_development_6546"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_6547",
+      "task_id": "spider_threshold_development_6548"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_6549",
+      "task_id": "spider_threshold_development_6550"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_6551",
+      "task_id": "spider_threshold_development_6552"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_6563",
+      "task_id": "spider_threshold_development_6564"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_6567",
+      "task_id": "spider_threshold_development_6568"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_6571",
+      "task_id": "spider_threshold_development_6572"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_6579",
+      "task_id": "spider_threshold_development_6580"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_6581",
+      "task_id": "spider_threshold_development_6582"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_6585",
+      "task_id": "spider_threshold_development_6586"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_6589",
+      "task_id": "spider_threshold_development_6590"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_6591",
+      "task_id": "spider_threshold_development_6592"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_6593",
+      "task_id": "spider_threshold_development_6594"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_6597",
+      "task_id": "spider_threshold_development_6598"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_6626",
+      "task_id": "spider_threshold_development_6627"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_6662",
+      "task_id": "spider_threshold_development_6663"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_6694",
+      "task_id": "spider_threshold_development_6695"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_6739",
+      "task_id": "spider_threshold_development_6740"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_6761",
+      "task_id": "spider_threshold_development_6762"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_6789",
+      "task_id": "spider_threshold_development_6790"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_6851",
+      "task_id": "spider_threshold_development_6852"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_6853",
+      "task_id": "spider_threshold_development_6854"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_6855",
+      "task_id": "spider_threshold_development_6856"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_6857",
+      "task_id": "spider_threshold_development_6858"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_6865",
+      "task_id": "spider_threshold_development_6866"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_6891",
+      "task_id": "spider_threshold_development_6892"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_6913",
+      "task_id": "spider_threshold_development_6914"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_6915",
+      "task_id": "spider_threshold_development_6916"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_6937",
+      "task_id": "spider_threshold_development_6938"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_6939",
+      "task_id": "spider_threshold_development_6940"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_6941",
+      "task_id": "spider_threshold_development_6942"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_6943",
+      "task_id": "spider_threshold_development_6944"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_6964",
+      "task_id": "spider_threshold_development_6965"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_6976",
+      "task_id": "spider_threshold_development_6977"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_6978",
+      "task_id": "spider_threshold_development_6979"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_6980",
+      "task_id": "spider_threshold_development_6981"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_6986",
+      "task_id": "spider_threshold_development_6987"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_6988",
+      "task_id": "spider_threshold_development_6989"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_6990",
+      "task_id": "spider_threshold_development_6991"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_6992",
+      "task_id": "spider_threshold_development_6993"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_6998",
+      "task_id": "spider_threshold_development_6999"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_715",
+      "task_id": "spider_threshold_development_716"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_71",
+      "task_id": "spider_threshold_development_72"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_723",
+      "task_id": "spider_threshold_development_724"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_751",
+      "task_id": "spider_threshold_development_752"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_771",
+      "task_id": "spider_threshold_development_772"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_785",
+      "task_id": "spider_threshold_development_786"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_787",
+      "task_id": "spider_threshold_development_788"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_839",
+      "task_id": "spider_threshold_development_840"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_857",
+      "task_id": "spider_threshold_development_858"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_869",
+      "task_id": "spider_threshold_development_870"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_871",
+      "task_id": "spider_threshold_development_872"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_875",
+      "task_id": "spider_threshold_development_876"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_87",
+      "task_id": "spider_threshold_development_88"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_89",
+      "task_id": "spider_threshold_development_90"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_899",
+      "task_id": "spider_threshold_development_900"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_903",
+      "task_id": "spider_threshold_development_904"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_949",
+      "task_id": "spider_threshold_development_950"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_963",
+      "task_id": "spider_threshold_development_964"
+    },
+    {
+      "canonical_task_id": "spider_threshold_development_995",
+      "task_id": "spider_threshold_development_996"
+    },
+    {
+      "canonical_task_id": "spider_threshold_test_1008",
+      "task_id": "spider_threshold_test_1009"
+    },
+    {
+      "canonical_task_id": "spider_threshold_test_1020",
+      "task_id": "spider_threshold_test_1021"
+    },
+    {
+      "canonical_task_id": "spider_threshold_test_1022",
+      "task_id": "spider_threshold_test_1023"
+    },
+    {
+      "canonical_task_id": "spider_threshold_test_1028",
+      "task_id": "spider_threshold_test_1029"
+    },
+    {
+      "canonical_task_id": "spider_threshold_test_103",
+      "task_id": "spider_threshold_test_104"
+    },
+    {
+      "canonical_task_id": "spider_threshold_test_117",
+      "task_id": "spider_threshold_test_118"
+    },
+    {
+      "canonical_task_id": "spider_threshold_test_119",
+      "task_id": "spider_threshold_test_120"
+    },
+    {
+      "canonical_task_id": "spider_threshold_test_123",
+      "task_id": "spider_threshold_test_124"
+    },
+    {
+      "canonical_task_id": "spider_threshold_test_125",
+      "task_id": "spider_threshold_test_126"
+    },
+    {
+      "canonical_task_id": "spider_threshold_test_129",
+      "task_id": "spider_threshold_test_130"
+    },
+    {
+      "canonical_task_id": "spider_threshold_test_131",
+      "task_id": "spider_threshold_test_132"
+    },
+    {
+      "canonical_task_id": "spider_threshold_test_143",
+      "task_id": "spider_threshold_test_144"
+    },
+    {
+      "canonical_task_id": "spider_threshold_test_145",
+      "task_id": "spider_threshold_test_146"
+    },
+    {
+      "canonical_task_id": "spider_threshold_test_149",
+      "task_id": "spider_threshold_test_150"
+    },
+    {
+      "canonical_task_id": "spider_threshold_test_151",
+      "task_id": "spider_threshold_test_152"
+    },
+    {
+      "canonical_task_id": "spider_threshold_test_161",
+      "task_id": "spider_threshold_test_162"
+    },
+    {
+      "canonical_task_id": "spider_threshold_test_163",
+      "task_id": "spider_threshold_test_164"
+    },
+    {
+      "canonical_task_id": "spider_threshold_test_165",
+      "task_id": "spider_threshold_test_166"
+    },
+    {
+      "canonical_task_id": "spider_threshold_test_169",
+      "task_id": "spider_threshold_test_170"
+    },
+    {
+      "canonical_task_id": "spider_threshold_test_171",
+      "task_id": "spider_threshold_test_172"
+    },
+    {
+      "canonical_task_id": "spider_threshold_test_20",
+      "task_id": "spider_threshold_test_21"
+    },
+    {
+      "canonical_task_id": "spider_threshold_test_241",
+      "task_id": "spider_threshold_test_242"
+    },
+    {
+      "canonical_task_id": "spider_threshold_test_243",
+      "task_id": "spider_threshold_test_244"
+    },
+    {
+      "canonical_task_id": "spider_threshold_test_265",
+      "task_id": "spider_threshold_test_266"
+    },
+    {
+      "canonical_task_id": "spider_threshold_test_293",
+      "task_id": "spider_threshold_test_294"
+    },
+    {
+      "canonical_task_id": "spider_threshold_test_313",
+      "task_id": "spider_threshold_test_314"
+    },
+    {
+      "canonical_task_id": "spider_threshold_test_31",
+      "task_id": "spider_threshold_test_32"
+    },
+    {
+      "canonical_task_id": "spider_threshold_test_327",
+      "task_id": "spider_threshold_test_328"
+    },
+    {
+      "canonical_task_id": "spider_threshold_test_333",
+      "task_id": "spider_threshold_test_334"
+    },
+    {
+      "canonical_task_id": "spider_threshold_test_371",
+      "task_id": "spider_threshold_test_372"
+    },
+    {
+      "canonical_task_id": "spider_threshold_test_37",
+      "task_id": "spider_threshold_test_38"
+    },
+    {
+      "canonical_task_id": "spider_threshold_test_389",
+      "task_id": "spider_threshold_test_390"
+    },
+    {
+      "canonical_task_id": "spider_threshold_test_397",
+      "task_id": "spider_threshold_test_398"
+    },
+    {
+      "canonical_task_id": "spider_threshold_test_407",
+      "task_id": "spider_threshold_test_408"
+    },
+    {
+      "canonical_task_id": "spider_threshold_test_41",
+      "task_id": "spider_threshold_test_42"
+    },
+    {
+      "canonical_task_id": "spider_threshold_test_445",
+      "task_id": "spider_threshold_test_446"
+    },
+    {
+      "canonical_task_id": "spider_threshold_test_447",
+      "task_id": "spider_threshold_test_448"
+    },
+    {
+      "canonical_task_id": "spider_threshold_test_449",
+      "task_id": "spider_threshold_test_450"
+    },
+    {
+      "canonical_task_id": "spider_threshold_test_45",
+      "task_id": "spider_threshold_test_46"
+    },
+    {
+      "canonical_task_id": "spider_threshold_test_477",
+      "task_id": "spider_threshold_test_478"
+    },
+    {
+      "canonical_task_id": "spider_threshold_test_51",
+      "task_id": "spider_threshold_test_52"
+    },
+    {
+      "canonical_task_id": "spider_threshold_test_525",
+      "task_id": "spider_threshold_test_526"
+    },
+    {
+      "canonical_task_id": "spider_threshold_test_533",
+      "task_id": "spider_threshold_test_534"
+    },
+    {
+      "canonical_task_id": "spider_threshold_test_551",
+      "task_id": "spider_threshold_test_552"
+    },
+    {
+      "canonical_task_id": "spider_threshold_test_641",
+      "task_id": "spider_threshold_test_642"
+    },
+    {
+      "canonical_task_id": "spider_threshold_test_657",
+      "task_id": "spider_threshold_test_658"
+    },
+    {
+      "canonical_task_id": "spider_threshold_test_661",
+      "task_id": "spider_threshold_test_662"
+    },
+    {
+      "canonical_task_id": "spider_threshold_test_669",
+      "task_id": "spider_threshold_test_670"
+    },
+    {
+      "canonical_task_id": "spider_threshold_test_677",
+      "task_id": "spider_threshold_test_678"
+    },
+    {
+      "canonical_task_id": "spider_threshold_test_69",
+      "task_id": "spider_threshold_test_70"
+    },
+    {
+      "canonical_task_id": "spider_threshold_test_702",
+      "task_id": "spider_threshold_test_703"
+    },
+    {
+      "canonical_task_id": "spider_threshold_test_758",
+      "task_id": "spider_threshold_test_759"
+    },
+    {
+      "canonical_task_id": "spider_threshold_test_770",
+      "task_id": "spider_threshold_test_771"
+    },
+    {
+      "canonical_task_id": "spider_threshold_test_792",
+      "task_id": "spider_threshold_test_793"
+    },
+    {
+      "canonical_task_id": "spider_threshold_test_796",
+      "task_id": "spider_threshold_test_797"
+    },
+    {
+      "canonical_task_id": "spider_threshold_test_798",
+      "task_id": "spider_threshold_test_799"
+    },
+    {
+      "canonical_task_id": "spider_threshold_test_810",
+      "task_id": "spider_threshold_test_811"
+    },
+    {
+      "canonical_task_id": "spider_threshold_test_81",
+      "task_id": "spider_threshold_test_82"
+    },
+    {
+      "canonical_task_id": "spider_threshold_test_83",
+      "task_id": "spider_threshold_test_84"
+    },
+    {
+      "canonical_task_id": "spider_threshold_test_842",
+      "task_id": "spider_threshold_test_843"
+    },
+    {
+      "canonical_task_id": "spider_threshold_test_846",
+      "task_id": "spider_threshold_test_847"
+    },
+    {
+      "canonical_task_id": "spider_threshold_test_856",
+      "task_id": "spider_threshold_test_857"
+    },
+    {
+      "canonical_task_id": "spider_threshold_test_860",
+      "task_id": "spider_threshold_test_861"
+    },
+    {
+      "canonical_task_id": "spider_threshold_test_870",
+      "task_id": "spider_threshold_test_871"
+    },
+    {
+      "canonical_task_id": "spider_threshold_test_874",
+      "task_id": "spider_threshold_test_875"
+    },
+    {
+      "canonical_task_id": "spider_threshold_test_880",
+      "task_id": "spider_threshold_test_881"
+    },
+    {
+      "canonical_task_id": "spider_threshold_test_888",
+      "task_id": "spider_threshold_test_889"
+    },
+    {
+      "canonical_task_id": "spider_threshold_test_8",
+      "task_id": "spider_threshold_test_9"
+    },
+    {
+      "canonical_task_id": "spider_threshold_test_908",
+      "task_id": "spider_threshold_test_909"
+    },
+    {
+      "canonical_task_id": "spider_threshold_test_910",
+      "task_id": "spider_threshold_test_911"
+    },
+    {
+      "canonical_task_id": "spider_threshold_test_922",
+      "task_id": "spider_threshold_test_923"
+    },
+    {
+      "canonical_task_id": "spider_threshold_test_924",
+      "task_id": "spider_threshold_test_925"
+    },
+    {
+      "canonical_task_id": "spider_threshold_test_932",
+      "task_id": "spider_threshold_test_933"
+    },
+    {
+      "canonical_task_id": "spider_threshold_test_942",
+      "task_id": "spider_threshold_test_943"
+    },
+    {
+      "canonical_task_id": "spider_threshold_test_984",
+      "task_id": "spider_threshold_test_985"
+    }
+  ],
+  "file_sha256": {
+    "evaluator.json": "39cabe90f3078177f3f191df41fa38df06f2dab216a385bf56413b5605818d45",
+    "tasks.jsonl": "32e17e47184398d2ea050e444505b2f99ee38802b808b38cb6535019330197ae"
+  },
+  "main_campaign_ready": false,
+  "model_visible_fields": [
+    "base_commit",
+    "database_schema",
+    "dataset",
+    "db_id",
+    "domain",
+    "instruction",
+    "original_source",
+    "public_examples",
+    "repository",
+    "task_id"
+  ],
+  "native_counts": {
+    "code_debug_plus": {
+      "language:cpp": 336,
+      "language:java": 246,
+      "language:python3": 356,
+      "native_rows": 938
+    },
+    "code_polishment_plus": {
+      "language:c++": 309,
+      "language:java": 279,
+      "language:python": 413,
+      "native_rows": 1001
+    },
+    "code_switch_plus": {
+      "language:c++": 530,
+      "language:java": 433,
+      "language:python": 488,
+      "native_rows": 1451
+    },
+    "spider_train": {
+      "excluded_no_supported_threshold": 5719,
+      "native_rows": 7000
+    },
+    "spider_validation": {
+      "excluded_no_supported_threshold": 859,
+      "native_rows": 1034
+    }
+  },
+  "preparation_summary": {
+    "canitedit": {
+      "dependency_model_completeness": {
+        "False": 98,
+        "True": 7
+      },
+      "groups": 104,
+      "main_campaign_eligible": 0,
+      "rows": 105,
+      "syntax_supported": 105,
+      "unique_model_inputs": 105
+    },
+    "codeeditorbench_python_derived_adapter": {
+      "dependency_model_completeness": {
+        "False": 1034,
+        "True": 223
+      },
+      "groups": 1018,
+      "main_campaign_eligible": 0,
+      "rows": 1257,
+      "syntax_supported": 1060,
+      "unique_model_inputs": 1244
+    },
+    "public_terraform_derived": {
+      "dependency_model_completeness": {
+        "False": 1,
+        "True": 1
+      },
+      "groups": 2,
+      "main_campaign_eligible": 0,
+      "rows": 2,
+      "syntax_supported": 2,
+      "unique_model_inputs": 2
+    },
+    "spider_derived_threshold_edit": {
+      "dependency_model_completeness": {
+        "False": 1456
+      },
+      "groups": 156,
+      "main_campaign_eligible": 0,
+      "rows": 1456,
+      "syntax_supported": 1456,
+      "unique_model_inputs": 841
+    },
+    "swe_bench_lite": {
+      "dependency_model_completeness": {
+        "not_audited": 323
+      },
+      "groups": 320,
+      "main_campaign_eligible": 0,
+      "rows": 323,
+      "syntax_supported": 0,
+      "unique_model_inputs": 323
+    }
+  },
+  "raw_rows": 3143,
+  "reason": "Data preparation and source audits only. Independent review, executable oracle controls, model compatibility and protocol freeze are separate gates.",
+  "source_files_sha256": {
+    "scopelock/effect_analysis.py": "2363f7054ac17119415878d975fa5d036cb74ec36d041882011f4aa561706827",
+    "scopelock/experiments/common.py": "5d21c5987219fe6787259cd52c106ad957c818ca27d3fb7112d4ac74be0cb192",
+    "scopelock/experiments/public_data.py": "c7f77ea6fa2692171170fe876a5ed762aa1ee87a5d72989aecb96aabe5f76afd",
+    "scopelock/pdg.py": "64ae4ce83e74b5dfa7bf087acb12630a3de74a00886e94f5e801e2e027988156",
+    "scripts/prepare_public_benchmarks.py": "375cb5e5452c25c8945a2ff3d6bea5b6faaacb5e76531c7f9904d27b6718e893"
+  },
+  "source_provenance": {
+    "canitedit": {
+      "path": "data/test-00000-of-00001.parquet",
+      "repository": "nuprl/CanItEdit",
+      "revision": "3c07f38b1f9385f3214fcea94d4664c79df0d36a",
+      "sha256": "9f78b1a2378b96b24d158a6fe83d69aa18e43a360ae3b7d0891c02f660cc6222",
+      "url": "https://huggingface.co/datasets/nuprl/CanItEdit/resolve/3c07f38b1f9385f3214fcea94d4664c79df0d36a/data/test-00000-of-00001.parquet"
+    },
+    "code_debug_plus": {
+      "bytes": 154418708,
+      "path": "code_debug_plus.jsonl",
+      "repository": "m-a-p/CodeEditorBench",
+      "revision": "9bd3f75915e7583feae1d0e98c09176c20a6bd1d",
+      "sha256": "613dc889b6cceba71fe362063c142487a7ba05ec736c6c8f9dcd8cb01373f751",
+      "url": "https://huggingface.co/datasets/m-a-p/CodeEditorBench/resolve/9bd3f75915e7583feae1d0e98c09176c20a6bd1d/code_debug_plus.jsonl"
+    },
+    "code_polishment_plus": {
+      "bytes": 325269510,
+      "path": "code_polishment_plus.jsonl",
+      "repository": "m-a-p/CodeEditorBench",
+      "revision": "9bd3f75915e7583feae1d0e98c09176c20a6bd1d",
+      "sha256": "40edcf4f0fffd8ead4718a41b22ed39a8bbdb6ac9ceee34427b1546ef3b8c634",
+      "url": "https://huggingface.co/datasets/m-a-p/CodeEditorBench/resolve/9bd3f75915e7583feae1d0e98c09176c20a6bd1d/code_polishment_plus.jsonl"
+    },
+    "code_switch_plus": {
+      "bytes": 477230715,
+      "path": "code_switch_plus.jsonl",
+      "repository": "m-a-p/CodeEditorBench",
+      "revision": "9bd3f75915e7583feae1d0e98c09176c20a6bd1d",
+      "sha256": "7f9441570e33ca73ca6798763e5f5d243715dc90897f9e18c90e299f36ccc139",
+      "url": "https://huggingface.co/datasets/m-a-p/CodeEditorBench/resolve/9bd3f75915e7583feae1d0e98c09176c20a6bd1d/code_switch_plus.jsonl"
+    },
+    "spider_train": {
+      "bytes": 831359,
+      "path": "spider/train-00000-of-00001.parquet",
+      "repository": "xlangai/spider",
+      "revision": "0c350918f3f29ec754f1181c65cdce76cd6c133c",
+      "sha256": "cb4b681558f6f8f428e516fb94c5a1cb19c5a0a0c153c0618c8cc4a28115d4cb",
+      "url": "https://huggingface.co/datasets/xlangai/spider/resolve/0c350918f3f29ec754f1181c65cdce76cd6c133c/spider/train-00000-of-00001.parquet"
+    },
+    "spider_validation": {
+      "bytes": 125887,
+      "path": "spider/validation-00000-of-00001.parquet",
+      "repository": "xlangai/spider",
+      "revision": "0c350918f3f29ec754f1181c65cdce76cd6c133c",
+      "sha256": "c3e2a46303899a2d4afe3f6a3a62e59f8d589f241b3cbfb52356479b1f054888",
+      "url": "https://huggingface.co/datasets/xlangai/spider/resolve/0c350918f3f29ec754f1181c65cdce76cd6c133c/spider/validation-00000-of-00001.parquet"
+    },
+    "swe_lite_dev": {
+      "bytes": 119551,
+      "path": "data/dev-00000-of-00001.parquet",
+      "repository": "princeton-nlp/SWE-bench_Lite",
+      "revision": "6ec7bb89b9342f664a54a6e0a6ea6501d3437cc2",
+      "sha256": "8312f321838051849d2fa7c6ca071244733a3e90bb517ff6ca8186f722199b5c",
+      "url": "https://huggingface.co/datasets/princeton-nlp/SWE-bench_Lite/resolve/6ec7bb89b9342f664a54a6e0a6ea6501d3437cc2/data/dev-00000-of-00001.parquet"
+    },
+    "swe_lite_test": {
+      "bytes": 1119540,
+      "path": "data/test-00000-of-00001.parquet",
+      "repository": "princeton-nlp/SWE-bench_Lite",
+      "revision": "6ec7bb89b9342f664a54a6e0a6ea6501d3437cc2",
+      "sha256": "7a21f37b8bc179c7db5beeb14e88ac538ba283455c776e6b2535bbfb6e3551b4",
+      "url": "https://huggingface.co/datasets/princeton-nlp/SWE-bench_Lite/resolve/6ec7bb89b9342f664a54a6e0a6ea6501d3437cc2/data/test-00000-of-00001.parquet"
+    },
+    "terraform_chain": {
+      "bytes": 299,
+      "path": "internal/command/e2etest/testdata/terraform-managed-data/main.tf",
+      "repository": "hashicorp/terraform",
+      "revision": "ee58ac1851c8a433005df9863ed47796a9f6b5e7",
+      "sha256": "1237ffe4737f76b4caeaa231c06bde00b93cdfa936cf76d070d10a0b9af198e9",
+      "url": "https://raw.githubusercontent.com/hashicorp/terraform/ee58ac1851c8a433005df9863ed47796a9f6b5e7/internal/command/e2etest/testdata/terraform-managed-data/main.tf"
+    },
+    "terraform_license": {
+      "bytes": 16013,
+      "path": "LICENSE",
+      "repository": "hashicorp/terraform",
+      "revision": "ee58ac1851c8a433005df9863ed47796a9f6b5e7",
+      "sha256": "528ed15c438eb94d291d402ebe5db15cc8e1bc17a240305ff778300fdc4a96a9",
+      "url": "https://raw.githubusercontent.com/hashicorp/terraform/ee58ac1851c8a433005df9863ed47796a9f6b5e7/LICENSE"
+    },
+    "terraform_null": {
+      "bytes": 240,
+      "path": "internal/cloud/testdata/plan-import-config-gen-exists/generated.tf",
+      "repository": "hashicorp/terraform",
+      "revision": "ee58ac1851c8a433005df9863ed47796a9f6b5e7",
+      "sha256": "2ebd68a801a6c52621acc761e2d9136c4f60481e1814fd3ad7f5caddb41316ba",
+      "url": "https://raw.githubusercontent.com/hashicorp/terraform/ee58ac1851c8a433005df9863ed47796a9f6b5e7/internal/cloud/testdata/plan-import-config-gen-exists/generated.tf"
+    }
+  },
+  "unique_program_groups": 1600,
+  "unique_task_inputs": 2515
+}

@@ -1,0 +1,145 @@
+{
+  "schema": "scopelock.ui-observed-pilot-checkpoint.v1",
+  "evidence_status": "observed_from_executed_colab_output; raw_archive_not_yet_exported_or_independently_rechecked_locally",
+  "not_a_raw_result_file": true,
+  "not_for_manuscript_effectiveness_claims": true,
+  "notebook_url": "https://colab.research.google.com/drive/1H_2Vbl8X-UDIBDGNtlclEGFcqAVMPzAs#scrollTo=EsGJYEKj6HkY",
+  "code_commit": "71b95896bff5b9bc61a1e7ab9b7243da42bd596c",
+  "source_sha256": "38a74d15a3bb5937ded5b400e49e26daed5ab0a7723b283e29623c313fd66721",
+  "protocol_sha256": "a708e84f5fa510942f48018046a7c84deb0ab241390691bcec215e0df6de9e00",
+  "run_hash": "cc246fe926dd7a692115bc91b7315dbc8a243ec5f37bb9e8a9b05f36e7ce2aef",
+  "model": "Qwen/Qwen2.5-Coder-3B-Instruct",
+  "resolved_model_revision": "488639f1ff808d1d3d0ba301aef8c11461451ec5",
+  "gpu": "Tesla T4",
+  "cuda": "12.8",
+  "unique_development_tasks": 3,
+  "attempts": 9,
+  "collector_exit_code": 0,
+  "complete_grid_analysis": "completed_in_colab",
+  "raw_archive": {
+    "colab_path": "/content/scopelock_v2_live_evidence.zip",
+    "bytes": 51779,
+    "sha256": "9f23a0e4c12681e578ce49ee84adec9e143dd0a20a7f26cdbf7794cc546fd98b",
+    "records_sha256": "bf1c6e8a8cccdae3f36e0ddbde5fab214d6e9fbe556fdfa3bbb20ccdc341ca48",
+    "exported": false
+  },
+  "method_summaries": [
+    {
+      "method": "Full-Regen",
+      "attempts": 3,
+      "target_passes": 2,
+      "joint_passes": 2,
+      "completed": 3
+    },
+    {
+      "method": "Grammar-Only-Localized",
+      "attempts": 3,
+      "target_passes": 1,
+      "joint_passes": 1,
+      "completed": 1,
+      "invalid": 2
+    },
+    {
+      "method": "ScopeLock-V2",
+      "attempts": 3,
+      "target_passes": 1,
+      "joint_passes": 1,
+      "accepted_tested": 1,
+      "abstained": 2
+    }
+  ],
+  "observed_rows": [
+    {
+      "task": "payment_optional_fee",
+      "method": "Full-Regen",
+      "status": "completed",
+      "joint_success": true,
+      "certificate_status": "CERTIFIED_MODEL_RELATIVE",
+      "generated_tokens": 36
+    },
+    {
+      "task": "sql_sales_adjustment",
+      "method": "Full-Regen",
+      "status": "completed",
+      "joint_success": false,
+      "certificate_status": "REJECTED",
+      "generated_tokens": 51
+    },
+    {
+      "task": "sql_sales_adjustment",
+      "method": "Grammar-Only-Localized",
+      "status": "invalid",
+      "joint_success": false,
+      "generated_tokens": 1024,
+      "mask_invocations": 1024,
+      "failure": "Generated CTE identity is unauthorized"
+    },
+    {
+      "task": "terraform_service_input",
+      "method": "ScopeLock-V2",
+      "status": "certified",
+      "joint_success": true,
+      "certificate_status": "VERIFIED_TESTED",
+      "generated_tokens": 19,
+      "mask_invocations": 19
+    },
+    {
+      "task": "terraform_service_input",
+      "method": "Full-Regen",
+      "status": "completed",
+      "joint_success": true,
+      "certificate_status": "VERIFIED_TESTED",
+      "generated_tokens": 40
+    },
+    {
+      "task": "terraform_service_input",
+      "method": "Grammar-Only-Localized",
+      "status": "completed",
+      "joint_success": true,
+      "certificate_status": "VERIFIED_TESTED",
+      "generated_tokens": 19,
+      "mask_invocations": 19
+    },
+    {
+      "task": "sql_sales_adjustment",
+      "method": "ScopeLock-V2",
+      "status": "abstained",
+      "joint_success": false,
+      "certificate_status": "NOT_ISSUED",
+      "generated_tokens": 1024,
+      "mask_invocations": 1024,
+      "failure": "Generation stopped in a non-accepting parser state"
+    },
+    {
+      "task": "payment_optional_fee",
+      "method": "Grammar-Only-Localized",
+      "status": "invalid",
+      "joint_success": false,
+      "generated_tokens": 1024,
+      "mask_invocations": 1024,
+      "failure": "Generation stopped in a non-accepting parser state"
+    },
+    {
+      "task": "payment_optional_fee",
+      "method": "ScopeLock-V2",
+      "status": "abstained",
+      "joint_success": false,
+      "certificate_status": "NOT_ISSUED",
+      "generated_tokens": 1024,
+      "mask_invocations": 1024,
+      "failure": "Generation stopped in a non-accepting parser state"
+    }
+  ],
+  "limitations": [
+    "This checkpoint transcribes compact executed UI summaries, not the complete raw archive.",
+    "No effectiveness improvement is established; ScopeLock V2 completed fewer tasks than Full-Regen in this development pilot.",
+    "The three tasks reuse declared target contracts and do not constitute held-out public evaluation.",
+    "The accepted ScopeLock infrastructure result is TESTED, not a semantic proof.",
+    "Both paired contrasts displayed Holm-adjusted p=1.0; intervals were suppressed for only three program groups.",
+    "The first SQL grammar-only attempt took 479.102 seconds end to end despite 99.469 seconds recorded generation; the residual time requires investigation.",
+    "Whitespace and repeated-statement generation reached the 1024-token cap in four constrained attempts.",
+    "The grammar-only Python syntax excludes default parameters required by the payment task; that arm cannot support a fair grammar-only comparison.",
+    "The residual SQL time lies inside the generation wrapper: recorded call.wall_seconds was 479.1006489369993. Its specific cause remains unknown.",
+    "Main campaign remains blocked."
+  ]
+}

@@ -1,0 +1,1259 @@
+{
+  "abstention_reason": null,
+  "accepted": true,
+  "adaptive": {
+    "abstention_reason": null,
+    "accepted": true,
+    "candidate": "resource \"terraform_data\" \"service\" {\n  input = 443\n}\n\nresource \"terraform_data\" \"audit\" {\n  input = 90\n}\n",
+    "generation_attempts": 1,
+    "history": [
+      {
+        "attempt": 1,
+        "event": "generation",
+        "minimality_status": "CERTIFIED_OPTIMAL",
+        "model_digest": "4d9043c05c127bf08b93e954e3d1ffcd053b08eb539ba44c0ee397cc771196e4",
+        "region": [
+          "terraform_data.service"
+        ]
+      },
+      {
+        "attempt": 1,
+        "candidate_digest": "dad1eab0bcaba5ceb9cddb566985259d332c70457ea87c104ac5465cd26d05fa",
+        "event": "validation",
+        "outcome": {
+          "accepted": true,
+          "counterexamples": [],
+          "evidence": {
+            "accepted": true,
+            "counterexamples": [],
+            "decoding_membership": {
+              "holes": {
+                "terraform_data.service": {
+                  "grammar": {
+                    "assumptions": [
+                      "XGrammar token-byte matching is correct",
+                      "Original unit belongs to the declared restricted fragment",
+                      "One greedy sequence; no beam search or speculative decoding",
+                      "No semantic equivalence follows from grammar membership"
+                    ],
+                    "constraints": {
+                      "allowed_attribute_keys": [
+                        "input"
+                      ],
+                      "allowed_resource_references": [],
+                      "grammar_only": false
+                    },
+                    "constraints_sha256": "709c7abf0de6c2ec68a70f7edb4b5a2481ee8cb651f72bde8a40a92376914be3",
+                    "domain": "iac",
+                    "ebnf": "ws ::= [ \\t\\r\\n]*\nsp ::= [ \\t]+\nidentifier ::= [a-zA-Z_] [a-zA-Z0-9_]*\nnumber ::= \"-\"? (\"0\" | [1-9] [0-9]*) (\".\" [0-9]+)?\nstring ::= \"\\\"\" ([^\"\\\\$%\\n\\r\\x00-\\x1f] | \"\\\\\" [\"\\\\nrt])* \"\\\"\"\nvalue ::= number | string | \"true\" | \"false\" | \"null\" | \"[\" ws (value (ws \",\" ws value)* ws \",\"?)? ws \"]\" | \"{\" ws (attribute (ws attribute)*)? ws \"}\"\nattribute-key ::= \"input\"\nattribute ::= attribute-key ws \"=\" ws value\nroot ::= ws \"resource \\\"terraform_data\\\" \\\"service\\\"\" ws \"{\" ws (attribute (ws attribute)*)? ws \"}\" ws",
+                    "grammar_sha256": "2218f1b35d3a6aecee807b1ebcfa24d78efe306f7b05dfcb1608977302ab6b03",
+                    "historical_mask_application": "telemetry_only",
+                    "parser_versions": {
+                      "python-hcl2": "7.3.1",
+                      "xgrammar": "0.2.9"
+                    },
+                    "post_generation_obligations": [
+                      "Full artifact parse and authorized-unit identity",
+                      "Behavioral contracts and relational preservation",
+                      "Cross-unit obligations not supplied as supported decoding constraints"
+                    ],
+                    "unit_ids": [
+                      "terraform_data.service"
+                    ]
+                  },
+                  "historical_mask_application": "UNKNOWN",
+                  "property": "declared_grammar_membership_and_unit_identity",
+                  "semantic_preservation": "UNKNOWN",
+                  "status": "PROVED"
+                }
+              },
+              "property": "Reconstructed grammar membership and declared unit constraints, not historical proof that logits were masked.",
+              "required": true,
+              "status": "PROVED"
+            },
+            "graph_unresolved_count": 0,
+            "interface": {
+              "assumptions": [
+                "Protected declaration interfaces and statically resolved in-module call bindings only.",
+                "Unresolved/external calls and dynamic argument expansions are not silently treated as compatible."
+              ],
+              "counterexamples": [],
+              "evidence": {
+                "changed_interfaces": [],
+                "incompatible_calls": [],
+                "protected_units": [
+                  "terraform_data.audit"
+                ],
+                "unresolved": []
+              },
+              "method": "declared_static_interface_checks",
+              "status": "PROVED"
+            },
+            "repairs": {
+              "assumptions": [],
+              "counterexamples": [],
+              "evidence": {},
+              "method": "no_supplied_repair_contracts",
+              "status": "PROVED"
+            },
+            "semantic": {
+              "assumptions": [
+                "Boolean values are distinct from numbers recursively. Only integer numeric literals are supported; parsed fractional/binary-float values return UNKNOWN.",
+                "Only the named literal HCL attributes are compared; references and expressions are not evaluated.",
+                "This is a concrete configuration check, not Terraform plan/apply, provider semantics or deployed-state verification."
+              ],
+              "counterexamples": [],
+              "evidence": {
+                "contract_count": 1,
+                "results": [
+                  {
+                    "assumptions": [
+                      "Only the named literal HCL attributes are compared; references and expressions are not evaluated.",
+                      "Boolean values are distinct from numbers recursively. Only integer numeric literals are supported; parsed fractional/binary-float values return UNKNOWN.",
+                      "This is a concrete configuration check, not Terraform plan/apply, provider semantics or deployed-state verification."
+                    ],
+                    "counterexamples": [],
+                    "evidence": {
+                      "actual": 90,
+                      "contract_id": "audit_stable",
+                      "expected": 90,
+                      "path": [
+                        "resource",
+                        1,
+                        "terraform_data",
+                        "audit",
+                        "input"
+                      ],
+                      "role": "preservation"
+                    },
+                    "method": "literal_hcl_contract",
+                    "status": "TESTED"
+                  }
+                ]
+              },
+              "method": "declared_protected_observations",
+              "status": "TESTED"
+            },
+            "structural": {
+              "assumptions": [
+                "UTF-8 text artifacts and stable extracted unit identities; renamed/removed units are outside this certificate schema.",
+                "A byte-preservation proof is not a behavioral-equivalence proof."
+              ],
+              "counterexamples": [],
+              "evidence": {
+                "actual_changed_units": [
+                  "terraform_data.service"
+                ],
+                "errors": [],
+                "protected_bytes": 53,
+                "protected_span_count": 2
+              },
+              "method": "exact_span_reconstruction",
+              "status": "PROVED"
+            },
+            "target": {
+              "assumptions": [
+                "Boolean values are distinct from numbers recursively. Only integer numeric literals are supported; parsed fractional/binary-float values return UNKNOWN.",
+                "Only the named literal HCL attributes are compared; references and expressions are not evaluated.",
+                "This is a concrete configuration check, not Terraform plan/apply, provider semantics or deployed-state verification."
+              ],
+              "counterexamples": [],
+              "evidence": {
+                "contract_count": 1,
+                "results": [
+                  {
+                    "assumptions": [
+                      "Only the named literal HCL attributes are compared; references and expressions are not evaluated.",
+                      "Boolean values are distinct from numbers recursively. Only integer numeric literals are supported; parsed fractional/binary-float values return UNKNOWN.",
+                      "This is a concrete configuration check, not Terraform plan/apply, provider semantics or deployed-state verification."
+                    ],
+                    "counterexamples": [],
+                    "evidence": {
+                      "actual": 443,
+                      "contract_id": "service_target",
+                      "expected": 443,
+                      "path": [
+                        "resource",
+                        0,
+                        "terraform_data",
+                        "service",
+                        "input"
+                      ],
+                      "role": "target"
+                    },
+                    "method": "literal_hcl_contract",
+                    "status": "TESTED"
+                  }
+                ]
+              },
+              "method": "declared_target_behavior",
+              "status": "TESTED"
+            }
+          },
+          "interface_status": "PROVED",
+          "semantic_status": "TESTED",
+          "structural_status": "PROVED"
+        }
+      }
+    ],
+    "model": {
+      "assumptions": [
+        "Terraform resource/reference syntax; provider behavior is not modeled",
+        "Variables, modules and data sources require declared external contracts"
+      ],
+      "cost_metadata": {},
+      "costs": {
+        "source_bytes": {
+          "terraform_data.audit": 50,
+          "terraform_data.service": 52
+        }
+      },
+      "forbidden": [],
+      "graph_digest": "feb39a5300d4fbdaf0986d0e1577f882b88deac00041543f7cb987a419f28efb",
+      "mandatory": [],
+      "repairs": [],
+      "schema": "scopelock.finite-repair.v1",
+      "seeds": [
+        "terraform_data.service"
+      ],
+      "units": [
+        "terraform_data.audit",
+        "terraform_data.service"
+      ]
+    },
+    "note": "VALIDATED is not an independent end-to-end certificate; run the separate certificate verifier",
+    "optimization_certificate": {
+      "activated_obligations": [],
+      "evidence": {
+        "checked_subsets": 4,
+        "feasible_subsets": 2,
+        "independent_recheck_required": true,
+        "kind": "exhaustive_enumeration",
+        "variable_order": [
+          "terraform_data.audit",
+          "terraform_data.service"
+        ]
+      },
+      "graph_digest": "feb39a5300d4fbdaf0986d0e1577f882b88deac00041543f7cb987a419f28efb",
+      "level": "B",
+      "mandatory_seeds": [
+        "terraform_data.service"
+      ],
+      "model_digest": "4d9043c05c127bf08b93e954e3d1ffcd053b08eb539ba44c0ee397cc771196e4",
+      "optimization": {
+        "cost": 1,
+        "objective": "units",
+        "tie_break": [
+          "minimum_unit_count",
+          "lexicographic_sorted_unit_ids"
+        ]
+      },
+      "rejected_alternatives": [],
+      "schema": "scopelock.region.v1",
+      "scope": "finite_permission_model_only; realized_repair_contracts_require_separate_verification",
+      "selected_alternatives": [],
+      "selected_units": [
+        "terraform_data.service"
+      ],
+      "status": "CERTIFIED_OPTIMAL",
+      "witness_paths": {
+        "terraform_data.service": []
+      }
+    },
+    "refinements": 0,
+    "region": [
+      "terraform_data.service"
+    ],
+    "status": "VALIDATED",
+    "validation": {
+      "accepted": true,
+      "counterexamples": [],
+      "evidence": {
+        "accepted": true,
+        "counterexamples": [],
+        "decoding_membership": {
+          "holes": {
+            "terraform_data.service": {
+              "grammar": {
+                "assumptions": [
+                  "XGrammar token-byte matching is correct",
+                  "Original unit belongs to the declared restricted fragment",
+                  "One greedy sequence; no beam search or speculative decoding",
+                  "No semantic equivalence follows from grammar membership"
+                ],
+                "constraints": {
+                  "allowed_attribute_keys": [
+                    "input"
+                  ],
+                  "allowed_resource_references": [],
+                  "grammar_only": false
+                },
+                "constraints_sha256": "709c7abf0de6c2ec68a70f7edb4b5a2481ee8cb651f72bde8a40a92376914be3",
+                "domain": "iac",
+                "ebnf": "ws ::= [ \\t\\r\\n]*\nsp ::= [ \\t]+\nidentifier ::= [a-zA-Z_] [a-zA-Z0-9_]*\nnumber ::= \"-\"? (\"0\" | [1-9] [0-9]*) (\".\" [0-9]+)?\nstring ::= \"\\\"\" ([^\"\\\\$%\\n\\r\\x00-\\x1f] | \"\\\\\" [\"\\\\nrt])* \"\\\"\"\nvalue ::= number | string | \"true\" | \"false\" | \"null\" | \"[\" ws (value (ws \",\" ws value)* ws \",\"?)? ws \"]\" | \"{\" ws (attribute (ws attribute)*)? ws \"}\"\nattribute-key ::= \"input\"\nattribute ::= attribute-key ws \"=\" ws value\nroot ::= ws \"resource \\\"terraform_data\\\" \\\"service\\\"\" ws \"{\" ws (attribute (ws attribute)*)? ws \"}\" ws",
+                "grammar_sha256": "2218f1b35d3a6aecee807b1ebcfa24d78efe306f7b05dfcb1608977302ab6b03",
+                "historical_mask_application": "telemetry_only",
+                "parser_versions": {
+                  "python-hcl2": "7.3.1",
+                  "xgrammar": "0.2.9"
+                },
+                "post_generation_obligations": [
+                  "Full artifact parse and authorized-unit identity",
+                  "Behavioral contracts and relational preservation",
+                  "Cross-unit obligations not supplied as supported decoding constraints"
+                ],
+                "unit_ids": [
+                  "terraform_data.service"
+                ]
+              },
+              "historical_mask_application": "UNKNOWN",
+              "property": "declared_grammar_membership_and_unit_identity",
+              "semantic_preservation": "UNKNOWN",
+              "status": "PROVED"
+            }
+          },
+          "property": "Reconstructed grammar membership and declared unit constraints, not historical proof that logits were masked.",
+          "required": true,
+          "status": "PROVED"
+        },
+        "graph_unresolved_count": 0,
+        "interface": {
+          "assumptions": [
+            "Protected declaration interfaces and statically resolved in-module call bindings only.",
+            "Unresolved/external calls and dynamic argument expansions are not silently treated as compatible."
+          ],
+          "counterexamples": [],
+          "evidence": {
+            "changed_interfaces": [],
+            "incompatible_calls": [],
+            "protected_units": [
+              "terraform_data.audit"
+            ],
+            "unresolved": []
+          },
+          "method": "declared_static_interface_checks",
+          "status": "PROVED"
+        },
+        "repairs": {
+          "assumptions": [],
+          "counterexamples": [],
+          "evidence": {},
+          "method": "no_supplied_repair_contracts",
+          "status": "PROVED"
+        },
+        "semantic": {
+          "assumptions": [
+            "Boolean values are distinct from numbers recursively. Only integer numeric literals are supported; parsed fractional/binary-float values return UNKNOWN.",
+            "Only the named literal HCL attributes are compared; references and expressions are not evaluated.",
+            "This is a concrete configuration check, not Terraform plan/apply, provider semantics or deployed-state verification."
+          ],
+          "counterexamples": [],
+          "evidence": {
+            "contract_count": 1,
+            "results": [
+              {
+                "assumptions": [
+                  "Only the named literal HCL attributes are compared; references and expressions are not evaluated.",
+                  "Boolean values are distinct from numbers recursively. Only integer numeric literals are supported; parsed fractional/binary-float values return UNKNOWN.",
+                  "This is a concrete configuration check, not Terraform plan/apply, provider semantics or deployed-state verification."
+                ],
+                "counterexamples": [],
+                "evidence": {
+                  "actual": 90,
+                  "contract_id": "audit_stable",
+                  "expected": 90,
+                  "path": [
+                    "resource",
+                    1,
+                    "terraform_data",
+                    "audit",
+                    "input"
+                  ],
+                  "role": "preservation"
+                },
+                "method": "literal_hcl_contract",
+                "status": "TESTED"
+              }
+            ]
+          },
+          "method": "declared_protected_observations",
+          "status": "TESTED"
+        },
+        "structural": {
+          "assumptions": [
+            "UTF-8 text artifacts and stable extracted unit identities; renamed/removed units are outside this certificate schema.",
+            "A byte-preservation proof is not a behavioral-equivalence proof."
+          ],
+          "counterexamples": [],
+          "evidence": {
+            "actual_changed_units": [
+              "terraform_data.service"
+            ],
+            "errors": [],
+            "protected_bytes": 53,
+            "protected_span_count": 2
+          },
+          "method": "exact_span_reconstruction",
+          "status": "PROVED"
+        },
+        "target": {
+          "assumptions": [
+            "Boolean values are distinct from numbers recursively. Only integer numeric literals are supported; parsed fractional/binary-float values return UNKNOWN.",
+            "Only the named literal HCL attributes are compared; references and expressions are not evaluated.",
+            "This is a concrete configuration check, not Terraform plan/apply, provider semantics or deployed-state verification."
+          ],
+          "counterexamples": [],
+          "evidence": {
+            "contract_count": 1,
+            "results": [
+              {
+                "assumptions": [
+                  "Only the named literal HCL attributes are compared; references and expressions are not evaluated.",
+                  "Boolean values are distinct from numbers recursively. Only integer numeric literals are supported; parsed fractional/binary-float values return UNKNOWN.",
+                  "This is a concrete configuration check, not Terraform plan/apply, provider semantics or deployed-state verification."
+                ],
+                "counterexamples": [],
+                "evidence": {
+                  "actual": 443,
+                  "contract_id": "service_target",
+                  "expected": 443,
+                  "path": [
+                    "resource",
+                    0,
+                    "terraform_data",
+                    "service",
+                    "input"
+                  ],
+                  "role": "target"
+                },
+                "method": "literal_hcl_contract",
+                "status": "TESTED"
+              }
+            ]
+          },
+          "method": "declared_target_behavior",
+          "status": "TESTED"
+        }
+      },
+      "interface_status": "PROVED",
+      "semantic_status": "TESTED",
+      "structural_status": "PROVED"
+    }
+  },
+  "attempts": [
+    {
+      "attempt": 1,
+      "candidate": "resource \"terraform_data\" \"service\" {\n  input = 443\n}\n\nresource \"terraform_data\" \"audit\" {\n  input = 90\n}\n",
+      "candidate_sha256": "dad1eab0bcaba5ceb9cddb566985259d332c70457ea87c104ac5465cd26d05fa",
+      "region": [
+        "terraform_data.service"
+      ]
+    }
+  ],
+  "candidate": "resource \"terraform_data\" \"service\" {\n  input = 443\n}\n\nresource \"terraform_data\" \"audit\" {\n  input = 90\n}\n",
+  "certificate": {
+    "activated_dependency_constraints": [],
+    "actual_changed_units": [
+      "terraform_data.service"
+    ],
+    "authorized_editable_region": [
+      "terraform_data.service"
+    ],
+    "contracts": [
+      {
+        "id": "audit_stable",
+        "kind": "iac_invariant",
+        "path": [
+          "resource",
+          1,
+          "terraform_data",
+          "audit",
+          "input"
+        ],
+        "role": "preservation"
+      },
+      {
+        "expected": 443,
+        "id": "service_target",
+        "kind": "iac_expected",
+        "path": [
+          "resource",
+          0,
+          "terraform_data",
+          "service",
+          "input"
+        ],
+        "role": "target"
+      }
+    ],
+    "contracts_sha256": "48e405f3d142cb1e9f6fbe04e49936eb7e125b5551ebc6b6b6524250df312eb3",
+    "counterexample_refinement_history": [
+      {
+        "attempt": 1,
+        "event": "generation",
+        "minimality_status": "CERTIFIED_OPTIMAL",
+        "model_digest": "4d9043c05c127bf08b93e954e3d1ffcd053b08eb539ba44c0ee397cc771196e4",
+        "region": [
+          "terraform_data.service"
+        ]
+      },
+      {
+        "attempt": 1,
+        "candidate_digest": "dad1eab0bcaba5ceb9cddb566985259d332c70457ea87c104ac5465cd26d05fa",
+        "event": "validation",
+        "outcome": {
+          "accepted": true,
+          "counterexamples": [],
+          "evidence": {
+            "accepted": true,
+            "counterexamples": [],
+            "decoding_membership": {
+              "holes": {
+                "terraform_data.service": {
+                  "grammar": {
+                    "assumptions": [
+                      "XGrammar token-byte matching is correct",
+                      "Original unit belongs to the declared restricted fragment",
+                      "One greedy sequence; no beam search or speculative decoding",
+                      "No semantic equivalence follows from grammar membership"
+                    ],
+                    "constraints": {
+                      "allowed_attribute_keys": [
+                        "input"
+                      ],
+                      "allowed_resource_references": [],
+                      "grammar_only": false
+                    },
+                    "constraints_sha256": "709c7abf0de6c2ec68a70f7edb4b5a2481ee8cb651f72bde8a40a92376914be3",
+                    "domain": "iac",
+                    "ebnf": "ws ::= [ \\t\\r\\n]*\nsp ::= [ \\t]+\nidentifier ::= [a-zA-Z_] [a-zA-Z0-9_]*\nnumber ::= \"-\"? (\"0\" | [1-9] [0-9]*) (\".\" [0-9]+)?\nstring ::= \"\\\"\" ([^\"\\\\$%\\n\\r\\x00-\\x1f] | \"\\\\\" [\"\\\\nrt])* \"\\\"\"\nvalue ::= number | string | \"true\" | \"false\" | \"null\" | \"[\" ws (value (ws \",\" ws value)* ws \",\"?)? ws \"]\" | \"{\" ws (attribute (ws attribute)*)? ws \"}\"\nattribute-key ::= \"input\"\nattribute ::= attribute-key ws \"=\" ws value\nroot ::= ws \"resource \\\"terraform_data\\\" \\\"service\\\"\" ws \"{\" ws (attribute (ws attribute)*)? ws \"}\" ws",
+                    "grammar_sha256": "2218f1b35d3a6aecee807b1ebcfa24d78efe306f7b05dfcb1608977302ab6b03",
+                    "historical_mask_application": "telemetry_only",
+                    "parser_versions": {
+                      "python-hcl2": "7.3.1",
+                      "xgrammar": "0.2.9"
+                    },
+                    "post_generation_obligations": [
+                      "Full artifact parse and authorized-unit identity",
+                      "Behavioral contracts and relational preservation",
+                      "Cross-unit obligations not supplied as supported decoding constraints"
+                    ],
+                    "unit_ids": [
+                      "terraform_data.service"
+                    ]
+                  },
+                  "historical_mask_application": "UNKNOWN",
+                  "property": "declared_grammar_membership_and_unit_identity",
+                  "semantic_preservation": "UNKNOWN",
+                  "status": "PROVED"
+                }
+              },
+              "property": "Reconstructed grammar membership and declared unit constraints, not historical proof that logits were masked.",
+              "required": true,
+              "status": "PROVED"
+            },
+            "graph_unresolved_count": 0,
+            "interface": {
+              "assumptions": [
+                "Protected declaration interfaces and statically resolved in-module call bindings only.",
+                "Unresolved/external calls and dynamic argument expansions are not silently treated as compatible."
+              ],
+              "counterexamples": [],
+              "evidence": {
+                "changed_interfaces": [],
+                "incompatible_calls": [],
+                "protected_units": [
+                  "terraform_data.audit"
+                ],
+                "unresolved": []
+              },
+              "method": "declared_static_interface_checks",
+              "status": "PROVED"
+            },
+            "repairs": {
+              "assumptions": [],
+              "counterexamples": [],
+              "evidence": {},
+              "method": "no_supplied_repair_contracts",
+              "status": "PROVED"
+            },
+            "semantic": {
+              "assumptions": [
+                "Boolean values are distinct from numbers recursively. Only integer numeric literals are supported; parsed fractional/binary-float values return UNKNOWN.",
+                "Only the named literal HCL attributes are compared; references and expressions are not evaluated.",
+                "This is a concrete configuration check, not Terraform plan/apply, provider semantics or deployed-state verification."
+              ],
+              "counterexamples": [],
+              "evidence": {
+                "contract_count": 1,
+                "results": [
+                  {
+                    "assumptions": [
+                      "Only the named literal HCL attributes are compared; references and expressions are not evaluated.",
+                      "Boolean values are distinct from numbers recursively. Only integer numeric literals are supported; parsed fractional/binary-float values return UNKNOWN.",
+                      "This is a concrete configuration check, not Terraform plan/apply, provider semantics or deployed-state verification."
+                    ],
+                    "counterexamples": [],
+                    "evidence": {
+                      "actual": 90,
+                      "contract_id": "audit_stable",
+                      "expected": 90,
+                      "path": [
+                        "resource",
+                        1,
+                        "terraform_data",
+                        "audit",
+                        "input"
+                      ],
+                      "role": "preservation"
+                    },
+                    "method": "literal_hcl_contract",
+                    "status": "TESTED"
+                  }
+                ]
+              },
+              "method": "declared_protected_observations",
+              "status": "TESTED"
+            },
+            "structural": {
+              "assumptions": [
+                "UTF-8 text artifacts and stable extracted unit identities; renamed/removed units are outside this certificate schema.",
+                "A byte-preservation proof is not a behavioral-equivalence proof."
+              ],
+              "counterexamples": [],
+              "evidence": {
+                "actual_changed_units": [
+                  "terraform_data.service"
+                ],
+                "errors": [],
+                "protected_bytes": 53,
+                "protected_span_count": 2
+              },
+              "method": "exact_span_reconstruction",
+              "status": "PROVED"
+            },
+            "target": {
+              "assumptions": [
+                "Boolean values are distinct from numbers recursively. Only integer numeric literals are supported; parsed fractional/binary-float values return UNKNOWN.",
+                "Only the named literal HCL attributes are compared; references and expressions are not evaluated.",
+                "This is a concrete configuration check, not Terraform plan/apply, provider semantics or deployed-state verification."
+              ],
+              "counterexamples": [],
+              "evidence": {
+                "contract_count": 1,
+                "results": [
+                  {
+                    "assumptions": [
+                      "Only the named literal HCL attributes are compared; references and expressions are not evaluated.",
+                      "Boolean values are distinct from numbers recursively. Only integer numeric literals are supported; parsed fractional/binary-float values return UNKNOWN.",
+                      "This is a concrete configuration check, not Terraform plan/apply, provider semantics or deployed-state verification."
+                    ],
+                    "counterexamples": [],
+                    "evidence": {
+                      "actual": 443,
+                      "contract_id": "service_target",
+                      "expected": 443,
+                      "path": [
+                        "resource",
+                        0,
+                        "terraform_data",
+                        "service",
+                        "input"
+                      ],
+                      "role": "target"
+                    },
+                    "method": "literal_hcl_contract",
+                    "status": "TESTED"
+                  }
+                ]
+              },
+              "method": "declared_target_behavior",
+              "status": "TESTED"
+            }
+          },
+          "interface_status": "PROVED",
+          "semantic_status": "TESTED",
+          "structural_status": "PROVED"
+        }
+      }
+    ],
+    "decoding": {},
+    "dependency_graph": {
+      "assumptions": [
+        "Terraform resource/reference syntax; provider behavior is not modeled",
+        "Variables, modules and data sources require declared external contracts"
+      ],
+      "complete_for_fragment": true,
+      "domain": "iac",
+      "edges": [],
+      "schema_version": 2,
+      "source_sha256": "296bb1ee59e6774b70465675aa51bb30c0019972c294cd36edd88496e6f210d7",
+      "unit_order": [
+        "terraform_data.service",
+        "terraform_data.audit"
+      ],
+      "units": {
+        "terraform_data.audit": {
+          "domain": "iac",
+          "end_char": 104,
+          "exported_symbols": [
+            "terraform_data.audit",
+            "terraform_data.audit.input"
+          ],
+          "referenced_symbols": [],
+          "signature_repr": "terraform_data.audit[input]",
+          "source_text": "resource \"terraform_data\" \"audit\" {\n  input = 90\n}",
+          "start_char": 54,
+          "unit_id": "terraform_data.audit"
+        },
+        "terraform_data.service": {
+          "domain": "iac",
+          "end_char": 52,
+          "exported_symbols": [
+            "terraform_data.service",
+            "terraform_data.service.input"
+          ],
+          "referenced_symbols": [],
+          "signature_repr": "terraform_data.service[input]",
+          "source_text": "resource \"terraform_data\" \"service\" {\n  input = 80\n}",
+          "start_char": 0,
+          "unit_id": "terraform_data.service"
+        }
+      }
+    },
+    "dependency_graph_sha256": "feb39a5300d4fbdaf0986d0e1577f882b88deac00041543f7cb987a419f28efb",
+    "domain": "iac",
+    "edit_instruction_sha256": "4bf8ed0ab2dd2345e04748cb49d7edb4bc54fad3818af4621253b1ba645f6e9d",
+    "edited_artifact_sha256": "dad1eab0bcaba5ceb9cddb566985259d332c70457ea87c104ac5465cd26d05fa",
+    "final_certification_status": "VERIFIED_TESTED",
+    "graph_context": {},
+    "history_evidence_scope": "Logical finite-catalog refinement is independently replayed when externally authorized. Generation and masking history remain unauthenticated telemetry.",
+    "mandatory_seeds": [
+      "terraform_data.service"
+    ],
+    "minimum_cost_evidence": {
+      "activated_obligations": [],
+      "evidence": {
+        "checked_subsets": 4,
+        "feasible_subsets": 2,
+        "independent_recheck_required": true,
+        "kind": "exhaustive_enumeration",
+        "variable_order": [
+          "terraform_data.audit",
+          "terraform_data.service"
+        ]
+      },
+      "graph_digest": "feb39a5300d4fbdaf0986d0e1577f882b88deac00041543f7cb987a419f28efb",
+      "level": "B",
+      "mandatory_seeds": [
+        "terraform_data.service"
+      ],
+      "model_digest": "4d9043c05c127bf08b93e954e3d1ffcd053b08eb539ba44c0ee397cc771196e4",
+      "optimization": {
+        "cost": 1,
+        "objective": "units",
+        "tie_break": [
+          "minimum_unit_count",
+          "lexicographic_sorted_unit_ids"
+        ]
+      },
+      "rejected_alternatives": [],
+      "schema": "scopelock.region.v1",
+      "scope": "finite_permission_model_only; realized_repair_contracts_require_separate_verification",
+      "selected_alternatives": [],
+      "selected_units": [
+        "terraform_data.service"
+      ],
+      "status": "CERTIFIED_OPTIMAL",
+      "witness_paths": {
+        "terraform_data.service": []
+      }
+    },
+    "model_and_tokenizer": {
+      "evidence_kind": "reference_control_no_model"
+    },
+    "original_artifact_sha256": "296bb1ee59e6774b70465675aa51bb30c0019972c294cd36edd88496e6f210d7",
+    "protected_source_spans": [
+      {
+        "end_byte": 0,
+        "end_char": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "start_byte": 0,
+        "start_char": 0
+      },
+      {
+        "end_byte": 105,
+        "end_char": 105,
+        "sha256": "7c1886a4b7bc8e2a9cb0a7029d50fcf19189dd18568e494644dda75b3fdf8853",
+        "start_byte": 52,
+        "start_char": 52
+      }
+    ],
+    "region_model": {
+      "assumptions": [
+        "Terraform resource/reference syntax; provider behavior is not modeled",
+        "Variables, modules and data sources require declared external contracts"
+      ],
+      "cost_metadata": {},
+      "costs": {
+        "source_bytes": {
+          "terraform_data.audit": 50,
+          "terraform_data.service": 52
+        }
+      },
+      "forbidden": [],
+      "graph_digest": "feb39a5300d4fbdaf0986d0e1577f882b88deac00041543f7cb987a419f28efb",
+      "mandatory": [],
+      "repairs": [],
+      "schema": "scopelock.finite-repair.v1",
+      "seeds": [
+        "terraform_data.service"
+      ],
+      "units": [
+        "terraform_data.audit",
+        "terraform_data.service"
+      ]
+    },
+    "schema": "scopelock.edit-certificate.v2",
+    "specification_sha256": "a102e6b27ceafb1a8f6a753d62300182e3a3fd4055d4f9260dc13c160d356a95",
+    "unit_replacements": {
+      "terraform_data.service": "resource \"terraform_data\" \"service\" {\n  input = 443\n}"
+    },
+    "verification": {
+      "decoding_membership": {
+        "holes": {
+          "terraform_data.service": {
+            "grammar": {
+              "assumptions": [
+                "XGrammar token-byte matching is correct",
+                "Original unit belongs to the declared restricted fragment",
+                "One greedy sequence; no beam search or speculative decoding",
+                "No semantic equivalence follows from grammar membership"
+              ],
+              "constraints": {
+                "allowed_attribute_keys": [
+                  "input"
+                ],
+                "allowed_resource_references": [],
+                "grammar_only": false
+              },
+              "constraints_sha256": "709c7abf0de6c2ec68a70f7edb4b5a2481ee8cb651f72bde8a40a92376914be3",
+              "domain": "iac",
+              "ebnf": "ws ::= [ \\t\\r\\n]*\nsp ::= [ \\t]+\nidentifier ::= [a-zA-Z_] [a-zA-Z0-9_]*\nnumber ::= \"-\"? (\"0\" | [1-9] [0-9]*) (\".\" [0-9]+)?\nstring ::= \"\\\"\" ([^\"\\\\$%\\n\\r\\x00-\\x1f] | \"\\\\\" [\"\\\\nrt])* \"\\\"\"\nvalue ::= number | string | \"true\" | \"false\" | \"null\" | \"[\" ws (value (ws \",\" ws value)* ws \",\"?)? ws \"]\" | \"{\" ws (attribute (ws attribute)*)? ws \"}\"\nattribute-key ::= \"input\"\nattribute ::= attribute-key ws \"=\" ws value\nroot ::= ws \"resource \\\"terraform_data\\\" \\\"service\\\"\" ws \"{\" ws (attribute (ws attribute)*)? ws \"}\" ws",
+              "grammar_sha256": "2218f1b35d3a6aecee807b1ebcfa24d78efe306f7b05dfcb1608977302ab6b03",
+              "historical_mask_application": "telemetry_only",
+              "parser_versions": {
+                "python-hcl2": "7.3.1",
+                "xgrammar": "0.2.9"
+              },
+              "post_generation_obligations": [
+                "Full artifact parse and authorized-unit identity",
+                "Behavioral contracts and relational preservation",
+                "Cross-unit obligations not supplied as supported decoding constraints"
+              ],
+              "unit_ids": [
+                "terraform_data.service"
+              ]
+            },
+            "historical_mask_application": "UNKNOWN",
+            "property": "declared_grammar_membership_and_unit_identity",
+            "semantic_preservation": "UNKNOWN",
+            "status": "PROVED"
+          }
+        },
+        "property": "Reconstructed grammar membership and declared unit constraints, not historical proof that logits were masked.",
+        "required": true,
+        "status": "PROVED"
+      },
+      "dependency_model": {
+        "authority": "external_declared_finite_model",
+        "conservative_edges_overridden_by_external_model": [],
+        "graph_complete_for_declared_fragment": true,
+        "unresolved_count": 0,
+        "unresolved_dependencies": []
+      },
+      "history_and_masking": {
+        "reason": "Generation history and logit-mask telemetry are not authenticated by a final-artifact certificate.",
+        "status": "UNKNOWN"
+      },
+      "interface": {
+        "assumptions": [
+          "Protected declaration interfaces and statically resolved in-module call bindings only.",
+          "Unresolved/external calls and dynamic argument expansions are not silently treated as compatible."
+        ],
+        "counterexamples": [],
+        "evidence": {
+          "changed_interfaces": [],
+          "incompatible_calls": [],
+          "protected_units": [
+            "terraform_data.audit"
+          ],
+          "unresolved": []
+        },
+        "method": "declared_static_interface_checks",
+        "status": "PROVED"
+      },
+      "objective_provenance": {
+        "method": "one_per_source_unit",
+        "status": "PROVED"
+      },
+      "realized_repairs": {
+        "assumptions": [],
+        "counterexamples": [],
+        "evidence": {},
+        "method": "no_activated_alternative_repairs",
+        "status": "PROVED"
+      },
+      "refinement": {
+        "assumptions": [],
+        "checks": [],
+        "final_catalog_membership_required": false,
+        "final_model_digest": "4d9043c05c127bf08b93e954e3d1ffcd053b08eb539ba44c0ee397cc771196e4",
+        "initial_model_digest": "4d9043c05c127bf08b93e954e3d1ffcd053b08eb539ba44c0ee397cc771196e4",
+        "method": "independent_finite_catalog_refinement_replay",
+        "refinement_count": 0,
+        "scope": "Only externally declared finite artifact catalogs and all feasible permission supersets; no universal source-program repair necessity.",
+        "status": "PROVED"
+      },
+      "region": {
+        "errors": [],
+        "status": "CERTIFIED_OPTIMAL",
+        "valid": true
+      },
+      "semantic": {
+        "assumptions": [
+          "Boolean values are distinct from numbers recursively. Only integer numeric literals are supported; parsed fractional/binary-float values return UNKNOWN.",
+          "Only the named literal HCL attributes are compared; references and expressions are not evaluated.",
+          "This is a concrete configuration check, not Terraform plan/apply, provider semantics or deployed-state verification."
+        ],
+        "counterexamples": [],
+        "evidence": {
+          "contract_count": 1,
+          "coverage": {
+            "named_protected_units_with_contracts": [],
+            "named_unit_fraction": 0.0,
+            "protected_unit_count": 1,
+            "scope": "Named observations only; path/query contracts may span multiple units and are not counted as per-unit coverage."
+          },
+          "results": [
+            {
+              "assumptions": [
+                "Only the named literal HCL attributes are compared; references and expressions are not evaluated.",
+                "Boolean values are distinct from numbers recursively. Only integer numeric literals are supported; parsed fractional/binary-float values return UNKNOWN.",
+                "This is a concrete configuration check, not Terraform plan/apply, provider semantics or deployed-state verification."
+              ],
+              "counterexamples": [],
+              "evidence": {
+                "actual": 90,
+                "contract_id": "audit_stable",
+                "expected": 90,
+                "path": [
+                  "resource",
+                  1,
+                  "terraform_data",
+                  "audit",
+                  "input"
+                ],
+                "role": "preservation"
+              },
+              "method": "literal_hcl_contract",
+              "status": "TESTED"
+            }
+          ]
+        },
+        "method": "declared_protected_observations",
+        "status": "TESTED"
+      },
+      "specification_bound": true,
+      "structural": {
+        "assumptions": [
+          "UTF-8 text artifacts and stable extracted unit identities; renamed/removed units are outside this certificate schema.",
+          "A byte-preservation proof is not a behavioral-equivalence proof."
+        ],
+        "counterexamples": [],
+        "evidence": {
+          "actual_changed_units": [
+            "terraform_data.service"
+          ],
+          "errors": [],
+          "protected_bytes": 53,
+          "protected_span_count": 2
+        },
+        "method": "exact_span_reconstruction",
+        "status": "PROVED"
+      },
+      "target": {
+        "assumptions": [
+          "Boolean values are distinct from numbers recursively. Only integer numeric literals are supported; parsed fractional/binary-float values return UNKNOWN.",
+          "Only the named literal HCL attributes are compared; references and expressions are not evaluated.",
+          "This is a concrete configuration check, not Terraform plan/apply, provider semantics or deployed-state verification."
+        ],
+        "counterexamples": [],
+        "evidence": {
+          "contract_count": 1,
+          "results": [
+            {
+              "assumptions": [
+                "Only the named literal HCL attributes are compared; references and expressions are not evaluated.",
+                "Boolean values are distinct from numbers recursively. Only integer numeric literals are supported; parsed fractional/binary-float values return UNKNOWN.",
+                "This is a concrete configuration check, not Terraform plan/apply, provider semantics or deployed-state verification."
+              ],
+              "counterexamples": [],
+              "evidence": {
+                "actual": 443,
+                "contract_id": "service_target",
+                "expected": 443,
+                "path": [
+                  "resource",
+                  0,
+                  "terraform_data",
+                  "service",
+                  "input"
+                ],
+                "role": "target"
+              },
+              "method": "literal_hcl_contract",
+              "status": "TESTED"
+            }
+          ]
+        },
+        "method": "declared_target_behavior",
+        "status": "TESTED"
+      }
+    },
+    "verification_assumptions": [
+      "Terraform resource/reference syntax; provider behavior is not modeled",
+      "Variables, modules and data sources require declared external contracts",
+      "Terraform resource/reference syntax; provider behavior is not modeled",
+      "Variables, modules and data sources require declared external contracts"
+    ],
+    "versions": {
+      "packages": {
+        "python-hcl2": "7.3.1",
+        "torch": "2.9.1+cpu",
+        "transformers": "4.57.3",
+        "xgrammar": "0.2.9",
+        "z3-solver": "4.15.4.0"
+      },
+      "python_ast": "3.12.16"
+    }
+  },
+  "evidence_kind": "reference_control_no_model",
+  "status": "VERIFIED_TESTED",
+  "timings": {
+    "adaptive_seconds": 0.05218649600283243,
+    "certificate_generation_seconds": 0.008680028000526363,
+    "independent_verification_seconds": 0.005672336999850813,
+    "total_seconds": 0.06679227200220339
+  },
+  "verification": {
+    "accepted": true,
+    "errors": [],
+    "scope": "Only the externally declared finite permission model and named observations; no global semantic minimality or arbitrary-program non-interference claim.",
+    "status": "VERIFIED_TESTED",
+    "valid": true,
+    "verification": {
+      "decoding_membership": {
+        "holes": {
+          "terraform_data.service": {
+            "grammar": {
+              "assumptions": [
+                "XGrammar token-byte matching is correct",
+                "Original unit belongs to the declared restricted fragment",
+                "One greedy sequence; no beam search or speculative decoding",
+                "No semantic equivalence follows from grammar membership"
+              ],
+              "constraints": {
+                "allowed_attribute_keys": [
+                  "input"
+                ],
+                "allowed_resource_references": [],
+                "grammar_only": false
+              },
+              "constraints_sha256": "709c7abf0de6c2ec68a70f7edb4b5a2481ee8cb651f72bde8a40a92376914be3",
+              "domain": "iac",
+              "ebnf": "ws ::= [ \\t\\r\\n]*\nsp ::= [ \\t]+\nidentifier ::= [a-zA-Z_] [a-zA-Z0-9_]*\nnumber ::= \"-\"? (\"0\" | [1-9] [0-9]*) (\".\" [0-9]+)?\nstring ::= \"\\\"\" ([^\"\\\\$%\\n\\r\\x00-\\x1f] | \"\\\\\" [\"\\\\nrt])* \"\\\"\"\nvalue ::= number | string | \"true\" | \"false\" | \"null\" | \"[\" ws (value (ws \",\" ws value)* ws \",\"?)? ws \"]\" | \"{\" ws (attribute (ws attribute)*)? ws \"}\"\nattribute-key ::= \"input\"\nattribute ::= attribute-key ws \"=\" ws value\nroot ::= ws \"resource \\\"terraform_data\\\" \\\"service\\\"\" ws \"{\" ws (attribute (ws attribute)*)? ws \"}\" ws",
+              "grammar_sha256": "2218f1b35d3a6aecee807b1ebcfa24d78efe306f7b05dfcb1608977302ab6b03",
+              "historical_mask_application": "telemetry_only",
+              "parser_versions": {
+                "python-hcl2": "7.3.1",
+                "xgrammar": "0.2.9"
+              },
+              "post_generation_obligations": [
+                "Full artifact parse and authorized-unit identity",
+                "Behavioral contracts and relational preservation",
+                "Cross-unit obligations not supplied as supported decoding constraints"
+              ],
+              "unit_ids": [
+                "terraform_data.service"
+              ]
+            },
+            "historical_mask_application": "UNKNOWN",
+            "property": "declared_grammar_membership_and_unit_identity",
+            "semantic_preservation": "UNKNOWN",
+            "status": "PROVED"
+          }
+        },
+        "property": "Reconstructed grammar membership and declared unit constraints, not historical proof that logits were masked.",
+        "required": true,
+        "status": "PROVED"
+      },
+      "dependency_model": {
+        "authority": "external_declared_finite_model",
+        "conservative_edges_overridden_by_external_model": [],
+        "graph_complete_for_declared_fragment": true,
+        "unresolved_count": 0,
+        "unresolved_dependencies": []
+      },
+      "history_and_masking": {
+        "reason": "Generation history and logit-mask telemetry are not authenticated by a final-artifact certificate.",
+        "status": "UNKNOWN"
+      },
+      "interface": {
+        "assumptions": [
+          "Protected declaration interfaces and statically resolved in-module call bindings only.",
+          "Unresolved/external calls and dynamic argument expansions are not silently treated as compatible."
+        ],
+        "counterexamples": [],
+        "evidence": {
+          "changed_interfaces": [],
+          "incompatible_calls": [],
+          "protected_units": [
+            "terraform_data.audit"
+          ],
+          "unresolved": []
+        },
+        "method": "declared_static_interface_checks",
+        "status": "PROVED"
+      },
+      "objective_provenance": {
+        "method": "one_per_source_unit",
+        "status": "PROVED"
+      },
+      "realized_repairs": {
+        "assumptions": [],
+        "counterexamples": [],
+        "evidence": {},
+        "method": "no_activated_alternative_repairs",
+        "status": "PROVED"
+      },
+      "refinement": {
+        "assumptions": [],
+        "checks": [],
+        "final_catalog_membership_required": false,
+        "final_model_digest": "4d9043c05c127bf08b93e954e3d1ffcd053b08eb539ba44c0ee397cc771196e4",
+        "initial_model_digest": "4d9043c05c127bf08b93e954e3d1ffcd053b08eb539ba44c0ee397cc771196e4",
+        "method": "independent_finite_catalog_refinement_replay",
+        "refinement_count": 0,
+        "scope": "Only externally declared finite artifact catalogs and all feasible permission supersets; no universal source-program repair necessity.",
+        "status": "PROVED"
+      },
+      "region": {
+        "errors": [],
+        "status": "CERTIFIED_OPTIMAL",
+        "valid": true
+      },
+      "semantic": {
+        "assumptions": [
+          "Boolean values are distinct from numbers recursively. Only integer numeric literals are supported; parsed fractional/binary-float values return UNKNOWN.",
+          "Only the named literal HCL attributes are compared; references and expressions are not evaluated.",
+          "This is a concrete configuration check, not Terraform plan/apply, provider semantics or deployed-state verification."
+        ],
+        "counterexamples": [],
+        "evidence": {
+          "contract_count": 1,
+          "coverage": {
+            "named_protected_units_with_contracts": [],
+            "named_unit_fraction": 0.0,
+            "protected_unit_count": 1,
+            "scope": "Named observations only; path/query contracts may span multiple units and are not counted as per-unit coverage."
+          },
+          "results": [
+            {
+              "assumptions": [
+                "Only the named literal HCL attributes are compared; references and expressions are not evaluated.",
+                "Boolean values are distinct from numbers recursively. Only integer numeric literals are supported; parsed fractional/binary-float values return UNKNOWN.",
+                "This is a concrete configuration check, not Terraform plan/apply, provider semantics or deployed-state verification."
+              ],
+              "counterexamples": [],
+              "evidence": {
+                "actual": 90,
+                "contract_id": "audit_stable",
+                "expected": 90,
+                "path": [
+                  "resource",
+                  1,
+                  "terraform_data",
+                  "audit",
+                  "input"
+                ],
+                "role": "preservation"
+              },
+              "method": "literal_hcl_contract",
+              "status": "TESTED"
+            }
+          ]
+        },
+        "method": "declared_protected_observations",
+        "status": "TESTED"
+      },
+      "specification_bound": true,
+      "structural": {
+        "assumptions": [
+          "UTF-8 text artifacts and stable extracted unit identities; renamed/removed units are outside this certificate schema.",
+          "A byte-preservation proof is not a behavioral-equivalence proof."
+        ],
+        "counterexamples": [],
+        "evidence": {
+          "actual_changed_units": [
+            "terraform_data.service"
+          ],
+          "errors": [],
+          "protected_bytes": 53,
+          "protected_span_count": 2
+        },
+        "method": "exact_span_reconstruction",
+        "status": "PROVED"
+      },
+      "target": {
+        "assumptions": [
+          "Boolean values are distinct from numbers recursively. Only integer numeric literals are supported; parsed fractional/binary-float values return UNKNOWN.",
+          "Only the named literal HCL attributes are compared; references and expressions are not evaluated.",
+          "This is a concrete configuration check, not Terraform plan/apply, provider semantics or deployed-state verification."
+        ],
+        "counterexamples": [],
+        "evidence": {
+          "contract_count": 1,
+          "results": [
+            {
+              "assumptions": [
+                "Only the named literal HCL attributes are compared; references and expressions are not evaluated.",
+                "Boolean values are distinct from numbers recursively. Only integer numeric literals are supported; parsed fractional/binary-float values return UNKNOWN.",
+                "This is a concrete configuration check, not Terraform plan/apply, provider semantics or deployed-state verification."
+              ],
+              "counterexamples": [],
+              "evidence": {
+                "actual": 443,
+                "contract_id": "service_target",
+                "expected": 443,
+                "path": [
+                  "resource",
+                  0,
+                  "terraform_data",
+                  "service",
+                  "input"
+                ],
+                "role": "target"
+              },
+              "method": "literal_hcl_contract",
+              "status": "TESTED"
+            }
+          ]
+        },
+        "method": "declared_target_behavior",
+        "status": "TESTED"
+      }
+    },
+    "warnings": []
+  }
+}

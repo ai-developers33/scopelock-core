@@ -1,0 +1,2347 @@
+{
+  "abstention_reason": null,
+  "accepted": true,
+  "adaptive": {
+    "abstention_reason": null,
+    "accepted": true,
+    "candidate": "WITH sales AS (SELECT amount * 2 AS gross FROM orders),\naudit AS (SELECT id AS id FROM audit_log)\nSELECT gross AS total FROM sales;\n",
+    "generation_attempts": 1,
+    "history": [
+      {
+        "attempt": 1,
+        "event": "generation",
+        "minimality_status": "CERTIFIED_OPTIMAL",
+        "model_digest": "dd1f667fb307e6b78520c93fe4dc407ba006b24889aa2e9257d6b22fd5ad248e",
+        "region": [
+          "sales"
+        ]
+      },
+      {
+        "attempt": 1,
+        "candidate_digest": "882805a585a49e30bae36d8817a0c1ce0b375aa92a84e9f96f29a0ac3791f1f0",
+        "event": "validation",
+        "outcome": {
+          "accepted": true,
+          "counterexamples": [],
+          "evidence": {
+            "accepted": true,
+            "counterexamples": [],
+            "decoding_membership": {
+              "holes": {
+                "sales": {
+                  "grammar": {
+                    "assumptions": [
+                      "XGrammar token-byte matching is correct",
+                      "Original unit belongs to the declared restricted fragment",
+                      "One greedy sequence; no beam search or speculative decoding",
+                      "No semantic equivalence follows from grammar membership"
+                    ],
+                    "constraints": {
+                      "grammar_only": false,
+                      "sql_output_columns": [
+                        "gross"
+                      ]
+                    },
+                    "constraints_sha256": "a6397472af3f752a6f5e3ba773c5d6624b3f5b1b8b0c55e1d93d1283935f1f7b",
+                    "domain": "sql",
+                    "ebnf": "ws ::= [ \\t\\r\\n]*\nsp ::= [ \\t\\r\\n]+\nidentifier ::= [a-zA-Z_] [a-zA-Z0-9_]*\ncolumn ::= identifier (\".\" identifier)?\nnumber ::= \"-\"? [0-9]+ (\".\" [0-9]+)?\nstring ::= \"'\" ([^'\\x00] | \"''\")* \"'\"\natom ::= column | number | string | \"*\" | \"(\" ws expr ws \")\" | function \"(\" ws expr ws \")\"\nfunction ::= \"SUM\" | \"sum\" | \"COUNT\" | \"count\" | \"AVG\" | \"avg\" | \"MIN\" | \"min\" | \"MAX\" | \"max\"\nexpr ::= atom (ws (\"+\" | \"-\" | \"*\" | \"/\") ws atom)*\ncondition ::= expr ws (\"=\" | \"!=\" | \"<>\" | \">\" | \"<\" | \">=\" | \"<=\") ws expr\nwhere ::= sp [wW][hH][eE][rR][eE] sp condition (sp ([aA][nN][dD] | [oO][rR]) sp condition)*\ngroup ::= sp [gG][rR][oO][uU][pP] sp [bB][yY] sp column (ws \",\" ws column)*\norder ::= sp [oO][rR][dD][eE][rR] sp [bB][yY] sp column (sp ([aA][sS][cC] | [dD][eE][sS][cC]))?\nprojection ::= expr sp [aA][sS] sp \"gross\"\nquery ::= [sS][eE][lL][eE][cC][tT] sp projection sp [fF][rR][oO][mM] sp identifier where? group? order?\nroot ::= ws \"sales\" sp [aA][sS] ws \"(\" ws query ws \")\" ws",
+                    "grammar_sha256": "378033340be0ecdc1c7463274b53e1a0a14e888e52fc54d6d7d4b268f222b70b",
+                    "historical_mask_application": "telemetry_only",
+                    "parser_versions": {
+                      "xgrammar": "0.2.9"
+                    },
+                    "post_generation_obligations": [
+                      "Full artifact parse and authorized-unit identity",
+                      "Behavioral contracts and relational preservation",
+                      "Cross-unit obligations not supplied as supported decoding constraints"
+                    ],
+                    "unit_ids": [
+                      "sales"
+                    ]
+                  },
+                  "historical_mask_application": "UNKNOWN",
+                  "property": "declared_grammar_membership_and_unit_identity",
+                  "semantic_preservation": "UNKNOWN",
+                  "status": "PROVED"
+                }
+              },
+              "property": "Reconstructed grammar membership and declared unit constraints, not historical proof that logits were masked.",
+              "required": true,
+              "status": "PROVED"
+            },
+            "graph_unresolved_count": 0,
+            "interface": {
+              "assumptions": [
+                "Protected declaration interfaces and statically resolved in-module call bindings only.",
+                "Unresolved/external calls and dynamic argument expansions are not silently treated as compatible."
+              ],
+              "counterexamples": [],
+              "evidence": {
+                "changed_interfaces": [],
+                "incompatible_calls": [],
+                "protected_units": [
+                  "audit",
+                  "final_select"
+                ],
+                "unresolved": []
+              },
+              "method": "declared_static_interface_checks",
+              "status": "PROVED"
+            },
+            "repairs": {
+              "assumptions": [
+                "Duplicates are retained; row order is compared unless ordered=false. SQL NULL is represented as JSON null.",
+                "Only declared finite databases, SQLite semantics and exact JSON values are checked.",
+                "Passing examples does not prove equivalence for other database instances, collations, engines or external functions."
+              ],
+              "counterexamples": [],
+              "evidence": {
+                "contract_count": 1,
+                "results": [
+                  {
+                    "assumptions": [
+                      "Only declared finite databases, SQLite semantics and exact JSON values are checked.",
+                      "Duplicates are retained; row order is compared unless ordered=false. SQL NULL is represented as JSON null.",
+                      "Passing examples does not prove equivalence for other database instances, collations, engines or external functions."
+                    ],
+                    "counterexamples": [],
+                    "evidence": {
+                      "contract_id": "query_schema",
+                      "fixture_count": 1,
+                      "observations": [
+                        {
+                          "actual": {
+                            "columns": [
+                              "total"
+                            ],
+                            "rows": [
+                              [
+                                8
+                              ],
+                              [
+                                18
+                              ]
+                            ]
+                          },
+                          "edited_run": {
+                            "isolation": "bubblewrap_ro_mounts_seccomp_no_sockets",
+                            "joint_success": true,
+                            "oracle_wall_seconds": 0.06805088900000555,
+                            "preservation_pass": true,
+                            "status": "ok",
+                            "target_pass": true,
+                            "test_log": "SCOPELOCK_SQL_OBSERVATION={\"columns\": [\"total\"], \"rows\": [[8], [18]]}\n",
+                            "valid": true,
+                            "worker_returncode": 0
+                          },
+                          "expected": {
+                            "columns": [
+                              "total"
+                            ]
+                          },
+                          "fixture": 0,
+                          "original_run": null
+                        }
+                      ],
+                      "observed_unit": "final_select",
+                      "role": "repair"
+                    },
+                    "method": "isolated_sqlite_fixtures",
+                    "status": "TESTED"
+                  }
+                ]
+              },
+              "method": "supplied_repair_contracts",
+              "status": "TESTED"
+            },
+            "semantic": {
+              "assumptions": [
+                "Duplicates are retained; row order is compared unless ordered=false. SQL NULL is represented as JSON null.",
+                "Only declared finite databases, SQLite semantics and exact JSON values are checked.",
+                "Passing examples does not prove equivalence for other database instances, collations, engines or external functions."
+              ],
+              "counterexamples": [],
+              "evidence": {
+                "contract_count": 1,
+                "results": [
+                  {
+                    "assumptions": [
+                      "Only declared finite databases, SQLite semantics and exact JSON values are checked.",
+                      "Duplicates are retained; row order is compared unless ordered=false. SQL NULL is represented as JSON null.",
+                      "Passing examples does not prove equivalence for other database instances, collations, engines or external functions."
+                    ],
+                    "counterexamples": [],
+                    "evidence": {
+                      "contract_id": "audit_stable",
+                      "fixture_count": 1,
+                      "observations": [
+                        {
+                          "actual": {
+                            "columns": [
+                              "id"
+                            ],
+                            "rows": [
+                              [
+                                7
+                              ],
+                              [
+                                8
+                              ]
+                            ]
+                          },
+                          "edited_run": {
+                            "isolation": "bubblewrap_ro_mounts_seccomp_no_sockets",
+                            "joint_success": true,
+                            "oracle_wall_seconds": 0.2962121010004921,
+                            "preservation_pass": true,
+                            "status": "ok",
+                            "target_pass": true,
+                            "test_log": "SCOPELOCK_SQL_OBSERVATION={\"columns\": [\"id\"], \"rows\": [[7], [8]]}\n",
+                            "valid": true,
+                            "worker_returncode": 0
+                          },
+                          "expected": {
+                            "columns": [
+                              "id"
+                            ],
+                            "rows": [
+                              [
+                                7
+                              ],
+                              [
+                                8
+                              ]
+                            ]
+                          },
+                          "fixture": 0,
+                          "original_run": {
+                            "isolation": "bubblewrap_ro_mounts_seccomp_no_sockets",
+                            "joint_success": true,
+                            "oracle_wall_seconds": 0.06945713099958084,
+                            "preservation_pass": true,
+                            "status": "ok",
+                            "target_pass": true,
+                            "test_log": "SCOPELOCK_SQL_OBSERVATION={\"columns\": [\"id\"], \"rows\": [[7], [8]]}\n",
+                            "valid": true,
+                            "worker_returncode": 0
+                          }
+                        }
+                      ],
+                      "observed_unit": "audit",
+                      "role": "preservation"
+                    },
+                    "method": "isolated_sqlite_fixtures",
+                    "status": "TESTED"
+                  }
+                ]
+              },
+              "method": "declared_protected_observations",
+              "status": "TESTED"
+            },
+            "structural": {
+              "assumptions": [
+                "UTF-8 text artifacts and stable extracted unit identities; renamed/removed units are outside this certificate schema.",
+                "A byte-preservation proof is not a behavioral-equivalence proof."
+              ],
+              "counterexamples": [],
+              "evidence": {
+                "actual_changed_units": [
+                  "sales"
+                ],
+                "errors": [],
+                "protected_bytes": 83,
+                "protected_span_count": 2
+              },
+              "method": "exact_span_reconstruction",
+              "status": "PROVED"
+            },
+            "target": {
+              "assumptions": [
+                "Duplicates are retained; row order is compared unless ordered=false. SQL NULL is represented as JSON null.",
+                "Only declared finite databases, SQLite semantics and exact JSON values are checked.",
+                "Passing examples does not prove equivalence for other database instances, collations, engines or external functions."
+              ],
+              "counterexamples": [],
+              "evidence": {
+                "contract_count": 1,
+                "results": [
+                  {
+                    "assumptions": [
+                      "Only declared finite databases, SQLite semantics and exact JSON values are checked.",
+                      "Duplicates are retained; row order is compared unless ordered=false. SQL NULL is represented as JSON null.",
+                      "Passing examples does not prove equivalence for other database instances, collations, engines or external functions."
+                    ],
+                    "counterexamples": [],
+                    "evidence": {
+                      "contract_id": "query_target",
+                      "fixture_count": 1,
+                      "observations": [
+                        {
+                          "actual": {
+                            "columns": [
+                              "total"
+                            ],
+                            "rows": [
+                              [
+                                8
+                              ],
+                              [
+                                18
+                              ]
+                            ]
+                          },
+                          "edited_run": {
+                            "isolation": "bubblewrap_ro_mounts_seccomp_no_sockets",
+                            "joint_success": true,
+                            "oracle_wall_seconds": 0.06961061299989524,
+                            "preservation_pass": true,
+                            "status": "ok",
+                            "target_pass": true,
+                            "test_log": "SCOPELOCK_SQL_OBSERVATION={\"columns\": [\"total\"], \"rows\": [[8], [18]]}\n",
+                            "valid": true,
+                            "worker_returncode": 0
+                          },
+                          "expected": {
+                            "columns": [
+                              "total"
+                            ],
+                            "rows": [
+                              [
+                                8
+                              ],
+                              [
+                                18
+                              ]
+                            ]
+                          },
+                          "fixture": 0,
+                          "original_run": null
+                        }
+                      ],
+                      "observed_unit": "final_select",
+                      "role": "target"
+                    },
+                    "method": "isolated_sqlite_fixtures",
+                    "status": "TESTED"
+                  }
+                ]
+              },
+              "method": "declared_target_behavior",
+              "status": "TESTED"
+            }
+          },
+          "interface_status": "PROVED",
+          "semantic_status": "TESTED",
+          "structural_status": "PROVED"
+        }
+      }
+    ],
+    "model": {
+      "assumptions": [
+        "Non-recursive SELECT/CTE fragment; unquoted case-insensitive identifiers",
+        "External relation schemas and contents require declared contracts",
+        "External specification permits keeping the consumer frozen only if the named realization contracts pass."
+      ],
+      "cost_metadata": {},
+      "costs": {
+        "source_bytes": {
+          "audit": 41,
+          "final_select": 34,
+          "sales": 45
+        }
+      },
+      "forbidden": [],
+      "graph_digest": "8dff54b98568ddfe5f21f9c9973b12aa75baab86ac9d1773a330e94be555b053",
+      "mandatory": [],
+      "repairs": [
+        {
+          "active": true,
+          "choices": [
+            {
+              "contract_ids": [
+                "query_schema",
+                "query_target"
+              ],
+              "description": "",
+              "forbidden_units": [],
+              "id": "compatible_interface",
+              "required_units": [
+                "sales"
+              ]
+            },
+            {
+              "contract_ids": [
+                "query_schema",
+                "query_target"
+              ],
+              "description": "",
+              "forbidden_units": [],
+              "id": "update_consumer",
+              "required_units": [
+                "final_select",
+                "sales"
+              ]
+            }
+          ],
+          "id": "declared_compatibility_alternative",
+          "provenance": "",
+          "trigger_units": [
+            "sales"
+          ]
+        }
+      ],
+      "schema": "scopelock.finite-repair.v1",
+      "seeds": [
+        "sales"
+      ],
+      "units": [
+        "audit",
+        "final_select",
+        "sales"
+      ]
+    },
+    "note": "VALIDATED is not an independent end-to-end certificate; run the separate certificate verifier",
+    "optimization_certificate": {
+      "activated_obligations": [
+        "declared_compatibility_alternative"
+      ],
+      "evidence": {
+        "checked_subsets": 8,
+        "feasible_subsets": 4,
+        "independent_recheck_required": true,
+        "kind": "exhaustive_enumeration",
+        "variable_order": [
+          "audit",
+          "final_select",
+          "sales"
+        ]
+      },
+      "graph_digest": "8dff54b98568ddfe5f21f9c9973b12aa75baab86ac9d1773a330e94be555b053",
+      "level": "B",
+      "mandatory_seeds": [
+        "sales"
+      ],
+      "model_digest": "dd1f667fb307e6b78520c93fe4dc407ba006b24889aa2e9257d6b22fd5ad248e",
+      "optimization": {
+        "cost": 1,
+        "objective": "units",
+        "tie_break": [
+          "minimum_unit_count",
+          "lexicographic_sorted_unit_ids"
+        ]
+      },
+      "rejected_alternatives": [
+        {
+          "choice_id": "update_consumer",
+          "missing_required_units": [
+            "final_select"
+          ],
+          "obligation_id": "declared_compatibility_alternative",
+          "permission_feasible": false,
+          "reason": "permission_constraints_unsatisfied",
+          "unlocked_forbidden_units": []
+        }
+      ],
+      "schema": "scopelock.region.v1",
+      "scope": "finite_permission_model_only; realized_repair_contracts_require_separate_verification",
+      "selected_alternatives": [
+        {
+          "choice_id": "compatible_interface",
+          "contract_ids": [
+            "query_schema",
+            "query_target"
+          ],
+          "forbidden_units": [],
+          "obligation_id": "declared_compatibility_alternative",
+          "required_units": [
+            "sales"
+          ]
+        }
+      ],
+      "selected_units": [
+        "sales"
+      ],
+      "status": "CERTIFIED_OPTIMAL",
+      "witness_paths": {
+        "sales": []
+      }
+    },
+    "refinements": 0,
+    "region": [
+      "sales"
+    ],
+    "status": "VALIDATED",
+    "validation": {
+      "accepted": true,
+      "counterexamples": [],
+      "evidence": {
+        "accepted": true,
+        "counterexamples": [],
+        "decoding_membership": {
+          "holes": {
+            "sales": {
+              "grammar": {
+                "assumptions": [
+                  "XGrammar token-byte matching is correct",
+                  "Original unit belongs to the declared restricted fragment",
+                  "One greedy sequence; no beam search or speculative decoding",
+                  "No semantic equivalence follows from grammar membership"
+                ],
+                "constraints": {
+                  "grammar_only": false,
+                  "sql_output_columns": [
+                    "gross"
+                  ]
+                },
+                "constraints_sha256": "a6397472af3f752a6f5e3ba773c5d6624b3f5b1b8b0c55e1d93d1283935f1f7b",
+                "domain": "sql",
+                "ebnf": "ws ::= [ \\t\\r\\n]*\nsp ::= [ \\t\\r\\n]+\nidentifier ::= [a-zA-Z_] [a-zA-Z0-9_]*\ncolumn ::= identifier (\".\" identifier)?\nnumber ::= \"-\"? [0-9]+ (\".\" [0-9]+)?\nstring ::= \"'\" ([^'\\x00] | \"''\")* \"'\"\natom ::= column | number | string | \"*\" | \"(\" ws expr ws \")\" | function \"(\" ws expr ws \")\"\nfunction ::= \"SUM\" | \"sum\" | \"COUNT\" | \"count\" | \"AVG\" | \"avg\" | \"MIN\" | \"min\" | \"MAX\" | \"max\"\nexpr ::= atom (ws (\"+\" | \"-\" | \"*\" | \"/\") ws atom)*\ncondition ::= expr ws (\"=\" | \"!=\" | \"<>\" | \">\" | \"<\" | \">=\" | \"<=\") ws expr\nwhere ::= sp [wW][hH][eE][rR][eE] sp condition (sp ([aA][nN][dD] | [oO][rR]) sp condition)*\ngroup ::= sp [gG][rR][oO][uU][pP] sp [bB][yY] sp column (ws \",\" ws column)*\norder ::= sp [oO][rR][dD][eE][rR] sp [bB][yY] sp column (sp ([aA][sS][cC] | [dD][eE][sS][cC]))?\nprojection ::= expr sp [aA][sS] sp \"gross\"\nquery ::= [sS][eE][lL][eE][cC][tT] sp projection sp [fF][rR][oO][mM] sp identifier where? group? order?\nroot ::= ws \"sales\" sp [aA][sS] ws \"(\" ws query ws \")\" ws",
+                "grammar_sha256": "378033340be0ecdc1c7463274b53e1a0a14e888e52fc54d6d7d4b268f222b70b",
+                "historical_mask_application": "telemetry_only",
+                "parser_versions": {
+                  "xgrammar": "0.2.9"
+                },
+                "post_generation_obligations": [
+                  "Full artifact parse and authorized-unit identity",
+                  "Behavioral contracts and relational preservation",
+                  "Cross-unit obligations not supplied as supported decoding constraints"
+                ],
+                "unit_ids": [
+                  "sales"
+                ]
+              },
+              "historical_mask_application": "UNKNOWN",
+              "property": "declared_grammar_membership_and_unit_identity",
+              "semantic_preservation": "UNKNOWN",
+              "status": "PROVED"
+            }
+          },
+          "property": "Reconstructed grammar membership and declared unit constraints, not historical proof that logits were masked.",
+          "required": true,
+          "status": "PROVED"
+        },
+        "graph_unresolved_count": 0,
+        "interface": {
+          "assumptions": [
+            "Protected declaration interfaces and statically resolved in-module call bindings only.",
+            "Unresolved/external calls and dynamic argument expansions are not silently treated as compatible."
+          ],
+          "counterexamples": [],
+          "evidence": {
+            "changed_interfaces": [],
+            "incompatible_calls": [],
+            "protected_units": [
+              "audit",
+              "final_select"
+            ],
+            "unresolved": []
+          },
+          "method": "declared_static_interface_checks",
+          "status": "PROVED"
+        },
+        "repairs": {
+          "assumptions": [
+            "Duplicates are retained; row order is compared unless ordered=false. SQL NULL is represented as JSON null.",
+            "Only declared finite databases, SQLite semantics and exact JSON values are checked.",
+            "Passing examples does not prove equivalence for other database instances, collations, engines or external functions."
+          ],
+          "counterexamples": [],
+          "evidence": {
+            "contract_count": 1,
+            "results": [
+              {
+                "assumptions": [
+                  "Only declared finite databases, SQLite semantics and exact JSON values are checked.",
+                  "Duplicates are retained; row order is compared unless ordered=false. SQL NULL is represented as JSON null.",
+                  "Passing examples does not prove equivalence for other database instances, collations, engines or external functions."
+                ],
+                "counterexamples": [],
+                "evidence": {
+                  "contract_id": "query_schema",
+                  "fixture_count": 1,
+                  "observations": [
+                    {
+                      "actual": {
+                        "columns": [
+                          "total"
+                        ],
+                        "rows": [
+                          [
+                            8
+                          ],
+                          [
+                            18
+                          ]
+                        ]
+                      },
+                      "edited_run": {
+                        "isolation": "bubblewrap_ro_mounts_seccomp_no_sockets",
+                        "joint_success": true,
+                        "oracle_wall_seconds": 0.06805088900000555,
+                        "preservation_pass": true,
+                        "status": "ok",
+                        "target_pass": true,
+                        "test_log": "SCOPELOCK_SQL_OBSERVATION={\"columns\": [\"total\"], \"rows\": [[8], [18]]}\n",
+                        "valid": true,
+                        "worker_returncode": 0
+                      },
+                      "expected": {
+                        "columns": [
+                          "total"
+                        ]
+                      },
+                      "fixture": 0,
+                      "original_run": null
+                    }
+                  ],
+                  "observed_unit": "final_select",
+                  "role": "repair"
+                },
+                "method": "isolated_sqlite_fixtures",
+                "status": "TESTED"
+              }
+            ]
+          },
+          "method": "supplied_repair_contracts",
+          "status": "TESTED"
+        },
+        "semantic": {
+          "assumptions": [
+            "Duplicates are retained; row order is compared unless ordered=false. SQL NULL is represented as JSON null.",
+            "Only declared finite databases, SQLite semantics and exact JSON values are checked.",
+            "Passing examples does not prove equivalence for other database instances, collations, engines or external functions."
+          ],
+          "counterexamples": [],
+          "evidence": {
+            "contract_count": 1,
+            "results": [
+              {
+                "assumptions": [
+                  "Only declared finite databases, SQLite semantics and exact JSON values are checked.",
+                  "Duplicates are retained; row order is compared unless ordered=false. SQL NULL is represented as JSON null.",
+                  "Passing examples does not prove equivalence for other database instances, collations, engines or external functions."
+                ],
+                "counterexamples": [],
+                "evidence": {
+                  "contract_id": "audit_stable",
+                  "fixture_count": 1,
+                  "observations": [
+                    {
+                      "actual": {
+                        "columns": [
+                          "id"
+                        ],
+                        "rows": [
+                          [
+                            7
+                          ],
+                          [
+                            8
+                          ]
+                        ]
+                      },
+                      "edited_run": {
+                        "isolation": "bubblewrap_ro_mounts_seccomp_no_sockets",
+                        "joint_success": true,
+                        "oracle_wall_seconds": 0.2962121010004921,
+                        "preservation_pass": true,
+                        "status": "ok",
+                        "target_pass": true,
+                        "test_log": "SCOPELOCK_SQL_OBSERVATION={\"columns\": [\"id\"], \"rows\": [[7], [8]]}\n",
+                        "valid": true,
+                        "worker_returncode": 0
+                      },
+                      "expected": {
+                        "columns": [
+                          "id"
+                        ],
+                        "rows": [
+                          [
+                            7
+                          ],
+                          [
+                            8
+                          ]
+                        ]
+                      },
+                      "fixture": 0,
+                      "original_run": {
+                        "isolation": "bubblewrap_ro_mounts_seccomp_no_sockets",
+                        "joint_success": true,
+                        "oracle_wall_seconds": 0.06945713099958084,
+                        "preservation_pass": true,
+                        "status": "ok",
+                        "target_pass": true,
+                        "test_log": "SCOPELOCK_SQL_OBSERVATION={\"columns\": [\"id\"], \"rows\": [[7], [8]]}\n",
+                        "valid": true,
+                        "worker_returncode": 0
+                      }
+                    }
+                  ],
+                  "observed_unit": "audit",
+                  "role": "preservation"
+                },
+                "method": "isolated_sqlite_fixtures",
+                "status": "TESTED"
+              }
+            ]
+          },
+          "method": "declared_protected_observations",
+          "status": "TESTED"
+        },
+        "structural": {
+          "assumptions": [
+            "UTF-8 text artifacts and stable extracted unit identities; renamed/removed units are outside this certificate schema.",
+            "A byte-preservation proof is not a behavioral-equivalence proof."
+          ],
+          "counterexamples": [],
+          "evidence": {
+            "actual_changed_units": [
+              "sales"
+            ],
+            "errors": [],
+            "protected_bytes": 83,
+            "protected_span_count": 2
+          },
+          "method": "exact_span_reconstruction",
+          "status": "PROVED"
+        },
+        "target": {
+          "assumptions": [
+            "Duplicates are retained; row order is compared unless ordered=false. SQL NULL is represented as JSON null.",
+            "Only declared finite databases, SQLite semantics and exact JSON values are checked.",
+            "Passing examples does not prove equivalence for other database instances, collations, engines or external functions."
+          ],
+          "counterexamples": [],
+          "evidence": {
+            "contract_count": 1,
+            "results": [
+              {
+                "assumptions": [
+                  "Only declared finite databases, SQLite semantics and exact JSON values are checked.",
+                  "Duplicates are retained; row order is compared unless ordered=false. SQL NULL is represented as JSON null.",
+                  "Passing examples does not prove equivalence for other database instances, collations, engines or external functions."
+                ],
+                "counterexamples": [],
+                "evidence": {
+                  "contract_id": "query_target",
+                  "fixture_count": 1,
+                  "observations": [
+                    {
+                      "actual": {
+                        "columns": [
+                          "total"
+                        ],
+                        "rows": [
+                          [
+                            8
+                          ],
+                          [
+                            18
+                          ]
+                        ]
+                      },
+                      "edited_run": {
+                        "isolation": "bubblewrap_ro_mounts_seccomp_no_sockets",
+                        "joint_success": true,
+                        "oracle_wall_seconds": 0.06961061299989524,
+                        "preservation_pass": true,
+                        "status": "ok",
+                        "target_pass": true,
+                        "test_log": "SCOPELOCK_SQL_OBSERVATION={\"columns\": [\"total\"], \"rows\": [[8], [18]]}\n",
+                        "valid": true,
+                        "worker_returncode": 0
+                      },
+                      "expected": {
+                        "columns": [
+                          "total"
+                        ],
+                        "rows": [
+                          [
+                            8
+                          ],
+                          [
+                            18
+                          ]
+                        ]
+                      },
+                      "fixture": 0,
+                      "original_run": null
+                    }
+                  ],
+                  "observed_unit": "final_select",
+                  "role": "target"
+                },
+                "method": "isolated_sqlite_fixtures",
+                "status": "TESTED"
+              }
+            ]
+          },
+          "method": "declared_target_behavior",
+          "status": "TESTED"
+        }
+      },
+      "interface_status": "PROVED",
+      "semantic_status": "TESTED",
+      "structural_status": "PROVED"
+    }
+  },
+  "attempts": [
+    {
+      "attempt": 1,
+      "candidate": "WITH sales AS (SELECT amount * 2 AS gross FROM orders),\naudit AS (SELECT id AS id FROM audit_log)\nSELECT gross AS total FROM sales;\n",
+      "candidate_sha256": "882805a585a49e30bae36d8817a0c1ce0b375aa92a84e9f96f29a0ac3791f1f0",
+      "region": [
+        "sales"
+      ]
+    }
+  ],
+  "candidate": "WITH sales AS (SELECT amount * 2 AS gross FROM orders),\naudit AS (SELECT id AS id FROM audit_log)\nSELECT gross AS total FROM sales;\n",
+  "certificate": {
+    "activated_dependency_constraints": [
+      "declared_compatibility_alternative"
+    ],
+    "actual_changed_units": [
+      "sales"
+    ],
+    "authorized_editable_region": [
+      "sales"
+    ],
+    "contracts": [
+      {
+        "fixtures": [
+          {
+            "setup": "CREATE TABLE orders(amount INTEGER); INSERT INTO orders VALUES (4),(9); CREATE TABLE audit_log(id INTEGER); INSERT INTO audit_log VALUES (7),(8);"
+          }
+        ],
+        "id": "audit_stable",
+        "kind": "sql_equivalence",
+        "ordered": false,
+        "role": "preservation",
+        "unit": "audit"
+      },
+      {
+        "fixtures": [
+          {
+            "expected_columns": [
+              "total"
+            ],
+            "expected_rows": [
+              [
+                8
+              ],
+              [
+                18
+              ]
+            ],
+            "setup": "CREATE TABLE orders(amount INTEGER); INSERT INTO orders VALUES (4),(9); CREATE TABLE audit_log(id INTEGER); INSERT INTO audit_log VALUES (7),(8);"
+          }
+        ],
+        "id": "query_target",
+        "kind": "sql_examples",
+        "ordered": false,
+        "role": "target"
+      },
+      {
+        "columns": [
+          "total"
+        ],
+        "fixtures": [
+          {
+            "setup": "CREATE TABLE orders(amount INTEGER); INSERT INTO orders VALUES (4),(9); CREATE TABLE audit_log(id INTEGER); INSERT INTO audit_log VALUES (7),(8);"
+          }
+        ],
+        "id": "query_schema",
+        "kind": "sql_schema",
+        "role": "repair"
+      }
+    ],
+    "contracts_sha256": "067ce7e088855dec76b272d0b7ca3e8f17675ab77cc1b1469065018af7f56f17",
+    "counterexample_refinement_history": [
+      {
+        "attempt": 1,
+        "event": "generation",
+        "minimality_status": "CERTIFIED_OPTIMAL",
+        "model_digest": "dd1f667fb307e6b78520c93fe4dc407ba006b24889aa2e9257d6b22fd5ad248e",
+        "region": [
+          "sales"
+        ]
+      },
+      {
+        "attempt": 1,
+        "candidate_digest": "882805a585a49e30bae36d8817a0c1ce0b375aa92a84e9f96f29a0ac3791f1f0",
+        "event": "validation",
+        "outcome": {
+          "accepted": true,
+          "counterexamples": [],
+          "evidence": {
+            "accepted": true,
+            "counterexamples": [],
+            "decoding_membership": {
+              "holes": {
+                "sales": {
+                  "grammar": {
+                    "assumptions": [
+                      "XGrammar token-byte matching is correct",
+                      "Original unit belongs to the declared restricted fragment",
+                      "One greedy sequence; no beam search or speculative decoding",
+                      "No semantic equivalence follows from grammar membership"
+                    ],
+                    "constraints": {
+                      "grammar_only": false,
+                      "sql_output_columns": [
+                        "gross"
+                      ]
+                    },
+                    "constraints_sha256": "a6397472af3f752a6f5e3ba773c5d6624b3f5b1b8b0c55e1d93d1283935f1f7b",
+                    "domain": "sql",
+                    "ebnf": "ws ::= [ \\t\\r\\n]*\nsp ::= [ \\t\\r\\n]+\nidentifier ::= [a-zA-Z_] [a-zA-Z0-9_]*\ncolumn ::= identifier (\".\" identifier)?\nnumber ::= \"-\"? [0-9]+ (\".\" [0-9]+)?\nstring ::= \"'\" ([^'\\x00] | \"''\")* \"'\"\natom ::= column | number | string | \"*\" | \"(\" ws expr ws \")\" | function \"(\" ws expr ws \")\"\nfunction ::= \"SUM\" | \"sum\" | \"COUNT\" | \"count\" | \"AVG\" | \"avg\" | \"MIN\" | \"min\" | \"MAX\" | \"max\"\nexpr ::= atom (ws (\"+\" | \"-\" | \"*\" | \"/\") ws atom)*\ncondition ::= expr ws (\"=\" | \"!=\" | \"<>\" | \">\" | \"<\" | \">=\" | \"<=\") ws expr\nwhere ::= sp [wW][hH][eE][rR][eE] sp condition (sp ([aA][nN][dD] | [oO][rR]) sp condition)*\ngroup ::= sp [gG][rR][oO][uU][pP] sp [bB][yY] sp column (ws \",\" ws column)*\norder ::= sp [oO][rR][dD][eE][rR] sp [bB][yY] sp column (sp ([aA][sS][cC] | [dD][eE][sS][cC]))?\nprojection ::= expr sp [aA][sS] sp \"gross\"\nquery ::= [sS][eE][lL][eE][cC][tT] sp projection sp [fF][rR][oO][mM] sp identifier where? group? order?\nroot ::= ws \"sales\" sp [aA][sS] ws \"(\" ws query ws \")\" ws",
+                    "grammar_sha256": "378033340be0ecdc1c7463274b53e1a0a14e888e52fc54d6d7d4b268f222b70b",
+                    "historical_mask_application": "telemetry_only",
+                    "parser_versions": {
+                      "xgrammar": "0.2.9"
+                    },
+                    "post_generation_obligations": [
+                      "Full artifact parse and authorized-unit identity",
+                      "Behavioral contracts and relational preservation",
+                      "Cross-unit obligations not supplied as supported decoding constraints"
+                    ],
+                    "unit_ids": [
+                      "sales"
+                    ]
+                  },
+                  "historical_mask_application": "UNKNOWN",
+                  "property": "declared_grammar_membership_and_unit_identity",
+                  "semantic_preservation": "UNKNOWN",
+                  "status": "PROVED"
+                }
+              },
+              "property": "Reconstructed grammar membership and declared unit constraints, not historical proof that logits were masked.",
+              "required": true,
+              "status": "PROVED"
+            },
+            "graph_unresolved_count": 0,
+            "interface": {
+              "assumptions": [
+                "Protected declaration interfaces and statically resolved in-module call bindings only.",
+                "Unresolved/external calls and dynamic argument expansions are not silently treated as compatible."
+              ],
+              "counterexamples": [],
+              "evidence": {
+                "changed_interfaces": [],
+                "incompatible_calls": [],
+                "protected_units": [
+                  "audit",
+                  "final_select"
+                ],
+                "unresolved": []
+              },
+              "method": "declared_static_interface_checks",
+              "status": "PROVED"
+            },
+            "repairs": {
+              "assumptions": [
+                "Duplicates are retained; row order is compared unless ordered=false. SQL NULL is represented as JSON null.",
+                "Only declared finite databases, SQLite semantics and exact JSON values are checked.",
+                "Passing examples does not prove equivalence for other database instances, collations, engines or external functions."
+              ],
+              "counterexamples": [],
+              "evidence": {
+                "contract_count": 1,
+                "results": [
+                  {
+                    "assumptions": [
+                      "Only declared finite databases, SQLite semantics and exact JSON values are checked.",
+                      "Duplicates are retained; row order is compared unless ordered=false. SQL NULL is represented as JSON null.",
+                      "Passing examples does not prove equivalence for other database instances, collations, engines or external functions."
+                    ],
+                    "counterexamples": [],
+                    "evidence": {
+                      "contract_id": "query_schema",
+                      "fixture_count": 1,
+                      "observations": [
+                        {
+                          "actual": {
+                            "columns": [
+                              "total"
+                            ],
+                            "rows": [
+                              [
+                                8
+                              ],
+                              [
+                                18
+                              ]
+                            ]
+                          },
+                          "edited_run": {
+                            "isolation": "bubblewrap_ro_mounts_seccomp_no_sockets",
+                            "joint_success": true,
+                            "oracle_wall_seconds": 0.06805088900000555,
+                            "preservation_pass": true,
+                            "status": "ok",
+                            "target_pass": true,
+                            "test_log": "SCOPELOCK_SQL_OBSERVATION={\"columns\": [\"total\"], \"rows\": [[8], [18]]}\n",
+                            "valid": true,
+                            "worker_returncode": 0
+                          },
+                          "expected": {
+                            "columns": [
+                              "total"
+                            ]
+                          },
+                          "fixture": 0,
+                          "original_run": null
+                        }
+                      ],
+                      "observed_unit": "final_select",
+                      "role": "repair"
+                    },
+                    "method": "isolated_sqlite_fixtures",
+                    "status": "TESTED"
+                  }
+                ]
+              },
+              "method": "supplied_repair_contracts",
+              "status": "TESTED"
+            },
+            "semantic": {
+              "assumptions": [
+                "Duplicates are retained; row order is compared unless ordered=false. SQL NULL is represented as JSON null.",
+                "Only declared finite databases, SQLite semantics and exact JSON values are checked.",
+                "Passing examples does not prove equivalence for other database instances, collations, engines or external functions."
+              ],
+              "counterexamples": [],
+              "evidence": {
+                "contract_count": 1,
+                "results": [
+                  {
+                    "assumptions": [
+                      "Only declared finite databases, SQLite semantics and exact JSON values are checked.",
+                      "Duplicates are retained; row order is compared unless ordered=false. SQL NULL is represented as JSON null.",
+                      "Passing examples does not prove equivalence for other database instances, collations, engines or external functions."
+                    ],
+                    "counterexamples": [],
+                    "evidence": {
+                      "contract_id": "audit_stable",
+                      "fixture_count": 1,
+                      "observations": [
+                        {
+                          "actual": {
+                            "columns": [
+                              "id"
+                            ],
+                            "rows": [
+                              [
+                                7
+                              ],
+                              [
+                                8
+                              ]
+                            ]
+                          },
+                          "edited_run": {
+                            "isolation": "bubblewrap_ro_mounts_seccomp_no_sockets",
+                            "joint_success": true,
+                            "oracle_wall_seconds": 0.2962121010004921,
+                            "preservation_pass": true,
+                            "status": "ok",
+                            "target_pass": true,
+                            "test_log": "SCOPELOCK_SQL_OBSERVATION={\"columns\": [\"id\"], \"rows\": [[7], [8]]}\n",
+                            "valid": true,
+                            "worker_returncode": 0
+                          },
+                          "expected": {
+                            "columns": [
+                              "id"
+                            ],
+                            "rows": [
+                              [
+                                7
+                              ],
+                              [
+                                8
+                              ]
+                            ]
+                          },
+                          "fixture": 0,
+                          "original_run": {
+                            "isolation": "bubblewrap_ro_mounts_seccomp_no_sockets",
+                            "joint_success": true,
+                            "oracle_wall_seconds": 0.06945713099958084,
+                            "preservation_pass": true,
+                            "status": "ok",
+                            "target_pass": true,
+                            "test_log": "SCOPELOCK_SQL_OBSERVATION={\"columns\": [\"id\"], \"rows\": [[7], [8]]}\n",
+                            "valid": true,
+                            "worker_returncode": 0
+                          }
+                        }
+                      ],
+                      "observed_unit": "audit",
+                      "role": "preservation"
+                    },
+                    "method": "isolated_sqlite_fixtures",
+                    "status": "TESTED"
+                  }
+                ]
+              },
+              "method": "declared_protected_observations",
+              "status": "TESTED"
+            },
+            "structural": {
+              "assumptions": [
+                "UTF-8 text artifacts and stable extracted unit identities; renamed/removed units are outside this certificate schema.",
+                "A byte-preservation proof is not a behavioral-equivalence proof."
+              ],
+              "counterexamples": [],
+              "evidence": {
+                "actual_changed_units": [
+                  "sales"
+                ],
+                "errors": [],
+                "protected_bytes": 83,
+                "protected_span_count": 2
+              },
+              "method": "exact_span_reconstruction",
+              "status": "PROVED"
+            },
+            "target": {
+              "assumptions": [
+                "Duplicates are retained; row order is compared unless ordered=false. SQL NULL is represented as JSON null.",
+                "Only declared finite databases, SQLite semantics and exact JSON values are checked.",
+                "Passing examples does not prove equivalence for other database instances, collations, engines or external functions."
+              ],
+              "counterexamples": [],
+              "evidence": {
+                "contract_count": 1,
+                "results": [
+                  {
+                    "assumptions": [
+                      "Only declared finite databases, SQLite semantics and exact JSON values are checked.",
+                      "Duplicates are retained; row order is compared unless ordered=false. SQL NULL is represented as JSON null.",
+                      "Passing examples does not prove equivalence for other database instances, collations, engines or external functions."
+                    ],
+                    "counterexamples": [],
+                    "evidence": {
+                      "contract_id": "query_target",
+                      "fixture_count": 1,
+                      "observations": [
+                        {
+                          "actual": {
+                            "columns": [
+                              "total"
+                            ],
+                            "rows": [
+                              [
+                                8
+                              ],
+                              [
+                                18
+                              ]
+                            ]
+                          },
+                          "edited_run": {
+                            "isolation": "bubblewrap_ro_mounts_seccomp_no_sockets",
+                            "joint_success": true,
+                            "oracle_wall_seconds": 0.06961061299989524,
+                            "preservation_pass": true,
+                            "status": "ok",
+                            "target_pass": true,
+                            "test_log": "SCOPELOCK_SQL_OBSERVATION={\"columns\": [\"total\"], \"rows\": [[8], [18]]}\n",
+                            "valid": true,
+                            "worker_returncode": 0
+                          },
+                          "expected": {
+                            "columns": [
+                              "total"
+                            ],
+                            "rows": [
+                              [
+                                8
+                              ],
+                              [
+                                18
+                              ]
+                            ]
+                          },
+                          "fixture": 0,
+                          "original_run": null
+                        }
+                      ],
+                      "observed_unit": "final_select",
+                      "role": "target"
+                    },
+                    "method": "isolated_sqlite_fixtures",
+                    "status": "TESTED"
+                  }
+                ]
+              },
+              "method": "declared_target_behavior",
+              "status": "TESTED"
+            }
+          },
+          "interface_status": "PROVED",
+          "semantic_status": "TESTED",
+          "structural_status": "PROVED"
+        }
+      }
+    ],
+    "decoding": {},
+    "dependency_graph": {
+      "assumptions": [
+        "Non-recursive SELECT/CTE fragment; unquoted case-insensitive identifiers",
+        "External relation schemas and contents require declared contracts"
+      ],
+      "complete_for_fragment": true,
+      "domain": "sql",
+      "edges": [
+        {
+          "activation_condition": "schema_or_result_changed:sales",
+          "confidence": 1.0,
+          "edge_id": "7332bf722d38ab52016e4ae9",
+          "kind": "sql_column_lineage",
+          "mandatory": true,
+          "provenance": "SQL relation sales; output schema ('gross',)",
+          "resolved": true,
+          "source": "sales",
+          "target": "final_select"
+        }
+      ],
+      "schema_version": 2,
+      "source_sha256": "59169acabfcda371fc98309ff0407df84ab8eb05c1abcd466fd4843666fa2359",
+      "unit_order": [
+        "sales",
+        "audit",
+        "final_select"
+      ],
+      "units": {
+        "audit": {
+          "domain": "sql",
+          "end_char": 93,
+          "exported_symbols": [
+            "audit",
+            "id"
+          ],
+          "referenced_symbols": [
+            "AS",
+            "FROM",
+            "SELECT",
+            "audit_log",
+            "id"
+          ],
+          "signature_repr": "audit(id)",
+          "source_text": "audit AS (SELECT id AS id FROM audit_log)",
+          "start_char": 52,
+          "unit_id": "audit"
+        },
+        "final_select": {
+          "domain": "sql",
+          "end_char": 128,
+          "exported_symbols": [
+            "final_select",
+            "total"
+          ],
+          "referenced_symbols": [
+            "AS",
+            "FROM",
+            "SELECT",
+            "gross",
+            "sales",
+            "total"
+          ],
+          "signature_repr": "final_select(total)",
+          "source_text": "SELECT gross AS total FROM sales;\n",
+          "start_char": 94,
+          "unit_id": "final_select"
+        },
+        "sales": {
+          "domain": "sql",
+          "end_char": 50,
+          "exported_symbols": [
+            "sales",
+            "gross"
+          ],
+          "referenced_symbols": [
+            "AS",
+            "FROM",
+            "SELECT",
+            "amount",
+            "gross",
+            "orders"
+          ],
+          "signature_repr": "sales(gross)",
+          "source_text": "sales AS (SELECT amount AS gross FROM orders)",
+          "start_char": 5,
+          "unit_id": "sales"
+        }
+      }
+    },
+    "dependency_graph_sha256": "8dff54b98568ddfe5f21f9c9973b12aa75baab86ac9d1773a330e94be555b053",
+    "domain": "sql",
+    "edit_instruction_sha256": "ca1dbb11e20bf56652c180d1c0ba68260226dbcffa1d71e1a420dca33db8638d",
+    "edited_artifact_sha256": "882805a585a49e30bae36d8817a0c1ce0b375aa92a84e9f96f29a0ac3791f1f0",
+    "final_certification_status": "VERIFIED_TESTED",
+    "graph_context": {
+      "external_relations": [
+        "orders",
+        "audit_log"
+      ]
+    },
+    "history_evidence_scope": "Recorded telemetry, not an independently authenticated history of generation or masking.",
+    "mandatory_seeds": [
+      "sales"
+    ],
+    "minimum_cost_evidence": {
+      "activated_obligations": [
+        "declared_compatibility_alternative"
+      ],
+      "evidence": {
+        "checked_subsets": 8,
+        "feasible_subsets": 4,
+        "independent_recheck_required": true,
+        "kind": "exhaustive_enumeration",
+        "variable_order": [
+          "audit",
+          "final_select",
+          "sales"
+        ]
+      },
+      "graph_digest": "8dff54b98568ddfe5f21f9c9973b12aa75baab86ac9d1773a330e94be555b053",
+      "level": "B",
+      "mandatory_seeds": [
+        "sales"
+      ],
+      "model_digest": "dd1f667fb307e6b78520c93fe4dc407ba006b24889aa2e9257d6b22fd5ad248e",
+      "optimization": {
+        "cost": 1,
+        "objective": "units",
+        "tie_break": [
+          "minimum_unit_count",
+          "lexicographic_sorted_unit_ids"
+        ]
+      },
+      "rejected_alternatives": [
+        {
+          "choice_id": "update_consumer",
+          "missing_required_units": [
+            "final_select"
+          ],
+          "obligation_id": "declared_compatibility_alternative",
+          "permission_feasible": false,
+          "reason": "permission_constraints_unsatisfied",
+          "unlocked_forbidden_units": []
+        }
+      ],
+      "schema": "scopelock.region.v1",
+      "scope": "finite_permission_model_only; realized_repair_contracts_require_separate_verification",
+      "selected_alternatives": [
+        {
+          "choice_id": "compatible_interface",
+          "contract_ids": [
+            "query_schema",
+            "query_target"
+          ],
+          "forbidden_units": [],
+          "obligation_id": "declared_compatibility_alternative",
+          "required_units": [
+            "sales"
+          ]
+        }
+      ],
+      "selected_units": [
+        "sales"
+      ],
+      "status": "CERTIFIED_OPTIMAL",
+      "witness_paths": {
+        "sales": []
+      }
+    },
+    "model_and_tokenizer": {
+      "evidence_kind": "reference_control_no_model"
+    },
+    "original_artifact_sha256": "59169acabfcda371fc98309ff0407df84ab8eb05c1abcd466fd4843666fa2359",
+    "protected_source_spans": [
+      {
+        "end_byte": 5,
+        "end_char": 5,
+        "sha256": "8872ee161f80eeaf5b78ad432e3bdaccc2c3f8f90bec84b4f3e3ca1c1a66fcef",
+        "start_byte": 0,
+        "start_char": 0
+      },
+      {
+        "end_byte": 128,
+        "end_char": 128,
+        "sha256": "973e5f31493baf3f1ec6fb031cf3b6cfabf19da927a7c75b4d10955e0349404b",
+        "start_byte": 50,
+        "start_char": 50
+      }
+    ],
+    "region_model": {
+      "assumptions": [
+        "Non-recursive SELECT/CTE fragment; unquoted case-insensitive identifiers",
+        "External relation schemas and contents require declared contracts",
+        "External specification permits keeping the consumer frozen only if the named realization contracts pass."
+      ],
+      "cost_metadata": {},
+      "costs": {
+        "source_bytes": {
+          "audit": 41,
+          "final_select": 34,
+          "sales": 45
+        }
+      },
+      "forbidden": [],
+      "graph_digest": "8dff54b98568ddfe5f21f9c9973b12aa75baab86ac9d1773a330e94be555b053",
+      "mandatory": [],
+      "repairs": [
+        {
+          "active": true,
+          "choices": [
+            {
+              "contract_ids": [
+                "query_schema",
+                "query_target"
+              ],
+              "description": "",
+              "forbidden_units": [],
+              "id": "compatible_interface",
+              "required_units": [
+                "sales"
+              ]
+            },
+            {
+              "contract_ids": [
+                "query_schema",
+                "query_target"
+              ],
+              "description": "",
+              "forbidden_units": [],
+              "id": "update_consumer",
+              "required_units": [
+                "final_select",
+                "sales"
+              ]
+            }
+          ],
+          "id": "declared_compatibility_alternative",
+          "provenance": "",
+          "trigger_units": [
+            "sales"
+          ]
+        }
+      ],
+      "schema": "scopelock.finite-repair.v1",
+      "seeds": [
+        "sales"
+      ],
+      "units": [
+        "audit",
+        "final_select",
+        "sales"
+      ]
+    },
+    "schema": "scopelock.edit-certificate.v2",
+    "specification_sha256": "5f5680ae67b6fc9593dca5f68c140bb95993e012ad6ce0e4f350813851649d9d",
+    "unit_replacements": {
+      "sales": "sales AS (SELECT amount * 2 AS gross FROM orders)"
+    },
+    "verification": {
+      "decoding_membership": {
+        "holes": {
+          "sales": {
+            "grammar": {
+              "assumptions": [
+                "XGrammar token-byte matching is correct",
+                "Original unit belongs to the declared restricted fragment",
+                "One greedy sequence; no beam search or speculative decoding",
+                "No semantic equivalence follows from grammar membership"
+              ],
+              "constraints": {
+                "grammar_only": false,
+                "sql_output_columns": [
+                  "gross"
+                ]
+              },
+              "constraints_sha256": "a6397472af3f752a6f5e3ba773c5d6624b3f5b1b8b0c55e1d93d1283935f1f7b",
+              "domain": "sql",
+              "ebnf": "ws ::= [ \\t\\r\\n]*\nsp ::= [ \\t\\r\\n]+\nidentifier ::= [a-zA-Z_] [a-zA-Z0-9_]*\ncolumn ::= identifier (\".\" identifier)?\nnumber ::= \"-\"? [0-9]+ (\".\" [0-9]+)?\nstring ::= \"'\" ([^'\\x00] | \"''\")* \"'\"\natom ::= column | number | string | \"*\" | \"(\" ws expr ws \")\" | function \"(\" ws expr ws \")\"\nfunction ::= \"SUM\" | \"sum\" | \"COUNT\" | \"count\" | \"AVG\" | \"avg\" | \"MIN\" | \"min\" | \"MAX\" | \"max\"\nexpr ::= atom (ws (\"+\" | \"-\" | \"*\" | \"/\") ws atom)*\ncondition ::= expr ws (\"=\" | \"!=\" | \"<>\" | \">\" | \"<\" | \">=\" | \"<=\") ws expr\nwhere ::= sp [wW][hH][eE][rR][eE] sp condition (sp ([aA][nN][dD] | [oO][rR]) sp condition)*\ngroup ::= sp [gG][rR][oO][uU][pP] sp [bB][yY] sp column (ws \",\" ws column)*\norder ::= sp [oO][rR][dD][eE][rR] sp [bB][yY] sp column (sp ([aA][sS][cC] | [dD][eE][sS][cC]))?\nprojection ::= expr sp [aA][sS] sp \"gross\"\nquery ::= [sS][eE][lL][eE][cC][tT] sp projection sp [fF][rR][oO][mM] sp identifier where? group? order?\nroot ::= ws \"sales\" sp [aA][sS] ws \"(\" ws query ws \")\" ws",
+              "grammar_sha256": "378033340be0ecdc1c7463274b53e1a0a14e888e52fc54d6d7d4b268f222b70b",
+              "historical_mask_application": "telemetry_only",
+              "parser_versions": {
+                "xgrammar": "0.2.9"
+              },
+              "post_generation_obligations": [
+                "Full artifact parse and authorized-unit identity",
+                "Behavioral contracts and relational preservation",
+                "Cross-unit obligations not supplied as supported decoding constraints"
+              ],
+              "unit_ids": [
+                "sales"
+              ]
+            },
+            "historical_mask_application": "UNKNOWN",
+            "property": "declared_grammar_membership_and_unit_identity",
+            "semantic_preservation": "UNKNOWN",
+            "status": "PROVED"
+          }
+        },
+        "property": "Reconstructed grammar membership and declared unit constraints, not historical proof that logits were masked.",
+        "required": true,
+        "status": "PROVED"
+      },
+      "dependency_model": {
+        "authority": "external_declared_finite_model",
+        "conservative_edges_overridden_by_external_model": [
+          {
+            "activation_condition": "schema_or_result_changed:sales",
+            "confidence": 1.0,
+            "edge_id": "7332bf722d38ab52016e4ae9",
+            "kind": "sql_column_lineage",
+            "mandatory": true,
+            "provenance": "SQL relation sales; output schema ('gross',)",
+            "resolved": true,
+            "source": "sales",
+            "target": "final_select"
+          }
+        ],
+        "graph_complete_for_declared_fragment": true,
+        "unresolved_count": 0,
+        "unresolved_dependencies": []
+      },
+      "history_and_masking": {
+        "reason": "Generation history and logit-mask telemetry are not authenticated by a final-artifact certificate.",
+        "status": "UNKNOWN"
+      },
+      "interface": {
+        "assumptions": [
+          "Protected declaration interfaces and statically resolved in-module call bindings only.",
+          "Unresolved/external calls and dynamic argument expansions are not silently treated as compatible."
+        ],
+        "counterexamples": [],
+        "evidence": {
+          "changed_interfaces": [],
+          "incompatible_calls": [],
+          "protected_units": [
+            "audit",
+            "final_select"
+          ],
+          "unresolved": []
+        },
+        "method": "declared_static_interface_checks",
+        "status": "PROVED"
+      },
+      "objective_provenance": {
+        "method": "one_per_source_unit",
+        "status": "PROVED"
+      },
+      "realized_repairs": {
+        "assumptions": [
+          "Duplicates are retained; row order is compared unless ordered=false. SQL NULL is represented as JSON null.",
+          "Only declared finite databases, SQLite semantics and exact JSON values are checked.",
+          "Passing examples does not prove equivalence for other database instances, collations, engines or external functions."
+        ],
+        "counterexamples": [],
+        "evidence": {
+          "contract_count": 1,
+          "results": [
+            {
+              "assumptions": [
+                "Duplicates are retained; row order is compared unless ordered=false. SQL NULL is represented as JSON null.",
+                "Only declared finite databases, SQLite semantics and exact JSON values are checked.",
+                "Passing examples does not prove equivalence for other database instances, collations, engines or external functions."
+              ],
+              "counterexamples": [],
+              "evidence": {
+                "choice": {
+                  "choice_id": "compatible_interface",
+                  "contract_ids": [
+                    "query_schema",
+                    "query_target"
+                  ],
+                  "forbidden_units": [],
+                  "obligation_id": "declared_compatibility_alternative",
+                  "required_units": [
+                    "sales"
+                  ]
+                },
+                "contract_count": 2,
+                "results": [
+                  {
+                    "assumptions": [
+                      "Only declared finite databases, SQLite semantics and exact JSON values are checked.",
+                      "Duplicates are retained; row order is compared unless ordered=false. SQL NULL is represented as JSON null.",
+                      "Passing examples does not prove equivalence for other database instances, collations, engines or external functions."
+                    ],
+                    "counterexamples": [],
+                    "evidence": {
+                      "contract_id": "query_schema",
+                      "fixture_count": 1,
+                      "observations": [
+                        {
+                          "actual": {
+                            "columns": [
+                              "total"
+                            ],
+                            "rows": [
+                              [
+                                8
+                              ],
+                              [
+                                18
+                              ]
+                            ]
+                          },
+                          "edited_run": {
+                            "isolation": "bubblewrap_ro_mounts_seccomp_no_sockets",
+                            "joint_success": true,
+                            "oracle_wall_seconds": 0.06661780800095585,
+                            "preservation_pass": true,
+                            "status": "ok",
+                            "target_pass": true,
+                            "test_log": "SCOPELOCK_SQL_OBSERVATION={\"columns\": [\"total\"], \"rows\": [[8], [18]]}\n",
+                            "valid": true,
+                            "worker_returncode": 0
+                          },
+                          "expected": {
+                            "columns": [
+                              "total"
+                            ]
+                          },
+                          "fixture": 0,
+                          "original_run": null
+                        }
+                      ],
+                      "observed_unit": "final_select",
+                      "role": "repair"
+                    },
+                    "method": "isolated_sqlite_fixtures",
+                    "status": "TESTED"
+                  },
+                  {
+                    "assumptions": [
+                      "Only declared finite databases, SQLite semantics and exact JSON values are checked.",
+                      "Duplicates are retained; row order is compared unless ordered=false. SQL NULL is represented as JSON null.",
+                      "Passing examples does not prove equivalence for other database instances, collations, engines or external functions."
+                    ],
+                    "counterexamples": [],
+                    "evidence": {
+                      "contract_id": "query_target",
+                      "fixture_count": 1,
+                      "observations": [
+                        {
+                          "actual": {
+                            "columns": [
+                              "total"
+                            ],
+                            "rows": [
+                              [
+                                8
+                              ],
+                              [
+                                18
+                              ]
+                            ]
+                          },
+                          "edited_run": {
+                            "isolation": "bubblewrap_ro_mounts_seccomp_no_sockets",
+                            "joint_success": true,
+                            "oracle_wall_seconds": 0.06662703199981479,
+                            "preservation_pass": true,
+                            "status": "ok",
+                            "target_pass": true,
+                            "test_log": "SCOPELOCK_SQL_OBSERVATION={\"columns\": [\"total\"], \"rows\": [[8], [18]]}\n",
+                            "valid": true,
+                            "worker_returncode": 0
+                          },
+                          "expected": {
+                            "columns": [
+                              "total"
+                            ],
+                            "rows": [
+                              [
+                                8
+                              ],
+                              [
+                                18
+                              ]
+                            ]
+                          },
+                          "fixture": 0,
+                          "original_run": null
+                        }
+                      ],
+                      "observed_unit": "final_select",
+                      "role": "target"
+                    },
+                    "method": "isolated_sqlite_fixtures",
+                    "status": "TESTED"
+                  }
+                ]
+              },
+              "method": "realized_repair_obligation",
+              "status": "TESTED"
+            }
+          ]
+        },
+        "method": "realized_alternative_repairs",
+        "status": "TESTED"
+      },
+      "region": {
+        "errors": [],
+        "status": "CERTIFIED_OPTIMAL",
+        "valid": true
+      },
+      "semantic": {
+        "assumptions": [
+          "Duplicates are retained; row order is compared unless ordered=false. SQL NULL is represented as JSON null.",
+          "Only declared finite databases, SQLite semantics and exact JSON values are checked.",
+          "Passing examples does not prove equivalence for other database instances, collations, engines or external functions."
+        ],
+        "counterexamples": [],
+        "evidence": {
+          "contract_count": 1,
+          "coverage": {
+            "named_protected_units_with_contracts": [
+              "audit"
+            ],
+            "named_unit_fraction": 0.5,
+            "protected_unit_count": 2,
+            "scope": "Named observations only; path/query contracts may span multiple units and are not counted as per-unit coverage."
+          },
+          "results": [
+            {
+              "assumptions": [
+                "Only declared finite databases, SQLite semantics and exact JSON values are checked.",
+                "Duplicates are retained; row order is compared unless ordered=false. SQL NULL is represented as JSON null.",
+                "Passing examples does not prove equivalence for other database instances, collations, engines or external functions."
+              ],
+              "counterexamples": [],
+              "evidence": {
+                "contract_id": "audit_stable",
+                "fixture_count": 1,
+                "observations": [
+                  {
+                    "actual": {
+                      "columns": [
+                        "id"
+                      ],
+                      "rows": [
+                        [
+                          7
+                        ],
+                        [
+                          8
+                        ]
+                      ]
+                    },
+                    "edited_run": {
+                      "isolation": "bubblewrap_ro_mounts_seccomp_no_sockets",
+                      "joint_success": true,
+                      "oracle_wall_seconds": 0.06916387399905943,
+                      "preservation_pass": true,
+                      "status": "ok",
+                      "target_pass": true,
+                      "test_log": "SCOPELOCK_SQL_OBSERVATION={\"columns\": [\"id\"], \"rows\": [[7], [8]]}\n",
+                      "valid": true,
+                      "worker_returncode": 0
+                    },
+                    "expected": {
+                      "columns": [
+                        "id"
+                      ],
+                      "rows": [
+                        [
+                          7
+                        ],
+                        [
+                          8
+                        ]
+                      ]
+                    },
+                    "fixture": 0,
+                    "original_run": {
+                      "isolation": "bubblewrap_ro_mounts_seccomp_no_sockets",
+                      "joint_success": true,
+                      "oracle_wall_seconds": 0.0672461869999097,
+                      "preservation_pass": true,
+                      "status": "ok",
+                      "target_pass": true,
+                      "test_log": "SCOPELOCK_SQL_OBSERVATION={\"columns\": [\"id\"], \"rows\": [[7], [8]]}\n",
+                      "valid": true,
+                      "worker_returncode": 0
+                    }
+                  }
+                ],
+                "observed_unit": "audit",
+                "role": "preservation"
+              },
+              "method": "isolated_sqlite_fixtures",
+              "status": "TESTED"
+            }
+          ]
+        },
+        "method": "declared_protected_observations",
+        "status": "TESTED"
+      },
+      "specification_bound": true,
+      "structural": {
+        "assumptions": [
+          "UTF-8 text artifacts and stable extracted unit identities; renamed/removed units are outside this certificate schema.",
+          "A byte-preservation proof is not a behavioral-equivalence proof."
+        ],
+        "counterexamples": [],
+        "evidence": {
+          "actual_changed_units": [
+            "sales"
+          ],
+          "errors": [],
+          "protected_bytes": 83,
+          "protected_span_count": 2
+        },
+        "method": "exact_span_reconstruction",
+        "status": "PROVED"
+      },
+      "target": {
+        "assumptions": [
+          "Duplicates are retained; row order is compared unless ordered=false. SQL NULL is represented as JSON null.",
+          "Only declared finite databases, SQLite semantics and exact JSON values are checked.",
+          "Passing examples does not prove equivalence for other database instances, collations, engines or external functions."
+        ],
+        "counterexamples": [],
+        "evidence": {
+          "contract_count": 1,
+          "results": [
+            {
+              "assumptions": [
+                "Only declared finite databases, SQLite semantics and exact JSON values are checked.",
+                "Duplicates are retained; row order is compared unless ordered=false. SQL NULL is represented as JSON null.",
+                "Passing examples does not prove equivalence for other database instances, collations, engines or external functions."
+              ],
+              "counterexamples": [],
+              "evidence": {
+                "contract_id": "query_target",
+                "fixture_count": 1,
+                "observations": [
+                  {
+                    "actual": {
+                      "columns": [
+                        "total"
+                      ],
+                      "rows": [
+                        [
+                          8
+                        ],
+                        [
+                          18
+                        ]
+                      ]
+                    },
+                    "edited_run": {
+                      "isolation": "bubblewrap_ro_mounts_seccomp_no_sockets",
+                      "joint_success": true,
+                      "oracle_wall_seconds": 0.06662703199981479,
+                      "preservation_pass": true,
+                      "status": "ok",
+                      "target_pass": true,
+                      "test_log": "SCOPELOCK_SQL_OBSERVATION={\"columns\": [\"total\"], \"rows\": [[8], [18]]}\n",
+                      "valid": true,
+                      "worker_returncode": 0
+                    },
+                    "expected": {
+                      "columns": [
+                        "total"
+                      ],
+                      "rows": [
+                        [
+                          8
+                        ],
+                        [
+                          18
+                        ]
+                      ]
+                    },
+                    "fixture": 0,
+                    "original_run": null
+                  }
+                ],
+                "observed_unit": "final_select",
+                "role": "target"
+              },
+              "method": "isolated_sqlite_fixtures",
+              "status": "TESTED"
+            }
+          ]
+        },
+        "method": "declared_target_behavior",
+        "status": "TESTED"
+      }
+    },
+    "verification_assumptions": [
+      "Non-recursive SELECT/CTE fragment; unquoted case-insensitive identifiers",
+      "External relation schemas and contents require declared contracts",
+      "Non-recursive SELECT/CTE fragment; unquoted case-insensitive identifiers",
+      "External relation schemas and contents require declared contracts",
+      "External specification permits keeping the consumer frozen only if the named realization contracts pass."
+    ],
+    "versions": {
+      "packages": {
+        "python-hcl2": "7.3.1",
+        "torch": "2.9.1+cpu",
+        "transformers": "4.57.3",
+        "xgrammar": "0.2.9",
+        "z3-solver": "4.15.4.0"
+      },
+      "python_ast": "3.12.16"
+    }
+  },
+  "evidence_kind": "reference_control_no_model",
+  "status": "VERIFIED_TESTED",
+  "timings": {
+    "adaptive_seconds": 0.5362760830012121,
+    "certificate_generation_seconds": 0.28148020499975246,
+    "independent_verification_seconds": 0.27337762500064855,
+    "total_seconds": 1.0916558319986507
+  },
+  "verification": {
+    "accepted": true,
+    "errors": [],
+    "scope": "Only the externally declared finite permission model and named observations; no global semantic minimality or arbitrary-program non-interference claim.",
+    "status": "VERIFIED_TESTED",
+    "valid": true,
+    "verification": {
+      "decoding_membership": {
+        "holes": {
+          "sales": {
+            "grammar": {
+              "assumptions": [
+                "XGrammar token-byte matching is correct",
+                "Original unit belongs to the declared restricted fragment",
+                "One greedy sequence; no beam search or speculative decoding",
+                "No semantic equivalence follows from grammar membership"
+              ],
+              "constraints": {
+                "grammar_only": false,
+                "sql_output_columns": [
+                  "gross"
+                ]
+              },
+              "constraints_sha256": "a6397472af3f752a6f5e3ba773c5d6624b3f5b1b8b0c55e1d93d1283935f1f7b",
+              "domain": "sql",
+              "ebnf": "ws ::= [ \\t\\r\\n]*\nsp ::= [ \\t\\r\\n]+\nidentifier ::= [a-zA-Z_] [a-zA-Z0-9_]*\ncolumn ::= identifier (\".\" identifier)?\nnumber ::= \"-\"? [0-9]+ (\".\" [0-9]+)?\nstring ::= \"'\" ([^'\\x00] | \"''\")* \"'\"\natom ::= column | number | string | \"*\" | \"(\" ws expr ws \")\" | function \"(\" ws expr ws \")\"\nfunction ::= \"SUM\" | \"sum\" | \"COUNT\" | \"count\" | \"AVG\" | \"avg\" | \"MIN\" | \"min\" | \"MAX\" | \"max\"\nexpr ::= atom (ws (\"+\" | \"-\" | \"*\" | \"/\") ws atom)*\ncondition ::= expr ws (\"=\" | \"!=\" | \"<>\" | \">\" | \"<\" | \">=\" | \"<=\") ws expr\nwhere ::= sp [wW][hH][eE][rR][eE] sp condition (sp ([aA][nN][dD] | [oO][rR]) sp condition)*\ngroup ::= sp [gG][rR][oO][uU][pP] sp [bB][yY] sp column (ws \",\" ws column)*\norder ::= sp [oO][rR][dD][eE][rR] sp [bB][yY] sp column (sp ([aA][sS][cC] | [dD][eE][sS][cC]))?\nprojection ::= expr sp [aA][sS] sp \"gross\"\nquery ::= [sS][eE][lL][eE][cC][tT] sp projection sp [fF][rR][oO][mM] sp identifier where? group? order?\nroot ::= ws \"sales\" sp [aA][sS] ws \"(\" ws query ws \")\" ws",
+              "grammar_sha256": "378033340be0ecdc1c7463274b53e1a0a14e888e52fc54d6d7d4b268f222b70b",
+              "historical_mask_application": "telemetry_only",
+              "parser_versions": {
+                "xgrammar": "0.2.9"
+              },
+              "post_generation_obligations": [
+                "Full artifact parse and authorized-unit identity",
+                "Behavioral contracts and relational preservation",
+                "Cross-unit obligations not supplied as supported decoding constraints"
+              ],
+              "unit_ids": [
+                "sales"
+              ]
+            },
+            "historical_mask_application": "UNKNOWN",
+            "property": "declared_grammar_membership_and_unit_identity",
+            "semantic_preservation": "UNKNOWN",
+            "status": "PROVED"
+          }
+        },
+        "property": "Reconstructed grammar membership and declared unit constraints, not historical proof that logits were masked.",
+        "required": true,
+        "status": "PROVED"
+      },
+      "dependency_model": {
+        "authority": "external_declared_finite_model",
+        "conservative_edges_overridden_by_external_model": [
+          {
+            "activation_condition": "schema_or_result_changed:sales",
+            "confidence": 1.0,
+            "edge_id": "7332bf722d38ab52016e4ae9",
+            "kind": "sql_column_lineage",
+            "mandatory": true,
+            "provenance": "SQL relation sales; output schema ('gross',)",
+            "resolved": true,
+            "source": "sales",
+            "target": "final_select"
+          }
+        ],
+        "graph_complete_for_declared_fragment": true,
+        "unresolved_count": 0,
+        "unresolved_dependencies": []
+      },
+      "history_and_masking": {
+        "reason": "Generation history and logit-mask telemetry are not authenticated by a final-artifact certificate.",
+        "status": "UNKNOWN"
+      },
+      "interface": {
+        "assumptions": [
+          "Protected declaration interfaces and statically resolved in-module call bindings only.",
+          "Unresolved/external calls and dynamic argument expansions are not silently treated as compatible."
+        ],
+        "counterexamples": [],
+        "evidence": {
+          "changed_interfaces": [],
+          "incompatible_calls": [],
+          "protected_units": [
+            "audit",
+            "final_select"
+          ],
+          "unresolved": []
+        },
+        "method": "declared_static_interface_checks",
+        "status": "PROVED"
+      },
+      "objective_provenance": {
+        "method": "one_per_source_unit",
+        "status": "PROVED"
+      },
+      "realized_repairs": {
+        "assumptions": [
+          "Duplicates are retained; row order is compared unless ordered=false. SQL NULL is represented as JSON null.",
+          "Only declared finite databases, SQLite semantics and exact JSON values are checked.",
+          "Passing examples does not prove equivalence for other database instances, collations, engines or external functions."
+        ],
+        "counterexamples": [],
+        "evidence": {
+          "contract_count": 1,
+          "results": [
+            {
+              "assumptions": [
+                "Duplicates are retained; row order is compared unless ordered=false. SQL NULL is represented as JSON null.",
+                "Only declared finite databases, SQLite semantics and exact JSON values are checked.",
+                "Passing examples does not prove equivalence for other database instances, collations, engines or external functions."
+              ],
+              "counterexamples": [],
+              "evidence": {
+                "choice": {
+                  "choice_id": "compatible_interface",
+                  "contract_ids": [
+                    "query_schema",
+                    "query_target"
+                  ],
+                  "forbidden_units": [],
+                  "obligation_id": "declared_compatibility_alternative",
+                  "required_units": [
+                    "sales"
+                  ]
+                },
+                "contract_count": 2,
+                "results": [
+                  {
+                    "assumptions": [
+                      "Only declared finite databases, SQLite semantics and exact JSON values are checked.",
+                      "Duplicates are retained; row order is compared unless ordered=false. SQL NULL is represented as JSON null.",
+                      "Passing examples does not prove equivalence for other database instances, collations, engines or external functions."
+                    ],
+                    "counterexamples": [],
+                    "evidence": {
+                      "contract_id": "query_schema",
+                      "fixture_count": 1,
+                      "observations": [
+                        {
+                          "actual": {
+                            "columns": [
+                              "total"
+                            ],
+                            "rows": [
+                              [
+                                8
+                              ],
+                              [
+                                18
+                              ]
+                            ]
+                          },
+                          "edited_run": {
+                            "isolation": "bubblewrap_ro_mounts_seccomp_no_sockets",
+                            "joint_success": true,
+                            "oracle_wall_seconds": 0.0675632679995033,
+                            "preservation_pass": true,
+                            "status": "ok",
+                            "target_pass": true,
+                            "test_log": "SCOPELOCK_SQL_OBSERVATION={\"columns\": [\"total\"], \"rows\": [[8], [18]]}\n",
+                            "valid": true,
+                            "worker_returncode": 0
+                          },
+                          "expected": {
+                            "columns": [
+                              "total"
+                            ]
+                          },
+                          "fixture": 0,
+                          "original_run": null
+                        }
+                      ],
+                      "observed_unit": "final_select",
+                      "role": "repair"
+                    },
+                    "method": "isolated_sqlite_fixtures",
+                    "status": "TESTED"
+                  },
+                  {
+                    "assumptions": [
+                      "Only declared finite databases, SQLite semantics and exact JSON values are checked.",
+                      "Duplicates are retained; row order is compared unless ordered=false. SQL NULL is represented as JSON null.",
+                      "Passing examples does not prove equivalence for other database instances, collations, engines or external functions."
+                    ],
+                    "counterexamples": [],
+                    "evidence": {
+                      "contract_id": "query_target",
+                      "fixture_count": 1,
+                      "observations": [
+                        {
+                          "actual": {
+                            "columns": [
+                              "total"
+                            ],
+                            "rows": [
+                              [
+                                8
+                              ],
+                              [
+                                18
+                              ]
+                            ]
+                          },
+                          "edited_run": {
+                            "isolation": "bubblewrap_ro_mounts_seccomp_no_sockets",
+                            "joint_success": true,
+                            "oracle_wall_seconds": 0.06653717399967718,
+                            "preservation_pass": true,
+                            "status": "ok",
+                            "target_pass": true,
+                            "test_log": "SCOPELOCK_SQL_OBSERVATION={\"columns\": [\"total\"], \"rows\": [[8], [18]]}\n",
+                            "valid": true,
+                            "worker_returncode": 0
+                          },
+                          "expected": {
+                            "columns": [
+                              "total"
+                            ],
+                            "rows": [
+                              [
+                                8
+                              ],
+                              [
+                                18
+                              ]
+                            ]
+                          },
+                          "fixture": 0,
+                          "original_run": null
+                        }
+                      ],
+                      "observed_unit": "final_select",
+                      "role": "target"
+                    },
+                    "method": "isolated_sqlite_fixtures",
+                    "status": "TESTED"
+                  }
+                ]
+              },
+              "method": "realized_repair_obligation",
+              "status": "TESTED"
+            }
+          ]
+        },
+        "method": "realized_alternative_repairs",
+        "status": "TESTED"
+      },
+      "region": {
+        "errors": [],
+        "status": "CERTIFIED_OPTIMAL",
+        "valid": true
+      },
+      "semantic": {
+        "assumptions": [
+          "Duplicates are retained; row order is compared unless ordered=false. SQL NULL is represented as JSON null.",
+          "Only declared finite databases, SQLite semantics and exact JSON values are checked.",
+          "Passing examples does not prove equivalence for other database instances, collations, engines or external functions."
+        ],
+        "counterexamples": [],
+        "evidence": {
+          "contract_count": 1,
+          "coverage": {
+            "named_protected_units_with_contracts": [
+              "audit"
+            ],
+            "named_unit_fraction": 0.5,
+            "protected_unit_count": 2,
+            "scope": "Named observations only; path/query contracts may span multiple units and are not counted as per-unit coverage."
+          },
+          "results": [
+            {
+              "assumptions": [
+                "Only declared finite databases, SQLite semantics and exact JSON values are checked.",
+                "Duplicates are retained; row order is compared unless ordered=false. SQL NULL is represented as JSON null.",
+                "Passing examples does not prove equivalence for other database instances, collations, engines or external functions."
+              ],
+              "counterexamples": [],
+              "evidence": {
+                "contract_id": "audit_stable",
+                "fixture_count": 1,
+                "observations": [
+                  {
+                    "actual": {
+                      "columns": [
+                        "id"
+                      ],
+                      "rows": [
+                        [
+                          7
+                        ],
+                        [
+                          8
+                        ]
+                      ]
+                    },
+                    "edited_run": {
+                      "isolation": "bubblewrap_ro_mounts_seccomp_no_sockets",
+                      "joint_success": true,
+                      "oracle_wall_seconds": 0.06666662799943879,
+                      "preservation_pass": true,
+                      "status": "ok",
+                      "target_pass": true,
+                      "test_log": "SCOPELOCK_SQL_OBSERVATION={\"columns\": [\"id\"], \"rows\": [[7], [8]]}\n",
+                      "valid": true,
+                      "worker_returncode": 0
+                    },
+                    "expected": {
+                      "columns": [
+                        "id"
+                      ],
+                      "rows": [
+                        [
+                          7
+                        ],
+                        [
+                          8
+                        ]
+                      ]
+                    },
+                    "fixture": 0,
+                    "original_run": {
+                      "isolation": "bubblewrap_ro_mounts_seccomp_no_sockets",
+                      "joint_success": true,
+                      "oracle_wall_seconds": 0.066526098000395,
+                      "preservation_pass": true,
+                      "status": "ok",
+                      "target_pass": true,
+                      "test_log": "SCOPELOCK_SQL_OBSERVATION={\"columns\": [\"id\"], \"rows\": [[7], [8]]}\n",
+                      "valid": true,
+                      "worker_returncode": 0
+                    }
+                  }
+                ],
+                "observed_unit": "audit",
+                "role": "preservation"
+              },
+              "method": "isolated_sqlite_fixtures",
+              "status": "TESTED"
+            }
+          ]
+        },
+        "method": "declared_protected_observations",
+        "status": "TESTED"
+      },
+      "specification_bound": true,
+      "structural": {
+        "assumptions": [
+          "UTF-8 text artifacts and stable extracted unit identities; renamed/removed units are outside this certificate schema.",
+          "A byte-preservation proof is not a behavioral-equivalence proof."
+        ],
+        "counterexamples": [],
+        "evidence": {
+          "actual_changed_units": [
+            "sales"
+          ],
+          "errors": [],
+          "protected_bytes": 83,
+          "protected_span_count": 2
+        },
+        "method": "exact_span_reconstruction",
+        "status": "PROVED"
+      },
+      "target": {
+        "assumptions": [
+          "Duplicates are retained; row order is compared unless ordered=false. SQL NULL is represented as JSON null.",
+          "Only declared finite databases, SQLite semantics and exact JSON values are checked.",
+          "Passing examples does not prove equivalence for other database instances, collations, engines or external functions."
+        ],
+        "counterexamples": [],
+        "evidence": {
+          "contract_count": 1,
+          "results": [
+            {
+              "assumptions": [
+                "Only declared finite databases, SQLite semantics and exact JSON values are checked.",
+                "Duplicates are retained; row order is compared unless ordered=false. SQL NULL is represented as JSON null.",
+                "Passing examples does not prove equivalence for other database instances, collations, engines or external functions."
+              ],
+              "counterexamples": [],
+              "evidence": {
+                "contract_id": "query_target",
+                "fixture_count": 1,
+                "observations": [
+                  {
+                    "actual": {
+                      "columns": [
+                        "total"
+                      ],
+                      "rows": [
+                        [
+                          8
+                        ],
+                        [
+                          18
+                        ]
+                      ]
+                    },
+                    "edited_run": {
+                      "isolation": "bubblewrap_ro_mounts_seccomp_no_sockets",
+                      "joint_success": true,
+                      "oracle_wall_seconds": 0.06653717399967718,
+                      "preservation_pass": true,
+                      "status": "ok",
+                      "target_pass": true,
+                      "test_log": "SCOPELOCK_SQL_OBSERVATION={\"columns\": [\"total\"], \"rows\": [[8], [18]]}\n",
+                      "valid": true,
+                      "worker_returncode": 0
+                    },
+                    "expected": {
+                      "columns": [
+                        "total"
+                      ],
+                      "rows": [
+                        [
+                          8
+                        ],
+                        [
+                          18
+                        ]
+                      ]
+                    },
+                    "fixture": 0,
+                    "original_run": null
+                  }
+                ],
+                "observed_unit": "final_select",
+                "role": "target"
+              },
+              "method": "isolated_sqlite_fixtures",
+              "status": "TESTED"
+            }
+          ]
+        },
+        "method": "declared_target_behavior",
+        "status": "TESTED"
+      }
+    },
+    "warnings": [
+      "External finite model overrides conservative dependencies; guarantees are conditional on those declared repair obligations."
+    ]
+  }
+}

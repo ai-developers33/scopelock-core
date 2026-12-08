@@ -1,0 +1,62 @@
+{
+  "protocol_version": 1,
+  "protocol_frozen": false,
+  "purpose": "development pilot; no held-out model results until protocol is frozen",
+  "device": "cuda",
+  "quantization": "nf4",
+  "models": [
+    {
+      "name": "qwen7b",
+      "id": "Qwen/Qwen2.5-Coder-7B-Instruct",
+      "revision": "c03e6d358207e414f1eca0bb1891e29f1db0e242",
+      "tokenizer_revision": "c03e6d358207e414f1eca0bb1891e29f1db0e242"
+    },
+    {
+      "name": "deepseek7b",
+      "id": "deepseek-ai/deepseek-coder-6.7b-instruct",
+      "revision": "e5d64addd26a6a1db0f9b863abf6ee3141936807",
+      "tokenizer_revision": "e5d64addd26a6a1db0f9b863abf6ee3141936807"
+    },
+    {
+      "name": "qwen3b",
+      "id": "Qwen/Qwen2.5-Coder-3B-Instruct",
+      "revision": "488639f1ff808d1d3d0ba301aef8c11461451ec5",
+      "tokenizer_revision": "488639f1ff808d1d3d0ba301aef8c11461451ec5"
+    }
+  ],
+  "methods": [
+    "Full-Regen",
+    "Prompt-Fence",
+    "Prompt-Lookup",
+    "Unified-Diff-Patch",
+    "Local-AST-Infill",
+    "Conservative-Closure",
+    "ScopeLock",
+    "ScopeLock-NoSigClosure",
+    "ScopeLock-NoBoundaryGate",
+    "ScopeLock-NoHeaderProbe"
+  ],
+  "do_sample": false,
+  "seeds": [
+    20261207
+  ],
+  "order_seed": 20261207,
+  "temperature": 0.7,
+  "top_p": 0.95,
+  "max_total_new_tokens": 4096,
+  "min_full_tokens": 1024,
+  "max_hole_tokens": 1024,
+  "probe_tokens": 64,
+  "prompt_lookup_tokens": 6,
+  "max_context_tokens": 8192,
+  "oracle_timeout_seconds": 30,
+  "baseline_limitations": {
+    "EfficientEdit": "upstream draft-model integration pending; Prompt-Lookup is a distinct comparator"
+  },
+  "mechanism_scope": {
+    "boundary_enforcement": "post_generation",
+    "cross_hole_cache_reuse": false,
+    "token_time_vocabulary_mask": false
+  },
+  "sampling_policy": "domain_edit_type_round_robin_sha256"
+}

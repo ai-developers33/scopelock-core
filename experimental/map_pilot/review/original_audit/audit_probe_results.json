@@ -1,0 +1,74 @@
+[
+  {
+    "probe": "frozen_boundary_decorator_escape",
+    "compile_succeeds": true,
+    "protected_source_substring_unchanged": true,
+    "stable_decorators": 1,
+    "edited_source": "def f(x):\n    return x\n@lambda fn: (lambda x: 99)\ndef stable(x):\n    return x\n"
+  },
+  {
+    "probe": "overlapping_python_units",
+    "spans": [
+      [
+        "global:a",
+        0,
+        13
+      ],
+      [
+        "global:b",
+        0,
+        13
+      ]
+    ],
+    "identity_preserved": false,
+    "identity_output": "a = 1; b = 2\na = 1; b = 2\n"
+  },
+  {
+    "probe": "sql_comment_delimiter",
+    "original_sql_valid": true,
+    "cte_source": "c AS (\n    SELECT 1 AS x -- )",
+    "cte_ends_inside_comment": true
+  },
+  {
+    "probe": "typechecker_timeout_fail_open",
+    "diagnostics": []
+  },
+  {
+    "probe": "duplicate_diagnostic_hidden",
+    "broken": [],
+    "introduced": [],
+    "candidate_error_count": 2,
+    "baseline_error_count": 1
+  },
+  {
+    "probe": "sql_wrong_scope_expansion",
+    "broken": [
+      "audit"
+    ],
+    "introduced": [
+      {
+        "tool": "sqlite3",
+        "line_1idx": 1,
+        "rule": "SQLSchemaError",
+        "message": "no such column: amount"
+      }
+    ]
+  },
+  {
+    "probe": "threshold_crossing_retains_invalidated_certificate",
+    "pre_tree_llr": 0.8,
+    "post_tree_llr": 0.9,
+    "lambda_penalty": 0.85,
+    "unlocked": []
+  },
+  {
+    "probe": "grammar_unavailable_silent_fallback_and_no_rejection",
+    "xgrammar_active": false,
+    "returned_invalid_candidate": "def broken(:\n",
+    "introduced_compiler_errors": 1
+  },
+  {
+    "probe": "append_rebinds_frozen_function",
+    "kept_addition": "stable = lambda x: 99\n"
+  }
+]

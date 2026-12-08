@@ -1,0 +1,114 @@
+{
+  "run": {
+    "count": 20,
+    "seconds": 9.38,
+    "all_passed": false,
+    "log": "results/revised/original-suite-compatibility.log",
+    "sha256": "a46270ee9f67f5f470fa6187c45efcab4633906f2bcbf37f6eb9c63a126323d9"
+  },
+  "passed": 4,
+  "assertion_failures": 13,
+  "errors": 3,
+  "tests": [
+    {
+      "number": 1,
+      "result": "PASS",
+      "interpretation": "Original assertion passed."
+    },
+    {
+      "number": 2,
+      "result": "PASS",
+      "interpretation": "Original assertion passed."
+    },
+    {
+      "number": 3,
+      "result": "PASS",
+      "interpretation": "Original assertion passed."
+    },
+    {
+      "number": 4,
+      "result": "FAIL",
+      "interpretation": "Legacy case expects a candidate-specific signature mismatch to widen the region and yield task certification. The revised loop retries or abstains under external authority."
+    },
+    {
+      "number": 5,
+      "result": "ERROR",
+      "interpretation": "Legacy tokenizer mock supplies no validated model-output vocabulary. The revised callback declines this context."
+    },
+    {
+      "number": 6,
+      "result": "FAIL",
+      "interpretation": "Legacy positive certificate lacks independent authorization and a task oracle."
+    },
+    {
+      "number": 7,
+      "result": "FAIL",
+      "interpretation": "Legacy scale fixture asserts success for every size without an executable task oracle. Revised timings are mechanism measurements."
+    },
+    {
+      "number": 8,
+      "result": "FAIL",
+      "interpretation": "Legacy connected-caller example expects whole-task certification under a caller annotation and no independent task policy."
+    },
+    {
+      "number": 9,
+      "result": "FAIL",
+      "interpretation": "Legacy SQL example drops an explicitly mandatory seed. Revised optimization preserves all mandatory seeds or reports infeasibility."
+    },
+    {
+      "number": 10,
+      "result": "ERROR",
+      "interpretation": "Legacy tokenizer mock and approximate header parser lack the actual model vocabulary required for a sound mask."
+    },
+    {
+      "number": 11,
+      "result": "FAIL",
+      "interpretation": "Open caller inputs exceed the narrowed runtime sort model. Some concrete negative fixtures now produce UNKNOWN."
+    },
+    {
+      "number": 12,
+      "result": "FAIL",
+      "interpretation": "Some helper changes behind open caller inputs now produce UNKNOWN. Witness coverage is reduced."
+    },
+    {
+      "number": 13,
+      "result": "FAIL",
+      "interpretation": "An open caller annotation alone no longer establishes the actual runtime type and argument domain assumed by a preservation proof."
+    },
+    {
+      "number": 14,
+      "result": "FAIL",
+      "interpretation": "The legacy suite requires an executable counterexample for an unsupported dynamic effect. Revised fragment checks can abstain."
+    },
+    {
+      "number": 15,
+      "result": "FAIL",
+      "interpretation": "The positive legacy certificate lacks an independently supplied trusted policy, oracle or verified producer observation."
+    },
+    {
+      "number": 16,
+      "result": "FAIL",
+      "interpretation": "Legacy expects the absence of a deliverable to pass the task certificate verifier. Revised verification reports failure to certify a delivered edit."
+    },
+    {
+      "number": 17,
+      "result": "FAIL",
+      "interpretation": "The old SQL alternative drops a mandatory seed. It cannot satisfy the stated optimization under strict seed inclusion."
+    },
+    {
+      "number": 18,
+      "result": "ERROR",
+      "interpretation": "The dummy-engine benchmark does not provide the common external policy required for fair cross-method scoring."
+    },
+    {
+      "number": 19,
+      "result": "PASS",
+      "interpretation": "Original assertion passed."
+    },
+    {
+      "number": 20,
+      "result": "FAIL",
+      "interpretation": "A function annotation on a caller input no longer licenses a universal integer proof without a restricted runtime domain."
+    }
+  ]
+}

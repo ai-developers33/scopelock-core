@@ -1,0 +1,21 @@
+test_all_terminal_failures_stay_in_grid (__main__.IndependentProbes.test_all_terminal_failures_stay_in_grid) ... ok
+test_artifact_outside_directory_rejected (__main__.IndependentProbes.test_artifact_outside_directory_rejected) ... ok
+test_control_records_cannot_be_analyzed_as_live_results (__main__.IndependentProbes.test_control_records_cannot_be_analyzed_as_live_results) ... ok
+test_duplicate_escaped_json_keys_and_surrogates_rejected (__main__.IndependentProbes.test_duplicate_escaped_json_keys_and_surrogates_rejected) ... ok
+test_gap_swallow_and_ast_escape_attacks (__main__.IndependentProbes.test_gap_swallow_and_ast_escape_attacks) ... ok
+test_lost_failure_trace_counts_are_unknown_not_measured_zero (__main__.IndependentProbes.test_lost_failure_trace_counts_are_unknown_not_measured_zero) ... ok
+test_nonboolean_engine_acceptance_rejected_before_recording (__main__.IndependentProbes.test_nonboolean_engine_acceptance_rejected_before_recording) ... ok
+test_nonwhitespace_and_other_unit_scoring_crossings_rejected (__main__.IndependentProbes.test_nonwhitespace_and_other_unit_scoring_crossings_rejected) ... ok
+test_protocol_changes_invalidate_review (__main__.IndependentProbes.test_protocol_changes_invalidate_review) ... ok
+test_raw_source_tamper_cannot_resume_even_when_artifact_hash_recomputed (__main__.IndependentProbes.test_raw_source_tamper_cannot_resume_even_when_artifact_hash_recomputed) ... ok
+test_resume_has_no_new_generation_opportunity (__main__.IndependentProbes.test_resume_has_no_new_generation_opportunity) ... ok
+test_scoring_window_cannot_consume_prompt (__main__.IndependentProbes.test_scoring_window_cannot_consume_prompt) ... ok
+test_source_guard_blocks_before_model_call (__main__.IndependentProbes.test_source_guard_blocks_before_model_call) ... ok
+test_summary_token_tamper_cannot_resume (__main__.IndependentProbes.test_summary_token_tamper_cannot_resume) ... ok
+test_unicode_semicolon_frozen_suffix_exact (__main__.IndependentProbes.test_unicode_semicolon_frozen_suffix_exact) ... ok
+test_whitespace_scoring_window_does_not_change_authorized_spans (__main__.IndependentProbes.test_whitespace_scoring_window_does_not_change_authorized_spans) ... ok
+
+----------------------------------------------------------------------
+Ran 16 tests in 0.130s
+
+OK

@@ -1,0 +1,1952 @@
+{
+  "audit_scope": "V2.1 dependency/optimizer/adaptive safe numerical and AST audit",
+  "findings": {
+    "candidate_specific_diagnosis": {
+      "diagnosed_failing_unit": "caller_zeta",
+      "explicitly_named_failing_unit": "caller_zeta",
+      "justification": "Candidate-specific failure; no universal permission refinement is justified.",
+      "lines": [
+        "adaptive_closure.py:133-179",
+        "adaptive_closure.py:470-475"
+      ],
+      "mode_refutation": null,
+      "recommended_unlocks": [],
+      "scope_insufficiency_claimed": false
+    },
+    "closure_activation": {
+      "conditional_gate_rows": [
+        {
+          "abstained": false,
+          "activation": "always",
+          "closed_region": [
+            "unit_00",
+            "unit_01"
+          ],
+          "mandatory_consumer_omitted": false
+        },
+        {
+          "abstained": true,
+          "activation": "conservative_unknown",
+          "closed_region": [
+            "unit_00",
+            "unit_01"
+          ],
+          "mandatory_consumer_omitted": false
+        },
+        {
+          "abstained": false,
+          "activation": "on_state_mutation",
+          "closed_region": [
+            "unit_00",
+            "unit_01"
+          ],
+          "mandatory_consumer_omitted": false
+        }
+      ],
+      "lines": [
+        "closure.py:183-202",
+        "closure.py:359-367"
+      ],
+      "optional_edge_followed": [
+        "unit_00"
+      ]
+    },
+    "deep_chain": {
+      "outcome": "completed",
+      "units": 1100
+    },
+    "diamond_redundancy": {
+      "additional_assignments_excluded_by_diamond": [],
+      "base_feasible_boolean_assignments": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ]
+      ],
+      "conclusion": "Every generated diamond inequality is redundant given one existing propagate implication.",
+      "lines": [
+        "region_optimizer.py:328-329",
+        "region_optimizer.py:354-369",
+        "region_optimizer.py:601-618"
+      ]
+    },
+    "independent_exhaustive": {
+      "comparisons": 120,
+      "matches": 120,
+      "rows": [
+        {
+          "case": 0,
+          "edges": 1,
+          "implementation_cost": 1.00000333,
+          "matches_independent_numeric_oracle": true,
+          "nodes": 3,
+          "objective": "unit_count",
+          "oracle_cost": 1.00000333,
+          "oracle_feasible_assignments": 3,
+          "selected": [
+            "unit_00"
+          ],
+          "status": "CERTIFIED_OPTIMAL"
+        },
+        {
+          "case": 0,
+          "edges": 1,
+          "implementation_cost": 10.00000333,
+          "matches_independent_numeric_oracle": true,
+          "nodes": 3,
+          "objective": "source_tokens",
+          "oracle_cost": 10.00000333,
+          "oracle_feasible_assignments": 3,
+          "selected": [
+            "unit_00"
+          ],
+          "status": "CERTIFIED_OPTIMAL"
+        },
+        {
+          "case": 0,
+          "edges": 1,
+          "implementation_cost": 41.00000333,
+          "matches_independent_numeric_oracle": true,
+          "nodes": 3,
+          "objective": "source_bytes",
+          "oracle_cost": 41.00000333,
+          "oracle_feasible_assignments": 3,
+          "selected": [
+            "unit_00"
+          ],
+          "status": "CERTIFIED_OPTIMAL"
+        },
+        {
+          "case": 0,
+          "edges": 1,
+          "implementation_cost": 1.00000333,
+          "matches_independent_numeric_oracle": true,
+          "nodes": 3,
+          "objective": "risk_weighted",
+          "oracle_cost": 1.00000333,
+          "oracle_feasible_assignments": 3,
+          "selected": [
+            "unit_00"
+          ],
+          "status": "CERTIFIED_OPTIMAL"
+        },
+        {
+          "case": 0,
+          "edges": 1,
+          "implementation_cost": 1.00000333,
+          "matches_independent_numeric_oracle": true,
+          "nodes": 3,
+          "objective": "criticality_weighted",
+          "oracle_cost": 1.00000333,
+          "oracle_feasible_assignments": 3,
+          "selected": [
+            "unit_00"
+          ],
+          "status": "CERTIFIED_OPTIMAL"
+        },
+        {
+          "case": 1,
+          "edges": 6,
+          "implementation_cost": 1.44166916,
+          "matches_independent_numeric_oracle": true,
+          "nodes": 4,
+          "objective": "unit_count",
+          "oracle_cost": 1.44166916,
+          "oracle_feasible_assignments": 84,
+          "selected": [
+            "unit_00"
+          ],
+          "status": "CERTIFIED_OPTIMAL"
+        },
+        {
+          "case": 1,
+          "edges": 6,
+          "implementation_cost": 16.66666916,
+          "matches_independent_numeric_oracle": true,
+          "nodes": 4,
+          "objective": "source_tokens",
+          "oracle_cost": 16.66666916,
+          "oracle_feasible_assignments": 84,
+          "selected": [
+            "unit_00"
+          ],
+          "status": "CERTIFIED_OPTIMAL"
+        },
+        {
+          "case": 1,
+          "edges": 6,
+          "implementation_cost": 64.66666916,
+          "matches_independent_numeric_oracle": true,
+          "nodes": 4,
+          "objective": "source_bytes",
+          "oracle_cost": 64.66666916,
+          "oracle_feasible_assignments": 84,
+          "selected": [
+            "unit_00"
+          ],
+          "status": "CERTIFIED_OPTIMAL"
+        },
+        {
+          "case": 1,
+          "edges": 6,
+          "implementation_cost": 1.30666916,
+          "matches_independent_numeric_oracle": true,
+          "nodes": 4,
+          "objective": "risk_weighted",
+          "oracle_cost": 1.30666916,
+          "oracle_feasible_assignments": 84,
+          "selected": [
+            "unit_00"
+          ],
+          "status": "CERTIFIED_OPTIMAL"
+        },
+        {
+          "case": 1,
+          "edges": 6,
+          "implementation_cost": 6.44166916,
+          "matches_independent_numeric_oracle": true,
+          "nodes": 4,
+          "objective": "criticality_weighted",
+          "oracle_cost": 6.44166916,
+          "oracle_feasible_assignments": 84,
+          "selected": [
+            "unit_00"
+          ],
+          "status": "CERTIFIED_OPTIMAL"
+        },
+        {
+          "case": 2,
+          "edges": 3,
+          "implementation_cost": 1.000002,
+          "matches_independent_numeric_oracle": true,
+          "nodes": 5,
+          "objective": "unit_count",
+          "oracle_cost": 1.000002,
+          "oracle_feasible_assignments": 636,
+          "selected": [
+            "unit_00"
+          ],
+          "status": "CERTIFIED_OPTIMAL"
+        },
+        {
+          "case": 2,
+          "edges": 3,
+          "implementation_cost": 10.000002,
+          "matches_independent_numeric_oracle": true,
+          "nodes": 5,
+          "objective": "source_tokens",
+          "oracle_cost": 10.000002,
+          "oracle_feasible_assignments": 636,
+          "selected": [
+            "unit_00"
+          ],
+          "status": "CERTIFIED_OPTIMAL"
+        },
+        {
+          "case": 2,
+          "edges": 3,
+          "implementation_cost": 41.000002,
+          "matches_independent_numeric_oracle": true,
+          "nodes": 5,
+          "objective": "source_bytes",
+          "oracle_cost": 41.000002,
+          "oracle_feasible_assignments": 636,
+          "selected": [
+            "unit_00"
+          ],
+          "status": "CERTIFIED_OPTIMAL"
+        },
+        {
+          "case": 2,
+          "edges": 3,
+          "implementation_cost": 1.000002,
+          "matches_independent_numeric_oracle": true,
+          "nodes": 5,
+          "objective": "risk_weighted",
+          "oracle_cost": 1.000002,
+          "oracle_feasible_assignments": 636,
+          "selected": [
+            "unit_00"
+          ],
+          "status": "CERTIFIED_OPTIMAL"
+        },
+        {
+          "case": 2,
+          "edges": 3,
+          "implementation_cost": 1.000002,
+          "matches_independent_numeric_oracle": true,
+          "nodes": 5,
+          "objective": "criticality_weighted",
+          "oracle_cost": 1.000002,
+          "oracle_feasible_assignments": 636,
+          "selected": [
+            "unit_00"
+          ],
+          "status": "CERTIFIED_OPTIMAL"
+        },
+        {
+          "case": 3,
+          "edges": 3,
+          "implementation_cost": 1.44166999,
+          "matches_independent_numeric_oracle": true,
+          "nodes": 3,
+          "objective": "unit_count",
+          "oracle_cost": 1.44166999,
+          "oracle_feasible_assignments": 3,
+          "selected": [
+            "unit_00"
+          ],
+          "status": "CERTIFIED_OPTIMAL"
+        },
+        {
+          "case": 3,
+          "edges": 3,
+          "implementation_cost": 16.666669990000003,
+          "matches_independent_numeric_oracle": true,
+          "nodes": 3,
+          "objective": "source_tokens",
+          "oracle_cost": 16.66666999,
+          "oracle_feasible_assignments": 3,
+          "selected": [
+            "unit_00"
+          ],
+          "status": "CERTIFIED_OPTIMAL"
+        },
+        {
+          "case": 3,
+          "edges": 3,
+          "implementation_cost": 64.66666999,
+          "matches_independent_numeric_oracle": true,
+          "nodes": 3,
+          "objective": "source_bytes",
+          "oracle_cost": 64.66666999,
+          "oracle_feasible_assignments": 3,
+          "selected": [
+            "unit_00"
+          ],
+          "status": "CERTIFIED_OPTIMAL"
+        },
+        {
+          "case": 3,
+          "edges": 3,
+          "implementation_cost": 1.30666999,
+          "matches_independent_numeric_oracle": true,
+          "nodes": 3,
+          "objective": "risk_weighted",
+          "oracle_cost": 1.30666999,
+          "oracle_feasible_assignments": 3,
+          "selected": [
+            "unit_00"
+          ],
+          "status": "CERTIFIED_OPTIMAL"
+        },
+        {
+          "case": 3,
+          "edges": 3,
+          "implementation_cost": 4.44166999,
+          "matches_independent_numeric_oracle": true,
+          "nodes": 3,
+          "objective": "criticality_weighted",
+          "oracle_cost": 4.44166999,
+          "oracle_feasible_assignments": 3,
+          "selected": [
+            "unit_00"
+          ],
+          "status": "CERTIFIED_OPTIMAL"
+        },
+        {
+          "case": 4,
+          "edges": 3,
+          "implementation_cost": 1.0000025,
+          "matches_independent_numeric_oracle": true,
+          "nodes": 4,
+          "objective": "unit_count",
+          "oracle_cost": 1.0000025,
+          "oracle_feasible_assignments": 171,
+          "selected": [
+            "unit_00"
+          ],
+          "status": "CERTIFIED_OPTIMAL"
+        },
+        {
+          "case": 4,
+          "edges": 3,
+          "implementation_cost": 10.0000025,
+          "matches_independent_numeric_oracle": true,
+          "nodes": 4,
+          "objective": "source_tokens",
+          "oracle_cost": 10.0000025,
+          "oracle_feasible_assignments": 171,
+          "selected": [
+            "unit_00"
+          ],
+          "status": "CERTIFIED_OPTIMAL"
+        },
+        {
+          "case": 4,
+          "edges": 3,
+          "implementation_cost": 41.0000025,
+          "matches_independent_numeric_oracle": true,
+          "nodes": 4,
+          "objective": "source_bytes",
+          "oracle_cost": 41.0000025,
+          "oracle_feasible_assignments": 171,
+          "selected": [
+            "unit_00"
+          ],
+          "status": "CERTIFIED_OPTIMAL"
+        },
+        {
+          "case": 4,
+          "edges": 3,
+          "implementation_cost": 1.0000025,
+          "matches_independent_numeric_oracle": true,
+          "nodes": 4,
+          "objective": "risk_weighted",
+          "oracle_cost": 1.0000025,
+          "oracle_feasible_assignments": 171,
+          "selected": [
+            "unit_00"
+          ],
+          "status": "CERTIFIED_OPTIMAL"
+        },
+        {
+          "case": 4,
+          "edges": 3,
+          "implementation_cost": 1.5000025,
+          "matches_independent_numeric_oracle": true,
+          "nodes": 4,
+          "objective": "criticality_weighted",
+          "oracle_cost": 1.5000025,
+          "oracle_feasible_assignments": 171,
+          "selected": [
+            "unit_00"
+          ],
+          "status": "CERTIFIED_OPTIMAL"
+        },
+        {
+          "case": 5,
+          "edges": 5,
+          "implementation_cost": 1.425002,
+          "matches_independent_numeric_oracle": true,
+          "nodes": 5,
+          "objective": "unit_count",
+          "oracle_cost": 1.425002,
+          "oracle_feasible_assignments": 362,
+          "selected": [
+            "unit_00"
+          ],
+          "status": "CERTIFIED_OPTIMAL"
+        },
+        {
+          "case": 5,
+          "edges": 5,
+          "implementation_cost": 16.500002000000002,
+          "matches_independent_numeric_oracle": true,
+          "nodes": 5,
+          "objective": "source_tokens",
+          "oracle_cost": 16.500002000000002,
+          "oracle_feasible_assignments": 362,
+          "selected": [
+            "unit_00"
+          ],
+          "status": "CERTIFIED_OPTIMAL"
+        },
+        {
+          "case": 5,
+          "edges": 5,
+          "implementation_cost": 63.500002,
+          "matches_independent_numeric_oracle": true,
+          "nodes": 5,
+          "objective": "source_bytes",
+          "oracle_cost": 63.500002,
+          "oracle_feasible_assignments": 362,
+          "selected": [
+            "unit_00"
+          ],
+          "status": "CERTIFIED_OPTIMAL"
+        },
+        {
+          "case": 5,
+          "edges": 5,
+          "implementation_cost": 1.290002,
+          "matches_independent_numeric_oracle": true,
+          "nodes": 5,
+          "objective": "risk_weighted",
+          "oracle_cost": 1.290002,
+          "oracle_feasible_assignments": 362,
+          "selected": [
+            "unit_00"
+          ],
+          "status": "CERTIFIED_OPTIMAL"
+        },
+        {
+          "case": 5,
+          "edges": 5,
+          "implementation_cost": 7.925002,
+          "matches_independent_numeric_oracle": true,
+          "nodes": 5,
+          "objective": "criticality_weighted",
+          "oracle_cost": 7.925002,
+          "oracle_feasible_assignments": 362,
+          "selected": [
+            "unit_00"
+          ],
+          "status": "CERTIFIED_OPTIMAL"
+        },
+        {
+          "case": 6,
+          "edges": 0,
+          "implementation_cost": 1.00000333,
+          "matches_independent_numeric_oracle": true,
+          "nodes": 3,
+          "objective": "unit_count",
+          "oracle_cost": 1.00000333,
+          "oracle_feasible_assignments": 12,
+          "selected": [
+            "unit_00"
+          ],
+          "status": "CERTIFIED_OPTIMAL"
+        },
+        {
+          "case": 6,
+          "edges": 0,
+          "implementation_cost": 10.00000333,
+          "matches_independent_numeric_oracle": true,
+          "nodes": 3,
+          "objective": "source_tokens",
+          "oracle_cost": 10.00000333,
+          "oracle_feasible_assignments": 12,
+          "selected": [
+            "unit_00"
+          ],
+          "status": "CERTIFIED_OPTIMAL"
+        },
+        {
+          "case": 6,
+          "edges": 0,
+          "implementation_cost": 41.00000333,
+          "matches_independent_numeric_oracle": true,
+          "nodes": 3,
+          "objective": "source_bytes",
+          "oracle_cost": 41.00000333,
+          "oracle_feasible_assignments": 12,
+          "selected": [
+            "unit_00"
+          ],
+          "status": "CERTIFIED_OPTIMAL"
+        },
+        {
+          "case": 6,
+          "edges": 0,
+          "implementation_cost": 1.00000333,
+          "matches_independent_numeric_oracle": true,
+          "nodes": 3,
+          "objective": "risk_weighted",
+          "oracle_cost": 1.00000333,
+          "oracle_feasible_assignments": 12,
+          "selected": [
+            "unit_00"
+          ],
+          "status": "CERTIFIED_OPTIMAL"
+        },
+        {
+          "case": 6,
+          "edges": 0,
+          "implementation_cost": 1.00000333,
+          "matches_independent_numeric_oracle": true,
+          "nodes": 3,
+          "objective": "criticality_weighted",
+          "oracle_cost": 1.00000333,
+          "oracle_feasible_assignments": 12,
+          "selected": [
+            "unit_00"
+          ],
+          "status": "CERTIFIED_OPTIMAL"
+        },
+        {
+          "case": 7,
+          "edges": 5,
+          "implementation_cost": 1.0000025,
+          "matches_independent_numeric_oracle": true,
+          "nodes": 4,
+          "objective": "unit_count",
+          "oracle_cost": 1.0000025,
+          "oracle_feasible_assignments": 4,
+          "selected": [
+            "unit_00"
+          ],
+          "status": "CERTIFIED_OPTIMAL"
+        },
+        {
+          "case": 7,
+          "edges": 5,
+          "implementation_cost": 10.0000025,
+          "matches_independent_numeric_oracle": true,
+          "nodes": 4,
+          "objective": "source_tokens",
+          "oracle_cost": 10.0000025,
+          "oracle_feasible_assignments": 4,
+          "selected": [
+            "unit_00"
+          ],
+          "status": "CERTIFIED_OPTIMAL"
+        },
+        {
+          "case": 7,
+          "edges": 5,
+          "implementation_cost": 41.0000025,
+          "matches_independent_numeric_oracle": true,
+          "nodes": 4,
+          "objective": "source_bytes",
+          "oracle_cost": 41.0000025,
+          "oracle_feasible_assignments": 4,
+          "selected": [
+            "unit_00"
+          ],
+          "status": "CERTIFIED_OPTIMAL"
+        },
+        {
+          "case": 7,
+          "edges": 5,
+          "implementation_cost": 1.0000025,
+          "matches_independent_numeric_oracle": true,
+          "nodes": 4,
+          "objective": "risk_weighted",
+          "oracle_cost": 1.0000025,
+          "oracle_feasible_assignments": 4,
+          "selected": [
+            "unit_00"
+          ],
+          "status": "CERTIFIED_OPTIMAL"
+        },
+        {
+          "case": 7,
+          "edges": 5,
+          "implementation_cost": 2.0000025,
+          "matches_independent_numeric_oracle": true,
+          "nodes": 4,
+          "objective": "criticality_weighted",
+          "oracle_cost": 2.0000025,
+          "oracle_feasible_assignments": 4,
+          "selected": [
+            "unit_00"
+          ],
+          "status": "CERTIFIED_OPTIMAL"
+        },
+        {
+          "case": 8,
+          "edges": 3,
+          "implementation_cost": 1.000002,
+          "matches_independent_numeric_oracle": true,
+          "nodes": 5,
+          "objective": "unit_count",
+          "oracle_cost": 1.000002,
+          "oracle_feasible_assignments": 675,
+          "selected": [
+            "unit_00"
+          ],
+          "status": "CERTIFIED_OPTIMAL"
+        },
+        {
+          "case": 8,
+          "edges": 3,
+          "implementation_cost": 10.000002,
+          "matches_independent_numeric_oracle": true,
+          "nodes": 5,
+          "objective": "source_tokens",
+          "oracle_cost": 10.000002,
+          "oracle_feasible_assignments": 675,
+          "selected": [
+            "unit_00"
+          ],
+          "status": "CERTIFIED_OPTIMAL"
+        },
+        {
+          "case": 8,
+          "edges": 3,
+          "implementation_cost": 41.000002,
+          "matches_independent_numeric_oracle": true,
+          "nodes": 5,
+          "objective": "source_bytes",
+          "oracle_cost": 41.000002,
+          "oracle_feasible_assignments": 675,
+          "selected": [
+            "unit_00"
+          ],
+          "status": "CERTIFIED_OPTIMAL"
+        },
+        {
+          "case": 8,
+          "edges": 3,
+          "implementation_cost": 1.000002,
+          "matches_independent_numeric_oracle": true,
+          "nodes": 5,
+          "objective": "risk_weighted",
+          "oracle_cost": 1.000002,
+          "oracle_feasible_assignments": 675,
+          "selected": [
+            "unit_00"
+          ],
+          "status": "CERTIFIED_OPTIMAL"
+        },
+        {
+          "case": 8,
+          "edges": 3,
+          "implementation_cost": 1.500002,
+          "matches_independent_numeric_oracle": true,
+          "nodes": 5,
+          "objective": "criticality_weighted",
+          "oracle_cost": 1.500002,
+          "oracle_feasible_assignments": 675,
+          "selected": [
+            "unit_00"
+          ],
+          "status": "CERTIFIED_OPTIMAL"
+        },
+        {
+          "case": 9,
+          "edges": 0,
+          "implementation_cost": 1.00000333,
+          "matches_independent_numeric_oracle": true,
+          "nodes": 3,
+          "objective": "unit_count",
+          "oracle_cost": 1.00000333,
+          "oracle_feasible_assignments": 8,
+          "selected": [
+            "unit_00"
+          ],
+          "status": "CERTIFIED_OPTIMAL"
+        },
+        {
+          "case": 9,
+          "edges": 0,
+          "implementation_cost": 10.00000333,
+          "matches_independent_numeric_oracle": true,
+          "nodes": 3,
+          "objective": "source_tokens",
+          "oracle_cost": 10.00000333,
+          "oracle_feasible_assignments": 8,
+          "selected": [
+            "unit_00"
+          ],
+          "status": "CERTIFIED_OPTIMAL"
+        },
+        {
+          "case": 9,
+          "edges": 0,
+          "implementation_cost": 41.00000333,
+          "matches_independent_numeric_oracle": true,
+          "nodes": 3,
+          "objective": "source_bytes",
+          "oracle_cost": 41.00000333,
+          "oracle_feasible_assignments": 8,
+          "selected": [
+            "unit_00"
+          ],
+          "status": "CERTIFIED_OPTIMAL"
+        },
+        {
+          "case": 9,
+          "edges": 0,
+          "implementation_cost": 1.00000333,
+          "matches_independent_numeric_oracle": true,
+          "nodes": 3,
+          "objective": "risk_weighted",
+          "oracle_cost": 1.00000333,
+          "oracle_feasible_assignments": 8,
+          "selected": [
+            "unit_00"
+          ],
+          "status": "CERTIFIED_OPTIMAL"
+        },
+        {
+          "case": 9,
+          "edges": 0,
+          "implementation_cost": 1.00000333,
+          "matches_independent_numeric_oracle": true,
+          "nodes": 3,
+          "objective": "criticality_weighted",
+          "oracle_cost": 1.00000333,
+          "oracle_feasible_assignments": 8,
+          "selected": [
+            "unit_00"
+          ],
+          "status": "CERTIFIED_OPTIMAL"
+        },
+        {
+          "case": 10,
+          "edges": 5,
+          "implementation_cost": 1.06666916,
+          "matches_independent_numeric_oracle": true,
+          "nodes": 4,
+          "objective": "unit_count",
+          "oracle_cost": 1.06666916,
+          "oracle_feasible_assignments": 141,
+          "selected": [
+            "unit_00"
+          ],
+          "status": "CERTIFIED_OPTIMAL"
+        },
+        {
+          "case": 10,
+          "edges": 5,
+          "implementation_cost": 10.666669160000001,
+          "matches_independent_numeric_oracle": true,
+          "nodes": 4,
+          "objective": "source_tokens",
+          "oracle_cost": 10.666669160000001,
+          "oracle_feasible_assignments": 141,
+          "selected": [
+            "unit_00"
+          ],
+          "status": "CERTIFIED_OPTIMAL"
+        },
+        {
+          "case": 10,
+          "edges": 5,
+          "implementation_cost": 45.66666916,
+          "matches_independent_numeric_oracle": true,
+          "nodes": 4,
+          "objective": "source_bytes",
+          "oracle_cost": 45.66666916,
+          "oracle_feasible_assignments": 141,
+          "selected": [
+            "unit_00"
+          ],
+          "status": "CERTIFIED_OPTIMAL"
+        },
+        {
+          "case": 10,
+          "edges": 5,
+          "implementation_cost": 1.06666916,
+          "matches_independent_numeric_oracle": true,
+          "nodes": 4,
+          "objective": "risk_weighted",
+          "oracle_cost": 1.06666916,
+          "oracle_feasible_assignments": 141,
+          "selected": [
+            "unit_00"
+          ],
+          "status": "CERTIFIED_OPTIMAL"
+        },
+        {
+          "case": 10,
+          "edges": 5,
+          "implementation_cost": 5.56666916,
+          "matches_independent_numeric_oracle": true,
+          "nodes": 4,
+          "objective": "criticality_weighted",
+          "oracle_cost": 5.56666916,
+          "oracle_feasible_assignments": 141,
+          "selected": [
+            "unit_00"
+          ],
+          "status": "CERTIFIED_OPTIMAL"
+        },
+        {
+          "case": 11,
+          "edges": 4,
+          "implementation_cost": 1.425002,
+          "matches_independent_numeric_oracle": true,
+          "nodes": 5,
+          "objective": "unit_count",
+          "oracle_cost": 1.425002,
+          "oracle_feasible_assignments": 404,
+          "selected": [
+            "unit_00"
+          ],
+          "status": "CERTIFIED_OPTIMAL"
+        },
+        {
+          "case": 11,
+          "edges": 4,
+          "implementation_cost": 16.500002000000002,
+          "matches_independent_numeric_oracle": true,
+          "nodes": 5,
+          "objective": "source_tokens",
+          "oracle_cost": 16.500002000000002,
+          "oracle_feasible_assignments": 404,
+          "selected": [
+            "unit_00"
+          ],
+          "status": "CERTIFIED_OPTIMAL"
+        },
+        {
+          "case": 11,
+          "edges": 4,
+          "implementation_cost": 63.500002,
+          "matches_independent_numeric_oracle": true,
+          "nodes": 5,
+          "objective": "source_bytes",
+          "oracle_cost": 63.500002,
+          "oracle_feasible_assignments": 404,
+          "selected": [
+            "unit_00"
+          ],
+          "status": "CERTIFIED_OPTIMAL"
+        },
+        {
+          "case": 11,
+          "edges": 4,
+          "implementation_cost": 1.290002,
+          "matches_independent_numeric_oracle": true,
+          "nodes": 5,
+          "objective": "risk_weighted",
+          "oracle_cost": 1.290002,
+          "oracle_feasible_assignments": 404,
+          "selected": [
+            "unit_00"
+          ],
+          "status": "CERTIFIED_OPTIMAL"
+        },
+        {
+          "case": 11,
+          "edges": 4,
+          "implementation_cost": 3.4250019999999997,
+          "matches_independent_numeric_oracle": true,
+          "nodes": 5,
+          "objective": "criticality_weighted",
+          "oracle_cost": 3.4250019999999997,
+          "oracle_feasible_assignments": 404,
+          "selected": [
+            "unit_00"
+          ],
+          "status": "CERTIFIED_OPTIMAL"
+        },
+        {
+          "case": 12,
+          "edges": 1,
+          "implementation_cost": 1.05000333,
+          "matches_independent_numeric_oracle": true,
+          "nodes": 3,
+          "objective": "unit_count",
+          "oracle_cost": 1.05000333,
+          "oracle_feasible_assignments": 11,
+          "selected": [
+            "unit_00"
+          ],
+          "status": "CERTIFIED_OPTIMAL"
+        },
+        {
+          "case": 12,
+          "edges": 1,
+          "implementation_cost": 10.50000333,
+          "matches_independent_numeric_oracle": true,
+          "nodes": 3,
+          "objective": "source_tokens",
+          "oracle_cost": 10.50000333,
+          "oracle_feasible_assignments": 11,
+          "selected": [
+            "unit_00"
+          ],
+          "status": "CERTIFIED_OPTIMAL"
+        },
+        {
+          "case": 12,
+          "edges": 1,
+          "implementation_cost": 44.50000333,
+          "matches_independent_numeric_oracle": true,
+          "nodes": 3,
+          "objective": "source_bytes",
+          "oracle_cost": 44.50000333,
+          "oracle_feasible_assignments": 11,
+          "selected": [
+            "unit_00"
+          ],
+          "status": "CERTIFIED_OPTIMAL"
+        },
+        {
+          "case": 12,
+          "edges": 1,
+          "implementation_cost": 1.05000333,
+          "matches_independent_numeric_oracle": true,
+          "nodes": 3,
+          "objective": "risk_weighted",
+          "oracle_cost": 1.05000333,
+          "oracle_feasible_assignments": 11,
+          "selected": [
+            "unit_00"
+          ],
+          "status": "CERTIFIED_OPTIMAL"
+        },
+        {
+          "case": 12,
+          "edges": 1,
+          "implementation_cost": 2.55000333,
+          "matches_independent_numeric_oracle": true,
+          "nodes": 3,
+          "objective": "criticality_weighted",
+          "oracle_cost": 2.55000333,
+          "oracle_feasible_assignments": 11,
+          "selected": [
+            "unit_00"
+          ],
+          "status": "CERTIFIED_OPTIMAL"
+        },
+        {
+          "case": 13,
+          "edges": 3,
+          "implementation_cost": 1.0000025,
+          "matches_independent_numeric_oracle": true,
+          "nodes": 4,
+          "objective": "unit_count",
+          "oracle_cost": 1.0000025,
+          "oracle_feasible_assignments": 114,
+          "selected": [
+            "unit_00"
+          ],
+          "status": "CERTIFIED_OPTIMAL"
+        },
+        {
+          "case": 13,
+          "edges": 3,
+          "implementation_cost": 10.0000025,
+          "matches_independent_numeric_oracle": true,
+          "nodes": 4,
+          "objective": "source_tokens",
+          "oracle_cost": 10.0000025,
+          "oracle_feasible_assignments": 114,
+          "selected": [
+            "unit_00"
+          ],
+          "status": "CERTIFIED_OPTIMAL"
+        },
+        {
+          "case": 13,
+          "edges": 3,
+          "implementation_cost": 41.0000025,
+          "matches_independent_numeric_oracle": true,
+          "nodes": 4,
+          "objective": "source_bytes",
+          "oracle_cost": 41.0000025,
+          "oracle_feasible_assignments": 114,
+          "selected": [
+            "unit_00"
+          ],
+          "status": "CERTIFIED_OPTIMAL"
+        },
+        {
+          "case": 13,
+          "edges": 3,
+          "implementation_cost": 1.0000025,
+          "matches_independent_numeric_oracle": true,
+          "nodes": 4,
+          "objective": "risk_weighted",
+          "oracle_cost": 1.0000025,
+          "oracle_feasible_assignments": 114,
+          "selected": [
+            "unit_00"
+          ],
+          "status": "CERTIFIED_OPTIMAL"
+        },
+        {
+          "case": 13,
+          "edges": 3,
+          "implementation_cost": 1.5000025,
+          "matches_independent_numeric_oracle": true,
+          "nodes": 4,
+          "objective": "criticality_weighted",
+          "oracle_cost": 1.5000025,
+          "oracle_feasible_assignments": 114,
+          "selected": [
+            "unit_00"
+          ],
+          "status": "CERTIFIED_OPTIMAL"
+        },
+        {
+          "case": 14,
+          "edges": 5,
+          "implementation_cost": 2.000012,
+          "matches_independent_numeric_oracle": true,
+          "nodes": 5,
+          "objective": "unit_count",
+          "oracle_cost": 2.000012,
+          "oracle_feasible_assignments": 6,
+          "selected": [
+            "unit_00",
+            "unit_04"
+          ],
+          "status": "CERTIFIED_OPTIMAL"
+        },
+        {
+          "case": 14,
+          "edges": 5,
+          "implementation_cost": 20.000011999999998,
+          "matches_independent_numeric_oracle": true,
+          "nodes": 5,
+          "objective": "source_tokens",
+          "oracle_cost": 20.000011999999998,
+          "oracle_feasible_assignments": 6,
+          "selected": [
+            "unit_00",
+            "unit_04"
+          ],
+          "status": "CERTIFIED_OPTIMAL"
+        },
+        {
+          "case": 14,
+          "edges": 5,
+          "implementation_cost": 82.000012,
+          "matches_independent_numeric_oracle": true,
+          "nodes": 5,
+          "objective": "source_bytes",
+          "oracle_cost": 82.000012,
+          "oracle_feasible_assignments": 6,
+          "selected": [
+            "unit_00",
+            "unit_04"
+          ],
+          "status": "CERTIFIED_OPTIMAL"
+        },
+        {
+          "case": 14,
+          "edges": 5,
+          "implementation_cost": 3.000012,
+          "matches_independent_numeric_oracle": true,
+          "nodes": 5,
+          "objective": "risk_weighted",
+          "oracle_cost": 3.000012,
+          "oracle_feasible_assignments": 6,
+          "selected": [
+            "unit_00",
+            "unit_04"
+          ],
+          "status": "CERTIFIED_OPTIMAL"
+        },
+        {
+          "case": 14,
+          "edges": 5,
+          "implementation_cost": 4.000012,
+          "matches_independent_numeric_oracle": true,
+          "nodes": 5,
+          "objective": "criticality_weighted",
+          "oracle_cost": 4.000012,
+          "oracle_feasible_assignments": 6,
+          "selected": [
+            "unit_00",
+            "unit_04"
+          ],
+          "status": "CERTIFIED_OPTIMAL"
+        },
+        {
+          "case": 15,
+          "edges": 0,
+          "implementation_cost": 1.00000333,
+          "matches_independent_numeric_oracle": true,
+          "nodes": 3,
+          "objective": "unit_count",
+          "oracle_cost": 1.00000333,
+          "oracle_feasible_assignments": 8,
+          "selected": [
+            "unit_00"
+          ],
+          "status": "CERTIFIED_OPTIMAL"
+        },
+        {
+          "case": 15,
+          "edges": 0,
+          "implementation_cost": 10.00000333,
+          "matches_independent_numeric_oracle": true,
+          "nodes": 3,
+          "objective": "source_tokens",
+          "oracle_cost": 10.00000333,
+          "oracle_feasible_assignments": 8,
+          "selected": [
+            "unit_00"
+          ],
+          "status": "CERTIFIED_OPTIMAL"
+        },
+        {
+          "case": 15,
+          "edges": 0,
+          "implementation_cost": 41.00000333,
+          "matches_independent_numeric_oracle": true,
+          "nodes": 3,
+          "objective": "source_bytes",
+          "oracle_cost": 41.00000333,
+          "oracle_feasible_assignments": 8,
+          "selected": [
+            "unit_00"
+          ],
+          "status": "CERTIFIED_OPTIMAL"
+        },
+        {
+          "case": 15,
+          "edges": 0,
+          "implementation_cost": 1.00000333,
+          "matches_independent_numeric_oracle": true,
+          "nodes": 3,
+          "objective": "risk_weighted",
+          "oracle_cost": 1.00000333,
+          "oracle_feasible_assignments": 8,
+          "selected": [
+            "unit_00"
+          ],
+          "status": "CERTIFIED_OPTIMAL"
+        },
+        {
+          "case": 15,
+          "edges": 0,
+          "implementation_cost": 1.00000333,
+          "matches_independent_numeric_oracle": true,
+          "nodes": 3,
+          "objective": "criticality_weighted",
+          "oracle_cost": 1.00000333,
+          "oracle_feasible_assignments": 8,
+          "selected": [
+            "unit_00"
+          ],
+          "status": "CERTIFIED_OPTIMAL"
+        },
+        {
+          "case": 16,
+          "edges": 2,
+          "implementation_cost": 1.0500025,
+          "matches_independent_numeric_oracle": true,
+          "nodes": 4,
+          "objective": "unit_count",
+          "oracle_cost": 1.0500025,
+          "oracle_feasible_assignments": 168,
+          "selected": [
+            "unit_00"
+          ],
+          "status": "CERTIFIED_OPTIMAL"
+        },
+        {
+          "case": 16,
+          "edges": 2,
+          "implementation_cost": 10.5000025,
+          "matches_independent_numeric_oracle": true,
+          "nodes": 4,
+          "objective": "source_tokens",
+          "oracle_cost": 10.5000025,
+          "oracle_feasible_assignments": 168,
+          "selected": [
+            "unit_00"
+          ],
+          "status": "CERTIFIED_OPTIMAL"
+        },
+        {
+          "case": 16,
+          "edges": 2,
+          "implementation_cost": 44.5000025,
+          "matches_independent_numeric_oracle": true,
+          "nodes": 4,
+          "objective": "source_bytes",
+          "oracle_cost": 44.5000025,
+          "oracle_feasible_assignments": 168,
+          "selected": [
+            "unit_00"
+          ],
+          "status": "CERTIFIED_OPTIMAL"
+        },
+        {
+          "case": 16,
+          "edges": 2,
+          "implementation_cost": 1.0500025,
+          "matches_independent_numeric_oracle": true,
+          "nodes": 4,
+          "objective": "risk_weighted",
+          "oracle_cost": 1.0500025,
+          "oracle_feasible_assignments": 168,
+          "selected": [
+            "unit_00"
+          ],
+          "status": "CERTIFIED_OPTIMAL"
+        },
+        {
+          "case": 16,
+          "edges": 2,
+          "implementation_cost": 2.5500024999999997,
+          "matches_independent_numeric_oracle": true,
+          "nodes": 4,
+          "objective": "criticality_weighted",
+          "oracle_cost": 2.5500024999999997,
+          "oracle_feasible_assignments": 168,
+          "selected": [
+            "unit_00"
+          ],
+          "status": "CERTIFIED_OPTIMAL"
+        },
+        {
+          "case": 17,
+          "edges": 8,
+          "implementation_cost": 1.4416686600000002,
+          "matches_independent_numeric_oracle": true,
+          "nodes": 5,
+          "objective": "unit_count",
+          "oracle_cost": 1.4416686600000002,
+          "oracle_feasible_assignments": 306,
+          "selected": [
+            "unit_00"
+          ],
+          "status": "CERTIFIED_OPTIMAL"
+        },
+        {
+          "case": 17,
+          "edges": 8,
+          "implementation_cost": 16.66666866,
+          "matches_independent_numeric_oracle": true,
+          "nodes": 5,
+          "objective": "source_tokens",
+          "oracle_cost": 16.666668660000003,
+          "oracle_feasible_assignments": 306,
+          "selected": [
+            "unit_00"
+          ],
+          "status": "CERTIFIED_OPTIMAL"
+        },
+        {
+          "case": 17,
+          "edges": 8,
+          "implementation_cost": 64.66666866,
+          "matches_independent_numeric_oracle": true,
+          "nodes": 5,
+          "objective": "source_bytes",
+          "oracle_cost": 64.66666866,
+          "oracle_feasible_assignments": 306,
+          "selected": [
+            "unit_00"
+          ],
+          "status": "CERTIFIED_OPTIMAL"
+        },
+        {
+          "case": 17,
+          "edges": 8,
+          "implementation_cost": 1.3066686600000001,
+          "matches_independent_numeric_oracle": true,
+          "nodes": 5,
+          "objective": "risk_weighted",
+          "oracle_cost": 1.3066686600000001,
+          "oracle_feasible_assignments": 306,
+          "selected": [
+            "unit_00"
+          ],
+          "status": "CERTIFIED_OPTIMAL"
+        },
+        {
+          "case": 17,
+          "edges": 8,
+          "implementation_cost": 7.94166866,
+          "matches_independent_numeric_oracle": true,
+          "nodes": 5,
+          "objective": "criticality_weighted",
+          "oracle_cost": 7.94166866,
+          "oracle_feasible_assignments": 306,
+          "selected": [
+            "unit_00"
+          ],
+          "status": "CERTIFIED_OPTIMAL"
+        },
+        {
+          "case": 18,
+          "edges": 1,
+          "implementation_cost": 1.00000333,
+          "matches_independent_numeric_oracle": true,
+          "nodes": 3,
+          "objective": "unit_count",
+          "oracle_cost": 1.00000333,
+          "oracle_feasible_assignments": 9,
+          "selected": [
+            "unit_00"
+          ],
+          "status": "CERTIFIED_OPTIMAL"
+        },
+        {
+          "case": 18,
+          "edges": 1,
+          "implementation_cost": 10.00000333,
+          "matches_independent_numeric_oracle": true,
+          "nodes": 3,
+          "objective": "source_tokens",
+          "oracle_cost": 10.00000333,
+          "oracle_feasible_assignments": 9,
+          "selected": [
+            "unit_00"
+          ],
+          "status": "CERTIFIED_OPTIMAL"
+        },
+        {
+          "case": 18,
+          "edges": 1,
+          "implementation_cost": 41.00000333,
+          "matches_independent_numeric_oracle": true,
+          "nodes": 3,
+          "objective": "source_bytes",
+          "oracle_cost": 41.00000333,
+          "oracle_feasible_assignments": 9,
+          "selected": [
+            "unit_00"
+          ],
+          "status": "CERTIFIED_OPTIMAL"
+        },
+        {
+          "case": 18,
+          "edges": 1,
+          "implementation_cost": 1.00000333,
+          "matches_independent_numeric_oracle": true,
+          "nodes": 3,
+          "objective": "risk_weighted",
+          "oracle_cost": 1.00000333,
+          "oracle_feasible_assignments": 9,
+          "selected": [
+            "unit_00"
+          ],
+          "status": "CERTIFIED_OPTIMAL"
+        },
+        {
+          "case": 18,
+          "edges": 1,
+          "implementation_cost": 1.00000333,
+          "matches_independent_numeric_oracle": true,
+          "nodes": 3,
+          "objective": "criticality_weighted",
+          "oracle_cost": 1.00000333,
+          "oracle_feasible_assignments": 9,
+          "selected": [
+            "unit_00"
+          ],
+          "status": "CERTIFIED_OPTIMAL"
+        },
+        {
+          "case": 19,
+          "edges": 1,
+          "implementation_cost": 1.0000025,
+          "matches_independent_numeric_oracle": true,
+          "nodes": 4,
+          "objective": "unit_count",
+          "oracle_cost": 1.0000025,
+          "oracle_feasible_assignments": 120,
+          "selected": [
+            "unit_00"
+          ],
+          "status": "CERTIFIED_OPTIMAL"
+        },
+        {
+          "case": 19,
+          "edges": 1,
+          "implementation_cost": 10.0000025,
+          "matches_independent_numeric_oracle": true,
+          "nodes": 4,
+          "objective": "source_tokens",
+          "oracle_cost": 10.0000025,
+          "oracle_feasible_assignments": 120,
+          "selected": [
+            "unit_00"
+          ],
+          "status": "CERTIFIED_OPTIMAL"
+        },
+        {
+          "case": 19,
+          "edges": 1,
+          "implementation_cost": 41.0000025,
+          "matches_independent_numeric_oracle": true,
+          "nodes": 4,
+          "objective": "source_bytes",
+          "oracle_cost": 41.0000025,
+          "oracle_feasible_assignments": 120,
+          "selected": [
+            "unit_00"
+          ],
+          "status": "CERTIFIED_OPTIMAL"
+        },
+        {
+          "case": 19,
+          "edges": 1,
+          "implementation_cost": 1.0000025,
+          "matches_independent_numeric_oracle": true,
+          "nodes": 4,
+          "objective": "risk_weighted",
+          "oracle_cost": 1.0000025,
+          "oracle_feasible_assignments": 120,
+          "selected": [
+            "unit_00"
+          ],
+          "status": "CERTIFIED_OPTIMAL"
+        },
+        {
+          "case": 19,
+          "edges": 1,
+          "implementation_cost": 1.0000025,
+          "matches_independent_numeric_oracle": true,
+          "nodes": 4,
+          "objective": "criticality_weighted",
+          "oracle_cost": 1.0000025,
+          "oracle_feasible_assignments": 120,
+          "selected": [
+            "unit_00"
+          ],
+          "status": "CERTIFIED_OPTIMAL"
+        },
+        {
+          "case": 20,
+          "edges": 6,
+          "implementation_cost": 1.050002,
+          "matches_independent_numeric_oracle": true,
+          "nodes": 5,
+          "objective": "unit_count",
+          "oracle_cost": 1.050002,
+          "oracle_feasible_assignments": 561,
+          "selected": [
+            "unit_00"
+          ],
+          "status": "CERTIFIED_OPTIMAL"
+        },
+        {
+          "case": 20,
+          "edges": 6,
+          "implementation_cost": 10.500002,
+          "matches_independent_numeric_oracle": true,
+          "nodes": 5,
+          "objective": "source_tokens",
+          "oracle_cost": 10.500002,
+          "oracle_feasible_assignments": 561,
+          "selected": [
+            "unit_00"
+          ],
+          "status": "CERTIFIED_OPTIMAL"
+        },
+        {
+          "case": 20,
+          "edges": 6,
+          "implementation_cost": 44.500002,
+          "matches_independent_numeric_oracle": true,
+          "nodes": 5,
+          "objective": "source_bytes",
+          "oracle_cost": 44.500002,
+          "oracle_feasible_assignments": 561,
+          "selected": [
+            "unit_00"
+          ],
+          "status": "CERTIFIED_OPTIMAL"
+        },
+        {
+          "case": 20,
+          "edges": 6,
+          "implementation_cost": 1.050002,
+          "matches_independent_numeric_oracle": true,
+          "nodes": 5,
+          "objective": "risk_weighted",
+          "oracle_cost": 1.050002,
+          "oracle_feasible_assignments": 561,
+          "selected": [
+            "unit_00"
+          ],
+          "status": "CERTIFIED_OPTIMAL"
+        },
+        {
+          "case": 20,
+          "edges": 6,
+          "implementation_cost": 7.550002,
+          "matches_independent_numeric_oracle": true,
+          "nodes": 5,
+          "objective": "criticality_weighted",
+          "oracle_cost": 7.550002,
+          "oracle_feasible_assignments": 561,
+          "selected": [
+            "unit_00"
+          ],
+          "status": "CERTIFIED_OPTIMAL"
+        },
+        {
+          "case": 21,
+          "edges": 0,
+          "implementation_cost": 1.00000333,
+          "matches_independent_numeric_oracle": true,
+          "nodes": 3,
+          "objective": "unit_count",
+          "oracle_cost": 1.00000333,
+          "oracle_feasible_assignments": 8,
+          "selected": [
+            "unit_00"
+          ],
+          "status": "CERTIFIED_OPTIMAL"
+        },
+        {
+          "case": 21,
+          "edges": 0,
+          "implementation_cost": 10.00000333,
+          "matches_independent_numeric_oracle": true,
+          "nodes": 3,
+          "objective": "source_tokens",
+          "oracle_cost": 10.00000333,
+          "oracle_feasible_assignments": 8,
+          "selected": [
+            "unit_00"
+          ],
+          "status": "CERTIFIED_OPTIMAL"
+        },
+        {
+          "case": 21,
+          "edges": 0,
+          "implementation_cost": 41.00000333,
+          "matches_independent_numeric_oracle": true,
+          "nodes": 3,
+          "objective": "source_bytes",
+          "oracle_cost": 41.00000333,
+          "oracle_feasible_assignments": 8,
+          "selected": [
+            "unit_00"
+          ],
+          "status": "CERTIFIED_OPTIMAL"
+        },
+        {
+          "case": 21,
+          "edges": 0,
+          "implementation_cost": 1.00000333,
+          "matches_independent_numeric_oracle": true,
+          "nodes": 3,
+          "objective": "risk_weighted",
+          "oracle_cost": 1.00000333,
+          "oracle_feasible_assignments": 8,
+          "selected": [
+            "unit_00"
+          ],
+          "status": "CERTIFIED_OPTIMAL"
+        },
+        {
+          "case": 21,
+          "edges": 0,
+          "implementation_cost": 1.00000333,
+          "matches_independent_numeric_oracle": true,
+          "nodes": 3,
+          "objective": "criticality_weighted",
+          "oracle_cost": 1.00000333,
+          "oracle_feasible_assignments": 8,
+          "selected": [
+            "unit_00"
+          ],
+          "status": "CERTIFIED_OPTIMAL"
+        },
+        {
+          "case": 22,
+          "edges": 1,
+          "implementation_cost": 1.0000025,
+          "matches_independent_numeric_oracle": true,
+          "nodes": 4,
+          "objective": "unit_count",
+          "oracle_cost": 1.0000025,
+          "oracle_feasible_assignments": 180,
+          "selected": [
+            "unit_00"
+          ],
+          "status": "CERTIFIED_OPTIMAL"
+        },
+        {
+          "case": 22,
+          "edges": 1,
+          "implementation_cost": 10.0000025,
+          "matches_independent_numeric_oracle": true,
+          "nodes": 4,
+          "objective": "source_tokens",
+          "oracle_cost": 10.0000025,
+          "oracle_feasible_assignments": 180,
+          "selected": [
+            "unit_00"
+          ],
+          "status": "CERTIFIED_OPTIMAL"
+        },
+        {
+          "case": 22,
+          "edges": 1,
+          "implementation_cost": 41.0000025,
+          "matches_independent_numeric_oracle": true,
+          "nodes": 4,
+          "objective": "source_bytes",
+          "oracle_cost": 41.0000025,
+          "oracle_feasible_assignments": 180,
+          "selected": [
+            "unit_00"
+          ],
+          "status": "CERTIFIED_OPTIMAL"
+        },
+        {
+          "case": 22,
+          "edges": 1,
+          "implementation_cost": 1.0000025,
+          "matches_independent_numeric_oracle": true,
+          "nodes": 4,
+          "objective": "risk_weighted",
+          "oracle_cost": 1.0000025,
+          "oracle_feasible_assignments": 180,
+          "selected": [
+            "unit_00"
+          ],
+          "status": "CERTIFIED_OPTIMAL"
+        },
+        {
+          "case": 22,
+          "edges": 1,
+          "implementation_cost": 1.0000025,
+          "matches_independent_numeric_oracle": true,
+          "nodes": 4,
+          "objective": "criticality_weighted",
+          "oracle_cost": 1.0000025,
+          "oracle_feasible_assignments": 180,
+          "selected": [
+            "unit_00"
+          ],
+          "status": "CERTIFIED_OPTIMAL"
+        },
+        {
+          "case": 23,
+          "edges": 6,
+          "implementation_cost": 1.425002,
+          "matches_independent_numeric_oracle": true,
+          "nodes": 5,
+          "objective": "unit_count",
+          "oracle_cost": 1.425002,
+          "oracle_feasible_assignments": 380,
+          "selected": [
+            "unit_00"
+          ],
+          "status": "CERTIFIED_OPTIMAL"
+        },
+        {
+          "case": 23,
+          "edges": 6,
+          "implementation_cost": 16.500002000000002,
+          "matches_independent_numeric_oracle": true,
+          "nodes": 5,
+          "objective": "source_tokens",
+          "oracle_cost": 16.500002000000002,
+          "oracle_feasible_assignments": 380,
+          "selected": [
+            "unit_00"
+          ],
+          "status": "CERTIFIED_OPTIMAL"
+        },
+        {
+          "case": 23,
+          "edges": 6,
+          "implementation_cost": 63.500002,
+          "matches_independent_numeric_oracle": true,
+          "nodes": 5,
+          "objective": "source_bytes",
+          "oracle_cost": 63.500002,
+          "oracle_feasible_assignments": 380,
+          "selected": [
+            "unit_00"
+          ],
+          "status": "CERTIFIED_OPTIMAL"
+        },
+        {
+          "case": 23,
+          "edges": 6,
+          "implementation_cost": 1.290002,
+          "matches_independent_numeric_oracle": true,
+          "nodes": 5,
+          "objective": "risk_weighted",
+          "oracle_cost": 1.290002,
+          "oracle_feasible_assignments": 380,
+          "selected": [
+            "unit_00"
+          ],
+          "status": "CERTIFIED_OPTIMAL"
+        },
+        {
+          "case": 23,
+          "edges": 6,
+          "implementation_cost": 3.9250019999999997,
+          "matches_independent_numeric_oracle": true,
+          "nodes": 5,
+          "objective": "criticality_weighted",
+          "oracle_cost": 3.9250019999999997,
+          "oracle_feasible_assignments": 380,
+          "selected": [
+            "unit_00"
+          ],
+          "status": "CERTIFIED_OPTIMAL"
+        }
+      ],
+      "scope": "Finite numerical formulation only. Oracle does not call submitted compatibility/cost/enumeration helpers. No semantic program claim."
+    },
+    "large_solver_certificate": {
+      "backend": "coupled_multimode_highs_milp",
+      "cost": 10.00000077,
+      "exhaustive_count": null,
+      "lines": [
+        "region_optimizer.py:668-697"
+      ],
+      "lower_bound": 10.00000077,
+      "status": "FEASIBLE",
+      "units": 13
+    },
+    "live_coupling_and_oracle_separation": {
+      "adaptive_task_oracle_expressions": [
+        "pre_delivery_task_contract if use_sem_ver else None"
+      ],
+      "heldout_call_sites_in_live_function": [
+        523
+      ],
+      "limit": "Static code-flow evidence; no GPU or model execution. Does not prove all externally supplied callbacks leak-free.",
+      "live_path_calls_adaptive": 1,
+      "positive": "Pre-delivery and held-out callback are separated in the live orchestration."
+    },
+    "mandatory_seed_redirection": {
+      "certificate_mandatory_seeds": [
+        "source_orders",
+        "target_ledger"
+      ],
+      "disjunctive_clauses": [
+        [
+          "source_orders"
+        ],
+        [
+          "target_ledger"
+        ]
+      ],
+      "lines": [
+        "region_optimizer.py:238-271",
+        "region_optimizer.py:718-740"
+      ],
+      "omitted_mandatory_seeds": [
+        "source_orders",
+        "target_ledger"
+      ],
+      "requested_mandatory_seeds": [
+        "source_orders",
+        "target_ledger"
+      ],
+      "selected": []
+    },
+    "protected_vs_unknown": {
+      "lines": [
+        "region_optimizer.py:555-559",
+        "region_optimizer.py:628-653"
+      ],
+      "protected_conflict": {
+        "feasible": false,
+        "selected": [],
+        "status": "INFEASIBLE_PROTECTED_CONFLICT"
+      },
+      "simulated_solver_timeout": {
+        "protected_sinks": [],
+        "real_mock_status": 1,
+        "reason": "Solver did not establish a feasible result (status=1): Time limit reached",
+        "reported_status": "UNKNOWN_SOLVER"
+      }
+    },
+    "submitted_comparison_scope": {
+      "all_graphs_enumerated": false,
+      "canonical_fixture_count": 4,
+      "lines": [
+        "semantic_cut.py:199-316",
+        "region_optimizer.py:673-697",
+        "region_optimizer.py:755-832"
+      ],
+      "mode_assignment_enumeration_is_internal": true,
+      "rows": [
+        {
+          "coupled_exhaustive_verified": true,
+          "coupled_milp_region": [
+            "batch_target",
+            "dyn_proxy",
+            "fee"
+          ],
+          "coupled_milp_strategies": {
+            "batch_target": "preserve_interface",
+            "dyn_proxy": "preserve_interface",
+            "fee": "compatible_adapter"
+          },
+          "exhaustive_feasible_count": 1,
+          "instance": "1_Partitioned_Dynamic_And_Protected_Callers",
+          "lfp_feasible": false,
+          "static_mincut_misses_dynamic_caller": true,
+          "static_mincut_region": [
+            "batch_target",
+            "fee"
+          ]
+        },
+        {
+          "coupled_exhaustive_verified": false,
+          "coupled_milp_region": [],
+          "exhaustive_feasible_count": null,
+          "instance": "2_Disjunctive_SQL_CoMutation_Redirection",
+          "static_mincut_region": [
+            "orders_clean",
+            "tax_ledger"
+          ],
+          "static_mincut_unsoundly_mutates_shared_producer": true
+        },
+        {
+          "coupled_milp_feasible": false,
+          "coupled_milp_region": [],
+          "coupled_milp_status": "INFEASIBLE_PROTECTED_CONFLICT",
+          "infeasibility_reason": "Solver reported model infeasible (status=2): The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is At lower/fixed bound)",
+          "instance": "3_Infeasible_Protected_Sink_Abstention"
+        },
+        {
+          "coupled_exhaustive_verified": true,
+          "coupled_milp_region": [
+            "join_view",
+            "u1"
+          ],
+          "coupled_milp_strategies": {
+            "join_view": "preserve_interface",
+            "u1": "compatible_adapter"
+          },
+          "instance": "4_Candidate_Refuted_Single_Edge_Partitioned_Unlock",
+          "sibling_remained_frozen": true
+        }
+      ]
+    }
+  },
+  "packages": {
+    "numpy": "2.2.6",
+    "scipy": "1.14.1"
+  },
+  "python": "3.12.16 (main, Oct 26 2026, 14:08:45) [Clang 23.1.3 ]",
+  "source_hashes": {
+    "scopelock/__init__.py": "cf2228ce75c3a63d6f7fba495b350bd8c95ca0acb2bb57d2874faa6e6fd946fd",
+    "scopelock/adaptive_closure.py": "5cb1b940c68eebb49efdbb2e86c54d6f8676b290f344943834a54024da9ba7a9",
+    "scopelock/certificates.py": "ba860e196bd45a31cce2ceb877d9c16bf7c86f3c7369de143a8c5f3849daaf6f",
+    "scopelock/closure.py": "adaf85756c230a2acc862e2911dd2069ed464eaeeed64eb09bdc2b2636eb603c",
+    "scopelock/constrained_decoder.py": "fa1dd9df894f96c9536cb3d5f44873537299e7854db0143db844ce725647b0b9",
+    "scopelock/dataset_provenance.py": "917aeff3dfb999203c4dfc9b4fed92a2e8506033a44fe756f4a00b963c6d2e56",
+    "scopelock/dev_decode.py": "241902f83e4ce1fdfdd24fb39419bfcb1aad10328602ac7d3e922047a73d5b77",
+    "scopelock/development_protocol.py": "990cd488a1595ceddc111ff1e86f630b8972ecf79417f500b9171f1be220d61b",
+    "scopelock/development_run.py": "b8e0ff04bb348606e1b4a1d2b63b764d2d1efc95ced6bc72055ab2c8f42f183c",
+    "scopelock/gpu_baselines_and_runner.py": "411675c0e3bd848a422f7ba7c63a9fb97be3fd2ec69260e49ea478547d49530a",
+    "scopelock/pcc_microkernel.py": "e8df4c076a5a0ac430a455619768d7d373b4bf20f53983a7c5ea98046f487bc0",
+    "scopelock/pdg.py": "5843d7104567f8ed1795d3e26e50a338bed00f8f9d69d03bb5271e07b79226f2",
+    "scopelock/public_datasets.py": "42be14ef18c9ad06b7e09f174f2eb8a078c339c1e32d2dfcedaa857cbca8dc67",
+    "scopelock/region_optimizer.py": "445a05f64bf0a0ec0988e2dd6ad4aa71ff5d2c43b115cdecd220eb020693ecb6",
+    "scopelock/rvc_prover.py": "4a6a2d379488c45e3809ba91eda8b7ed8e4b1413e24362a8f6d2a9041b4782f8",
+    "scopelock/sandbox_runner.py": "f074e2d064cec2a292714f0b5ee1733222816a333005ad0e8f12ae6c18fcfebf",
+    "scopelock/semantic_contracts.py": "ef5372c5e503173d5213de84e6f47ada863acbe6438dddadd287502fd248791a",
+    "scopelock/semantic_cut.py": "38f45686af19793027c2b1265ae3dca894a66889d9d21f63736c70933104ea5c",
+    "scopelock/stats_analysis.py": "b46c7e2c991ddeccd3772b4c53f0251077ae50e69351443297580159627ee344",
+    "scopelock/trusted_vc.py": "c417f0289326ebc96e5f2c1aa3bf4568ec20812d2bf117a13aaa1959127f2017",
+    "scopelock/worker_isolation.py": "d792aa616f70f94bc0307219d8101befbc4839d3589b67e89f9a4b873185c27b",
+    "tests/test_scopelock_v2.py": "b3df7534fbe73df99c4da4212e0e43eabd32c47a4c41c910f4e31428e6f3cbda"
+  },
+  "source_unchanged": true
+}

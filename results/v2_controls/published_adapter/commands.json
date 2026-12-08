@@ -1,0 +1,129 @@
+[
+  {
+    "cwd": "/workspace/scratch/b6db32a68457/experiment-work/published-baseline-fixture-03/inputs/adapter__fixture-1",
+    "command": [
+      "/workspace/scratch/b6db32a68457/experiment-work/published-baselines-reviewed/venv/bin/python",
+      "/workspace/scratch/b6db32a68457/scopelock-v2/scripts/run_published_baseline.py",
+      "--work-dir",
+      "/workspace/scratch/b6db32a68457/experiment-work/published-baselines-reviewed",
+      "--task-file",
+      "/workspace/scratch/b6db32a68457/experiment-work/published-baseline-fixture-03/inputs/adapter__fixture-1/task.json",
+      "--model-config",
+      "/workspace/scratch/b6db32a68457/experiment-work/published-baseline-fixture-03/model.json",
+      "--endpoint",
+      "http://127.0.0.1:43903/v1",
+      "--fixture",
+      "--worker=prepare",
+      "--checkout",
+      "/workspace/scratch/b6db32a68457/experiment-work/published-baseline-fixture-03-fixture/adapter-fixture-repo"
+    ]
+  },
+  {
+    "cwd": "/workspace/scratch/b6db32a68457/experiment-work/published-baseline-fixture-03/repograph_local/adapter__fixture-1",
+    "command": [
+      "/workspace/scratch/b6db32a68457/experiment-work/published-baselines-reviewed/venv/bin/python",
+      "/workspace/scratch/b6db32a68457/scopelock-v2/scripts/run_published_baseline.py",
+      "--work-dir",
+      "/workspace/scratch/b6db32a68457/experiment-work/published-baselines-reviewed",
+      "--task-file",
+      "/workspace/scratch/b6db32a68457/experiment-work/published-baseline-fixture-03/inputs/adapter__fixture-1/task.json",
+      "--model-config",
+      "/workspace/scratch/b6db32a68457/experiment-work/published-baseline-fixture-03/model.json",
+      "--endpoint",
+      "http://127.0.0.1:43903/v1",
+      "--fixture",
+      "--worker=localize",
+      "--arm=repograph_local"
+    ]
+  },
+  {
+    "cwd": "/workspace/scratch/b6db32a68457/experiment-work/published-baseline-fixture-03/repograph_local/adapter__fixture-1",
+    "command": [
+      "/workspace/scratch/b6db32a68457/experiment-work/published-baselines-reviewed/venv/bin/python",
+      "/workspace/scratch/b6db32a68457/scopelock-v2/scripts/run_published_baseline.py",
+      "--work-dir",
+      "/workspace/scratch/b6db32a68457/experiment-work/published-baselines-reviewed",
+      "--task-file",
+      "/workspace/scratch/b6db32a68457/experiment-work/published-baseline-fixture-03/inputs/adapter__fixture-1/task.json",
+      "--model-config",
+      "/workspace/scratch/b6db32a68457/experiment-work/published-baseline-fixture-03/model.json",
+      "--endpoint",
+      "http://127.0.0.1:43903/v1",
+      "--fixture",
+      "--worker=repair",
+      "--arm=repograph_local"
+    ]
+  },
+  {
+    "cwd": "/workspace/scratch/b6db32a68457/experiment-work/published-baseline-fixture-03/repograph_local/adapter__fixture-1",
+    "command": [
+      "/workspace/scratch/b6db32a68457/experiment-work/published-baselines-reviewed/venv/bin/python",
+      "/workspace/scratch/b6db32a68457/scopelock-v2/scripts/run_published_baseline.py",
+      "--work-dir",
+      "/workspace/scratch/b6db32a68457/experiment-work/published-baselines-reviewed",
+      "--task-file",
+      "/workspace/scratch/b6db32a68457/experiment-work/published-baseline-fixture-03/inputs/adapter__fixture-1/task.json",
+      "--model-config",
+      "/workspace/scratch/b6db32a68457/experiment-work/published-baseline-fixture-03/model.json",
+      "--endpoint",
+      "http://127.0.0.1:43903/v1",
+      "--fixture",
+      "--worker=rerank",
+      "--arm=repograph_local"
+    ]
+  },
+  {
+    "cwd": "/workspace/scratch/b6db32a68457/experiment-work/published-baseline-fixture-03/agentless_host_local/adapter__fixture-1",
+    "command": [
+      "/workspace/scratch/b6db32a68457/experiment-work/published-baselines-reviewed/venv/bin/python",
+      "/workspace/scratch/b6db32a68457/scopelock-v2/scripts/run_published_baseline.py",
+      "--work-dir",
+      "/workspace/scratch/b6db32a68457/experiment-work/published-baselines-reviewed",
+      "--task-file",
+      "/workspace/scratch/b6db32a68457/experiment-work/published-baseline-fixture-03/inputs/adapter__fixture-1/task.json",
+      "--model-config",
+      "/workspace/scratch/b6db32a68457/experiment-work/published-baseline-fixture-03/model.json",
+      "--endpoint",
+      "http://127.0.0.1:43903/v1",
+      "--fixture",
+      "--worker=localize",
+      "--arm=agentless_host_local"
+    ]
+  },
+  {
+    "cwd": "/workspace/scratch/b6db32a68457/experiment-work/published-baseline-fixture-03/agentless_host_local/adapter__fixture-1",
+    "command": [
+      "/workspace/scratch/b6db32a68457/experiment-work/published-baselines-reviewed/venv/bin/python",
+      "/workspace/scratch/b6db32a68457/scopelock-v2/scripts/run_published_baseline.py",
+      "--work-dir",
+      "/workspace/scratch/b6db32a68457/experiment-work/published-baselines-reviewed",
+      "--task-file",
+      "/workspace/scratch/b6db32a68457/experiment-work/published-baseline-fixture-03/inputs/adapter__fixture-1/task.json",
+      "--model-config",
+      "/workspace/scratch/b6db32a68457/experiment-work/published-baseline-fixture-03/model.json",
+      "--endpoint",
+      "http://127.0.0.1:43903/v1",
+      "--fixture",
+      "--worker=repair",
+      "--arm=agentless_host_local"
+    ]
+  },
+  {
+    "cwd": "/workspace/scratch/b6db32a68457/experiment-work/published-baseline-fixture-03/agentless_host_local/adapter__fixture-1",
+    "command": [
+      "/workspace/scratch/b6db32a68457/experiment-work/published-baselines-reviewed/venv/bin/python",
+      "/workspace/scratch/b6db32a68457/scopelock-v2/scripts/run_published_baseline.py",
+      "--work-dir",
+      "/workspace/scratch/b6db32a68457/experiment-work/published-baselines-reviewed",
+      "--task-file",
+      "/workspace/scratch/b6db32a68457/experiment-work/published-baseline-fixture-03/inputs/adapter__fixture-1/task.json",
+      "--model-config",
+      "/workspace/scratch/b6db32a68457/experiment-work/published-baseline-fixture-03/model.json",
+      "--endpoint",
+      "http://127.0.0.1:43903/v1",
+      "--fixture",
+      "--worker=rerank",
+      "--arm=agentless_host_local"
+    ]
+  }
+]

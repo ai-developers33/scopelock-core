@@ -1,0 +1,120 @@
+{
+  "kind": "public_development_oracle_calibration",
+  "gpu_generations": 0,
+  "isolation": "Linux bubblewrap with read-only system runtime and seccomp",
+  "worker_python": "Python 3.13.5",
+  "scope": "Six purposively selected dependency-free development tasks. No model or final-evaluation scoring.",
+  "tasks": 6,
+  "unchanged_passed": 0,
+  "reference_passed": 6,
+  "records": [
+    {
+      "dataset": "nuprl/CanItEdit",
+      "revision": "3c07f38b1f9385f3214fcea94d4664c79df0d36a",
+      "upstream_id": "2",
+      "split": "dev",
+      "group_id": "python:f7b5500a41827c71933b171efc00842d3ca4df1e18fe971fd3cb26cb2be5146f",
+      "oracle_sha256": "cb5f463c01f77c707e8e85f5c120b2d8ac9a555684b7e19eb976455dab5f7c79",
+      "unchanged": {
+        "passed": false,
+        "message": "AttributeError: 'Probability' object has no attribute 'covariance'",
+        "program_sha256": "1f7c468999cf287e774aa1009cafc4634d9b1017c43de442c5ae1fd03e95be38"
+      },
+      "upstream_reference": {
+        "passed": true,
+        "message": "PASS",
+        "program_sha256": "22c3e9d3d2a270fb36f9c3791c181e898f32c87781a5f42915b4c680d0c6176f"
+      }
+    },
+    {
+      "dataset": "nuprl/CanItEdit",
+      "revision": "3c07f38b1f9385f3214fcea94d4664c79df0d36a",
+      "upstream_id": "89",
+      "split": "dev",
+      "group_id": "python:bc1630c60f7c621d2aa79cb34a63889f7bbac6e2bf65fe0578023b1d80ac6fe0",
+      "oracle_sha256": "329dcebbece5b0c86e0fae22d1b625f45ec43f7bb9f253a33e876f36395ae58c",
+      "unchanged": {
+        "passed": false,
+        "message": "AssertionError: ",
+        "program_sha256": "924e2c2958e6935a99d3ec2417fb73fae3b14683fe44660c01b4e960e55b2c24"
+      },
+      "upstream_reference": {
+        "passed": true,
+        "message": "PASS",
+        "program_sha256": "a675390f3ad707aa555b656c27f848b426497d1ffc521c756be2d2b5694dbea9"
+      }
+    },
+    {
+      "dataset": "nuprl/CanItEdit",
+      "revision": "3c07f38b1f9385f3214fcea94d4664c79df0d36a",
+      "upstream_id": "91",
+      "split": "dev",
+      "group_id": "python:3f06a4c9589fb3ef9abc9ca4885f81c884ed0263fccc8546c597a3fbe90c8b46",
+      "oracle_sha256": "0acac799be356f82f0d563cf8c3c5c89efc54088199f48177190565fbd12193d",
+      "unchanged": {
+        "passed": false,
+        "message": "AssertionError: ",
+        "program_sha256": "86963847bcc74828f4af1631fcba63c9305221db15e156ca8bcaf2133aeeda07"
+      },
+      "upstream_reference": {
+        "passed": true,
+        "message": "PASS",
+        "program_sha256": "0070e7ce5f05cba7d0e9ece35d1e7750d908fbb510938cafd68b7c34c3b95b0e"
+      }
+    },
+    {
+      "dataset": "bigcode/humanevalpack",
+      "revision": "9a41762f73a8cb23bb5811b73d5aab164efcf378",
+      "upstream_id": "Python/101",
+      "split": "dev",
+      "group_id": "python:1220650c09c9c06ba1da54e5f37aaf66578d818b14c72bfcaa80a5373ccbbef2",
+      "oracle_sha256": "33ac23c07791e826134825bcfdc79d67f29e78dcba574d3222e4bbc70bb83703",
+      "unchanged": {
+        "passed": false,
+        "message": "AssertionError: ",
+        "program_sha256": "4403c711a8793af30f73dbe7c5d1a392778c7de7f0b3c48968d03cbe027e1ba9"
+      },
+      "upstream_reference": {
+        "passed": true,
+        "message": "PASS",
+        "program_sha256": "c745013df048eabe117440225a8c983ed95288fa60c4da4473a9229886dfc010"
+      }
+    },
+    {
+      "dataset": "bigcode/humanevalpack",
+      "revision": "9a41762f73a8cb23bb5811b73d5aab164efcf378",
+      "upstream_id": "Python/104",
+      "split": "dev",
+      "group_id": "python:e0b4f1be1bb330c28c0bb2b933fc0f95ea27dd53bfc2f03a2d105cb67a68328e",
+      "oracle_sha256": "fe41770b8179de3b737a0c4f523d6cc55df0584245b98b1f9d95d6c5eca9d0de",
+      "unchanged": {
+        "passed": false,
+        "message": "AssertionError: ",
+        "program_sha256": "bd02322a48d3c5d4c22805e4f6059ad11e84a8497924aa3fc58cca668967f197"
+      },
+      "upstream_reference": {
+        "passed": true,
+        "message": "PASS",
+        "program_sha256": "cffd604c8d98a9b073ef24266ab42a3c923652417d131a6b7fe4b86c2301e9a9"
+      }
+    },
+    {
+      "dataset": "bigcode/humanevalpack",
+      "revision": "9a41762f73a8cb23bb5811b73d5aab164efcf378",
+      "upstream_id": "Python/128",
+      "split": "dev",
+      "group_id": "python:5c563e91383083723497662ed143a61c85cd534aa806f08c4179bb758aed0d91",
+      "oracle_sha256": "63911621a3532789bda3bf57b45615af4564cc533125426054db9a3c8c3fa04e",
+      "unchanged": {
+        "passed": false,
+        "message": "AssertionError: ",
+        "program_sha256": "83eab1fcec7c004950657fdd5a91ca14c7cd66cd1d4368fe356122c3ff7d532a"
+      },
+      "upstream_reference": {
+        "passed": true,
+        "message": "PASS",
+        "program_sha256": "546301731104169c35d9e02a55f22a7dde4a642b0759187b99d1bd4c1f0197ee"
+      }
+    }
+  ]
+}

@@ -6,6 +6,12 @@ __pycache__/
 *.tex
 *.md
 !/README.md
+!/docs/*.md
 .venv/
+.venv-*/
+*.egg-info/
+/build/
+/dist/
+/data/downloads/
 /reproduction/
 /scopelock_live_7b_results/

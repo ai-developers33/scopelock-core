@@ -1,0 +1,74 @@
+{
+  "case_id": "payment_optional_fee",
+  "domain": "python",
+  "kind": "synthetic_engineering_case",
+  "instruction": "Extend price to accept an optional fee argument with default 5 and return amount + fee. Preserve the behavior of quote and receipt.",
+  "mandatory_seeds": [
+    "price"
+  ],
+  "explicit_interface_constraints": {
+    "price": "def price(amount, fee=5):"
+  },
+  "alternative_repair": {
+    "producer": "price",
+    "consumers": [
+      "quote"
+    ],
+    "compatible_choice_contracts": [
+      "quote_stable",
+      "price_extended"
+    ]
+  },
+  "contracts": [
+    {
+      "id": "price_extended",
+      "kind": "python_smt_property",
+      "role": "target",
+      "unit": "price",
+      "inputs": {
+        "amount": {
+          "type": "int",
+          "min": 0,
+          "max": 1000000
+        },
+        "fee": {
+          "type": "int",
+          "min": 0,
+          "max": 10000
+        }
+      },
+      "postcondition": "result == amount + fee"
+    },
+    {
+      "id": "quote_stable",
+      "kind": "python_smt_equivalence",
+      "role": "preservation",
+      "unit": "quote",
+      "inputs": {
+        "amount": {
+          "type": "int",
+          "min": 0,
+          "max": 1000000
+        }
+      }
+    },
+    {
+      "id": "receipt_stable",
+      "kind": "python_smt_equivalence",
+      "role": "preservation",
+      "unit": "receipt",
+      "inputs": {
+        "amount": {
+          "type": "int",
+          "min": 0,
+          "max": 1000000
+        }
+      }
+    }
+  ],
+  "assumptions": [
+    "Public synthetic integer-only service example; no PayPal or other proprietary code.",
+    "The candidate reference is used only for mechanism controls, never included in model input.",
+    "Permission alternatives require separate contract verification before certification."
+  ]
+}

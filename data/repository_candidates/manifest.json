@@ -1,0 +1,55 @@
+{
+  "audit_references": [
+    "https://openai.com/index/why-we-no-longer-evaluate-swe-bench-verified/",
+    "https://openai.com/index/separating-signal-from-noise-coding-evaluations/",
+    "https://www.swebench.com/SWE-bench/reference/harness/"
+  ],
+  "dataset": "princeton-nlp/SWE-bench_Verified",
+  "download_sha256": "a45b1fe4e2f0c8390b2b2938ac83e92ed5979000856808f3679c07812e9e6dcd",
+  "download_url": "https://huggingface.co/datasets/princeton-nlp/SWE-bench_Verified/resolve/c104f840cc67f8b6eec6f759ebc8b2693d585d4a/data/test-00000-of-00001.parquet",
+  "eligible_projects": {
+    "astropy/astropy": 18,
+    "django/django": 177,
+    "matplotlib/matplotlib": 24,
+    "pallets/flask": 1,
+    "psf/requests": 6,
+    "pydata/xarray": 14,
+    "pylint-dev/pylint": 4,
+    "pytest-dev/pytest": 13,
+    "scikit-learn/scikit-learn": 27,
+    "sphinx-doc/sphinx": 27,
+    "sympy/sympy": 51
+  },
+  "instances": 500,
+  "limitations": [
+    "Structural selection only; context/token budgets have not been verified.",
+    "No Docker project test environments were executed.",
+    "Public historical issues may be present in model training data.",
+    "Known benchmark test-design issues require task-level review; no clean-generalization claim."
+  ],
+  "live_model_runs": 0,
+  "project_test_runs": 0,
+  "projects": {
+    "astropy/astropy": 22,
+    "django/django": 231,
+    "matplotlib/matplotlib": 34,
+    "mwaskom/seaborn": 2,
+    "pallets/flask": 1,
+    "psf/requests": 8,
+    "pydata/xarray": 22,
+    "pylint-dev/pylint": 10,
+    "pytest-dev/pytest": 19,
+    "scikit-learn/scikit-learn": 32,
+    "sphinx-doc/sphinx": 44,
+    "sympy/sympy": 75
+  },
+  "revision": "c104f840cc67f8b6eec6f759ebc8b2693d585d4a",
+  "selection_reasons": {
+    "module_or_import_change": 41,
+    "multiple_files": 71,
+    "single_python_file_existing_units": 362,
+    "source_or_parser_error": 14,
+    "top_level_unit_addition_or_removal": 12
+  },
+  "structurally_eligible_instances": 362
+}

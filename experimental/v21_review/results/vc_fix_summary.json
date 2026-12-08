@@ -1,0 +1,147 @@
+{
+  "accepted_proof_scope": "Producer return sort/value or ZeroDivisionError-class equivalence for all exact-int supplied arguments at the recorded direct-call shapes, with literal int/bool defaults. Actual boundary argument expressions are closed supported Int expressions with unchanged normal forms. Assumes correct translation/normalization and, for z3_smt_unsat, Z3; mathematical unbounded integers, ordinary builtins, closed-world pure execution, no reflection, dynamic dispatch, mutable state, external calls or nondeterminism. Exception messages, object identity, resource/time observations and unrestricted consumer/contextual equivalence are outside this result.",
+  "commands": [
+    ".venv/bin/python probes/vc_audit.py",
+    ".venv/bin/python probes/vc_audit.py --source revised --out results/vc_audit_revised.json",
+    "PYTHONPATH=revised .venv/bin/python -m unittest discover -s fixed_tests -p test_vc_fixes.py -v"
+  ],
+  "focused_test_log": "results/vc_fixed_tests.log",
+  "focused_tests": "fixed_tests/test_vc_fixes.py",
+  "focused_tests_passed": 19,
+  "original_audit_source_unchanged": true,
+  "original_false_proved_case_ids": [
+    "lexical_local_read_before_assignment",
+    "lexical_builtin_shadow",
+    "forward_default_name",
+    "annotation_evaluation_typeerror",
+    "boolean_actual_argument_sort"
+  ],
+  "original_receipt": "results/vc_audit.json",
+  "original_source_coordinates": {
+    "annotation_evaluation_typeerror": [
+      [
+        "trusted_vc.py",
+        98,
+        132
+      ],
+      [
+        "trusted_vc.py",
+        206,
+        216
+      ]
+    ],
+    "boolean_actual_argument_sort": [
+      [
+        "trusted_vc.py",
+        1076,
+        1084
+      ],
+      [
+        "trusted_vc.py",
+        1138,
+        1146
+      ]
+    ],
+    "forward_default_name": [
+      [
+        "trusted_vc.py",
+        206,
+        216
+      ],
+      [
+        "trusted_vc.py",
+        493,
+        510
+      ]
+    ],
+    "lexical_builtin_shadow": [
+      [
+        "trusted_vc.py",
+        764,
+        808
+      ]
+    ],
+    "lexical_local_read_before_assignment": [
+      [
+        "trusted_vc.py",
+        659,
+        664
+      ],
+      [
+        "trusted_vc.py",
+        519,
+        546
+      ]
+    ]
+  },
+  "original_summary": {
+    "cases": 13,
+    "equivalence_controls": 5,
+    "false_proved_cases_by_backend": {
+      "force_symbolic": 5,
+      "force_z3": 5
+    },
+    "rejection_controls": 3,
+    "soundness_counterexamples": 5
+  },
+  "remaining_limits": [
+    "No general runtime type inference or independently supplied input-domain-contract API; consumer variables even annotated int produce UNKNOWN.",
+    "Boolean supplied boundary arguments, nonliteral defaults, evaluated complex annotations, nested consumer scopes, unsupported module initialization and unresolved references produce UNKNOWN.",
+    "Local-unbound cases conservatively UNKNOWN in formal backends; no full UnboundLocalError symbolic semantics.",
+    "Return value/type or ZeroDivisionError class only; exception messages, object identity, resource/time effects and unrestricted contextual/consumer equivalence are excluded.",
+    "Translator and normalizer correctness are trusted; Z3 fresh rerun is not independent translation validation or a proof-trace check.",
+    "Only finite reviewer-authored regressions are demonstrated. Broader semantic soundness, whole-program noninterference and benchmark success are not established by this audit.",
+    "Semantic cut UNKNOWN_SOLVER remains unknown and infeasible flag false; solver timeout is not evidence of protected conflict."
+  ],
+  "reproducer": "probes/vc_audit.py",
+  "review_scope": "Independent V2.1 VC regression audit and conservative targeted corrections; not a universal soundness proof.",
+  "revised_receipt": "results/vc_audit_revised.json",
+  "revised_source_coordinates": {
+    "rvc_prover.py": {
+      "if trusted_res.proof_engine in": 103,
+      "proved_scope:": 36
+    },
+    "semantic_cut.py": {
+      "def is_feasible": 44,
+      "status=ev.certification_status": 104
+    },
+    "trusted_vc.py": {
+      "argument_domain_not_established": 1086,
+      "def _established_boundary_arguments": 973,
+      "def _get_cached_parsed_module": 949,
+      "def _is_safe_type_annotation": 100,
+      "def _lexical_local_names": 124,
+      "def _literal_default": 112,
+      "definition_supported =": 196,
+      "proved_scope=(": 1304
+    }
+  },
+  "revised_summary": {
+    "cases": 13,
+    "equivalence_controls": 5,
+    "false_proved_cases_by_backend": {
+      "force_symbolic": 0,
+      "force_z3": 0
+    },
+    "rejection_controls": 3,
+    "soundness_counterexamples": 5
+  },
+  "source_sha256": {
+    "revised": {
+      "rvc_prover.py": "4a6a2d379488c45e3809ba91eda8b7ed8e4b1413e24362a8f6d2a9041b4782f8",
+      "semantic_cut.py": "38f45686af19793027c2b1265ae3dca894a66889d9d21f63736c70933104ea5c",
+      "trusted_vc.py": "c417f0289326ebc96e5f2c1aa3bf4568ec20812d2bf117a13aaa1959127f2017"
+    },
+    "source": {
+      "rvc_prover.py": "092bb97cace94ced8fef7afb3b53018a8cf7f7a83f31639b2c4fcdeafd9cb33a",
+      "semantic_cut.py": "e405b4db8fc4aff516e36438d8ac9174bdb7f32093117c1cd07dd9f6d12cbe66",
+      "trusted_vc.py": "f7b9e8a7bc05c174b18a853d441915d82d50532b4e12b5420eaaf815316296f1"
+    }
+  },
+  "supported_core": [
+    "Pure loop-free Int/Bool expressions; local assignment and Boolean if/return; homogeneous return sorts.",
+    "Integer +,-,*,//,% with ZeroDivisionError-class observation; Boolean connectives/comparisons; finite inlining of supported direct calls (depth cap 6).",
+    "All supplied boundary argument expressions must establish exact Int sorts and unchanged normal forms in both artifacts; literal int/bool defaults retain their own sorts.",
+    "Static function-binding checks, precomputed lexical locals, conservative module-definition whitelist."
+  ]
+}

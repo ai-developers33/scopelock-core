@@ -1,0 +1,150 @@
+{
+  "datasets": {
+    "canitedit": {
+      "evaluation": "Original supplied Python tests; ScopeLock unchanged-unit proxy must be reported separately",
+      "homepage": "https://github.com/nuprl/CanItEdit",
+      "license": "Pinned HF card: MIT; upstream source: BSD-3-Clause plus no-model-training restriction",
+      "split": "105 programs, descriptive and lazy views share one group; descriptive-only main candidate view",
+      "usage": "evaluation only; retain upstream notices"
+    },
+    "codeeditorbench": {
+      "evaluation": "Official Docker/HUSTOJ harness, not a generic Python stdout substitute",
+      "homepage": "https://github.com/CodeEditorBench/CodeEditorBench",
+      "implementation_revision": "ec002fb7d59fb2ed5b623eaa3e8e681224efb28e",
+      "license": "Apache-2.0 repository/data card; HUSTOJ-derived evaluation component GPL-2.0; underlying sourced problem rights remain applicable",
+      "split": "Prepared Python subset of Plus debug/switch/polishment; deterministic source-program grouping; derived adapter is not official full-dataset score"
+    },
+    "public_terraform_derived": {
+      "evaluation": "Two editing cases derived from upstream built-in terraform_data fixtures; terraform validate only plus declared input checks; never apply",
+      "homepage": "https://github.com/hashicorp/terraform",
+      "license": "MPL-2.0 at pinned v1.5.7 source; retain LICENSE and modified-source notices",
+      "split": "Both development; two fixtures do not constitute an industrial or held-out benchmark"
+    },
+    "spider_derived": {
+      "database_archive": {
+        "access_status": "Metadata read succeeded. Connector download rejected above 256 MiB limit; ordinary public URL returned Drive virus-scan warning rather than archive. Database bytes not retrieved.",
+        "bytes": 1269456098,
+        "file_id": "1mkCx2GOFIqNesD4y8TDAO1yX1QZORP5w",
+        "md5": "8d7cd01cc5c88f789c4f4e5988a8a2b7",
+        "name": "testsuitedatabases.zip",
+        "sha256": null
+      },
+      "databases": "https://drive.google.com/file/d/1mkCx2GOFIqNesD4y8TDAO1yX1QZORP5w/view?usp=sharing",
+      "evaluation": "Derived literal-threshold editing tasks; read-only SQLite differential controls required; not an official Spider text-to-SQL score",
+      "evaluator_revision": "e97acc546ecbee8fa27fa8dbf025ef61493a876c",
+      "homepage": "https://yale-lily.github.io/spider",
+      "license": "HF dataset CC-BY-SA-4.0; evaluator source Apache-2.0",
+      "split": "Original training databases -> development, validation databases -> test; no cross-database split leakage"
+    },
+    "swe_lite": {
+      "evaluation": "Official SWE-bench Docker harness; preserve FAIL_TO_PASS and PASS_TO_PASS metadata in evaluator-only fields",
+      "homepage": "https://www.swebench.com/lite.html",
+      "license": "SWE-bench framework MIT; benchmark card does not assign a blanket license to underlying repository files",
+      "split": "Official 23 development, 300 test instances; no substitution of SWE-bench Verified"
+    }
+  },
+  "main_campaign_ready": false,
+  "review_date": "2026-12-07",
+  "schema_version": 1,
+  "scope": "Source and preparation audit, not a frozen V2 experimental cohort",
+  "sources": {
+    "canitedit": {
+      "path": "data/test-00000-of-00001.parquet",
+      "repository": "nuprl/CanItEdit",
+      "revision": "3c07f38b1f9385f3214fcea94d4664c79df0d36a",
+      "sha256": "9f78b1a2378b96b24d158a6fe83d69aa18e43a360ae3b7d0891c02f660cc6222",
+      "url": "https://huggingface.co/datasets/nuprl/CanItEdit/resolve/3c07f38b1f9385f3214fcea94d4664c79df0d36a/data/test-00000-of-00001.parquet"
+    },
+    "code_debug_plus": {
+      "bytes": 154418708,
+      "path": "code_debug_plus.jsonl",
+      "repository": "m-a-p/CodeEditorBench",
+      "revision": "9bd3f75915e7583feae1d0e98c09176c20a6bd1d",
+      "sha256": "613dc889b6cceba71fe362063c142487a7ba05ec736c6c8f9dcd8cb01373f751",
+      "url": "https://huggingface.co/datasets/m-a-p/CodeEditorBench/resolve/9bd3f75915e7583feae1d0e98c09176c20a6bd1d/code_debug_plus.jsonl"
+    },
+    "code_polishment_plus": {
+      "bytes": 325269510,
+      "path": "code_polishment_plus.jsonl",
+      "repository": "m-a-p/CodeEditorBench",
+      "revision": "9bd3f75915e7583feae1d0e98c09176c20a6bd1d",
+      "sha256": "40edcf4f0fffd8ead4718a41b22ed39a8bbdb6ac9ceee34427b1546ef3b8c634",
+      "url": "https://huggingface.co/datasets/m-a-p/CodeEditorBench/resolve/9bd3f75915e7583feae1d0e98c09176c20a6bd1d/code_polishment_plus.jsonl"
+    },
+    "code_switch_plus": {
+      "bytes": 477230715,
+      "path": "code_switch_plus.jsonl",
+      "repository": "m-a-p/CodeEditorBench",
+      "revision": "9bd3f75915e7583feae1d0e98c09176c20a6bd1d",
+      "sha256": "7f9441570e33ca73ca6798763e5f5d243715dc90897f9e18c90e299f36ccc139",
+      "url": "https://huggingface.co/datasets/m-a-p/CodeEditorBench/resolve/9bd3f75915e7583feae1d0e98c09176c20a6bd1d/code_switch_plus.jsonl"
+    },
+    "spider_train": {
+      "bytes": 831359,
+      "path": "spider/train-00000-of-00001.parquet",
+      "repository": "xlangai/spider",
+      "revision": "0c350918f3f29ec754f1181c65cdce76cd6c133c",
+      "sha256": "cb4b681558f6f8f428e516fb94c5a1cb19c5a0a0c153c0618c8cc4a28115d4cb",
+      "url": "https://huggingface.co/datasets/xlangai/spider/resolve/0c350918f3f29ec754f1181c65cdce76cd6c133c/spider/train-00000-of-00001.parquet"
+    },
+    "spider_validation": {
+      "bytes": 125887,
+      "path": "spider/validation-00000-of-00001.parquet",
+      "repository": "xlangai/spider",
+      "revision": "0c350918f3f29ec754f1181c65cdce76cd6c133c",
+      "sha256": "c3e2a46303899a2d4afe3f6a3a62e59f8d589f241b3cbfb52356479b1f054888",
+      "url": "https://huggingface.co/datasets/xlangai/spider/resolve/0c350918f3f29ec754f1181c65cdce76cd6c133c/spider/validation-00000-of-00001.parquet"
+    },
+    "swe_lite_dev": {
+      "bytes": 119551,
+      "path": "data/dev-00000-of-00001.parquet",
+      "repository": "princeton-nlp/SWE-bench_Lite",
+      "revision": "6ec7bb89b9342f664a54a6e0a6ea6501d3437cc2",
+      "sha256": "8312f321838051849d2fa7c6ca071244733a3e90bb517ff6ca8186f722199b5c",
+      "url": "https://huggingface.co/datasets/princeton-nlp/SWE-bench_Lite/resolve/6ec7bb89b9342f664a54a6e0a6ea6501d3437cc2/data/dev-00000-of-00001.parquet"
+    },
+    "swe_lite_test": {
+      "bytes": 1119540,
+      "path": "data/test-00000-of-00001.parquet",
+      "repository": "princeton-nlp/SWE-bench_Lite",
+      "revision": "6ec7bb89b9342f664a54a6e0a6ea6501d3437cc2",
+      "sha256": "7a21f37b8bc179c7db5beeb14e88ac538ba283455c776e6b2535bbfb6e3551b4",
+      "url": "https://huggingface.co/datasets/princeton-nlp/SWE-bench_Lite/resolve/6ec7bb89b9342f664a54a6e0a6ea6501d3437cc2/data/test-00000-of-00001.parquet"
+    },
+    "terraform_chain": {
+      "bytes": 299,
+      "path": "internal/command/e2etest/testdata/terraform-managed-data/main.tf",
+      "repository": "hashicorp/terraform",
+      "revision": "ee58ac1851c8a433005df9863ed47796a9f6b5e7",
+      "sha256": "1237ffe4737f76b4caeaa231c06bde00b93cdfa936cf76d070d10a0b9af198e9",
+      "url": "https://raw.githubusercontent.com/hashicorp/terraform/ee58ac1851c8a433005df9863ed47796a9f6b5e7/internal/command/e2etest/testdata/terraform-managed-data/main.tf"
+    },
+    "terraform_license": {
+      "bytes": 16013,
+      "path": "LICENSE",
+      "repository": "hashicorp/terraform",
+      "revision": "ee58ac1851c8a433005df9863ed47796a9f6b5e7",
+      "sha256": "528ed15c438eb94d291d402ebe5db15cc8e1bc17a240305ff778300fdc4a96a9",
+      "url": "https://raw.githubusercontent.com/hashicorp/terraform/ee58ac1851c8a433005df9863ed47796a9f6b5e7/LICENSE"
+    },
+    "terraform_null": {
+      "bytes": 240,
+      "path": "internal/cloud/testdata/plan-import-config-gen-exists/generated.tf",
+      "repository": "hashicorp/terraform",
+      "revision": "ee58ac1851c8a433005df9863ed47796a9f6b5e7",
+      "sha256": "2ebd68a801a6c52621acc761e2d9136c4f60481e1814fd3ad7f5caddb41316ba",
+      "url": "https://raw.githubusercontent.com/hashicorp/terraform/ee58ac1851c8a433005df9863ed47796a9f6b5e7/internal/cloud/testdata/plan-import-config-gen-exists/generated.tf"
+    }
+  },
+  "toolchains": {
+    "terraform_linux_amd64": {
+      "archive_sha256": "c0ed7bc32ee52ae255af9982c8c88a7a4c610485cf1d55feeb037eab75fa082c",
+      "binary_sha256": "d49d3a48321c0a7ff258d8d229fb11a64832eff06980b6a348627279759e5747",
+      "checksum_url": "https://releases.hashicorp.com/terraform/1.5.7/terraform_1.5.7_SHA256SUMS",
+      "execution": "fmt -check and validate -json inside bubblewrap/seccomp; never plan/apply",
+      "license": "MPL-2.0 at v1.5.7",
+      "url": "https://releases.hashicorp.com/terraform/1.5.7/terraform_1.5.7_linux_amd64.zip",
+      "version": "1.5.7"
+    }
+  }
+}

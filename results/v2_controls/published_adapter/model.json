@@ -1,0 +1,7 @@
+{
+  "id": "adapter-test/fixed-responses",
+  "revision": "0000000000000000000000000000000000000000",
+  "tokenizer_revision": "0000000000000000000000000000000000000000",
+  "quantization": "none; no model",
+  "dtype": "none; fixed-response transport test"
+}

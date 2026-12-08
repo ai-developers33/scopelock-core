@@ -1,0 +1,165 @@
+{
+  "approved_pilot_scope": {
+    "benchmark_test_execution_authorized": false,
+    "budgets": {
+      "compiler_timeout_seconds": 30,
+      "generation_timeout_seconds": 180,
+      "max_context_tokens": 8192,
+      "max_generations": 1,
+      "max_new_tokens": 1024,
+      "max_total_new_tokens": 1024
+    },
+    "candidate_code_execution_authorized": false,
+    "data_manifest_sha256": "d21dfd11f3c02d1ba57d7dfd5aa2cee0560116f10061a2351ef16b2a3de4388f",
+    "do_sample": false,
+    "functional_evaluation": "NOT_RUN_REQUIRES_SANDBOX",
+    "localization_boundary_policy": "unit_plus_adjacent_whitespace_token_window",
+    "main_campaign_enabled": false,
+    "maximum_generation_calls": 24,
+    "methods": [
+      "full_regeneration",
+      "preservation_prompt",
+      "schema_full",
+      "likelihood_localized"
+    ],
+    "model": {
+      "id": "Qwen/Qwen2.5-Coder-3B-Instruct",
+      "quantization": "nf4_double_fp16",
+      "revision": "488639f1ff808d1d3d0ba301aef8c11461451ec5",
+      "tokenizer_revision": "488639f1ff808d1d3d0ba301aef8c11461451ec5",
+      "trust_remote_code": false
+    },
+    "phase": "development_generation_pilot",
+    "planned_workflow_cells": 24,
+    "seed": 0,
+    "tasks": [
+      {
+        "dataset": "nuprl/CanItEdit",
+        "group_id": "5621fb11d6fba39995d3493c262fbeacd05d816d3d91e46531c3679c2f2c00ac",
+        "task_id": "canitedit_desc_3",
+        "task_sha256": "67ed37452d805ce89a56dd17d09362ea375cfd94aa3f9d30ced0482e904134e6"
+      },
+      {
+        "dataset": "nuprl/CanItEdit",
+        "group_id": "8223851c6091f44746bf2f83d23403cf32dfbb803521e0cf5c23bdefef3aa4d8",
+        "task_id": "canitedit_desc_89",
+        "task_sha256": "564faa59a4a5c7574fb46f66bb5c1a8536fc71d606f6ed2fa32b61a41018ca01"
+      },
+      {
+        "dataset": "nuprl/CanItEdit",
+        "group_id": "bd5ff3d1a96e82c51225067713ec027f3880b9be8e98b203b535d44c96e8cb89",
+        "task_id": "canitedit_lazy_90",
+        "task_sha256": "ca09ce2785e7fa0349f352a6bd22109f97d8a4b1b27bf31fc8c98e16baea4f61"
+      },
+      {
+        "dataset": "nuprl/CanItEdit",
+        "group_id": "e0932d733e58f2e1598428b3a6b69bc99d3f299d52676e32632e37b4bdf0272c",
+        "task_id": "canitedit_lazy_91",
+        "task_sha256": "e362b434d9b0a3e8f62065373a9535a13f889f847f9c871d49165c81289a1295"
+      },
+      {
+        "dataset": "bigcode/humanevalpack",
+        "group_id": "fe9ce587f24edd21c04071b2025a72cefd791164bf38d6fee41ef6f283fedb74",
+        "task_id": "humanevalfix_Python_0",
+        "task_sha256": "b868906edd445b1966f999c30b8a4ddcc814c112e2d6a1989c4241d5a81d5a3e"
+      },
+      {
+        "dataset": "bigcode/humanevalpack",
+        "group_id": "35758dbfbac51268c87e3c23cf09756afbea30ef62ecb1a83110bb90b8482e74",
+        "task_id": "humanevalfix_Python_1",
+        "task_sha256": "1803be64e4dbc2bdfd3bebf5ec87611211f03dfcab933c072034c602ac9a1960"
+      }
+    ]
+  },
+  "blocking_findings": [],
+  "claim_boundary": {
+    "acceptance_rate": "Workflow acceptance only, not functional success or Pass@1",
+    "compiler_pass": "Basic-mode static checks, not behavioral proof or instruction completion",
+    "likelihood_localization": "HEURISTIC_ONLY",
+    "map_optimality": "NOT_CLAIMED",
+    "minimality_certification": "NOT_CLAIMED",
+    "semantic_verification": "UNKNOWN",
+    "structural_preservation": "Exact protected-source copying and AST correspondence for accepted localized assembly only",
+    "token_constraints": "JSON syntax and fixed output keys; Python syntax is postvalidated"
+  },
+  "decision": "PASS_FOR_GENERATION_PILOT",
+  "evidence_sha256": {
+    "review/audit_probes.py": "bd6caa8f4a28c513bdce4df60b2aadb99e44e0fc886d300355b83b9f812a3ad3",
+    "review/final_independent_probes.log": "921bf4b69c18cb174bedc2fb43d70a32d3a981253e87cf46ffa93e0e9df8fd86",
+    "review/final_supplied_tests.log": "6425f90c452cfcc36e7c8f854652aa386684ad3696629d890c8d5e073ad5aad1",
+    "review/independent_compiler_controls.json": "7b2203ad341683f235242239b919d734c7406543683e63da779616a69948c217",
+    "review/independent_final_checks.json": "4a466835dbad0b105d165cffa935b5614280030a050e47b7d553af6dc636bd9f",
+    "review/independent_review.md": "168dabafc5fb9e0cb30d95b54e1fb2c333a3cde0ef3ca16b1226228141b9b2d6",
+    "review/qwen3b_alignment_preflight.json": "23bd8925956a9234f0b276c0f7ee21732ee8c213673f482c917e34694d9d35cf"
+  },
+  "main_campaign_blocking_findings": [
+    "No candidate execution or official functional evaluation; functional correctness and Pass@1 are unmeasured.",
+    "No semantic non-interference proof or independently replayed minimality/MAP certificate is implemented by this experimental package.",
+    "Only six compatibility-selected development groups and one model are approved; no held-out final campaign, representative sample or multi-model result exists.",
+    "Four methods are in-house neutral implementations, not faithful reproductions of published dependency-aware/localized baselines.",
+    "No adequately powered statistical inference, live-model ablation campaign or publication-readiness conclusion follows from this pilot."
+  ],
+  "main_campaign_decision": "BLOCKED",
+  "original_notebook_sha256": "d37b95aa35f2b069e43024bc2087317086da7b42db18899793bb2954dccc4a57",
+  "remaining_limitations": [
+    "Likelihood scores depend on original-prefix conditioning, scoring-window length and appended whitespace; they do not establish edit necessity or global optimality.",
+    "Serialization overhead, localization prefilling, cold caches and one shuffled-order run per cell limit efficiency comparisons. Model loading time is not benchmarked.",
+    "Generation deadlines are best-effort between model steps, not external hard wall-clock watchdogs.",
+    "Direct dependency pins plus per-run pip freeze are not a full transitive environment lock.",
+    "Callback records are instrumentation, not independent cryptographic proof of historical model execution.",
+    "All selected original-program groups remain development data; no later final evaluation may reuse their instruction views.",
+    "Static checker success can coexist with a wrong or unchanged program; all functional and semantic claims remain unmeasured."
+  ],
+  "review_checks": {
+    "actual_pyright_controls": {
+      "known_good": "PASS",
+      "missing_dependency": "UNKNOWN",
+      "source_side_effect_sentinel_absent": true,
+      "undefined_name": "VIOLATED",
+      "version": "1.1.414"
+    },
+    "cached_tokenizer_mask_test": "Real Qwen tokenizer and pinned XGrammar exercised on CPU without model weights",
+    "candidate_code_executed_by_reviewer": false,
+    "final_source_delta": "Only the notebook model-initialization timing sentence changed after the supplied suite; previous inventory digest independently reconstructed and verified. Runtime algorithm files are identical.",
+    "independent_adversarial_probes": {
+      "errors": 0,
+      "executed_source_sha256": "f4eb580463c785fe027c47692f7dea34e844d0cae6a403c9ddb416054c7bfc6d",
+      "failures": 0,
+      "log": "review/final_independent_probes.log",
+      "skips": 0,
+      "tests": 16
+    },
+    "model_inference_performed_by_reviewer": false,
+    "supplied_tests": {
+      "errors": 0,
+      "executed_source_sha256": "e4afb2b47a807cc6d0fa8e1b3090226a879b5943ff50863103673327c95163d4",
+      "failures": 0,
+      "log": "review/final_supplied_tests.log",
+      "skips": 0,
+      "tests": 75
+    }
+  },
+  "reviewer_kind": "separate_agent_adversarial_review_not_external_peer_review",
+  "schema": "scopelock.map-pilot.review.v1",
+  "source_inventory": {
+    "requirements.lock": "69b8312030aa688e2749be4cb7f28e558239f628f1e33c6ab14fb81ea92fb3d8",
+    "scopelock_map/__init__.py": "2de932b42e028c7ba5b5f33c05ace34d79d3b915400d9d4f1c0b64947bac6c35",
+    "scopelock_map/ast_units.py": "438cd46a49e3a911f1a1f0f9774b773ad47ab59f57e50f8bd53fc84c523f282f",
+    "scopelock_map/compiler_oracle.py": "b550d38378edfcab9885d3f0b9fddfbf00fd442fb7f340c97bfd385c576973e4",
+    "scopelock_map/decoding_methods.py": "7d73045b9ba11286bd8939931dbf1e509c3ea2162791763996ae073aaf18cb85",
+    "scopelock_map/llr_gate.py": "456e9af13205ab87a38a72cf9f2ce62fe77824188a2f53e14d3207564f658009",
+    "scopelock_map/pilot.py": "dfa9b58e26a87f415be5482a436101179fcac7d3e8034172b3569312e0c51f6d",
+    "scopelock_map/protocol.py": "0e1e99c2a3c56b33a8b31704650fd5a6ce3d8291af31c8d8b2ef2c4438ad32e7",
+    "scopelock_map/real_benchmarks.py": "27993dc908c91705c3be334908739b9f702eb7de24bfb8597de8e5c4f2ac1817",
+    "scripts/build_notebook.py": "d2e354cfa3901beac60140639ad5bc118e19cc1875b1a6f52a2bc30bbd8b36d1",
+    "scripts/freeze_pilot.py": "3a2eab0b22f2b90d84b1c32b245d683a6ca7dfe1bb30e021903bc7ed6f882230",
+    "scripts/prepare_public_tasks.py": "e34a47df0eee8ff8b52300797b0263e34660b25c897d692ca58c6b1215f3ce0b",
+    "tests/test_data_stats_regressions.py": "74e108ba407aa44f06c1362e9ea2091ade75f28de1abaacf741665eae0535a66",
+    "tests/test_decoder_regressions.py": "47f7ba738fb52fefe398169a67b1083b49fd4e76983a1776e1c8da92ccaf1215",
+    "tests/test_likelihood_regressions.py": "6e51110429b4066ff951860c282ea9dc0612f981e1b1e522dc10518c4ec3a1ea",
+    "tests/test_partition_compiler_regressions.py": "8331e983e87a085d32703b8d46228f9b53c76c5892dadde9f3380ee3a6d09e7a",
+    "tests/test_protocol_runner_regressions.py": "f8340db8562a731ce39f12d6d8ed1568987d825eb0f8879e72a99bd9360ebb71"
+  },
+  "source_sha256": "f4eb580463c785fe027c47692f7dea34e844d0cae6a403c9ddb416054c7bfc6d",
+  "template_sha256": "6fdbf457b23ce01e89d68f5b49679bdb08a0e5a3f85bac10ee2e74a75e5f503c"
+}

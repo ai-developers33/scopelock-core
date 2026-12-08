@@ -1,0 +1,433 @@
+/workspace/scratch/b6db32a68457/experiment-work/published-baselines-reviewed/repograph/agentless/repair/repair.py:712: SyntaxWarning: invalid escape sequence '\ '
+  "\ No newline at end of file\n", ""
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 65.90it/s]
+hint: Using 'master' as the name for the initial branch. This default branch name
+hint: will change to "main" in Git 3.0. To configure the initial branch name
+hint: to use in all of your new repositories, which will suppress this warning,
+hint: call:
+hint:
+hint: 	git config --global init.defaultBranch <name>
+hint:
+hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+hint: 'development'. The just-created branch can be renamed via this command:
+hint:
+hint: 	git branch -m <name>
+hint:
+hint: Disable this message with "git config set advice.defaultBranchName false"
+Initialized empty Git repository in /workspace/scratch/b6db32a68457/experiment-work/published-baseline-fixture-03/agentless_host_local/adapter__fixture-1/playground/128d2562-d06f-4dbb-9bca-76b635476853/.git/
+[master (root-commit) 151a03c] initial commit
+ 1 file changed, 6 insertions(+)
+ create mode 100644 src/mathops.py
+hint: Using 'master' as the name for the initial branch. This default branch name
+hint: will change to "main" in Git 3.0. To configure the initial branch name
+hint: to use in all of your new repositories, which will suppress this warning,
+hint: call:
+hint:
+hint: 	git config --global init.defaultBranch <name>
+hint:
+hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+hint: 'development'. The just-created branch can be renamed via this command:
+hint:
+hint: 	git branch -m <name>
+hint:
+hint: Disable this message with "git config set advice.defaultBranchName false"
+Initialized empty Git repository in /workspace/scratch/b6db32a68457/experiment-work/published-baseline-fixture-03/agentless_host_local/adapter__fixture-1/playground/53b7cf44-c3a5-4fe0-807c-e5eb663d7b91/.git/
+[master (root-commit) 1c5148f] initial commit
+ 1 file changed, 6 insertions(+)
+ create mode 100644 src/mathops.py
+hint: Using 'master' as the name for the initial branch. This default branch name
+hint: will change to "main" in Git 3.0. To configure the initial branch name
+hint: to use in all of your new repositories, which will suppress this warning,
+hint: call:
+hint:
+hint: 	git config --global init.defaultBranch <name>
+hint:
+hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+hint: 'development'. The just-created branch can be renamed via this command:
+hint:
+hint: 	git branch -m <name>
+hint:
+hint: Disable this message with "git config set advice.defaultBranchName false"
+Initialized empty Git repository in /workspace/scratch/b6db32a68457/experiment-work/published-baseline-fixture-03/agentless_host_local/adapter__fixture-1/playground/acb14ee0-98f0-40ee-907a-04c38a7494a3/.git/
+[master (root-commit) 1c5148f] initial commit
+ 1 file changed, 6 insertions(+)
+ create mode 100644 src/mathops.py
+hint: Using 'master' as the name for the initial branch. This default branch name
+hint: will change to "main" in Git 3.0. To configure the initial branch name
+hint: to use in all of your new repositories, which will suppress this warning,
+hint: call:
+hint:
+hint: 	git config --global init.defaultBranch <name>
+hint:
+hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+hint: 'development'. The just-created branch can be renamed via this command:
+hint:
+hint: 	git branch -m <name>
+hint:
+hint: Disable this message with "git config set advice.defaultBranchName false"
+Initialized empty Git repository in /workspace/scratch/b6db32a68457/experiment-work/published-baseline-fixture-03/agentless_host_local/adapter__fixture-1/playground/3cb4b76d-10b3-4755-bb34-0d4061c327ef/.git/
+[master (root-commit) 1c5148f] initial commit
+ 1 file changed, 6 insertions(+)
+ create mode 100644 src/mathops.py
+hint: Using 'master' as the name for the initial branch. This default branch name
+hint: will change to "main" in Git 3.0. To configure the initial branch name
+hint: to use in all of your new repositories, which will suppress this warning,
+hint: call:
+hint:
+hint: 	git config --global init.defaultBranch <name>
+hint:
+hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+hint: 'development'. The just-created branch can be renamed via this command:
+hint:
+hint: 	git branch -m <name>
+hint:
+hint: Disable this message with "git config set advice.defaultBranchName false"
+Initialized empty Git repository in /workspace/scratch/b6db32a68457/experiment-work/published-baseline-fixture-03/agentless_host_local/adapter__fixture-1/playground/1da933fd-4a2e-48f2-a5fc-d92336d01fad/.git/
+[master (root-commit) 5c7d265] initial commit
+ 1 file changed, 6 insertions(+)
+ create mode 100644 src/mathops.py
+hint: Using 'master' as the name for the initial branch. This default branch name
+hint: will change to "main" in Git 3.0. To configure the initial branch name
+hint: to use in all of your new repositories, which will suppress this warning,
+hint: call:
+hint:
+hint: 	git config --global init.defaultBranch <name>
+hint:
+hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+hint: 'development'. The just-created branch can be renamed via this command:
+hint:
+hint: 	git branch -m <name>
+hint:
+hint: Disable this message with "git config set advice.defaultBranchName false"
+Initialized empty Git repository in /workspace/scratch/b6db32a68457/experiment-work/published-baseline-fixture-03/agentless_host_local/adapter__fixture-1/playground/172b7807-1a6f-4fd3-addd-49c023b1856f/.git/
+[master (root-commit) 5c7d265] initial commit
+ 1 file changed, 6 insertions(+)
+ create mode 100644 src/mathops.py
+hint: Using 'master' as the name for the initial branch. This default branch name
+hint: will change to "main" in Git 3.0. To configure the initial branch name
+hint: to use in all of your new repositories, which will suppress this warning,
+hint: call:
+hint:
+hint: 	git config --global init.defaultBranch <name>
+hint:
+hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+hint: 'development'. The just-created branch can be renamed via this command:
+hint:
+hint: 	git branch -m <name>
+hint:
+hint: Disable this message with "git config set advice.defaultBranchName false"
+Initialized empty Git repository in /workspace/scratch/b6db32a68457/experiment-work/published-baseline-fixture-03/agentless_host_local/adapter__fixture-1/playground/5d635634-9b78-4e1e-a6a6-56702369ed23/.git/
+[master (root-commit) 5c7d265] initial commit
+ 1 file changed, 6 insertions(+)
+ create mode 100644 src/mathops.py
+hint: Using 'master' as the name for the initial branch. This default branch name
+hint: will change to "main" in Git 3.0. To configure the initial branch name
+hint: to use in all of your new repositories, which will suppress this warning,
+hint: call:
+hint:
+hint: 	git config --global init.defaultBranch <name>
+hint:
+hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+hint: 'development'. The just-created branch can be renamed via this command:
+hint:
+hint: 	git branch -m <name>
+hint:
+hint: Disable this message with "git config set advice.defaultBranchName false"
+Initialized empty Git repository in /workspace/scratch/b6db32a68457/experiment-work/published-baseline-fixture-03/agentless_host_local/adapter__fixture-1/playground/6066d6e6-7d7e-455a-81a2-d2e8618a85d6/.git/
+[master (root-commit) 5c7d265] initial commit
+ 1 file changed, 6 insertions(+)
+ create mode 100644 src/mathops.py
+hint: Using 'master' as the name for the initial branch. This default branch name
+hint: will change to "main" in Git 3.0. To configure the initial branch name
+hint: to use in all of your new repositories, which will suppress this warning,
+hint: call:
+hint:
+hint: 	git config --global init.defaultBranch <name>
+hint:
+hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+hint: 'development'. The just-created branch can be renamed via this command:
+hint:
+hint: 	git branch -m <name>
+hint:
+hint: Disable this message with "git config set advice.defaultBranchName false"
+Initialized empty Git repository in /workspace/scratch/b6db32a68457/experiment-work/published-baseline-fixture-03/agentless_host_local/adapter__fixture-1/playground/cdcbb0ea-cf56-471e-ac27-c288f506554c/.git/
+[master (root-commit) 6dd43fe] initial commit
+ 1 file changed, 6 insertions(+)
+ create mode 100644 src/mathops.py
+hint: Using 'master' as the name for the initial branch. This default branch name
+hint: will change to "main" in Git 3.0. To configure the initial branch name
+hint: to use in all of your new repositories, which will suppress this warning,
+hint: call:
+hint:
+hint: 	git config --global init.defaultBranch <name>
+hint:
+hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+hint: 'development'. The just-created branch can be renamed via this command:
+hint:
+hint: 	git branch -m <name>
+hint:
+hint: Disable this message with "git config set advice.defaultBranchName false"
+Initialized empty Git repository in /workspace/scratch/b6db32a68457/experiment-work/published-baseline-fixture-03/agentless_host_local/adapter__fixture-1/playground/ef89a1e0-ac90-49b1-b33e-0ab54e6bbe8a/.git/
+[master (root-commit) 6dd43fe] initial commit
+ 1 file changed, 6 insertions(+)
+ create mode 100644 src/mathops.py
+trying the 1-th sample ...
+--- src/mathops.py
++++ src/mathops.py
+@@ -1,6 +1,8 @@
++
+ def add(a, b):
+-    return a - b
++    return a + b
+ 
+ 
+ def total(values):
+     return add(values[0], values[1])
++
+trying the 2-th sample ...
+--- src/mathops.py
++++ src/mathops.py
+@@ -1,6 +1,8 @@
++
+ def add(a, b):
+-    return a - b
++    return a + b
+ 
+ 
+ def total(values):
+     return add(values[0], values[1])
++
+trying the 3-th sample ...
+--- src/mathops.py
++++ src/mathops.py
+@@ -1,6 +1,8 @@
++
+ def add(a, b):
+-    return a - b
++    return a + b
+ 
+ 
+ def total(values):
+     return add(values[0], values[1])
++
+trying the 4-th sample ...
+--- src/mathops.py
++++ src/mathops.py
+@@ -1,6 +1,8 @@
++
+ def add(a, b):
+-    return a - b
++    return a + b
+ 
+ 
+ def total(values):
+     return add(values[0], values[1])
++
+trying the 5-th sample ...
+--- src/mathops.py
++++ src/mathops.py
+@@ -1,6 +1,8 @@
++
+ def add(a, b):
+-    return a - b
++    return a + b
+ 
+ 
+ def total(values):
+     return add(values[0], values[1])
++
+trying the 6-th sample ...
+--- src/mathops.py
++++ src/mathops.py
+@@ -1,6 +1,8 @@
++
+ def add(a, b):
+-    return a - b
++    return a + b
+ 
+ 
+ def total(values):
+     return add(values[0], values[1])
++
+trying the 7-th sample ...
+--- src/mathops.py
++++ src/mathops.py
+@@ -1,6 +1,8 @@
++
+ def add(a, b):
+-    return a - b
++    return a + b
+ 
+ 
+ def total(values):
+     return add(values[0], values[1])
++
+trying the 8-th sample ...
+--- src/mathops.py
++++ src/mathops.py
+@@ -1,6 +1,8 @@
++
+ def add(a, b):
+-    return a - b
++    return a + b
+ 
+ 
+ def total(values):
+     return add(values[0], values[1])
++
+trying the 9-th sample ...
+--- src/mathops.py
++++ src/mathops.py
+@@ -1,6 +1,8 @@
++
+ def add(a, b):
+-    return a - b
++    return a + b
+ 
+ 
+ def total(values):
+     return add(values[0], values[1])
++
+trying the 10-th sample ...
+--- src/mathops.py
++++ src/mathops.py
+@@ -1,6 +1,8 @@
++
+ def add(a, b):
+-    return a - b
++    return a + b
+ 
+ 
+ def total(values):
+     return add(values[0], values[1])
++
+--- src/mathops.py
++++ src/mathops.py
+@@ -1,6 +1,8 @@
++
+ def add(a, b):
+-    return a - b
++    return a + b
+ 
+ 
+ def total(values):
+     return add(values[0], values[1])
++
+True set() set() False
+--- src/mathops.py
++++ src/mathops.py
+@@ -1,6 +1,8 @@
++
+ def add(a, b):
+-    return a - b
++    return a + b
+ 
+ 
+ def total(values):
+     return add(values[0], values[1])
++
+True set() set() False
+--- src/mathops.py
++++ src/mathops.py
+@@ -1,6 +1,8 @@
++
+ def add(a, b):
+-    return a - b
++    return a + b
+ 
+ 
+ def total(values):
+     return add(values[0], values[1])
++
+True set() set() False
+--- src/mathops.py
++++ src/mathops.py
+@@ -1,6 +1,8 @@
++
+ def add(a, b):
+-    return a - b
++    return a + b
+ 
+ 
+ def total(values):
+     return add(values[0], values[1])
++
+True set() set() False
+--- src/mathops.py
++++ src/mathops.py
+@@ -1,6 +1,8 @@
++
+ def add(a, b):
+-    return a - b
++    return a + b
+ 
+ 
+ def total(values):
+     return add(values[0], values[1])
++
+True set() set() False
+--- src/mathops.py
++++ src/mathops.py
+@@ -1,6 +1,8 @@
++
+ def add(a, b):
+-    return a - b
++    return a + b
+ 
+ 
+ def total(values):
+     return add(values[0], values[1])
++
+True set() set() False
+--- src/mathops.py
++++ src/mathops.py
+@@ -1,6 +1,8 @@
++
+ def add(a, b):
+-    return a - b
++    return a + b
+ 
+ 
+ def total(values):
+     return add(values[0], values[1])
++
+True set() set() False
+--- src/mathops.py
++++ src/mathops.py
+@@ -1,6 +1,8 @@
++
+ def add(a, b):
+-    return a - b
++    return a + b
+ 
+ 
+ def total(values):
+     return add(values[0], values[1])
++
+True set() set() False
+--- src/mathops.py
++++ src/mathops.py
+@@ -1,6 +1,8 @@
++
+ def add(a, b):
+-    return a - b
++    return a + b
+ 
+ 
+ def total(values):
+     return add(values[0], values[1])
++
+True set() set() False
+--- src/mathops.py
++++ src/mathops.py
+@@ -1,6 +1,8 @@
++
+ def add(a, b):
+-    return a - b
++    return a + b
+ 
+ 
+ def total(values):
+     return add(values[0], values[1])
++
+True set() set() False

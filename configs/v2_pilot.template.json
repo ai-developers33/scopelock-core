@@ -1,0 +1,75 @@
+{
+  "schema": "scopelock.live-protocol.v2",
+  "phase": "pilot",
+  "frozen": false,
+  "purpose": "Reviewed development mechanism pilot; 3 synthetic tasks, 1 model, 3 methods. Not the final public-benchmark campaign.",
+  "model_configs": [
+    {
+      "name": "qwen3b",
+      "id": "Qwen/Qwen2.5-Coder-3B-Instruct",
+      "revision": "488639f1ff808d1d3d0ba301aef8c11461451ec5",
+      "tokenizer_revision": "488639f1ff808d1d3d0ba301aef8c11461451ec5"
+    }
+  ],
+  "methods": [
+    "Full-Regen",
+    "Grammar-Only-Localized",
+    "ScopeLock-V2"
+  ],
+  "method_registry": {
+    "Full-Regen": {
+      "implemented": true,
+      "role": "full_regeneration",
+      "kind": "own_baseline",
+      "claims_faithful_reproduction": false,
+      "description": "One complete-artifact generation; optional complete markdown wrapper removal; no code repair."
+    },
+    "Grammar-Only-Localized": {
+      "implemented": true,
+      "role": "grammar_only",
+      "kind": "own_baseline",
+      "claims_faithful_reproduction": false,
+      "description": "XGrammar masking on mandatory seed units; no alternative-aware region choice or dependency-conditioned grammar; strict assembly."
+    },
+    "ScopeLock-V2": {
+      "implemented": true,
+      "role": "scopelock_v2",
+      "kind": "proposed_method",
+      "claims_faithful_reproduction": false,
+      "description": "Exact finite-model region choice, dependency-conditioned masks, strict assembly, declared contracts and independently rechecked certificate."
+    },
+    "ScopeLock-V2-NoMask": {
+      "implemented": true,
+      "role": "ablation",
+      "kind": "ablation",
+      "claims_faithful_reproduction": false,
+      "description": "Same proof-carrying pipeline with no inference-time grammar mask; final membership check remains. Not selected in initial pilot."
+    }
+  },
+  "baseline": "Full-Regen",
+  "primary_metric": "target_pass",
+  "device": "cuda",
+  "quantization": "nf4",
+  "do_sample": false,
+  "seeds": [
+    20261207
+  ],
+  "order_seed": 20261207,
+  "max_generations": 1,
+  "max_refinements": 0,
+  "max_total_new_tokens": 1024,
+  "max_hole_tokens": 1024,
+  "max_context_tokens": 8192,
+  "oracle_timeout_seconds": 30,
+  "generation_timeout_seconds": 180,
+  "specs_sha256": "0d90b3ed7128e1ca224c6eec6759ed719b81fff53cae50e296c6d718d399dcfe",
+  "evaluators_sha256": "441d9e1e9918dd1908988a09b945dd832241f58e19d6c5709f46fabf8cb47036",
+  "failure_policy": "Keep every frozen attempt, including invalid outputs, timeouts, explicit abstentions and oracle failures.",
+  "interpretation": [
+    "The three cases are mechanism controls with synthetic engineering specifications, not independent generalization evidence.",
+    "Functional target checks repeat the declared target contracts used during candidate validation; no held-out evaluation claim.",
+    "No live adaptive scope expansion is certified in this pilot. A single generation gives equal initial candidate budgets across methods.",
+    "CPU oracle and GPU generation environments are distinct and both recorded.",
+    "Grammar-only generation telemetry is separated from required final grammar-membership rechecks."
+  ]
+}

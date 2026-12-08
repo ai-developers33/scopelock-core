@@ -1,0 +1,898 @@
+{
+  "schema_version": 1,
+  "review_date": "2026-12-07",
+  "scope": "Targeted primary-source review; not a systematic review and not an exhaustive novelty proof.",
+  "capability_legend": {
+    "Y": "Explicitly described in inspected primary source, subject to its scope.",
+    "P": "Related/partial capability; not the exact ScopeLock claim.",
+    "NR": "Not reported in inspected sections/artifact; not proof that no variant has it.",
+    "U": "Insufficient full-text or implementation access to assess."
+  },
+  "capability_definitions": {
+    "automatic_localization": "Automatic identification of edit/fault locations; excludes user-supplied location alone.",
+    "dependency_aware_editing": "Dependencies influence localization, editing or decoding, not necessarily sound global dependencies.",
+    "alternative_repair_obligations": "Explicit mutually alternative repairs satisfying the same obligation; P also covers expression choices or statement relaxation.",
+    "minimum_cost_region": "Exact optimization over authorized editable units; P is a different minimal-repair/fault objective.",
+    "minimality_certificate": "Externally checkable evidence that no cheaper authorized region exists in a declared finite model.",
+    "counterexample_region_refinement": "Counterexamples or impact feedback adapt repair/scope; P does not prove universal necessity of expansion.",
+    "token_constraints": "Actual generation-time rejection/masking, excluding post-generation filtering and speculative confidence acceptance.",
+    "structural_preservation": "Protection/copying or an edit-reduction mechanism; P is not a byte-identical protected-span guarantee.",
+    "semantic_noninterference": "Relational preservation of protected observations; P covers narrower safety/types/equivalence properties.",
+    "independent_certificate_verifier": "Independent checking of a delivered machine-readable proof/certificate; ordinary test validation alone does not qualify.",
+    "cross_domain": "Demonstration across distinct languages/domains; P need not include Python, SQL and IaC."
+  },
+  "papers": [
+    {
+      "id": "codeplan",
+      "title": "CodePlan: Repository-Level Coding using LLMs and Planning",
+      "authors": "Ramakrishna Bairi and Atharv Sonwane and Aditya Kanade and Vageesh D C and Arun Iyer and Suresh Parthasarathy and Sriram Rajamani and B. Ashok and Shashank Shet",
+      "year": 2024,
+      "venue": "Proceedings of the ACM on Software Engineering, FSE",
+      "publication_status": "peer_reviewed",
+      "publication_url": "https://www.microsoft.com/en-us/research/publication/codeplan-repository-level-coding-using-llms-and-planning-2/",
+      "paper_url": "https://arxiv.org/pdf/2309.12499",
+      "official_repository": "https://github.com/microsoft/CodePlan",
+      "repository_revision": "e83f560a1e67c67f621fac9918f02f7016a49cbe",
+      "repository_license_observed": "MIT",
+      "capabilities": {
+        "automatic_localization": "P",
+        "dependency_aware_editing": "Y",
+        "alternative_repair_obligations": "NR",
+        "minimum_cost_region": "NR",
+        "minimality_certificate": "NR",
+        "counterexample_region_refinement": "P",
+        "token_constraints": "NR",
+        "structural_preservation": "P",
+        "semantic_noninterference": "NR",
+        "independent_certificate_verifier": "NR",
+        "cross_domain": "P"
+      },
+      "technical_summary": "Incremental dependency analysis, change-impact rules and a plan of dependent edits coordinate repository changes. Body changes use escape analysis; signature changes affect callers and overrides. Validation can generate further obligations.",
+      "scope_difference": "Adaptive dependency propagation is already established. A new claim needs an explicit permission-cost optimization and independently rechecked evidence, beyond may-impact planning.",
+      "inspected_sections": [
+        "Sections 2.2-2.3; Algorithm 1; change-impact Table 1",
+        "Official publication record; repository README and recursive file inventory"
+      ],
+      "source_refs": [
+        "turn398116542view0",
+        "turn300044689view0",
+        "turn158516904view0"
+      ],
+      "artifact_note": "Official snapshot contains source/target/predicted repositories and metric scripts; no generation or planner implementation was present outside data. Recomputing their published metrics is not rerunning CodePlan.",
+      "doi": "10.1145/3643757"
+    },
+    {
+      "id": "synfix",
+      "title": "SynFix: Dependency-Aware Program Repair via RelationGraph Analysis",
+      "authors": "Xunzhu Tang and Jiechao Gao and Jin Xu and Tiezhu Sun and Yewei Song and Saad Ezzini and Wendkûuni C. Ouédraogo and Jacques Klein and Tegawendé F. Bissyandé",
+      "year": 2025,
+      "venue": "Findings of ACL 2025",
+      "publication_status": "peer_reviewed",
+      "publication_url": "https://aclanthology.org/2025.findings-acl.252/",
+      "paper_url": "https://aclanthology.org/2025.findings-acl.252.pdf",
+      "official_repository": "https://github.com/Daniel4SE/SynFixCode",
+      "repository_revision": null,
+      "repository_license_observed": null,
+      "capabilities": {
+        "automatic_localization": "Y",
+        "dependency_aware_editing": "Y",
+        "alternative_repair_obligations": "NR",
+        "minimum_cost_region": "NR",
+        "minimality_certificate": "NR",
+        "counterexample_region_refinement": "P",
+        "token_constraints": "NR",
+        "structural_preservation": "P",
+        "semantic_noninterference": "NR",
+        "independent_certificate_verifier": "NR",
+        "cross_domain": "NR"
+      },
+      "technical_summary": "RelationGraph localization is followed by consistency checks and synchronized changes to neighboring components. Regression tests validate patches; the paper describes iterative propagation.",
+      "scope_difference": "Neighbor consistency and repair feedback do not establish universally necessary edit permissions or globally optimal semantic edits. Distinguish candidate rejection from a proven scope obligation.",
+      "inspected_sections": [
+        "Sections 2.1-2.4; Algorithm 1",
+        "Publisher metadata and paper-linked repository"
+      ],
+      "source_refs": [
+        "turn610703116view1",
+        "turn398116542view1",
+        "turn451644246view1"
+      ],
+      "artifact_note": "The paper-linked GitHub repository returned 404 through the connected GitHub API on the review date. Its public availability and license could not be verified.",
+      "doi": "10.18653/v1/2025.findings-acl.252"
+    },
+    {
+      "id": "types",
+      "title": "Type-Constrained Code Generation with Language Models",
+      "authors": "Niels Mündler and Jingxuan He and Hao Wang and Koushik Sen and Dawn Song and Martin Vechev",
+      "year": 2025,
+      "venue": "Proceedings of the ACM on Programming Languages, PLDI",
+      "publication_status": "peer_reviewed",
+      "publication_url": "https://pldi25.sigplan.org/details/pldi-2025-papers/25/Type-Constrained-Code-Generation-with-Language-Models",
+      "paper_url": "https://arxiv.org/pdf/2504.09246",
+      "official_repository": "https://github.com/eth-sri/type-constrained-code-generation",
+      "repository_revision": "3486122b3e980006d0f848cde1ea3d424e19dd42",
+      "repository_license_observed": "MIT",
+      "capabilities": {
+        "automatic_localization": "NR",
+        "dependency_aware_editing": "P",
+        "alternative_repair_obligations": "NR",
+        "minimum_cost_region": "NR",
+        "minimality_certificate": "NR",
+        "counterexample_region_refinement": "NR",
+        "token_constraints": "Y",
+        "structural_preservation": "NR",
+        "semantic_noninterference": "P",
+        "independent_certificate_verifier": "NR",
+        "cross_domain": "NR"
+      },
+      "technical_summary": "Prefix automata track typing context; type-inhabitation search constrains valid continuations. The formal core is a simply typed language, with a practical TypeScript subset.",
+      "scope_difference": "Type-aware token masks are prior art. ScopeLock would need to derive masks from separately certified edit permissions and retain post-generation obligations for properties masks cannot decide.",
+      "inspected_sections": [
+        "Sections 2-4; prefix property; typing environment",
+        "Official artifact README"
+      ],
+      "source_refs": [
+        "turn398116542view2",
+        "turn300044689view1",
+        "turn389067014search7"
+      ],
+      "artifact_note": "Implementation supports TypeScript, not arbitrary Python/SQL/HCL. Full reported experiment setup specifies 80 GB GPUs; a new T4 port would be an explicitly documented adaptation.",
+      "doi": "10.1145/3729274"
+    },
+    {
+      "id": "chopchop",
+      "title": "ChopChop: A Programmable Framework for Semantically Constraining the Output of Language Models",
+      "authors": "Shaan Nagy and Timothy Zhou and Nadia Polikarpova and Loris D'Antoni",
+      "year": 2026,
+      "venue": "Proceedings of the ACM on Programming Languages, POPL",
+      "publication_status": "peer_reviewed",
+      "publication_url": "https://popl26.sigplan.org/details/POPL-2026-popl-research-papers/68/ChopChop-A-Programmable-Framework-for-Semantically-Constraining-the-Output-of-Langua",
+      "paper_url": "https://arxiv.org/pdf/2509.00360",
+      "official_repository": "https://github.com/large-loris-models/chopchop",
+      "repository_revision": "681083a6fd921ac9cbaf984db628cf92eb019a3f",
+      "repository_license_observed": "MIT",
+      "capabilities": {
+        "automatic_localization": "NR",
+        "dependency_aware_editing": "P",
+        "alternative_repair_obligations": "NR",
+        "minimum_cost_region": "NR",
+        "minimality_certificate": "NR",
+        "counterexample_region_refinement": "NR",
+        "token_constraints": "Y",
+        "structural_preservation": "NR",
+        "semantic_noninterference": "P",
+        "independent_certificate_verifier": "NR",
+        "cross_domain": "P"
+      },
+      "technical_summary": "Coinductive program spaces and semantic pruners reduce prefix completion to realizability. Demonstrations include reference-program equivalence modulo rewriting and a TypeScript type system.",
+      "scope_difference": "Constrained semantic equivalence and soundness theorems already exist. Protected-observation verification must be relational and fragment-specific; it cannot be presented as the first semantic constrained decoder.",
+      "inspected_sections": [
+        "Sections 3-5; Theorems 3.1-3.4; Appendix A.1",
+        "Official README"
+      ],
+      "source_refs": [
+        "turn663212621view0",
+        "turn451644246view3",
+        "turn472165235search0"
+      ],
+      "artifact_note": "Python 3.12+ framework with e-graph and TypeScript case studies. Reuse must credit its MIT implementation and retain each semantic pruner's assumptions.",
+      "doi": "10.1145/3776708"
+    },
+    {
+      "id": "efficientedit",
+      "title": "EfficientEdit: Accelerating Code Editing via Edit-Oriented Speculative Decoding",
+      "authors": "Peiding Wang and Li Zhang and Fang Liu and Yinghao Zhu and Wang Xu and Lin Shi and Xiaoli Lian and Minxiao Li and Bo Shen and An Fu",
+      "year": 2025,
+      "venue": "ASE 2025, Research Papers",
+      "publication_status": "peer_reviewed",
+      "publication_url": "https://conf.researchr.org/details/ase-2025/ase-2025-papers/96/EfficientEdit-Accelerating-Code-Editing-via-Edit-Oriented-Speculative-Decoding",
+      "paper_url": "https://arxiv.org/pdf/2506.02780",
+      "official_repository": "https://github.com/zhu-zhu-ding/EfficientEdit",
+      "repository_revision": "e25526202f1833ce80ce5ac7d0189307920b0f65",
+      "repository_license_observed": null,
+      "capabilities": {
+        "automatic_localization": "P",
+        "dependency_aware_editing": "NR",
+        "alternative_repair_obligations": "NR",
+        "minimum_cost_region": "NR",
+        "minimality_certificate": "NR",
+        "counterexample_region_refinement": "NR",
+        "token_constraints": "NR",
+        "structural_preservation": "P",
+        "semantic_noninterference": "NR",
+        "independent_certificate_verifier": "NR",
+        "cross_domain": "NR"
+      },
+      "technical_summary": "Alternates original-code reuse with draft-model generation and entropy-aware target verification. Edit-focused loss trains the draft model; acceptance need not match greedy target decoding.",
+      "scope_difference": "Source reuse and localized generation are prior art. Speculative acceptance is not a grammar mask, protected-span proof, or semantic-preservation certificate.",
+      "inspected_sections": [
+        "Sections III-IV; edit-oriented training; entropy-aware verification",
+        "Official conference page and artifact README"
+      ],
+      "source_refs": [
+        "turn398116542view5",
+        "turn358093371view5",
+        "turn249079421search0"
+      ],
+      "artifact_note": "Official runner needs target and draft models; README links trained LoRA checkpoints. No license was returned by repository metadata. Prompt lookup alone must not be labeled EfficientEdit.",
+      "doi": null
+    },
+    {
+      "id": "decomo",
+      "title": "A perturbation-driven reinforcement learning framework for automatic program repair",
+      "authors": "Ran Chen and Xinyi Song and Wenshu Chen and Jianglong Xu and Zhe Wang and Renke Zhao and Minhao Zou and Yi Kuang and Yawen Zeng and Hao Chen",
+      "year": 2026,
+      "venue": "Engineering Applications of Artificial Intelligence 182, 115820",
+      "publication_status": "peer_reviewed",
+      "publication_url": "https://www.sciencedirect.com/science/article/pii/S0952197626021044",
+      "paper_url": null,
+      "official_repository": null,
+      "repository_revision": null,
+      "repository_license_observed": null,
+      "capabilities": {
+        "automatic_localization": "P",
+        "dependency_aware_editing": "U",
+        "alternative_repair_obligations": "U",
+        "minimum_cost_region": "NR",
+        "minimality_certificate": "U",
+        "counterexample_region_refinement": "U",
+        "token_constraints": "U",
+        "structural_preservation": "P",
+        "semantic_noninterference": "U",
+        "independent_certificate_verifier": "U",
+        "cross_domain": "U"
+      },
+      "technical_summary": "DeCoMo trains repair as recovery from syntactic, structural and semantic perturbations, combining outcome rewards and process regularization. Publisher content reports evaluation on DebugEval and CodeEditorBench.",
+      "scope_difference": "Its edit-size preference is learned through reinforcement learning; that differs from a checked finite-region optimum. Training-free operation is a design distinction, not proof of superior repair.",
+      "inspected_sections": [
+        "Publisher abstract, introduction, setup and conclusion excerpts; full paper unavailable in this retrieval"
+      ],
+      "source_refs": [
+        "turn249079421search1",
+        "turn341625231search0"
+      ],
+      "artifact_note": "No official code repository or reproducible checkpoint was verified by targeted title/name searches. Unverified capabilities remain U, not asserted absent.",
+      "doi": "10.1016/j.engappai.2026.115820"
+    },
+    {
+      "id": "copy_as_decode",
+      "title": "Copy-as-Decode: Grammar-Constrained Parallel Prefill for LLM Editing",
+      "authors": "Ziyang Liu",
+      "year": 2026,
+      "venue": "arXiv:2604.18170",
+      "publication_status": "withdrawn_preprint",
+      "publication_url": "https://arxiv.org/abs/2604.18170",
+      "paper_url": null,
+      "official_repository": null,
+      "repository_revision": null,
+      "repository_license_observed": null,
+      "capabilities": {
+        "automatic_localization": "P",
+        "dependency_aware_editing": "NR",
+        "alternative_repair_obligations": "NR",
+        "minimum_cost_region": "NR",
+        "minimality_certificate": "NR",
+        "counterexample_region_refinement": "NR",
+        "token_constraints": "P",
+        "structural_preservation": "P",
+        "semantic_noninterference": "NR",
+        "independent_certificate_verifier": "NR",
+        "cross_domain": "P"
+      },
+      "technical_summary": "Historical abstract describes a copy/gen edit grammar, token FSM and parallel-prefill copy primitive. Its numbers concern kernel measurements and oracle-copy ceilings rather than a complete reliable editor.",
+      "scope_difference": "The current arXiv record marks v2 withdrawn for authorship/contribution agreement issues. Retain as historical disclosure only; do not rely on its reported performance as validated comparative evidence.",
+      "inspected_sections": [
+        "Current arXiv withdrawal notice and retained abstract; v1 PDF retrieval failed"
+      ],
+      "source_refs": [
+        "turn398116542view3"
+      ],
+      "artifact_note": "Withdrawn May 24, 2026. No current official implementation verified; matrix P entries indicate described mechanisms, not an independently inspected implementation.",
+      "doi": null
+    },
+    {
+      "id": "prepair",
+      "title": "QiMeng-PRepair: Precise Code Repair via Edit-Aware Reward Optimization",
+      "authors": "Changxin Ke and Rui Zhang and Jiaming Guo and Yuanbo Wen and Li Ding and Shuo Wang and Xuyuan Zhu and Xiong Peng and Di Huang and Zidong Du and Xing Hu and Qi Guo and Yunji Chen",
+      "year": 2026,
+      "venue": "ACL 2026, Long Papers",
+      "publication_status": "peer_reviewed",
+      "publication_url": "https://aclanthology.org/2026.acl-long.1343/",
+      "paper_url": "https://aclanthology.org/2026.acl-long.1343.pdf",
+      "official_repository": "https://github.com/kcxain/QiMeng-PRepair",
+      "repository_revision": "8a060117ee1ecc431018bb7a19af89195998d0c4",
+      "repository_license_observed": null,
+      "capabilities": {
+        "automatic_localization": "P",
+        "dependency_aware_editing": "NR",
+        "alternative_repair_obligations": "NR",
+        "minimum_cost_region": "NR",
+        "minimality_certificate": "NR",
+        "counterexample_region_refinement": "NR",
+        "token_constraints": "NR",
+        "structural_preservation": "P",
+        "semantic_noninterference": "NR",
+        "independent_certificate_verifier": "NR",
+        "cross_domain": "P"
+      },
+      "technical_summary": "Self-Breaking creates buggy programs; Self-Repairing uses edit-aware GRPO. The objective rewards correct repairs with restrained edit distance, and evaluation includes Python and Verilog.",
+      "scope_difference": "Minimal-edit motivation and joint correctness/edit-extent metrics are prior art. A learned reward is distinct from per-instance mathematical optimality; neither should be described as guaranteeing globally minimal semantic repair.",
+      "inspected_sections": [
+        "Introduction and method; publisher metadata",
+        "Official README and reward implementation description"
+      ],
+      "source_refs": [
+        "turn610703116view6",
+        "turn663212621view2",
+        "turn472165235search4"
+      ],
+      "artifact_note": "Official code primarily exposes training/reward machinery. Metadata did not expose an explicit license. Evaluation of released weights would require separately verified checkpoint provenance.",
+      "doi": "10.18653/v1/2026.acl-long.1343"
+    },
+    {
+      "id": "arise",
+      "title": "ARISE: A Repository-level Graph Representation and Toolset for Agentic Program Repair and Fault Localization",
+      "authors": "Shahd Seddik and Fahd Seddik and Amirrezza Esmaeili and Mahdieh Sadatbenis and Fatemeh Fard",
+      "year": 2026,
+      "venue": "arXiv:2605.03117 v2",
+      "publication_status": "preprint",
+      "publication_url": "https://arxiv.org/abs/2605.03117",
+      "paper_url": "https://arxiv.org/pdf/2605.03117",
+      "official_repository": "https://github.com/FARD-Lab/ARISE",
+      "repository_revision": "3abdc361ba2cb627b8c83c2493dafd1d7cc874dd",
+      "repository_license_observed": "MIT",
+      "capabilities": {
+        "automatic_localization": "Y",
+        "dependency_aware_editing": "Y",
+        "alternative_repair_obligations": "NR",
+        "minimum_cost_region": "NR",
+        "minimality_certificate": "NR",
+        "counterexample_region_refinement": "P",
+        "token_constraints": "NR",
+        "structural_preservation": "NR",
+        "semantic_noninterference": "NR",
+        "independent_certificate_verifier": "NR",
+        "cross_domain": "NR"
+      },
+      "technical_summary": "Adds statement-level definition-use edges to repository graphs and exposes backward/forward slices through an agent tool interface. The official study mounts the tools on repair-agent scaffolds.",
+      "scope_difference": "Data-flow slicing and dependency-driven localization are established mechanisms. ScopeLock must measure certified permission selection and protected observations beyond context retrieval.",
+      "inspected_sections": [
+        "Sections 1, 3-4; current arXiv status",
+        "Official project page and repository inventory"
+      ],
+      "source_refs": [
+        "turn398116542view4",
+        "turn663212621view1",
+        "turn249079421search4"
+      ],
+      "artifact_note": "Official repository contains graph, slicing, ranking and evaluation modules. No peer-reviewed venue was verified on the current primary records.",
+      "doi": null
+    },
+    {
+      "id": "mentor",
+      "title": "MENTOR: Fixing introductory programming assignments with formula-based fault localization and LLM-driven program repair",
+      "authors": "Pedro Orvalho and Mikoláš Janota and Vasco Manquinho",
+      "year": 2026,
+      "venue": "Journal of Systems and Software 234, 112690",
+      "publication_status": "peer_reviewed",
+      "publication_url": "https://www.sciencedirect.com/science/article/pii/S0164121225003590",
+      "paper_url": "https://pmorvalho.github.io/uploads/papers/jss26-MENTOR.pdf",
+      "official_repository": "https://github.com/pmorvalho/MENTOR",
+      "repository_revision": "2b52192022dd462cb335363fd5b628d138ddda05",
+      "repository_license_observed": "MIT",
+      "capabilities": {
+        "automatic_localization": "Y",
+        "dependency_aware_editing": "P",
+        "alternative_repair_obligations": "P",
+        "minimum_cost_region": "P",
+        "minimality_certificate": "NR",
+        "counterexample_region_refinement": "P",
+        "token_constraints": "NR",
+        "structural_preservation": "P",
+        "semantic_noninterference": "NR",
+        "independent_certificate_verifier": "NR",
+        "cross_domain": "NR"
+      },
+      "technical_summary": "CFaults encodes failing tests and relaxed statements as MaxSAT, then LLMs fill localized sketches in a counterexample-feedback loop. Clustering and variable alignment support C teaching-program repair.",
+      "scope_difference": "This is a close solver-plus-LLM-plus-CEGIS predecessor. A new contribution needs permission-level alternative obligations and external certificate rechecking; simply combining MaxSAT, holes and counterexamples is insufficient.",
+      "inspected_sections": [
+        "Sections 3.3-3.4; Figure 4",
+        "Author PDF, publisher metadata and artifact"
+      ],
+      "source_refs": [
+        "turn139008762view0",
+        "turn358093371view3",
+        "turn780773788search3"
+      ],
+      "artifact_note": "Official repository and Zenodo artifact are available. Its C-program/test-suite task differs from Python repository, SQL and IaC edit permissions.",
+      "doi": "10.1016/j.jss.2025.112690"
+    },
+    {
+      "id": "llm_cegis",
+      "title": "Counterexample Guided Program Repair Using Zero-Shot Learning and MaxSAT-based Fault Localization",
+      "authors": "Pedro Orvalho and Mikoláš Janota and Vasco M. Manquinho",
+      "year": 2025,
+      "venue": "AAAI 2025",
+      "publication_status": "peer_reviewed",
+      "publication_url": "https://ojs.aaai.org/index.php/AAAI/article/view/32046",
+      "paper_url": "https://pmorvalho.github.io/uploads/papers/aaai25-LLM-CEGIS-Repair.pdf",
+      "official_repository": "https://github.com/pmorvalho/LLM-CEGIS-Repair",
+      "repository_revision": null,
+      "repository_license_observed": null,
+      "capabilities": {
+        "automatic_localization": "Y",
+        "dependency_aware_editing": "P",
+        "alternative_repair_obligations": "P",
+        "minimum_cost_region": "P",
+        "minimality_certificate": "NR",
+        "counterexample_region_refinement": "P",
+        "token_constraints": "NR",
+        "structural_preservation": "P",
+        "semantic_noninterference": "NR",
+        "independent_certificate_verifier": "NR",
+        "cross_domain": "NR"
+      },
+      "technical_summary": "Training-free LLM repair uses MaxSAT-localized program sketches and failing-test feedback. It predates the expanded MENTOR journal framework.",
+      "scope_difference": "Training-free minimum-fault localization followed by counterexample-guided generation cannot itself be claimed novel. Separate region feasibility certificates from test-consistent repairs.",
+      "inspected_sections": [
+        "Abstract, preliminaries, counterexample-guided repair method",
+        "Author PDF and official archived artifact"
+      ],
+      "source_refs": [
+        "turn497247860view0",
+        "turn503574368search0",
+        "turn503574368search15"
+      ],
+      "artifact_note": "Primary publisher PDF endpoint denied automated retrieval; author-hosted full paper was opened. Repository is paper-linked; revision and license were not audited here.",
+      "doi": "10.1609/aaai.v39i1.32046"
+    },
+    {
+      "id": "directfix",
+      "title": "DirectFix: Looking for Simple Program Repairs",
+      "authors": "Sergey Mechtaev and Jooyong Yi and Abhik Roychoudhury",
+      "year": 2015,
+      "venue": "ICSE 2015",
+      "publication_status": "peer_reviewed",
+      "publication_url": "https://discovery.ucl.ac.uk/id/eprint/10184116/",
+      "paper_url": "https://discovery.ucl.ac.uk/id/eprint/10184116/1/icse15.pdf",
+      "official_repository": null,
+      "repository_revision": null,
+      "repository_license_observed": null,
+      "capabilities": {
+        "automatic_localization": "Y",
+        "dependency_aware_editing": "P",
+        "alternative_repair_obligations": "P",
+        "minimum_cost_region": "P",
+        "minimality_certificate": "NR",
+        "counterexample_region_refinement": "NR",
+        "token_constraints": "NR",
+        "structural_preservation": "P",
+        "semantic_noninterference": "NR",
+        "independent_certificate_verifier": "NR",
+        "cross_domain": "NR"
+      },
+      "technical_summary": "Partial MaxSMT and component-based synthesis jointly select fault locations and simple repairs while preserving program structure. The guarantees and objectives are tied to encoded traces and tests.",
+      "scope_difference": "Optimization for minimal repair structure is long-established. ScopeLock should optimize authorized permissions under declared repair obligations, and avoid implying this is the first solver-based minimal repair.",
+      "inspected_sections": [
+        "Sections I-IV; repair-condition formulation"
+      ],
+      "source_refs": [
+        "turn524678948view1",
+        "turn158516904search7"
+      ],
+      "artifact_note": "Official author/institution paper located; no runnable upstream implementation was verified in this audit.",
+      "doi": "10.1109/ICSE.2015.63"
+    },
+    {
+      "id": "pc3",
+      "title": "Vision Paper: Proof-Carrying Code Completions",
+      "authors": "Parnian Kamran and Premkumar Devanbu and Caleb Stanford",
+      "year": 2024,
+      "venue": "ASE Workshops 2024",
+      "publication_status": "peer_reviewed_workshop",
+      "publication_url": "https://ieeexplore.ieee.org/abstract/document/10765100",
+      "paper_url": "https://www.cs.ucdavis.edu/~cdstanford/doc/2024/ASEW24b.pdf",
+      "official_repository": "https://github.com/DavisPL/PCCC",
+      "repository_revision": "331ebdfe173e6ea90de50fc723ef268010d113ba",
+      "repository_license_observed": "MIT with reused GPL-3.0 components per README",
+      "capabilities": {
+        "automatic_localization": "NR",
+        "dependency_aware_editing": "P",
+        "alternative_repair_obligations": "NR",
+        "minimum_cost_region": "NR",
+        "minimality_certificate": "NR",
+        "counterexample_region_refinement": "P",
+        "token_constraints": "NR",
+        "structural_preservation": "NR",
+        "semantic_noninterference": "P",
+        "independent_certificate_verifier": "Y",
+        "cross_domain": "NR"
+      },
+      "technical_summary": "PC3 generates Dafny code and safety proofs checked independently. Effectful APIs carry verification conditions; compiler feedback drives bounded retries. The prototype focuses on filesystem safety.",
+      "scope_difference": "Proof-carrying LLM output and independent verification are prior art. A ScopeLock certificate must add a distinct region-optimality claim and protected-observation relation, with a clear trusted computing base.",
+      "inspected_sections": [
+        "Sections 2.1-2.6; effectful interface assumptions",
+        "Official paper and README limitations"
+      ],
+      "source_refs": [
+        "turn524678948view0",
+        "turn764012852search0",
+        "turn764012852search2"
+      ],
+      "artifact_note": "Official README says full function-body generation is implemented and partial completions remain in progress; safety-condition conversion is currently manual.",
+      "doi": "10.1145/3691621.3694932"
+    },
+    {
+      "id": "mgd",
+      "title": "Monitor-Guided Decoding of Code LMs with Static Analysis of Repository Context",
+      "authors": "Lakshya A. Agrawal and Aditya Kanade and Navin Goyal and Shuvendu K. Lahiri and Sriram K. Rajamani",
+      "year": 2023,
+      "venue": "NeurIPS 2023",
+      "publication_status": "peer_reviewed",
+      "publication_url": "https://proceedings.neurips.cc/paper_files/paper/2023/hash/662b1774ba8845fc1fa3d1fc0177ceeb-Abstract-Conference.html",
+      "paper_url": "https://proceedings.neurips.cc/paper_files/paper/2023/file/662b1774ba8845fc1fa3d1fc0177ceeb-Paper-Conference.pdf",
+      "official_repository": "https://github.com/microsoft/monitors4codegen",
+      "repository_revision": "1ffb737834ea27eee26c02bf9b14d0c456e27afb",
+      "repository_license_observed": "MIT",
+      "capabilities": {
+        "automatic_localization": "NR",
+        "dependency_aware_editing": "Y",
+        "alternative_repair_obligations": "NR",
+        "minimum_cost_region": "NR",
+        "minimality_certificate": "NR",
+        "counterexample_region_refinement": "NR",
+        "token_constraints": "Y",
+        "structural_preservation": "NR",
+        "semantic_noninterference": "P",
+        "independent_certificate_verifier": "NR",
+        "cross_domain": "P"
+      },
+      "technical_summary": "Monitors query repository-aware static analyses and convert results to token-logit masks without retraining. Demonstrations cover identifier dereferences, argument counts and stateful API protocols.",
+      "scope_difference": "Dependency-conditioned, training-free decoding already exists. ScopeLock must connect such constraints to checked permissions and a relational postcondition rather than present logit masking as a new technique.",
+      "inspected_sections": [
+        "Sections 1-3; repository-context monitors",
+        "Official code README and HF processor interface"
+      ],
+      "source_refs": [
+        "turn358093371view0",
+        "turn158516904view1",
+        "turn607346235search3"
+      ],
+      "artifact_note": "Official artifact includes Hugging Face MGDLogitsProcessor, monitors and language-server integration. Existing language support must be checked before adapting to a new domain.",
+      "doi": "10.52202/075280-1401"
+    },
+    {
+      "id": "repograph",
+      "title": "RepoGraph: Enhancing AI Software Engineering with Repository-level Code Graph",
+      "authors": "Siru Ouyang and Wenhao Yu and Kaixin Ma and Zilin Xiao and Zhihan Zhang and Mengzhao Jia and Jiawei Han and Hongming Zhang and Dong Yu",
+      "year": 2025,
+      "venue": "ICLR 2025",
+      "publication_status": "peer_reviewed",
+      "publication_url": "https://proceedings.iclr.cc/paper_files/paper/2025/hash/4a4a3c197deac042461c677219efd36c-Abstract-Conference.html",
+      "paper_url": "https://proceedings.iclr.cc/paper_files/paper/2025/file/4a4a3c197deac042461c677219efd36c-Paper-Conference.pdf",
+      "official_repository": "https://github.com/ozyyshr/RepoGraph",
+      "repository_revision": "6c3977d87845993bf2c0359b4ac752278d7f3c45",
+      "repository_license_observed": "Apache-2.0",
+      "capabilities": {
+        "automatic_localization": "Y",
+        "dependency_aware_editing": "Y",
+        "alternative_repair_obligations": "NR",
+        "minimum_cost_region": "NR",
+        "minimality_certificate": "NR",
+        "counterexample_region_refinement": "P",
+        "token_constraints": "NR",
+        "structural_preservation": "NR",
+        "semantic_noninterference": "NR",
+        "independent_certificate_verifier": "NR",
+        "cross_domain": "P"
+      },
+      "technical_summary": "Repository definition/reference graphs supply navigation context to procedural and agentic repair systems. Official code integrates with Agentless and SWE-agent.",
+      "scope_difference": "Graph-guided repository localization is established. Region authorization and machine-checked preservation are different obligations, not a substitute for a fair repair-baseline comparison.",
+      "inspected_sections": [
+        "Paper methodology and integration overview",
+        "Official ICLR proceedings and repository README"
+      ],
+      "source_refs": [
+        "turn503574368view0",
+        "turn358093371view2"
+      ],
+      "artifact_note": "Promising published dependency-aware comparator: run the official graph plus a complete host scaffold, keeping the same host/model/budget in its no-graph control. A one-hop imitation is an approximation.",
+      "doi": null
+    },
+    {
+      "id": "agentless",
+      "title": "Demystifying LLM-Based Software Engineering Agents",
+      "authors": "Chunqiu Steven Xia and Yinlin Deng and Soren Dunn and Lingming Zhang",
+      "year": 2025,
+      "venue": "Proceedings of the ACM on Software Engineering, FSE",
+      "publication_status": "peer_reviewed",
+      "publication_url": "https://conf.researchr.org/details/fse-2025/fse-2025-research-papers/85/Demystifying-LLM-based-Software-Engineering-Agents",
+      "paper_url": "https://lingming.cs.illinois.edu/publications/fse2025.pdf",
+      "official_repository": "https://github.com/OpenAutoCoder/Agentless",
+      "repository_revision": "5ce5888b9f149beaace393957a55ea8ee46c9f71",
+      "repository_license_observed": "MIT",
+      "capabilities": {
+        "automatic_localization": "Y",
+        "dependency_aware_editing": "P",
+        "alternative_repair_obligations": "NR",
+        "minimum_cost_region": "NR",
+        "minimality_certificate": "NR",
+        "counterexample_region_refinement": "P",
+        "token_constraints": "NR",
+        "structural_preservation": "P",
+        "semantic_noninterference": "NR",
+        "independent_certificate_verifier": "NR",
+        "cross_domain": "NR"
+      },
+      "technical_summary": "Hierarchical localization selects files, symbols and edit locations. Candidate patches are validated and ranked using regression and generated reproduction tests.",
+      "scope_difference": "Localized edit generation and test-based selection are established. Equalize the complete inference budget; a single AST-hole prompt is not a faithful Agentless implementation.",
+      "inspected_sections": [
+        "Sections 1-3; localization, repair and validation",
+        "Official FSE record and code README"
+      ],
+      "source_refs": [
+        "turn194427350view1",
+        "turn607346235search2",
+        "turn607346235search1"
+      ],
+      "artifact_note": "Promising published localized-edit comparator. Official reproduction uses API-backed models; local-model substitution and sample counts must be recorded as adaptations.",
+      "doi": "10.1145/3715754"
+    }
+  ],
+  "claim_policy": {
+    "no_first_claim": true,
+    "no_v2_empirical_claims_from_v1": true,
+    "planned_scope": "Finite-model permission optimization with checkable evidence, evidence-justified refinement and explicit relational observations. Novelty remains conditional on implementation and evaluation."
+  },
+  "unresolved": [
+    "DeCoMo full text and official implementation were not retrieved.",
+    "SynFix paper-linked repository returned 404.",
+    "Copy-as-Decode is withdrawn; no current artifact verified.",
+    "This review does not certify absence of all prior permission-region certification systems.",
+    "Local-model ports of published scaffolds require independent equivalence/faithfulness review."
+  ],
+  "published_baseline_source_audit": {
+    "reviewed": "2026-12-07",
+    "evidence_level": "read-only source audit; no upstream reproduction or GPU fit measurement",
+    "local_chat_feasibility": "Plausible after explicitly audited model/transport/context adapters; not established end to end",
+    "repositories": {
+      "agentless": {
+        "repo": "OpenAutoCoder/Agentless",
+        "revision": "5ce5888b9f149beaace393957a55ea8ee46c9f71",
+        "license": "MIT",
+        "files": [
+          {
+            "path": "agentless/util/model.py",
+            "url": "https://github.com/OpenAutoCoder/Agentless/blob/5ce5888b9f149beaace393957a55ea8ee46c9f71/agentless/util/model.py"
+          },
+          {
+            "path": "agentless/util/api_requests.py",
+            "url": "https://github.com/OpenAutoCoder/Agentless/blob/5ce5888b9f149beaace393957a55ea8ee46c9f71/agentless/util/api_requests.py"
+          },
+          {
+            "path": "agentless/fl/Index.py",
+            "url": "https://github.com/OpenAutoCoder/Agentless/blob/5ce5888b9f149beaace393957a55ea8ee46c9f71/agentless/fl/Index.py"
+          },
+          {
+            "path": "agentless/fl/FL.py",
+            "url": "https://github.com/OpenAutoCoder/Agentless/blob/5ce5888b9f149beaace393957a55ea8ee46c9f71/agentless/fl/FL.py"
+          },
+          {
+            "path": "agentless/fl/localize.py",
+            "url": "https://github.com/OpenAutoCoder/Agentless/blob/5ce5888b9f149beaace393957a55ea8ee46c9f71/agentless/fl/localize.py"
+          },
+          {
+            "path": "agentless/repair/repair.py",
+            "url": "https://github.com/OpenAutoCoder/Agentless/blob/5ce5888b9f149beaace393957a55ea8ee46c9f71/agentless/repair/repair.py"
+          },
+          {
+            "path": "agentless/test/run_tests.py",
+            "url": "https://github.com/OpenAutoCoder/Agentless/blob/5ce5888b9f149beaace393957a55ea8ee46c9f71/agentless/test/run_tests.py"
+          },
+          {
+            "path": "README_swebench.md",
+            "url": "https://github.com/OpenAutoCoder/Agentless/blob/5ce5888b9f149beaace393957a55ea8ee46c9f71/README_swebench.md"
+          },
+          {
+            "path": "requirements.txt",
+            "url": "https://github.com/OpenAutoCoder/Agentless/blob/5ce5888b9f149beaace393957a55ea8ee46c9f71/requirements.txt"
+          }
+        ]
+      },
+      "repograph": {
+        "repo": "ozyyshr/RepoGraph",
+        "revision": "6c3977d87845993bf2c0359b4ac752278d7f3c45",
+        "license": "Apache-2.0",
+        "files": [
+          {
+            "path": "run_repograph_agentless.sh",
+            "url": "https://github.com/ozyyshr/RepoGraph/blob/6c3977d87845993bf2c0359b4ac752278d7f3c45/run_repograph_agentless.sh"
+          },
+          {
+            "path": "agentless/util/api_requests.py",
+            "url": "https://github.com/ozyyshr/RepoGraph/blob/6c3977d87845993bf2c0359b4ac752278d7f3c45/agentless/util/api_requests.py"
+          },
+          {
+            "path": "agentless/fl/FL.py",
+            "url": "https://github.com/ozyyshr/RepoGraph/blob/6c3977d87845993bf2c0359b4ac752278d7f3c45/agentless/fl/FL.py"
+          },
+          {
+            "path": "agentless/fl/localize.py",
+            "url": "https://github.com/ozyyshr/RepoGraph/blob/6c3977d87845993bf2c0359b4ac752278d7f3c45/agentless/fl/localize.py"
+          },
+          {
+            "path": "agentless/repair/repair.py",
+            "url": "https://github.com/ozyyshr/RepoGraph/blob/6c3977d87845993bf2c0359b4ac752278d7f3c45/agentless/repair/repair.py"
+          },
+          {
+            "path": "repograph/construct_graph.py",
+            "url": "https://github.com/ozyyshr/RepoGraph/blob/6c3977d87845993bf2c0359b4ac752278d7f3c45/repograph/construct_graph.py"
+          },
+          {
+            "path": "agentless/get_repo_structure/get_repo_structure.py",
+            "url": "https://github.com/ozyyshr/RepoGraph/blob/6c3977d87845993bf2c0359b4ac752278d7f3c45/agentless/get_repo_structure/get_repo_structure.py"
+          },
+          {
+            "path": "requirements.txt",
+            "url": "https://github.com/ozyyshr/RepoGraph/blob/6c3977d87845993bf2c0359b4ac752278d7f3c45/requirements.txt"
+          }
+        ]
+      }
+    },
+    "findings": {
+      "agentless": [
+        {
+          "kind": "transport",
+          "file": "agentless/util/model.py",
+          "detail": "OpenAIChatDecoder uses chat completions; DeepSeek backend points to remote api.deepseek.com rather than local HF."
+        },
+        {
+          "kind": "model_selection",
+          "files": [
+            "agentless/fl/localize.py",
+            "agentless/repair/repair.py"
+          ],
+          "detail": "CLI choices restrict model names and deepseek substring triggers a remote-backend assertion; a local backend must remove that coupling."
+        },
+        {
+          "kind": "context",
+          "file": "agentless/fl/FL.py",
+          "detail": "MAX_CONTEXT_LENGTH=128000 and tiktoken estimates must be adapted to real HF chat tokenization and a predeclared common context budget."
+        },
+        {
+          "kind": "retrieval",
+          "file": "agentless/fl/Index.py",
+          "detail": "Uses OpenAI text-embedding-3-small via LlamaIndex; replacing with local embeddings is an explicit adaptation, omitting retrieval an ablation."
+        },
+        {
+          "kind": "validation",
+          "file": "agentless/test/run_tests.py",
+          "detail": "Requires docker.from_env and SWE-bench harness for regression/reproduction validation."
+        },
+        {
+          "kind": "dependency_lock",
+          "file": "requirements.txt",
+          "detail": "Mostly unpinned; SWE-bench installs from Git without a pinned revision."
+        }
+      ],
+      "repograph": [
+        {
+          "kind": "model_selection",
+          "files": [
+            "agentless/fl/FL.py",
+            "agentless/repair/repair.py"
+          ],
+          "detail": "Localizer hardcodes GPT-4o; repair argparse permits only GPT-4o; context checks assume 128000 tokens."
+        },
+        {
+          "kind": "task_omission",
+          "file": "agentless/fl/localize.py",
+          "lines": [
+            104,
+            132
+          ],
+          "detail": "Unconditional count<=54 continue skips first55datasetrows before target_id; remove resume artifact and enforce task manifest."
+        },
+        {
+          "kind": "format_mismatch",
+          "files": [
+            "repograph/construct_graph.py",
+            "agentless/fl/localize.py"
+          ],
+          "detail": "Graph builder writes graph.pkl and append-only JSONL tags.json; integration expects task-specific pickle and JSON-array tag files."
+        },
+        {
+          "kind": "stale_entrypoint",
+          "file": "agentless/get_repo_structure/get_repo_structure.py",
+          "detail": "get_code_graph_from_scratch refers to RepoMap while its import is commented out; validate replacement using released CodeGraph."
+        },
+        {
+          "kind": "unbounded_retries",
+          "file": "agentless/util/api_requests.py",
+          "detail": "API errors including invalid requests retry indefinitely; add bounded task transport failure handling."
+        },
+        {
+          "kind": "sampling",
+          "file": "agentless/repair/repair.py",
+          "detail": "One greedy request plus n=9 samples at0.8with max_tokens1024forscript max_samples10; serializing needs truthful usage and timing and is not KV-cache reuse."
+        },
+        {
+          "kind": "host_version",
+          "detail": "Embedded older Agentless is not current Agentless pipeline; graph-on/off at same host is clean first comparison, labeled as locally adapted scaffold."
+        }
+      ]
+    },
+    "server_contract": {
+      "request": [
+        "model",
+        "messages",
+        "temperature",
+        "max_tokens",
+        "n"
+      ],
+      "response": [
+        "choices[].message.content",
+        "usage.prompt_tokens",
+        "usage.completion_tokens"
+      ],
+      "freeze": [
+        "model revision",
+        "tokenizer revision",
+        "quantization",
+        "dtype",
+        "chat template digest",
+        "context cap",
+        "output cap",
+        "EOS/stop rules",
+        "seeds",
+        "concurrency",
+        "timeout"
+      ]
+    },
+    "recommended_pilot": {
+      "tasks": 1,
+      "models": 1,
+      "concurrent_requests": 1,
+      "parameters": {
+        "top_n": 3,
+        "context_window_source_lines": 10,
+        "repograph_repair_samples": 10
+      },
+      "retain": [
+        "original prompts",
+        "graph retrieval",
+        "patch parsing",
+        "candidate selection",
+        "all planned task IDs",
+        "failed-run records"
+      ],
+      "not_established": [
+        "T4 memory fit",
+        "Docker availability in managed Colab",
+        "official SWE-bench success",
+        "full Agentless embedding adaptation"
+      ]
+    },
+    "runtime_sources": [
+      {
+        "url": "https://github.com/openai/openai-python/blob/v1.42.0/src/openai/_client.py",
+        "claim": "SDK accepts explicit base_url and otherwise OPENAI_BASE_URL; constructor requires key string. Nonsecret local placeholder is not a paid service key."
+      },
+      {
+        "url": "https://www.swebench.com/SWE-bench/guides/docker_setup/",
+        "web_ref": "turn428419333view0",
+        "claim": "Official Docker evaluation prerequisites include120GBfree disk and16GB+RAMrecommendation."
+      },
+      {
+        "url": "https://research.google.com/colaboratory/faq.html",
+        "web_ref": "turn428419333view1",
+        "claim": "Free resources/accelerator availability are not guaranteed."
+      },
+      {
+        "url": "https://docs.vllm.ai/en/stable/features/quantization/",
+        "web_ref": "turn428419333view2",
+        "claim": "Consult version-specific GPU/kernel compatibility; not evidence that a selected model fits."
+      }
+    ]
+  }
+}

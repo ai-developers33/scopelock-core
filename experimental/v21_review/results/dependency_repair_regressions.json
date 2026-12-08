@@ -1,0 +1,281 @@
+{
+  "scope": "AST/finite numerical controls only; no generated code execution or GPU results",
+  "controls": [
+    {
+      "name": "invalid_nonlocal_scope",
+      "passed": true,
+      "detail": {
+        "outcome": "SyntaxError",
+        "message": "no binding for nonlocal 'y' found (<scopelock-dependency-scope>, line 3)"
+      }
+    },
+    {
+      "name": "invalid_global_order",
+      "passed": true,
+      "detail": {
+        "outcome": "SyntaxError",
+        "message": "name 'helper' is used prior to global declaration (<scopelock-dependency-scope>, line 3)"
+      }
+    },
+    {
+      "name": "overlapping_same_line_units",
+      "passed": true,
+      "detail": {
+        "outcome": "ValueError",
+        "message": "Overlapping same-line structural units are unsupported"
+      }
+    },
+    {
+      "name": "duplicate_top_level_unit",
+      "passed": true,
+      "detail": {
+        "outcome": "ValueError",
+        "message": "Duplicate top-level binding: target"
+      }
+    },
+    {
+      "name": "global_sort_is_not_pure",
+      "passed": true,
+      "detail": {
+        "unknown_reasons": [
+          "attribute_call:values.sort",
+          "unmodeled_descriptor_access:values.sort"
+        ],
+        "abstained": true,
+        "writes": [
+          "values"
+        ],
+        "alias_mutation": false
+      }
+    },
+    {
+      "name": "input_sort_is_not_pure",
+      "passed": true,
+      "detail": {
+        "unknown_reasons": [
+          "attribute_call:values.sort",
+          "unmodeled_descriptor_access:values.sort"
+        ],
+        "abstained": true,
+        "writes": [],
+        "alias_mutation": true
+      }
+    },
+    {
+      "name": "aliased_subscript_mutation_unknown",
+      "passed": true,
+      "detail": {
+        "unknown_reasons": [
+          "unmodeled_subscript_mutation:alias"
+        ],
+        "abstained": true,
+        "writes": [],
+        "alias_mutation": true
+      }
+    },
+    {
+      "name": "descriptor_access_unknown",
+      "passed": true,
+      "detail": {
+        "unknown_reasons": [
+          "unmodeled_descriptor_access:value.attribute"
+        ],
+        "abstained": true,
+        "writes": [],
+        "alias_mutation": false
+      }
+    },
+    {
+      "name": "shadowed_builtin_call_unknown",
+      "passed": true,
+      "detail": {
+        "unknown_reasons": [
+          "indirect_or_shadowed_call:len"
+        ],
+        "abstained": true,
+        "writes": [],
+        "alias_mutation": false
+      }
+    },
+    {
+      "name": "module_import_unknown",
+      "passed": true,
+      "detail": {
+        "unknown_reasons": [
+          "module_import_effects",
+          "module_scope_effect"
+        ],
+        "abstained": true,
+        "writes": [],
+        "alias_mutation": false
+      }
+    },
+    {
+      "name": "wildcard_import_unknown",
+      "passed": true,
+      "detail": {
+        "unknown_reasons": [
+          "module_scope_effect"
+        ],
+        "abstained": true,
+        "writes": [],
+        "alias_mutation": false
+      }
+    },
+    {
+      "name": "module_side_effect_unknown",
+      "passed": true,
+      "detail": {
+        "unknown_reasons": [
+          "module_scope_effect"
+        ],
+        "abstained": true,
+        "writes": [],
+        "alias_mutation": false
+      }
+    },
+    {
+      "name": "mutable_default_unknown",
+      "passed": true,
+      "detail": {
+        "unknown_reasons": [
+          "unmodeled_default_initialization"
+        ],
+        "abstained": true,
+        "writes": [],
+        "alias_mutation": false
+      }
+    },
+    {
+      "name": "parameter_inplace_operator_unknown",
+      "passed": true,
+      "detail": {
+        "unknown_reasons": [
+          "potential_inplace_alias_mutation:values"
+        ],
+        "abstained": true,
+        "writes": [],
+        "alias_mutation": true
+      }
+    },
+    {
+      "name": "default_values_and_body_digest_bound",
+      "passed": true,
+      "detail": {
+        "default_change_changes_signature": true,
+        "body_change_changes_graph_digest": true
+      }
+    },
+    {
+      "name": "fixed_point_mixed_activation_cycle_disconnected",
+      "passed": true,
+      "detail": {
+        "closure_region": [
+          "unit_00",
+          "unit_01",
+          "unit_02",
+          "unit_03"
+        ],
+        "level_a_region": [
+          "unit_00",
+          "unit_01",
+          "unit_02",
+          "unit_03"
+        ],
+        "iterations": 4,
+        "path": [
+          [
+            "unit_00",
+            "interface_signature",
+            "unit_01"
+          ],
+          [
+            "unit_01",
+            "data_flow",
+            "unit_02"
+          ],
+          [
+            "unit_02",
+            "data_flow",
+            "unit_03"
+          ]
+        ]
+      }
+    },
+    {
+      "name": "unchanged_intermediate_interface_stops_conditional_edge",
+      "passed": true,
+      "detail": {
+        "region": [
+          "unit_00",
+          "unit_01"
+        ],
+        "explicit_unchanged_caller_interface_does_not_activate_next_edge": true
+      }
+    },
+    {
+      "name": "optional_cycle_does_not_create_obligations",
+      "passed": true,
+      "detail": {
+        "region": [
+          "unit_00"
+        ],
+        "cycle_annotations_do_not_promote_optional_edges": true
+      }
+    },
+    {
+      "name": "multiple_targets_exclude_protected_mentions",
+      "passed": true,
+      "detail": {
+        "seeds": [
+          "unit_00",
+          "unit_02"
+        ]
+      }
+    },
+    {
+      "name": "invalid_ratio_rejected",
+      "passed": true,
+      "detail": {
+        "invalid_threshold_rejected": true
+      }
+    },
+    {
+      "name": "unknown_activation_abstains_after_conservative_propagation",
+      "passed": true,
+      "detail": {
+        "region": [
+          "unit_00",
+          "unit_01"
+        ],
+        "abstained": true
+      }
+    },
+    {
+      "name": "known_builtin_positive_control",
+      "passed": true,
+      "detail": {
+        "known_builtin_not_misclassified_unknown": true
+      }
+    },
+    {
+      "name": "invalid_solver_assignment_rejected",
+      "passed": true,
+      "detail": {
+        "status": "UNKNOWN_SOLVER",
+        "reason": "Solver did not establish a feasible result (status=0): Solver assignment violates declared linear constraints"
+      }
+    },
+    {
+      "name": "semantic_cut_preserves_unknown_solver_status",
+      "passed": true,
+      "detail": {
+        "wrapper_status": "UNKNOWN_SOLVER",
+        "feasible": false
+      }
+    }
+  ],
+  "passed": 24,
+  "total": 24,
+  "frozen_source_unchanged": true
+}

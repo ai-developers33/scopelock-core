@@ -61,7 +61,7 @@ def evaluate_isolated(payload: dict, timeout: float = 30, memory_gib: int = 4) -
         except (OSError, RuntimeError) as exc:
             return {"status": "infrastructure_error", "error": str(exc), "joint_success": False}
         args = [bwrap, "--unshare-all", "--share-net", "--die-with-parent", "--new-session",
-                "--clearenv", "--proc", "/proc", "--dev", "/dev", "--tmpfs", "/tmp",
+                "--clearenv", "--dir", "/proc", "--dev", "/dev", "--tmpfs", "/tmp",
                 "--tmpfs", "/work", "--chdir", "/work"]
         # Network namespace creation can be prohibited by managed hosts. Seccomp
         # denies socket creation/connect even though the network namespace is shared.

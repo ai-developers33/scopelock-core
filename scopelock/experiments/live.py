@@ -14,7 +14,7 @@ from pathlib import Path
 
 from .common import ModelTask, append_record, code_identity, digest, environment, read_jsonl, sha256_file, write_json
 from .editing import METHODS, edit_task
-from .sandbox import evaluate_isolated
+from .sandbox import evaluate_isolated, oracle_runtime
 
 
 class BudgetError(RuntimeError):
@@ -40,12 +40,12 @@ def select_tasks(tasks, limit, seed):
     return selected
 
 
-def oracle_preflight(timeout=15):
+def oracle_preflight(timeout=15, python_executable=None):
     result = evaluate_isolated({"fixture": {"kind": "probe"}, "candidate": (
         "import socket, pathlib\n"
         "try:\n    socket.socket()\nexcept PermissionError:\n    pass\n"
         "else:\n    raise AssertionError('network access not denied')\n"
-        "assert not pathlib.Path('/content/drive').exists()\n")}, timeout)
+        "assert not pathlib.Path('/content/drive').exists()\n")}, timeout, python_executable=python_executable)
     if not result.get("joint_success"):
         raise RuntimeError("Oracle isolation preflight failed: " + str(result))
     return result
@@ -176,7 +176,8 @@ def collect(args):
                 "task_ids": [t["task_id"] for t in tasks], "sampling": "domain_edit_type_round_robin_sha256",
                 "source": code_identity(root),
                 "tasks_sha256": sha256_file(args.data / "tasks.jsonl"),
-                "evaluator_sha256": sha256_file(args.data / "evaluator.json"), "environment": environment()}
+                "evaluator_sha256": sha256_file(args.data / "evaluator.json"), "environment": environment(),
+                "oracle_environment": oracle_runtime(args.oracle_python)}
     # Dirty flag changes on artifact writes, but code bytes identify what is executed.
     identity["source"].pop("dirty", None)
     run_hash = digest(identity)
@@ -203,8 +204,10 @@ def collect(args):
     expected = {(t["task_id"], m, s) for t, m, s in jobs}
     if not set(keys) <= expected:
         raise RuntimeError("Unexpected task/method/seed in resume records")
-    write_json(out / "oracle_preflight.json", oracle_preflight())
+    write_json(out / "oracle_preflight.json", oracle_preflight(python_executable=args.oracle_python))
     (out / "environment.lock").write_text(subprocess.check_output([sys.executable, "-m", "pip", "freeze"], text=True))
+    (out / "oracle_environment.lock").write_text(subprocess.check_output(
+        [identity["oracle_environment"]["executable"], "-m", "pip", "freeze"], text=True))
     backend = HFBackend(model, config)
     write_json(out / "hardware.json", {**backend.hardware, "model_load_seconds": backend.load_seconds})
     backend.start_task(config["seeds"][0])
@@ -227,7 +230,8 @@ def collect(args):
             result.update(edited)
             fixture = {k: v for k, v in fixtures[task["oracle_ref"]].items()
                        if k not in ("gold_source", "collateral_mutations")}
-            result["oracle"] = evaluate_isolated({"candidate": edited["candidate"], "fixture": fixture}, config["oracle_timeout_seconds"])
+            result["oracle"] = evaluate_isolated({"candidate": edited["candidate"], "fixture": fixture},
+                                                  config["oracle_timeout_seconds"], python_executable=args.oracle_python)
             result["status"] = "completed" if result["oracle"]["status"] == "ok" else "oracle_error"
         except Exception as exc:
             result.update(status="failed", exception_type=type(exc).__name__, error=str(exc),
@@ -261,6 +265,7 @@ def main():
     p.add_argument("--split", choices=["development", "test"], default="development")
     p.add_argument("--out", type=Path, default=Path("results/live"))
     p.add_argument("--limit", type=int)
+    p.add_argument("--oracle-python", help="Trusted CPU-only test interpreter; defaults to this process's Python")
     p.add_argument("--plan-only", action="store_true")
     collect(p.parse_args())
 

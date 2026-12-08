@@ -1,5 +1,7 @@
 """Regressions for failure modes uncovered while building the live experiment."""
 import json
+import subprocess
+import sys
 import tempfile
 import unittest
 from collections import Counter
@@ -13,6 +15,7 @@ from scopelock.experiments.analyze import analyze, cluster_interval
 from scopelock.experiments.common import ModelTask
 from scopelock.experiments.editing import apply_unified_diff, edit_task
 from scopelock.experiments.live import oracle_preflight, select_tasks
+from scopelock.experiments.sandbox import evaluate_isolated, oracle_runtime
 
 
 class StructuralRegressions(unittest.TestCase):
@@ -136,6 +139,20 @@ class HarnessRegressions(unittest.TestCase):
 
     def test_isolated_executor_network_denied(self):
         self.assertTrue(oracle_preflight()['joint_success'])
+
+    def test_separate_oracle_interpreter_preserves_venv_and_isolation(self):
+        with tempfile.TemporaryDirectory() as td:
+            venv = Path(td) / 'oracle'
+            subprocess.run([sys.executable, '-m', 'venv', '--without-pip', str(venv)], check=True)
+            python = str(venv / 'bin/python')
+            self.assertEqual(oracle_runtime(python)['prefix'], str(venv))
+            candidate = ('import sys, socket\n'
+                         f'assert sys.prefix == {str(venv)!r}\n'
+                         'try:\n    socket.socket()\nexcept PermissionError:\n    pass\n'
+                         'else:\n    raise AssertionError("network access not denied")\n')
+            result = evaluate_isolated({'fixture': {'kind': 'probe'}, 'candidate': candidate},
+                                       python_executable=python)
+            self.assertTrue(result['joint_success'], result)
 
 
 if __name__ == '__main__':

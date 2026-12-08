@@ -16,6 +16,7 @@ import subprocess
 import sys
 import tempfile
 import time
+from functools import lru_cache
 from pathlib import Path
 
 
@@ -47,11 +48,33 @@ def _seccomp_file(path: Path) -> None:
         lib.seccomp_release(ctx)
 
 
-def evaluate_isolated(payload: dict, timeout: float = 30, memory_gib: int = 4) -> dict:
+@lru_cache(maxsize=8)
+def oracle_runtime(python_executable: str | None = None) -> dict:
+    """Identify a trusted interpreter without resolving away its virtualenv path."""
+    executable = str(Path(python_executable or sys.executable).absolute())
+    probe = (
+        "import sys,json,platform,importlib.metadata as m; "
+        "print(json.dumps({'executable':sys.executable,'prefix':sys.prefix,"
+        "'base_prefix':sys.base_prefix,'python':platform.python_version(),"
+        "'platform':platform.platform(),'packages':dict(sorted("
+        "(d.metadata['Name'],d.version) for d in m.distributions() if d.metadata['Name']))}))"
+    )
+    try:
+        runtime = json.loads(subprocess.check_output([executable, "-I", "-c", probe], text=True, timeout=15))
+    except (OSError, subprocess.SubprocessError, ValueError) as exc:
+        raise RuntimeError("Cannot identify the selected oracle interpreter") from exc
+    runtime["executable"] = executable
+    return runtime
+
+
+def evaluate_isolated(payload: dict, timeout: float = 30, memory_gib: int = 4,
+                      python_executable: str | None = None) -> dict:
     bwrap = shutil.which("bwrap")
     if not bwrap:
         return {"status": "infrastructure_error", "error": "bubblewrap is required; no unsafe fallback", "joint_success": False}
     started = time.perf_counter()
+    runtime = oracle_runtime(python_executable)
+    executable = runtime["executable"]
     package = Path(__file__).resolve().parents[1]
     with tempfile.TemporaryDirectory(prefix="scopelock-oracle-") as td:
         folder = Path(td)
@@ -65,13 +88,14 @@ def evaluate_isolated(payload: dict, timeout: float = 30, memory_gib: int = 4) -
                 "--tmpfs", "/work", "--chdir", "/work"]
         # Network namespace creation can be prohibited by managed hosts. Seccomp
         # denies socket creation/connect even though the network namespace is shared.
-        mounts = {Path("/usr"), Path("/lib"), Path("/lib64"), Path(sys.prefix), Path(sys.base_prefix)}
+        mounts = {Path("/usr"), Path("/lib"), Path("/lib64"),
+                  Path(runtime["prefix"]), Path(runtime["base_prefix"])}
         for p in sorted(mounts):
             if p.exists():
                 args += ["--ro-bind", str(p), str(p)]
         # Colab's venv interpreter can resolve through /etc/alternatives.
         # Bind only the selected interpreter's external link targets, not /etc.
-        link = Path(sys.executable)
+        link = Path(executable)
         visited = set()
         while link.is_symlink() and link not in visited:
             visited.add(link)
@@ -83,12 +107,12 @@ def evaluate_isolated(payload: dict, timeout: float = 30, memory_gib: int = 4) -
                  "--ro-bind", str(folder / "input.json"), "/input.json"]
         if Path("/etc/ld.so.cache").exists():
             args += ["--ro-bind", "/etc/ld.so.cache", "/etc/ld.so.cache"]
-        for k, v in {"HOME": "/work", "TMPDIR": "/tmp", "PATH": str(Path(sys.executable).parent) + ":/usr/bin",
+        for k, v in {"HOME": "/work", "TMPDIR": "/tmp", "PATH": str(Path(executable).parent) + ":/usr/bin",
                      "PYTHONHASHSEED": "0", "OMP_NUM_THREADS": "1", "OPENBLAS_NUM_THREADS": "1",
                      "MKL_NUM_THREADS": "1", "CUDA_VISIBLE_DEVICES": "", "MPLCONFIGDIR": "/tmp/mpl"}.items():
             args += ["--setenv", k, v]
         with (folder / "seccomp.bpf").open("rb") as filt, (folder / "log").open("w+b") as log:
-            args += ["--seccomp", str(filt.fileno()), sys.executable, "-B",
+            args += ["--seccomp", str(filt.fileno()), executable, "-B",
                      "/code/scopelock/experiments/worker.py", "/input.json", str(timeout), str(memory_gib)]
             proc = subprocess.Popen(args, stdout=log, stderr=log, pass_fds=(filt.fileno(),),
                                     start_new_session=True, env={"PATH": "/usr/bin:/bin"})

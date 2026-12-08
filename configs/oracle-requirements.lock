@@ -1,0 +1,14 @@
+# Direct CPU evaluator pins. Install torch==2.9.1 first from the official CPU wheel index.
+# Save pip freeze for every run; this file does not describe a GPU generation environment.
+torch==2.9.1
+numpy==2.3.5
+pandas==2.2.3
+scipy==1.17.0
+matplotlib==3.10.8
+pyarrow==22.0.0
+python-hcl2==7.3.1
+pytest==8.4.2
+z3-solver==4.15.4.0
+autograd==1.8.0
+scikit-learn==1.7.2
+flask==3.1.2

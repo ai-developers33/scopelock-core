@@ -1,0 +1,109 @@
+[
+  {
+    "probe": "fence_language_membership",
+    "sample": "def (: totally invalid\n```",
+    "chars": 26,
+    "prefix_accepted": true,
+    "completed": true
+  },
+  {
+    "probe": "fence_language_membership",
+    "sample": "                                                                                ",
+    "chars": 2727,
+    "prefix_accepted": true,
+    "completed": true
+  },
+  {
+    "probe": "fence_language_membership",
+    "sample": "def f():\n    return 1\n",
+    "chars": 22,
+    "prefix_accepted": true,
+    "completed": false
+  },
+  {
+    "probe": "fence_language_membership",
+    "sample": "def f():\n    return \"```\"\n```",
+    "chars": 29,
+    "prefix_accepted": false,
+    "completed": false
+  },
+  {
+    "probe": "padded_model_logits_unmasked",
+    "tokenizer_length": 151665,
+    "tokenizer_vocab_size": 151643,
+    "compiled_vocab_size": 151665,
+    "model_vocab_size": 151936,
+    "last_id": 151935,
+    "last_score": 100.0,
+    "chosen_argmax": 151935,
+    "warnings": [
+      "The bitmask covers only 151680 tokens but logits have 151936, so logits[..., 151680:] are left unmasked. Allocate the bitmask with the full vocab size, or pass vocab_size explicitly."
+    ]
+  },
+  {
+    "probe": "stop_tokens_incorrect_first_pieces",
+    "eos_token_id": 151645,
+    "stops": [
+      {
+        "id": 27,
+        "decoded": "<"
+      },
+      {
+        "id": 198,
+        "decoded": "\n"
+      },
+      {
+        "id": 13874,
+        "decoded": "``"
+      },
+      {
+        "id": 73594,
+        "decoded": "```"
+      },
+      {
+        "id": 151645,
+        "decoded": "<|im_end|>"
+      }
+    ],
+    "spellings": [
+      {
+        "text": "```",
+        "ids": [
+          73594
+        ]
+      },
+      {
+        "text": "\n```",
+        "ids": [
+          198,
+          73594
+        ]
+      },
+      {
+        "text": "```\n",
+        "ids": [
+          13874,
+          3989
+        ]
+      },
+      {
+        "text": "<|im_end|>",
+        "ids": [
+          151645
+        ]
+      },
+      {
+        "text": "<|eot_id|>",
+        "ids": [
+          27,
+          91,
+          68,
+          354,
+          842,
+          91,
+          29
+        ]
+      }
+    ]
+  }
+]

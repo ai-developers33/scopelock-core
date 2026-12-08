@@ -1,0 +1,12 @@
+{
+  "errors": 0,
+  "evidence_kind": "cpu_unit_and_tokenizer_controls",
+  "failures": 0,
+  "gpu_inference": false,
+  "model_inference": false,
+  "skips": [],
+  "source_sha256": "f4eb580463c785fe027c47692f7dea34e844d0cae6a403c9ddb416054c7bfc6d",
+  "successful": true,
+  "tests_run": 75,
+  "wall_seconds": 8.489195287002076
+}

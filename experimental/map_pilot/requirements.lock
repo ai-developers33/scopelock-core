@@ -1,0 +1,13 @@
+# Direct dependency pins, not a full transitive lock.
+# Each execution saves pip freeze and rejects resume under a changed environment.
+torch==2.9.1
+transformers==4.57.3
+accelerate==1.12.0
+bitsandbytes==0.48.2
+xgrammar==0.2.9
+apache-tvm-ffi==0.1.16
+numpy==2.3.5
+scipy==1.17.0
+pyright==1.1.414
+sqlglot==30.38.0
+pyarrow==22.0.0

@@ -2,7 +2,25 @@
 
 ScopeLock is a training-free research prototype for editing a declared region of a Python, SQL or infrastructure artifact. V2 adds finite repair alternatives, independently checked region certificates, explicit observation contracts and actual token-level grammar masks.
 
-**Status: development implementation, not an EAAI-ready experimental result.** The full public-benchmark campaign, published-method live comparisons, live ablations and independent external replication are incomplete. The proposed 500 × 3 × 9 evaluations have not been performed. Earlier GPU pilots are V1 evidence and must not be presented as V2 results.
+**Status: development implementation, not an EAAI-ready experimental result.** The full public-benchmark campaign, published-method live comparisons, live ablations and independent external replication are incomplete. The proposed 500 × 3 × 9 evaluations have not been performed. Results from the legacy V1 notebook must not be presented as V2 results.
+
+## Reviewed likelihood-localization experiment
+
+The separately uploaded MAP notebook has been audited and repaired in
+[experimental/map_pilot](experimental/map_pilot/README.md). Concrete
+counterexamples refute its unrestricted copying certificate and global MAP
+claim; the original notebook is preserved. The revised implementation uses an
+explicit likelihood heuristic, exact AST assembly, real JSON-schema token
+masking, fail-closed static checks, and complete experiment provenance.
+
+The [reviewed Colab notebook](notebooks/ScopeLock_MAP_Reviewed_Pilot_Colab_T4.ipynb)
+contains a six-input, one-model, four-method development generation pilot.
+It contains no completed new GPU results and never executes generated Python.
+Functional correctness remains unmeasured until isolated official benchmark
+evaluation. This experimental fork does not replace the V2 certificate pipeline
+or satisfy the final research acceptance criteria. Its
+[separate-agent review](experimental/map_pilot/review/independent_review.md)
+states the precise remaining limitations.
 
 ## Implemented guarantees and limits
 

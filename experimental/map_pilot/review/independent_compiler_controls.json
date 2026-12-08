@@ -1,0 +1,165 @@
+{
+  "known_good": {
+    "status": "PASS",
+    "diagnostics": [],
+    "elapsed_ms": 639.8567159994855,
+    "tool": "pyright",
+    "assumptions": [
+      "Python syntax and Pyright basic-mode static diagnostics only; no behavioral proof.",
+      "Candidate source is never imported or executed. Inline checker controls are unsupported.",
+      "Missing imports/module sources, incomplete checker results and tool failures return UNKNOWN."
+    ],
+    "errors": [],
+    "metadata": {
+      "version": "1.1.414",
+      "summary": {
+        "filesAnalyzed": 1,
+        "errorCount": 0,
+        "warningCount": 0,
+        "informationCount": 0,
+        "timeInSec": 0.22
+      },
+      "stderr": "",
+      "configuration": {
+        "include": [
+          "candidate.py"
+        ],
+        "typeCheckingMode": "basic",
+        "pythonVersion": "3.12",
+        "reportMissingImports": "error",
+        "reportMissingModuleSource": "error",
+        "reportMissingTypeStubs": "none"
+      },
+      "column_encoding": "pyright_utf16_code_units"
+    }
+  },
+  "undefined_name": {
+    "status": "VIOLATED",
+    "diagnostics": [
+      {
+        "tool": "pyright",
+        "line_1idx": 2,
+        "rule": "reportUndefinedVariable",
+        "message": "\"missing_name\" is not defined",
+        "severity": "error",
+        "column_1idx": 12,
+        "end_line_1idx": 2,
+        "end_column_1idx": 24,
+        "source_file": "candidate.py"
+      }
+    ],
+    "elapsed_ms": 563.8077579969831,
+    "tool": "pyright",
+    "assumptions": [
+      "Python syntax and Pyright basic-mode static diagnostics only; no behavioral proof.",
+      "Candidate source is never imported or executed. Inline checker controls are unsupported.",
+      "Missing imports/module sources, incomplete checker results and tool failures return UNKNOWN."
+    ],
+    "errors": [],
+    "metadata": {
+      "version": "1.1.414",
+      "summary": {
+        "filesAnalyzed": 1,
+        "errorCount": 1,
+        "warningCount": 0,
+        "informationCount": 0,
+        "timeInSec": 0.217
+      },
+      "stderr": "",
+      "configuration": {
+        "include": [
+          "candidate.py"
+        ],
+        "typeCheckingMode": "basic",
+        "pythonVersion": "3.12",
+        "reportMissingImports": "error",
+        "reportMissingModuleSource": "error",
+        "reportMissingTypeStubs": "none"
+      },
+      "column_encoding": "pyright_utf16_code_units"
+    }
+  },
+  "missing_dependency": {
+    "status": "UNKNOWN",
+    "diagnostics": [
+      {
+        "tool": "pyright",
+        "line_1idx": 1,
+        "rule": "reportMissingImports",
+        "message": "Import \"definitely_uninstalled_scopelock_review_control\" could not be resolved",
+        "severity": "error",
+        "column_1idx": 8,
+        "end_line_1idx": 1,
+        "end_column_1idx": 55,
+        "source_file": "candidate.py"
+      }
+    ],
+    "elapsed_ms": 530.2551650020177,
+    "tool": "pyright",
+    "assumptions": [
+      "Python syntax and Pyright basic-mode static diagnostics only; no behavioral proof.",
+      "Candidate source is never imported or executed. Inline checker controls are unsupported.",
+      "Missing imports/module sources, incomplete checker results and tool failures return UNKNOWN."
+    ],
+    "errors": [
+      "Unresolved imports/dependency context or diagnostics outside the supplied artifact"
+    ],
+    "metadata": {
+      "version": "1.1.414",
+      "summary": {
+        "filesAnalyzed": 1,
+        "errorCount": 1,
+        "warningCount": 0,
+        "informationCount": 0,
+        "timeInSec": 0.213
+      },
+      "stderr": "",
+      "configuration": {
+        "include": [
+          "candidate.py"
+        ],
+        "typeCheckingMode": "basic",
+        "pythonVersion": "3.12",
+        "reportMissingImports": "error",
+        "reportMissingModuleSource": "error",
+        "reportMissingTypeStubs": "none"
+      },
+      "column_encoding": "pyright_utf16_code_units"
+    }
+  },
+  "static_side_effect_control": {
+    "status": "PASS",
+    "diagnostics": [],
+    "elapsed_ms": 618.1298529991182,
+    "tool": "pyright",
+    "assumptions": [
+      "Python syntax and Pyright basic-mode static diagnostics only; no behavioral proof.",
+      "Candidate source is never imported or executed. Inline checker controls are unsupported.",
+      "Missing imports/module sources, incomplete checker results and tool failures return UNKNOWN."
+    ],
+    "errors": [],
+    "metadata": {
+      "version": "1.1.414",
+      "summary": {
+        "filesAnalyzed": 1,
+        "errorCount": 0,
+        "warningCount": 0,
+        "informationCount": 0,
+        "timeInSec": 0.296
+      },
+      "stderr": "",
+      "configuration": {
+        "include": [
+          "candidate.py"
+        ],
+        "typeCheckingMode": "basic",
+        "pythonVersion": "3.12",
+        "reportMissingImports": "error",
+        "reportMissingModuleSource": "error",
+        "reportMissingTypeStubs": "none"
+      },
+      "column_encoding": "pyright_utf16_code_units"
+    },
+    "sentinel_absent": true
+  }
+}

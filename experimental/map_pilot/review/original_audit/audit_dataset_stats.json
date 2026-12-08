@@ -1,0 +1,83 @@
+{
+  "audit_kind": "safe_static_and_pure_function_diagnostics_not_research_results",
+  "canitedit_rows": 105,
+  "canitedit_instruction_views": 210,
+  "humanevalfix_rows": 164,
+  "total_views": 374,
+  "unique_input_program_texts": 268,
+  "duplicate_or_partial_grid_summary": {
+    "7_ScopeLock_MAP": {
+      "n": 1,
+      "pass_at_1_pct": 100.0,
+      "pass_ci95": [
+        100.0,
+        100.0
+      ],
+      "excess_lev_mean": 0.0,
+      "excess_lev_ci95": [
+        0.0,
+        0.0
+      ],
+      "unnecessary_unit_drift_pct": 0.0,
+      "new_compiler_error_pct": 0.0,
+      "mean_gen_tokens": 1.0,
+      "mean_prefill_llr_ms": 0.0,
+      "mean_compiler_ms": 1.0,
+      "mean_total_latency_ms": 1.0
+    },
+    "baseline": {
+      "n": 2,
+      "pass_at_1_pct": 50.0,
+      "pass_ci95": [
+        0.0,
+        100.0
+      ],
+      "excess_lev_mean": 0.0,
+      "excess_lev_ci95": [
+        0.0,
+        0.0
+      ],
+      "unnecessary_unit_drift_pct": 0.0,
+      "new_compiler_error_pct": 0.0,
+      "mean_gen_tokens": 1.0,
+      "mean_prefill_llr_ms": 0.0,
+      "mean_compiler_ms": 1.0,
+      "mean_total_latency_ms": 1.0,
+      "mcnemar_wins_losses": [
+        1,
+        0
+      ],
+      "mcnemar_pass_p_holm": 1.0,
+      "wilcoxon_excess_lev_p_holm": 1.0
+    }
+  },
+  "metric_counterexamples": {
+    "unchanged": {
+      "d_gold_norm": 0.05,
+      "d_model_norm": 0.0,
+      "excess_lev": 0.0,
+      "gold_untouched_units": 1.0,
+      "unnecessary_unit_mutation_rate": 0.0
+    },
+    "invalid": {
+      "d_gold_norm": 0.05,
+      "d_model_norm": 0.85,
+      "excess_lev": 0.8,
+      "gold_untouched_units": 0.0,
+      "unnecessary_unit_mutation_rate": 0.0
+    },
+    "reference": {
+      "d_gold_norm": 0.05,
+      "d_model_norm": 0.05,
+      "excess_lev": 0.0,
+      "gold_untouched_units": 1.0,
+      "unnecessary_unit_mutation_rate": 0.0
+    }
+  },
+  "source_files": {
+    "official_sources/bigcode_humanevalpack_0.json": "219e71e15a3218ae86b671ab75a2348c2b7975a37ec1a86e27dec8668ab5177f",
+    "official_sources/nuprl_CanItEdit_100.json": "8e21945343db95b5ee886050d7b5aca311dcdc78e6f31148c938ffced33b4b21",
+    "official_sources/bigcode_humanevalpack_100.json": "f67dad4e991a7f0f45774c42e7fa926e14d151d8fe24ef213ce7178f83b8804d",
+    "official_sources/nuprl_CanItEdit_0.json": "d87a35292c86cf06c07dac51c0a1db24866e3a5ea8363e6d4fc6d9bbf57a84ce"
+  }
+}

@@ -1,0 +1,126 @@
+{
+  "causal_shift_cutoff_retains_invalid_certificate": {
+    "delta": 2.5,
+    "lambda": 0.1,
+    "post_alternative_penalized_log_gain": 0.3054651081081642,
+    "post_tree_llr": 0.405465,
+    "pre_tree_llr": -1.386294,
+    "shift": 1.7917589999999999,
+    "unlocked": []
+  },
+  "greedy_is_not_MAP": {
+    "alternative_bx": 0.396,
+    "greedy_ax": 0.306
+  },
+  "hard_compiler_constraint": {
+    "alternative_posterior_unnormalized": 0.004274149319487267,
+    "alternative_valid": true,
+    "copy_lm_probability": 0.99,
+    "copy_posterior_unnormalized": 0.0,
+    "copy_valid": false
+  },
+  "local_certificate_does_not_imply_global_MAP": {
+    "best_complete_candidate": {
+      "J": -1.0464417394346595,
+      "changed_units": 1,
+      "first": "b",
+      "number": 0,
+      "probability": 0.3881196,
+      "source": "x = 1\ny = 0\n"
+    },
+    "best_with_first_unit_frozen": {
+      "J": -2.833511388467039,
+      "changed_units": 0,
+      "first": "a",
+      "number": 0,
+      "probability": 0.058806000000000004,
+      "source": "x = 0\ny = 0\n"
+    },
+    "certified_first_unit_copy": true,
+    "lambda": 0.1,
+    "local_tree_bound": -0.395415,
+    "lost_objective": 1.7870696490323796,
+    "reason": "One lookahead token does not account for later suffix conditional likelihood."
+  },
+  "multitoken_stop_prefix_is_not_termination": {
+    "example_tail_probabilities": {
+      "EOS": 0.01,
+      "complete_fence": 0.1,
+      "newline": 0.8,
+      "other": 0.09
+    },
+    "newline_token_misclassified": 1,
+    "reason": "Whether newline starts a closing fence depends on later tokens; its entire mass cannot count as already terminated.",
+    "reported_immediate_stop_mass": 0.91,
+    "returned_stop_ids": [
+      0,
+      1,
+      2
+    ],
+    "true_immediate_complete_stop_mass": 0.11
+  },
+  "ordinary_boundary_counterexample": {
+    "alternative_penalized_objective_gain": 0.05536051565782635,
+    "alternative_plus_boundary_probability": 0.9,
+    "alternative_unit_tokens": [],
+    "certified_map_copy_returned": true,
+    "copy_plus_boundary_probability": 0.81,
+    "lambda": 0.05,
+    "lookahead_token": "a",
+    "reason": "The shorter alternative is a proper prefix of copy+boundary; there is no divergence in positions1..M.",
+    "reported_tree_bound": -2.091864,
+    "true_alternative_log_ratio": 0.10536051565782635,
+    "unit_tokens": [
+      "a"
+    ]
+  },
+  "overlapping_AST_partition": {
+    "identity_splice": "x=1; y=2\nx=1; y=2\n",
+    "original": "x=1; y=2\n",
+    "units": [
+      [
+        "global:x",
+        0,
+        9
+      ],
+      [
+        "global:y",
+        0,
+        9
+      ]
+    ]
+  },
+  "qualified_prefix_free_positive_control": {
+    "listed_alternatives": 30,
+    "note": "Finite check only; a separate general proof is in mathematical_review.md.",
+    "tree_bound": -1.147402,
+    "true_max_listed_log_ratio": -1.3705460041517512
+  },
+  "token_unit_overlap": {
+    "offsets": [
+      [
+        0,
+        5
+      ],
+      [
+        5,
+        7
+      ],
+      [
+        7,
+        12
+      ]
+    ],
+    "reason": "The same newline-plus-y token enters both unit probability products.",
+    "unit_token_indices": {
+      "global:x": [
+        0,
+        1
+      ],
+      "global:y": [
+        1,
+        2
+      ]
+    }
+  }
+}

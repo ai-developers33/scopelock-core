@@ -20,7 +20,7 @@
   "device": "cuda",
   "do_sample": false,
   "max_context_tokens": 8192,
-  "max_hole_tokens": 1024,
+  "max_hole_tokens": 4096,
   "max_total_new_tokens": 4096,
   "mechanism_scope": {
     "boundary_enforcement": "post_generation",
@@ -56,6 +56,12 @@
   ],
   "oracle_timeout_seconds": 30,
   "order_seed": 20261207,
+  "pre_inference_amendment": {
+    "external_model_outputs_seen": false,
+    "prior_protocol_sha256": "08210bf1ded185d500901352800b64b5fd200bae49f9016d78ef0f86c5af2891",
+    "reason": "Pinned-tokenizer audit found original units longer than the 1024-token per-hole ceiling (Qwen: 1 unit; DeepSeek: 4 units). Raise per-hole maximum to the existing shared 4096-token aggregate ceiling; prompts, algorithms, cohort, and full-regeneration budget unchanged.",
+    "status": "amended and frozen before any CanItEdit model inference"
+  },
   "primary_analysis": {
     "confidence_interval": "paired whole-program bootstrap, 2000 draws, percentile 95%; descriptive intervals, no familywise significance claim",
     "contrast": "ScopeLock minus Full-Regen",
@@ -82,7 +88,7 @@
   "probe_tokens": 64,
   "prompt_lookup_tokens": 6,
   "protocol_frozen": true,
-  "protocol_version": 2,
+  "protocol_version": 3,
   "purpose": "Predeclared CanItEdit descriptive-view evaluation on the 70 supported, executable, non-timing programs; no held-out model outputs inspected before freeze",
   "quantization": "nf4",
   "sampling_policy": "domain_edit_type_round_robin_sha256",

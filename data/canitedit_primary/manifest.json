@@ -11,8 +11,15 @@
   "instruction_view_selection": "descriptive only, one task per original program; lazy views not counted as extra independent programs",
   "interpretation": "Restricted in-scope external benchmark. Upstream public benchmark may overlap model training data; no claim of contamination freedom.",
   "other_exclusions": "31 programs outside current existing-top-level-unit editing scope; original data retained",
+  "pre_inference_amendment": {
+    "external_model_outputs_seen": false,
+    "prior_protocol_sha256": "08210bf1ded185d500901352800b64b5fd200bae49f9016d78ef0f86c5af2891",
+    "reason": "Pinned-tokenizer audit found original units longer than the 1024-token per-hole ceiling (Qwen: 1 unit; DeepSeek: 4 units). Raise per-hole maximum to the existing shared 4096-token aggregate ceiling; prompts, algorithms, cohort, and full-regeneration budget unchanged.",
+    "status": "amended and frozen before any CanItEdit model inference"
+  },
   "programs": 70,
-  "protocol_sha256": "08210bf1ded185d500901352800b64b5fd200bae49f9016d78ef0f86c5af2891",
+  "protocol_sha256": "24c7c9097708a7f6120dee851b8717fb76b6d467117189eb9379a096cde46781",
+  "protocol_version": 3,
   "raw_dataset_preserved": true,
   "selection_did_not_use_model_outcomes": true,
   "source_control_evidence": "results/validation/final_7d13654/canitedit.jsonl",

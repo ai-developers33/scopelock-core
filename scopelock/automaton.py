@@ -1,6 +1,7 @@
-"""Deterministic frozen-span splicing with post-generation unit boundary checks.
+"""Frozen-span splicing, legacy sanitization and strict V2 assembly.
 
-This module does not implement token-time vocabulary masks or cross-hole KV reuse.
+Inference-time masks live in constrained_decoder.py. No cross-hole KV reuse is
+claimed. V2 assembly rejects invalid output instead of truncating or repairing it.
 """
 
 from __future__ import annotations
@@ -186,3 +187,98 @@ def assemble_spliced_artifact(
 
     parts.append(plan.frozen_spans[-1].verbatim_text)
     return "".join(parts), hole_validity
+
+
+def validate_splice_plan(plan: PushdownSplicePlan) -> str:
+    """Reconstruct and validate the original partition before trusting a plan."""
+    if len(plan.frozen_spans) != len(plan.holes) + 1:
+        raise ValueError("A splice plan must alternate frozen spans and holes")
+    cursor, original, editable, seen = 0, [], 0, set()
+    for index, span in enumerate(plan.frozen_spans):
+        if (span.span_index != index or span.start_char != cursor
+                or span.end_char != cursor + len(span.verbatim_text)):
+            raise ValueError("Frozen span offsets or ordering are inconsistent")
+        original.append(span.verbatim_text)
+        cursor = span.end_char
+        if index < len(plan.holes):
+            hole = plan.holes[index]
+            if (hole.hole_index != index or hole.domain != plan.domain or len(hole.unit_ids) != 1
+                    or seen.intersection(hole.unit_ids) or not hole.original_text):
+                raise ValueError("Editable hole identity or ordering is inconsistent")
+            seen.update(hole.unit_ids)
+            original.append(hole.original_text)
+            cursor += len(hole.original_text)
+            editable += len(hole.original_text)
+    if cursor != plan.total_original_chars or editable != plan.editable_original_chars:
+        raise ValueError("Splice plan lengths do not describe the reconstructed source")
+    return "".join(original)
+
+
+def _strict_hole_identity(text: str, hole: EditableHole) -> None:
+    if not isinstance(text, str) or not text.strip() or "\x00" in text:
+        raise ValueError("An editable hole must contain nonempty valid source text")
+    text.encode("utf-8", errors="strict")
+    if hole.domain == "python":
+        tree = ast.parse(text)
+        compile(tree, "<scopelock-v2-hole>", "exec")
+        if len(tree.body) != 1 or not isinstance(tree.body[0], (ast.FunctionDef, ast.AsyncFunctionDef, ast.ClassDef)):
+            raise ValueError("A Python hole must contain exactly one declaration")
+        if (tree.body[0].name,) != hole.unit_ids:
+            raise ValueError("Python declaration identity changed without authorization")
+    elif hole.domain == "iac":
+        import hcl2
+        parsed = hcl2.loads(text)
+        if set(parsed) != {"resource"} or len(parsed["resource"]) != 1:
+            raise ValueError("An IaC hole must contain exactly one resource block")
+        block = parsed["resource"][0]
+        if len(block) != 1:
+            raise ValueError("Malformed resource block")
+        typ = next(iter(block)); resources = block[typ]
+        if len(resources) != 1 or (typ + "." + next(iter(resources)),) != hole.unit_ids:
+            raise ValueError("Resource identity changed without authorization")
+    elif hole.domain == "sql":
+        from .constrained_decoder import validate_bound_completion
+        check = validate_bound_completion(hole.original_text, text, "sql", hole.unit_ids)
+        if check["status"] != "PROVED":
+            raise ValueError("SQL output falls outside the declared single-unit grammar")
+    else:
+        raise ValueError("Unsupported strict assembly domain")
+
+
+def assemble_strict_spliced_artifact(plan: PushdownSplicePlan, hole_generations: Dict[int, str]) -> str:
+    """Copy every frozen span exactly; reject missing, extra or malformed edits.
+
+    This proves structural partition preservation only. Interface and behavioral
+    observations require the independent verifier's separate contracts.
+    """
+    original = validate_splice_plan(plan)
+    if set(hole_generations) != set(range(len(plan.holes))):
+        raise ValueError("Exactly one generation for every authorized hole is required")
+    parts = []
+    for index, hole in enumerate(plan.holes):
+        generation = hole_generations[index]
+        if hole.original_text.endswith("\n") and not generation.endswith("\n"):
+            raise ValueError("Replacement removed the original unit's terminal newline boundary")
+        _strict_hole_identity(generation, hole)
+        parts.extend([plan.frozen_spans[index].verbatim_text, generation])
+    parts.append(plan.frozen_spans[-1].verbatim_text)
+    result = "".join(parts)
+    if plan.domain == "python":
+        ast.parse(original)
+        compile(result, "<scopelock-v2-artifact>", "exec")
+    elif plan.domain == "iac":
+        import hcl2
+        hcl2.loads(result)
+    # Parsing each hole is insufficient: concatenation can change neighboring
+    # units (for example a terminal comment can swallow a following declaration).
+    # Re-extract the assembled artifact and bind every protected unit to its
+    # original source, in addition to the copied-string partition property.
+    from .pdg import extract_pdg
+    before, after = extract_pdg(original, plan.domain), extract_pdg(result, plan.domain)
+    if before.unit_order != after.unit_order or set(before.units) != set(after.units):
+        raise ValueError("Assembly changed structural unit identities or ordering")
+    editable = {uid for hole in plan.holes for uid in hole.unit_ids}
+    for uid in set(before.units) - editable:
+        if before.units[uid].source_text != after.units[uid].source_text:
+            raise ValueError("Assembly altered the parsed extent of a protected unit")
+    return result

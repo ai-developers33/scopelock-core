@@ -1,0 +1,696 @@
+2026-12-07 19:54:45,668 - INFO - ================ repairing adapter__fixture-1 ================
+2026-12-07 19:54:45,672 - INFO - prompting with message:
+We are currently solving the following issue within our repository. Here is the issue text:
+--- BEGIN ISSUE ---
+Fix add so it adds its two arguments.
+--- END ISSUE ---
+
+
+Below are some code segments, each from a relevant file. One or more of these files may contain bugs.
+
+--- BEGIN FILE ---
+```
+### src/mathops.py
+def add(a, b):
+    return a - b
+
+
+def total(values):
+    return add(values[0], values[1])
+```
+--- END FILE ---
+
+Please first localize the bug based on the issue statement, and then generate *SEARCH/REPLACE* edits to fix the issue.
+
+Every *SEARCH/REPLACE* edit must use this format:
+1. The file path
+2. The start of search block: <<<<<<< SEARCH
+3. A contiguous chunk of lines to search for in the existing source code
+4. The dividing line: =======
+5. The lines to replace into the source code
+6. The end of the replace block: >>>>>>> REPLACE
+
+Here is an example:
+
+```python
+### mathweb/flask/app.py
+<<<<<<< SEARCH
+from flask import Flask
+=======
+import math
+from flask import Flask
+>>>>>>> REPLACE
+```
+
+Please note that the *SEARCH/REPLACE* edit REQUIRES PROPER INDENTATION. If you would like to add the line '        print(x)', you must fully write that out, with all those spaces before the code!
+Wrap the *SEARCH/REPLACE* edit in blocks ```python...```.
+2026-12-07 19:54:45,674 - INFO - raw output:
+```python
+### src/mathops.py
+<<<<<<< SEARCH
+    return a - b
+=======
+    return a + b
+>>>>>>> REPLACE
+```
+2026-12-07 19:54:45,674 - INFO - === file_to_commands: ===
+2026-12-07 19:54:45,674 - INFO - {
+  "'src/mathops.py'": [
+    "<<<<<<< SEARCH\n    return a - b\n=======\n    return a + b\n>>>>>>> REPLACE"
+  ]
+}
+2026-12-07 19:54:45,674 - INFO - === edited_file: 'src/mathops.py' ===
+2026-12-07 19:54:45,674 - INFO - === edit_commands: ===
+2026-12-07 19:54:45,674 - INFO - <<<<<<< SEARCH
+    return a - b
+=======
+    return a + b
+>>>>>>> REPLACE
+2026-12-07 19:54:45,674 - INFO - 
+----------------------------------------
+2026-12-07 19:54:45,674 - INFO - extracted patch:
+2026-12-07 19:54:45,674 - INFO - --- src/mathops.py
++++ src/mathops.py
+@@ -1,6 +1,8 @@
++
+ def add(a, b):
+-    return a - b
++    return a + b
+ 
+ 
+ def total(values):
+     return add(values[0], values[1])
++
+2026-12-07 19:54:45,681 - INFO - raw output:
+```python
+### src/mathops.py
+<<<<<<< SEARCH
+    return a - b
+=======
+    return a + b
+>>>>>>> REPLACE
+```
+2026-12-07 19:54:45,681 - INFO - === file_to_commands: ===
+2026-12-07 19:54:45,681 - INFO - {
+  "'src/mathops.py'": [
+    "<<<<<<< SEARCH\n    return a - b\n=======\n    return a + b\n>>>>>>> REPLACE"
+  ]
+}
+2026-12-07 19:54:45,681 - INFO - === edited_file: 'src/mathops.py' ===
+2026-12-07 19:54:45,681 - INFO - === edit_commands: ===
+2026-12-07 19:54:45,681 - INFO - <<<<<<< SEARCH
+    return a - b
+=======
+    return a + b
+>>>>>>> REPLACE
+2026-12-07 19:54:45,681 - INFO - 
+----------------------------------------
+2026-12-07 19:54:45,681 - INFO - extracted patch:
+2026-12-07 19:54:45,681 - INFO - --- src/mathops.py
++++ src/mathops.py
+@@ -1,6 +1,8 @@
++
+ def add(a, b):
+-    return a - b
++    return a + b
+ 
+ 
+ def total(values):
+     return add(values[0], values[1])
++
+2026-12-07 19:54:45,681 - INFO - raw output:
+```python
+### src/mathops.py
+<<<<<<< SEARCH
+    return a - b
+=======
+    return a + b
+>>>>>>> REPLACE
+```
+2026-12-07 19:54:45,681 - INFO - === file_to_commands: ===
+2026-12-07 19:54:45,681 - INFO - {
+  "'src/mathops.py'": [
+    "<<<<<<< SEARCH\n    return a - b\n=======\n    return a + b\n>>>>>>> REPLACE"
+  ]
+}
+2026-12-07 19:54:45,681 - INFO - === edited_file: 'src/mathops.py' ===
+2026-12-07 19:54:45,681 - INFO - === edit_commands: ===
+2026-12-07 19:54:45,681 - INFO - <<<<<<< SEARCH
+    return a - b
+=======
+    return a + b
+>>>>>>> REPLACE
+2026-12-07 19:54:45,681 - INFO - 
+----------------------------------------
+2026-12-07 19:54:45,681 - INFO - extracted patch:
+2026-12-07 19:54:45,681 - INFO - --- src/mathops.py
++++ src/mathops.py
+@@ -1,6 +1,8 @@
++
+ def add(a, b):
+-    return a - b
++    return a + b
+ 
+ 
+ def total(values):
+     return add(values[0], values[1])
++
+2026-12-07 19:54:45,682 - INFO - raw output:
+```python
+### src/mathops.py
+<<<<<<< SEARCH
+    return a - b
+=======
+    return a + b
+>>>>>>> REPLACE
+```
+2026-12-07 19:54:45,682 - INFO - === file_to_commands: ===
+2026-12-07 19:54:45,682 - INFO - {
+  "'src/mathops.py'": [
+    "<<<<<<< SEARCH\n    return a - b\n=======\n    return a + b\n>>>>>>> REPLACE"
+  ]
+}
+2026-12-07 19:54:45,682 - INFO - === edited_file: 'src/mathops.py' ===
+2026-12-07 19:54:45,682 - INFO - === edit_commands: ===
+2026-12-07 19:54:45,682 - INFO - <<<<<<< SEARCH
+    return a - b
+=======
+    return a + b
+>>>>>>> REPLACE
+2026-12-07 19:54:45,682 - INFO - 
+----------------------------------------
+2026-12-07 19:54:45,682 - INFO - extracted patch:
+2026-12-07 19:54:45,682 - INFO - --- src/mathops.py
++++ src/mathops.py
+@@ -1,6 +1,8 @@
++
+ def add(a, b):
+-    return a - b
++    return a + b
+ 
+ 
+ def total(values):
+     return add(values[0], values[1])
++
+2026-12-07 19:54:45,682 - INFO - raw output:
+```python
+### src/mathops.py
+<<<<<<< SEARCH
+    return a - b
+=======
+    return a + b
+>>>>>>> REPLACE
+```
+2026-12-07 19:54:45,682 - INFO - === file_to_commands: ===
+2026-12-07 19:54:45,682 - INFO - {
+  "'src/mathops.py'": [
+    "<<<<<<< SEARCH\n    return a - b\n=======\n    return a + b\n>>>>>>> REPLACE"
+  ]
+}
+2026-12-07 19:54:45,682 - INFO - === edited_file: 'src/mathops.py' ===
+2026-12-07 19:54:45,682 - INFO - === edit_commands: ===
+2026-12-07 19:54:45,682 - INFO - <<<<<<< SEARCH
+    return a - b
+=======
+    return a + b
+>>>>>>> REPLACE
+2026-12-07 19:54:45,682 - INFO - 
+----------------------------------------
+2026-12-07 19:54:45,682 - INFO - extracted patch:
+2026-12-07 19:54:45,682 - INFO - --- src/mathops.py
++++ src/mathops.py
+@@ -1,6 +1,8 @@
++
+ def add(a, b):
+-    return a - b
++    return a + b
+ 
+ 
+ def total(values):
+     return add(values[0], values[1])
++
+2026-12-07 19:54:45,682 - INFO - raw output:
+```python
+### src/mathops.py
+<<<<<<< SEARCH
+    return a - b
+=======
+    return a + b
+>>>>>>> REPLACE
+```
+2026-12-07 19:54:45,682 - INFO - === file_to_commands: ===
+2026-12-07 19:54:45,682 - INFO - {
+  "'src/mathops.py'": [
+    "<<<<<<< SEARCH\n    return a - b\n=======\n    return a + b\n>>>>>>> REPLACE"
+  ]
+}
+2026-12-07 19:54:45,682 - INFO - === edited_file: 'src/mathops.py' ===
+2026-12-07 19:54:45,682 - INFO - === edit_commands: ===
+2026-12-07 19:54:45,682 - INFO - <<<<<<< SEARCH
+    return a - b
+=======
+    return a + b
+>>>>>>> REPLACE
+2026-12-07 19:54:45,682 - INFO - 
+----------------------------------------
+2026-12-07 19:54:45,682 - INFO - extracted patch:
+2026-12-07 19:54:45,682 - INFO - --- src/mathops.py
++++ src/mathops.py
+@@ -1,6 +1,8 @@
++
+ def add(a, b):
+-    return a - b
++    return a + b
+ 
+ 
+ def total(values):
+     return add(values[0], values[1])
++
+2026-12-07 19:54:45,682 - INFO - raw output:
+```python
+### src/mathops.py
+<<<<<<< SEARCH
+    return a - b
+=======
+    return a + b
+>>>>>>> REPLACE
+```
+2026-12-07 19:54:45,682 - INFO - === file_to_commands: ===
+2026-12-07 19:54:45,682 - INFO - {
+  "'src/mathops.py'": [
+    "<<<<<<< SEARCH\n    return a - b\n=======\n    return a + b\n>>>>>>> REPLACE"
+  ]
+}
+2026-12-07 19:54:45,682 - INFO - === edited_file: 'src/mathops.py' ===
+2026-12-07 19:54:45,682 - INFO - === edit_commands: ===
+2026-12-07 19:54:45,682 - INFO - <<<<<<< SEARCH
+    return a - b
+=======
+    return a + b
+>>>>>>> REPLACE
+2026-12-07 19:54:45,682 - INFO - 
+----------------------------------------
+2026-12-07 19:54:45,682 - INFO - extracted patch:
+2026-12-07 19:54:45,682 - INFO - --- src/mathops.py
++++ src/mathops.py
+@@ -1,6 +1,8 @@
++
+ def add(a, b):
+-    return a - b
++    return a + b
+ 
+ 
+ def total(values):
+     return add(values[0], values[1])
++
+2026-12-07 19:54:45,682 - INFO - raw output:
+```python
+### src/mathops.py
+<<<<<<< SEARCH
+    return a - b
+=======
+    return a + b
+>>>>>>> REPLACE
+```
+2026-12-07 19:54:45,682 - INFO - === file_to_commands: ===
+2026-12-07 19:54:45,682 - INFO - {
+  "'src/mathops.py'": [
+    "<<<<<<< SEARCH\n    return a - b\n=======\n    return a + b\n>>>>>>> REPLACE"
+  ]
+}
+2026-12-07 19:54:45,682 - INFO - === edited_file: 'src/mathops.py' ===
+2026-12-07 19:54:45,682 - INFO - === edit_commands: ===
+2026-12-07 19:54:45,682 - INFO - <<<<<<< SEARCH
+    return a - b
+=======
+    return a + b
+>>>>>>> REPLACE
+2026-12-07 19:54:45,682 - INFO - 
+----------------------------------------
+2026-12-07 19:54:45,682 - INFO - extracted patch:
+2026-12-07 19:54:45,682 - INFO - --- src/mathops.py
++++ src/mathops.py
+@@ -1,6 +1,8 @@
++
+ def add(a, b):
+-    return a - b
++    return a + b
+ 
+ 
+ def total(values):
+     return add(values[0], values[1])
++
+2026-12-07 19:54:45,682 - INFO - raw output:
+```python
+### src/mathops.py
+<<<<<<< SEARCH
+    return a - b
+=======
+    return a + b
+>>>>>>> REPLACE
+```
+2026-12-07 19:54:45,682 - INFO - === file_to_commands: ===
+2026-12-07 19:54:45,682 - INFO - {
+  "'src/mathops.py'": [
+    "<<<<<<< SEARCH\n    return a - b\n=======\n    return a + b\n>>>>>>> REPLACE"
+  ]
+}
+2026-12-07 19:54:45,683 - INFO - === edited_file: 'src/mathops.py' ===
+2026-12-07 19:54:45,683 - INFO - === edit_commands: ===
+2026-12-07 19:54:45,683 - INFO - <<<<<<< SEARCH
+    return a - b
+=======
+    return a + b
+>>>>>>> REPLACE
+2026-12-07 19:54:45,683 - INFO - 
+----------------------------------------
+2026-12-07 19:54:45,683 - INFO - extracted patch:
+2026-12-07 19:54:45,683 - INFO - --- src/mathops.py
++++ src/mathops.py
+@@ -1,6 +1,8 @@
++
+ def add(a, b):
+-    return a - b
++    return a + b
+ 
+ 
+ def total(values):
+     return add(values[0], values[1])
++
+2026-12-07 19:54:45,683 - INFO - raw output:
+```python
+### src/mathops.py
+<<<<<<< SEARCH
+    return a - b
+=======
+    return a + b
+>>>>>>> REPLACE
+```
+2026-12-07 19:54:45,683 - INFO - === file_to_commands: ===
+2026-12-07 19:54:45,683 - INFO - {
+  "'src/mathops.py'": [
+    "<<<<<<< SEARCH\n    return a - b\n=======\n    return a + b\n>>>>>>> REPLACE"
+  ]
+}
+2026-12-07 19:54:45,683 - INFO - === edited_file: 'src/mathops.py' ===
+2026-12-07 19:54:45,683 - INFO - === edit_commands: ===
+2026-12-07 19:54:45,683 - INFO - <<<<<<< SEARCH
+    return a - b
+=======
+    return a + b
+>>>>>>> REPLACE
+2026-12-07 19:54:45,683 - INFO - 
+----------------------------------------
+2026-12-07 19:54:45,683 - INFO - extracted patch:
+2026-12-07 19:54:45,683 - INFO - --- src/mathops.py
++++ src/mathops.py
+@@ -1,6 +1,8 @@
++
+ def add(a, b):
+-    return a - b
++    return a + b
+ 
+ 
+ def total(values):
+     return add(values[0], values[1])
++
+2026-12-07 19:54:45,686 - INFO - === file_to_commands: ===
+2026-12-07 19:54:45,686 - INFO - {
+  "'src/mathops.py'": [
+    "<<<<<<< SEARCH\n    return a - b\n=======\n    return a + b\n>>>>>>> REPLACE"
+  ]
+}
+2026-12-07 19:54:45,686 - INFO - === edited_file: 'src/mathops.py' ===
+2026-12-07 19:54:45,686 - INFO - === edit_commands: ===
+2026-12-07 19:54:45,686 - INFO - <<<<<<< SEARCH
+    return a - b
+=======
+    return a + b
+>>>>>>> REPLACE
+2026-12-07 19:54:45,686 - INFO - 
+----------------------------------------
+2026-12-07 19:54:45,686 - INFO - extracted patch:
+2026-12-07 19:54:45,686 - INFO - --- src/mathops.py
++++ src/mathops.py
+@@ -1,6 +1,8 @@
++
+ def add(a, b):
+-    return a - b
++    return a + b
+ 
+ 
+ def total(values):
+     return add(values[0], values[1])
++
+2026-12-07 19:54:45,991 - INFO - === file_to_commands: ===
+2026-12-07 19:54:45,992 - INFO - {
+  "'src/mathops.py'": [
+    "<<<<<<< SEARCH\n    return a - b\n=======\n    return a + b\n>>>>>>> REPLACE"
+  ]
+}
+2026-12-07 19:54:45,992 - INFO - === edited_file: 'src/mathops.py' ===
+2026-12-07 19:54:45,992 - INFO - === edit_commands: ===
+2026-12-07 19:54:45,992 - INFO - <<<<<<< SEARCH
+    return a - b
+=======
+    return a + b
+>>>>>>> REPLACE
+2026-12-07 19:54:45,992 - INFO - 
+----------------------------------------
+2026-12-07 19:54:45,992 - INFO - extracted patch:
+2026-12-07 19:54:45,992 - INFO - --- src/mathops.py
++++ src/mathops.py
+@@ -1,6 +1,8 @@
++
+ def add(a, b):
+-    return a - b
++    return a + b
+ 
+ 
+ def total(values):
+     return add(values[0], values[1])
++
+2026-12-07 19:54:46,327 - INFO - === file_to_commands: ===
+2026-12-07 19:54:46,327 - INFO - {
+  "'src/mathops.py'": [
+    "<<<<<<< SEARCH\n    return a - b\n=======\n    return a + b\n>>>>>>> REPLACE"
+  ]
+}
+2026-12-07 19:54:46,327 - INFO - === edited_file: 'src/mathops.py' ===
+2026-12-07 19:54:46,327 - INFO - === edit_commands: ===
+2026-12-07 19:54:46,327 - INFO - <<<<<<< SEARCH
+    return a - b
+=======
+    return a + b
+>>>>>>> REPLACE
+2026-12-07 19:54:46,327 - INFO - 
+----------------------------------------
+2026-12-07 19:54:46,327 - INFO - extracted patch:
+2026-12-07 19:54:46,327 - INFO - --- src/mathops.py
++++ src/mathops.py
+@@ -1,6 +1,8 @@
++
+ def add(a, b):
+-    return a - b
++    return a + b
+ 
+ 
+ def total(values):
+     return add(values[0], values[1])
++
+2026-12-07 19:54:46,679 - INFO - === file_to_commands: ===
+2026-12-07 19:54:46,680 - INFO - {
+  "'src/mathops.py'": [
+    "<<<<<<< SEARCH\n    return a - b\n=======\n    return a + b\n>>>>>>> REPLACE"
+  ]
+}
+2026-12-07 19:54:46,680 - INFO - === edited_file: 'src/mathops.py' ===
+2026-12-07 19:54:46,680 - INFO - === edit_commands: ===
+2026-12-07 19:54:46,680 - INFO - <<<<<<< SEARCH
+    return a - b
+=======
+    return a + b
+>>>>>>> REPLACE
+2026-12-07 19:54:46,680 - INFO - 
+----------------------------------------
+2026-12-07 19:54:46,680 - INFO - extracted patch:
+2026-12-07 19:54:46,680 - INFO - --- src/mathops.py
++++ src/mathops.py
+@@ -1,6 +1,8 @@
++
+ def add(a, b):
+-    return a - b
++    return a + b
+ 
+ 
+ def total(values):
+     return add(values[0], values[1])
++
+2026-12-07 19:54:46,991 - INFO - === file_to_commands: ===
+2026-12-07 19:54:46,991 - INFO - {
+  "'src/mathops.py'": [
+    "<<<<<<< SEARCH\n    return a - b\n=======\n    return a + b\n>>>>>>> REPLACE"
+  ]
+}
+2026-12-07 19:54:46,991 - INFO - === edited_file: 'src/mathops.py' ===
+2026-12-07 19:54:46,991 - INFO - === edit_commands: ===
+2026-12-07 19:54:46,991 - INFO - <<<<<<< SEARCH
+    return a - b
+=======
+    return a + b
+>>>>>>> REPLACE
+2026-12-07 19:54:46,991 - INFO - 
+----------------------------------------
+2026-12-07 19:54:46,991 - INFO - extracted patch:
+2026-12-07 19:54:46,991 - INFO - --- src/mathops.py
++++ src/mathops.py
+@@ -1,6 +1,8 @@
++
+ def add(a, b):
+-    return a - b
++    return a + b
+ 
+ 
+ def total(values):
+     return add(values[0], values[1])
++
+2026-12-07 19:54:47,303 - INFO - === file_to_commands: ===
+2026-12-07 19:54:47,304 - INFO - {
+  "'src/mathops.py'": [
+    "<<<<<<< SEARCH\n    return a - b\n=======\n    return a + b\n>>>>>>> REPLACE"
+  ]
+}
+2026-12-07 19:54:47,304 - INFO - === edited_file: 'src/mathops.py' ===
+2026-12-07 19:54:47,304 - INFO - === edit_commands: ===
+2026-12-07 19:54:47,304 - INFO - <<<<<<< SEARCH
+    return a - b
+=======
+    return a + b
+>>>>>>> REPLACE
+2026-12-07 19:54:47,304 - INFO - 
+----------------------------------------
+2026-12-07 19:54:47,304 - INFO - extracted patch:
+2026-12-07 19:54:47,304 - INFO - --- src/mathops.py
++++ src/mathops.py
+@@ -1,6 +1,8 @@
++
+ def add(a, b):
+-    return a - b
++    return a + b
+ 
+ 
+ def total(values):
+     return add(values[0], values[1])
++
+2026-12-07 19:54:47,616 - INFO - === file_to_commands: ===
+2026-12-07 19:54:47,617 - INFO - {
+  "'src/mathops.py'": [
+    "<<<<<<< SEARCH\n    return a - b\n=======\n    return a + b\n>>>>>>> REPLACE"
+  ]
+}
+2026-12-07 19:54:47,617 - INFO - === edited_file: 'src/mathops.py' ===
+2026-12-07 19:54:47,617 - INFO - === edit_commands: ===
+2026-12-07 19:54:47,617 - INFO - <<<<<<< SEARCH
+    return a - b
+=======
+    return a + b
+>>>>>>> REPLACE
+2026-12-07 19:54:47,617 - INFO - 
+----------------------------------------
+2026-12-07 19:54:47,617 - INFO - extracted patch:
+2026-12-07 19:54:47,617 - INFO - --- src/mathops.py
++++ src/mathops.py
+@@ -1,6 +1,8 @@
++
+ def add(a, b):
+-    return a - b
++    return a + b
+ 
+ 
+ def total(values):
+     return add(values[0], values[1])
++
+2026-12-07 19:54:47,933 - INFO - === file_to_commands: ===
+2026-12-07 19:54:47,933 - INFO - {
+  "'src/mathops.py'": [
+    "<<<<<<< SEARCH\n    return a - b\n=======\n    return a + b\n>>>>>>> REPLACE"
+  ]
+}
+2026-12-07 19:54:47,933 - INFO - === edited_file: 'src/mathops.py' ===
+2026-12-07 19:54:47,933 - INFO - === edit_commands: ===
+2026-12-07 19:54:47,933 - INFO - <<<<<<< SEARCH
+    return a - b
+=======
+    return a + b
+>>>>>>> REPLACE
+2026-12-07 19:54:47,933 - INFO - 
+----------------------------------------
+2026-12-07 19:54:47,934 - INFO - extracted patch:
+2026-12-07 19:54:47,934 - INFO - --- src/mathops.py
++++ src/mathops.py
+@@ -1,6 +1,8 @@
++
+ def add(a, b):
+-    return a - b
++    return a + b
+ 
+ 
+ def total(values):
+     return add(values[0], values[1])
++
+2026-12-07 19:54:48,238 - INFO - === file_to_commands: ===
+2026-12-07 19:54:48,238 - INFO - {
+  "'src/mathops.py'": [
+    "<<<<<<< SEARCH\n    return a - b\n=======\n    return a + b\n>>>>>>> REPLACE"
+  ]
+}
+2026-12-07 19:54:48,238 - INFO - === edited_file: 'src/mathops.py' ===
+2026-12-07 19:54:48,238 - INFO - === edit_commands: ===
+2026-12-07 19:54:48,238 - INFO - <<<<<<< SEARCH
+    return a - b
+=======
+    return a + b
+>>>>>>> REPLACE
+2026-12-07 19:54:48,238 - INFO - 
+----------------------------------------
+2026-12-07 19:54:48,238 - INFO - extracted patch:
+2026-12-07 19:54:48,238 - INFO - --- src/mathops.py
++++ src/mathops.py
+@@ -1,6 +1,8 @@
++
+ def add(a, b):
+-    return a - b
++    return a + b
+ 
+ 
+ def total(values):
+     return add(values[0], values[1])
++
+2026-12-07 19:54:48,547 - INFO - === file_to_commands: ===
+2026-12-07 19:54:48,547 - INFO - {
+  "'src/mathops.py'": [
+    "<<<<<<< SEARCH\n    return a - b\n=======\n    return a + b\n>>>>>>> REPLACE"
+  ]
+}
+2026-12-07 19:54:48,547 - INFO - === edited_file: 'src/mathops.py' ===
+2026-12-07 19:54:48,547 - INFO - === edit_commands: ===
+2026-12-07 19:54:48,547 - INFO - <<<<<<< SEARCH
+    return a - b
+=======
+    return a + b
+>>>>>>> REPLACE
+2026-12-07 19:54:48,547 - INFO - 
+----------------------------------------
+2026-12-07 19:54:48,547 - INFO - extracted patch:
+2026-12-07 19:54:48,547 - INFO - --- src/mathops.py
++++ src/mathops.py
+@@ -1,6 +1,8 @@
++
+ def add(a, b):
+-    return a - b
++    return a + b
+ 
+ 
+ def total(values):
+     return add(values[0], values[1])
++

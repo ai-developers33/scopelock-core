@@ -1,0 +1,15 @@
+[
+  {
+    "rel_fname": "src/mathops.py",
+    "fname": "/workspace/scratch/b6db32a68457/experiment-work/published-baseline-fixture-03-fixture/adapter-fixture-repo/src/mathops.py",
+    "line": 5,
+    "name": "total",
+    "kind": "def",
+    "category": "function",
+    "info": "def total(values):\n    return add(values[0], values[1])",
+    "upstream_line_span": [
+      5,
+      6
+    ]
+  }
+]

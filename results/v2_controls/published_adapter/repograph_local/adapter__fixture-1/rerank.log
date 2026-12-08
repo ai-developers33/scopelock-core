@@ -1,0 +1,380 @@
+hint: Using 'master' as the name for the initial branch. This default branch name
+hint: will change to "main" in Git 3.0. To configure the initial branch name
+hint: to use in all of your new repositories, which will suppress this warning,
+hint: call:
+hint:
+hint: 	git config --global init.defaultBranch <name>
+hint:
+hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+hint: 'development'. The just-created branch can be renamed via this command:
+hint:
+hint: 	git branch -m <name>
+hint:
+hint: Disable this message with "git config set advice.defaultBranchName false"
+Initialized empty Git repository in /workspace/scratch/b6db32a68457/experiment-work/published-baseline-fixture-03/repograph_local/adapter__fixture-1/playground/4ef6f9c6-0e97-48dc-ad6e-9530ba06075d/.git/
+[master (root-commit) abdd4d1] initial commit
+ 1 file changed, 6 insertions(+)
+ create mode 100644 src/mathops.py
+hint: Using 'master' as the name for the initial branch. This default branch name
+hint: will change to "main" in Git 3.0. To configure the initial branch name
+hint: to use in all of your new repositories, which will suppress this warning,
+hint: call:
+hint:
+hint: 	git config --global init.defaultBranch <name>
+hint:
+hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+hint: 'development'. The just-created branch can be renamed via this command:
+hint:
+hint: 	git branch -m <name>
+hint:
+hint: Disable this message with "git config set advice.defaultBranchName false"
+Initialized empty Git repository in /workspace/scratch/b6db32a68457/experiment-work/published-baseline-fixture-03/repograph_local/adapter__fixture-1/playground/f9338485-aeaf-4ef2-9225-db94637c6ce7/.git/
+[master (root-commit) 1c9d47e] initial commit
+ 1 file changed, 4 insertions(+)
+ create mode 100644 src/mathops.py
+hint: Using 'master' as the name for the initial branch. This default branch name
+hint: will change to "main" in Git 3.0. To configure the initial branch name
+hint: to use in all of your new repositories, which will suppress this warning,
+hint: call:
+hint:
+hint: 	git config --global init.defaultBranch <name>
+hint:
+hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+hint: 'development'. The just-created branch can be renamed via this command:
+hint:
+hint: 	git branch -m <name>
+hint:
+hint: Disable this message with "git config set advice.defaultBranchName false"
+Initialized empty Git repository in /workspace/scratch/b6db32a68457/experiment-work/published-baseline-fixture-03/repograph_local/adapter__fixture-1/playground/fd45262e-8173-4bf8-9728-43d7b74c3ee9/.git/
+[master (root-commit) abdd4d1] initial commit
+ 1 file changed, 6 insertions(+)
+ create mode 100644 src/mathops.py
+hint: Using 'master' as the name for the initial branch. This default branch name
+hint: will change to "main" in Git 3.0. To configure the initial branch name
+hint: to use in all of your new repositories, which will suppress this warning,
+hint: call:
+hint:
+hint: 	git config --global init.defaultBranch <name>
+hint:
+hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+hint: 'development'. The just-created branch can be renamed via this command:
+hint:
+hint: 	git branch -m <name>
+hint:
+hint: Disable this message with "git config set advice.defaultBranchName false"
+Initialized empty Git repository in /workspace/scratch/b6db32a68457/experiment-work/published-baseline-fixture-03/repograph_local/adapter__fixture-1/playground/17eff7a7-1a40-42ea-a056-e954da0f481c/.git/
+[master (root-commit) 1c9d47e] initial commit
+ 1 file changed, 4 insertions(+)
+ create mode 100644 src/mathops.py
+hint: Using 'master' as the name for the initial branch. This default branch name
+hint: will change to "main" in Git 3.0. To configure the initial branch name
+hint: to use in all of your new repositories, which will suppress this warning,
+hint: call:
+hint:
+hint: 	git config --global init.defaultBranch <name>
+hint:
+hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+hint: 'development'. The just-created branch can be renamed via this command:
+hint:
+hint: 	git branch -m <name>
+hint:
+hint: Disable this message with "git config set advice.defaultBranchName false"
+Initialized empty Git repository in /workspace/scratch/b6db32a68457/experiment-work/published-baseline-fixture-03/repograph_local/adapter__fixture-1/playground/0b458f96-aa60-4b7e-b089-afa045082a0a/.git/
+[master (root-commit) abdd4d1] initial commit
+ 1 file changed, 6 insertions(+)
+ create mode 100644 src/mathops.py
+hint: Using 'master' as the name for the initial branch. This default branch name
+hint: will change to "main" in Git 3.0. To configure the initial branch name
+hint: to use in all of your new repositories, which will suppress this warning,
+hint: call:
+hint:
+hint: 	git config --global init.defaultBranch <name>
+hint:
+hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+hint: 'development'. The just-created branch can be renamed via this command:
+hint:
+hint: 	git branch -m <name>
+hint:
+hint: Disable this message with "git config set advice.defaultBranchName false"
+Initialized empty Git repository in /workspace/scratch/b6db32a68457/experiment-work/published-baseline-fixture-03/repograph_local/adapter__fixture-1/playground/4cbaea28-276a-4229-98b5-1bec0820c17c/.git/
+[master (root-commit) 1c9d47e] initial commit
+ 1 file changed, 4 insertions(+)
+ create mode 100644 src/mathops.py
+hint: Using 'master' as the name for the initial branch. This default branch name
+hint: will change to "main" in Git 3.0. To configure the initial branch name
+hint: to use in all of your new repositories, which will suppress this warning,
+hint: call:
+hint:
+hint: 	git config --global init.defaultBranch <name>
+hint:
+hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+hint: 'development'. The just-created branch can be renamed via this command:
+hint:
+hint: 	git branch -m <name>
+hint:
+hint: Disable this message with "git config set advice.defaultBranchName false"
+Initialized empty Git repository in /workspace/scratch/b6db32a68457/experiment-work/published-baseline-fixture-03/repograph_local/adapter__fixture-1/playground/a3287fed-a967-4c6e-a748-4d562485a5f8/.git/
+[master (root-commit) abdd4d1] initial commit
+ 1 file changed, 6 insertions(+)
+ create mode 100644 src/mathops.py
+hint: Using 'master' as the name for the initial branch. This default branch name
+hint: will change to "main" in Git 3.0. To configure the initial branch name
+hint: to use in all of your new repositories, which will suppress this warning,
+hint: call:
+hint:
+hint: 	git config --global init.defaultBranch <name>
+hint:
+hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+hint: 'development'. The just-created branch can be renamed via this command:
+hint:
+hint: 	git branch -m <name>
+hint:
+hint: Disable this message with "git config set advice.defaultBranchName false"
+Initialized empty Git repository in /workspace/scratch/b6db32a68457/experiment-work/published-baseline-fixture-03/repograph_local/adapter__fixture-1/playground/6fe965fb-7df2-476a-a006-8e3613ec7458/.git/
+[master (root-commit) 1c9d47e] initial commit
+ 1 file changed, 4 insertions(+)
+ create mode 100644 src/mathops.py
+hint: Using 'master' as the name for the initial branch. This default branch name
+hint: will change to "main" in Git 3.0. To configure the initial branch name
+hint: to use in all of your new repositories, which will suppress this warning,
+hint: call:
+hint:
+hint: 	git config --global init.defaultBranch <name>
+hint:
+hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+hint: 'development'. The just-created branch can be renamed via this command:
+hint:
+hint: 	git branch -m <name>
+hint:
+hint: Disable this message with "git config set advice.defaultBranchName false"
+Initialized empty Git repository in /workspace/scratch/b6db32a68457/experiment-work/published-baseline-fixture-03/repograph_local/adapter__fixture-1/playground/f55f943c-1624-4ce4-be13-155e6946f071/.git/
+[master (root-commit) abdd4d1] initial commit
+ 1 file changed, 6 insertions(+)
+ create mode 100644 src/mathops.py
+hint: Using 'master' as the name for the initial branch. This default branch name
+hint: will change to "main" in Git 3.0. To configure the initial branch name
+hint: to use in all of your new repositories, which will suppress this warning,
+hint: call:
+hint:
+hint: 	git config --global init.defaultBranch <name>
+hint:
+hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+hint: 'development'. The just-created branch can be renamed via this command:
+hint:
+hint: 	git branch -m <name>
+hint:
+hint: Disable this message with "git config set advice.defaultBranchName false"
+Initialized empty Git repository in /workspace/scratch/b6db32a68457/experiment-work/published-baseline-fixture-03/repograph_local/adapter__fixture-1/playground/b505060f-a744-4c5d-afd3-62b79336f3d1/.git/
+[master (root-commit) 1c9d47e] initial commit
+ 1 file changed, 4 insertions(+)
+ create mode 100644 src/mathops.py
+hint: Using 'master' as the name for the initial branch. This default branch name
+hint: will change to "main" in Git 3.0. To configure the initial branch name
+hint: to use in all of your new repositories, which will suppress this warning,
+hint: call:
+hint:
+hint: 	git config --global init.defaultBranch <name>
+hint:
+hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+hint: 'development'. The just-created branch can be renamed via this command:
+hint:
+hint: 	git branch -m <name>
+hint:
+hint: Disable this message with "git config set advice.defaultBranchName false"
+Initialized empty Git repository in /workspace/scratch/b6db32a68457/experiment-work/published-baseline-fixture-03/repograph_local/adapter__fixture-1/playground/99995925-d020-4009-8fd0-e513d21bb1bd/.git/
+[master (root-commit) abdd4d1] initial commit
+ 1 file changed, 6 insertions(+)
+ create mode 100644 src/mathops.py
+hint: Using 'master' as the name for the initial branch. This default branch name
+hint: will change to "main" in Git 3.0. To configure the initial branch name
+hint: to use in all of your new repositories, which will suppress this warning,
+hint: call:
+hint:
+hint: 	git config --global init.defaultBranch <name>
+hint:
+hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+hint: 'development'. The just-created branch can be renamed via this command:
+hint:
+hint: 	git branch -m <name>
+hint:
+hint: Disable this message with "git config set advice.defaultBranchName false"
+Initialized empty Git repository in /workspace/scratch/b6db32a68457/experiment-work/published-baseline-fixture-03/repograph_local/adapter__fixture-1/playground/bdda5505-d9bd-42da-9a5b-35e211c6883c/.git/
+[master (root-commit) 1c9d47e] initial commit
+ 1 file changed, 4 insertions(+)
+ create mode 100644 src/mathops.py
+hint: Using 'master' as the name for the initial branch. This default branch name
+hint: will change to "main" in Git 3.0. To configure the initial branch name
+hint: to use in all of your new repositories, which will suppress this warning,
+hint: call:
+hint:
+hint: 	git config --global init.defaultBranch <name>
+hint:
+hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+hint: 'development'. The just-created branch can be renamed via this command:
+hint:
+hint: 	git branch -m <name>
+hint:
+hint: Disable this message with "git config set advice.defaultBranchName false"
+Initialized empty Git repository in /workspace/scratch/b6db32a68457/experiment-work/published-baseline-fixture-03/repograph_local/adapter__fixture-1/playground/bc4db7a8-c928-48c8-8c25-273e43f1ba59/.git/
+[master (root-commit) abdd4d1] initial commit
+ 1 file changed, 6 insertions(+)
+ create mode 100644 src/mathops.py
+hint: Using 'master' as the name for the initial branch. This default branch name
+hint: will change to "main" in Git 3.0. To configure the initial branch name
+hint: to use in all of your new repositories, which will suppress this warning,
+hint: call:
+hint:
+hint: 	git config --global init.defaultBranch <name>
+hint:
+hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+hint: 'development'. The just-created branch can be renamed via this command:
+hint:
+hint: 	git branch -m <name>
+hint:
+hint: Disable this message with "git config set advice.defaultBranchName false"
+Initialized empty Git repository in /workspace/scratch/b6db32a68457/experiment-work/published-baseline-fixture-03/repograph_local/adapter__fixture-1/playground/747dd892-b487-4fa4-8d07-c4aa450f96b6/.git/
+[master (root-commit) 1c9d47e] initial commit
+ 1 file changed, 4 insertions(+)
+ create mode 100644 src/mathops.py
+hint: Using 'master' as the name for the initial branch. This default branch name
+hint: will change to "main" in Git 3.0. To configure the initial branch name
+hint: to use in all of your new repositories, which will suppress this warning,
+hint: call:
+hint:
+hint: 	git config --global init.defaultBranch <name>
+hint:
+hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+hint: 'development'. The just-created branch can be renamed via this command:
+hint:
+hint: 	git branch -m <name>
+hint:
+hint: Disable this message with "git config set advice.defaultBranchName false"
+Initialized empty Git repository in /workspace/scratch/b6db32a68457/experiment-work/published-baseline-fixture-03/repograph_local/adapter__fixture-1/playground/0eb43640-bac7-4581-bfbd-34db0881b190/.git/
+[master (root-commit) abdd4d1] initial commit
+ 1 file changed, 6 insertions(+)
+ create mode 100644 src/mathops.py
+hint: Using 'master' as the name for the initial branch. This default branch name
+hint: will change to "main" in Git 3.0. To configure the initial branch name
+hint: to use in all of your new repositories, which will suppress this warning,
+hint: call:
+hint:
+hint: 	git config --global init.defaultBranch <name>
+hint:
+hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+hint: 'development'. The just-created branch can be renamed via this command:
+hint:
+hint: 	git branch -m <name>
+hint:
+hint: Disable this message with "git config set advice.defaultBranchName false"
+Initialized empty Git repository in /workspace/scratch/b6db32a68457/experiment-work/published-baseline-fixture-03/repograph_local/adapter__fixture-1/playground/d734a14f-20a6-4ef1-8a9a-3f3bd0b38259/.git/
+[master (root-commit) 1c9d47e] initial commit
+ 1 file changed, 4 insertions(+)
+ create mode 100644 src/mathops.py
+hint: Using 'master' as the name for the initial branch. This default branch name
+hint: will change to "main" in Git 3.0. To configure the initial branch name
+hint: to use in all of your new repositories, which will suppress this warning,
+hint: call:
+hint:
+hint: 	git config --global init.defaultBranch <name>
+hint:
+hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+hint: 'development'. The just-created branch can be renamed via this command:
+hint:
+hint: 	git branch -m <name>
+hint:
+hint: Disable this message with "git config set advice.defaultBranchName false"
+Initialized empty Git repository in /workspace/scratch/b6db32a68457/experiment-work/published-baseline-fixture-03/repograph_local/adapter__fixture-1/playground/51e3d93b-c2f6-40e7-890d-bc00135463da/.git/
+[master (root-commit) abdd4d1] initial commit
+ 1 file changed, 6 insertions(+)
+ create mode 100644 src/mathops.py
+hint: Using 'master' as the name for the initial branch. This default branch name
+hint: will change to "main" in Git 3.0. To configure the initial branch name
+hint: to use in all of your new repositories, which will suppress this warning,
+hint: call:
+hint:
+hint: 	git config --global init.defaultBranch <name>
+hint:
+hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+hint: 'development'. The just-created branch can be renamed via this command:
+hint:
+hint: 	git branch -m <name>
+hint:
+hint: Disable this message with "git config set advice.defaultBranchName false"
+Initialized empty Git repository in /workspace/scratch/b6db32a68457/experiment-work/published-baseline-fixture-03/repograph_local/adapter__fixture-1/playground/f804719f-be1f-4249-a77a-7cb0f2afbd3a/.git/
+[master (root-commit) 1c9d47e] initial commit
+ 1 file changed, 4 insertions(+)
+ create mode 100644 src/mathops.py
+hint: Using 'master' as the name for the initial branch. This default branch name
+hint: will change to "main" in Git 3.0. To configure the initial branch name
+hint: to use in all of your new repositories, which will suppress this warning,
+hint: call:
+hint:
+hint: 	git config --global init.defaultBranch <name>
+hint:
+hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+hint: 'development'. The just-created branch can be renamed via this command:
+hint:
+hint: 	git branch -m <name>
+hint:
+hint: Disable this message with "git config set advice.defaultBranchName false"
+Initialized empty Git repository in /workspace/scratch/b6db32a68457/experiment-work/published-baseline-fixture-03/repograph_local/adapter__fixture-1/playground/7b71c336-f8ca-410d-9142-608e06c417ad/.git/
+[master (root-commit) abdd4d1] initial commit
+ 1 file changed, 6 insertions(+)
+ create mode 100644 src/mathops.py
+hint: Using 'master' as the name for the initial branch. This default branch name
+hint: will change to "main" in Git 3.0. To configure the initial branch name
+hint: to use in all of your new repositories, which will suppress this warning,
+hint: call:
+hint:
+hint: 	git config --global init.defaultBranch <name>
+hint:
+hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+hint: 'development'. The just-created branch can be renamed via this command:
+hint:
+hint: 	git branch -m <name>
+hint:
+hint: Disable this message with "git config set advice.defaultBranchName false"
+Initialized empty Git repository in /workspace/scratch/b6db32a68457/experiment-work/published-baseline-fixture-03/repograph_local/adapter__fixture-1/playground/ded8f41e-1e12-49b4-8246-9e7853b98229/.git/
+[master (root-commit) 1c9d47e] initial commit
+ 1 file changed, 4 insertions(+)
+ create mode 100644 src/mathops.py
+stderr>  error: patch failed: src/mathops.py:1
+error: src/mathops.py: patch does not apply
+
+stderr>  error: patch failed: src/mathops.py:1
+error: src/mathops.py: patch does not apply
+
+stderr>  error: patch failed: src/mathops.py:1
+error: src/mathops.py: patch does not apply
+
+stderr>  error: patch failed: src/mathops.py:1
+error: src/mathops.py: patch does not apply
+
+stderr>  error: patch failed: src/mathops.py:1
+error: src/mathops.py: patch does not apply
+
+stderr>  error: patch failed: src/mathops.py:1
+error: src/mathops.py: patch does not apply
+
+stderr>  error: patch failed: src/mathops.py:1
+error: src/mathops.py: patch does not apply
+
+stderr>  error: patch failed: src/mathops.py:1
+error: src/mathops.py: patch does not apply
+
+stderr>  error: patch failed: src/mathops.py:1
+error: src/mathops.py: patch does not apply
+
+stderr>  error: patch failed: src/mathops.py:1
+error: src/mathops.py: patch does not apply
+
+Loaded 1 patches from repair/output_0_normalized.jsonl
+Loaded 1 patches from repair/output_1_normalized.jsonl
+Loaded 1 patches from repair/output_2_normalized.jsonl
+Loaded 1 patches from repair/output_3_normalized.jsonl
+Loaded 1 patches from repair/output_4_normalized.jsonl
+Loaded 1 patches from repair/output_5_normalized.jsonl
+Loaded 1 patches from repair/output_6_normalized.jsonl
+Loaded 1 patches from repair/output_7_normalized.jsonl
+Loaded 1 patches from repair/output_8_normalized.jsonl
+Loaded 1 patches from repair/output_9_normalized.jsonl

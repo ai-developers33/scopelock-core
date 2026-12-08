@@ -1,0 +1,77 @@
+{
+  "payment_optional_fee": {
+    "contracts": [
+      {
+        "id": "price_extended",
+        "inputs": {
+          "amount": {
+            "max": 1000000,
+            "min": 0,
+            "type": "int"
+          },
+          "fee": {
+            "max": 10000,
+            "min": 0,
+            "type": "int"
+          }
+        },
+        "kind": "python_smt_property",
+        "postcondition": "result == amount + fee",
+        "role": "target",
+        "unit": "price"
+      }
+    ],
+    "kind": "v2_declared_contracts",
+    "original_source": "def price(amount):\n    return amount + 5\n\n\ndef quote(amount):\n    return price(amount)\n\n\ndef receipt(amount):\n    return amount\n",
+    "reference_source": "def price(amount, fee=5):\n    return amount + fee\n\n\ndef quote(amount):\n    return price(amount)\n\n\ndef receipt(amount):\n    return amount\n"
+  },
+  "sql_sales_adjustment": {
+    "contracts": [
+      {
+        "fixtures": [
+          {
+            "expected_columns": [
+              "total"
+            ],
+            "expected_rows": [
+              [
+                8
+              ],
+              [
+                18
+              ]
+            ],
+            "setup": "CREATE TABLE orders(amount INTEGER); INSERT INTO orders VALUES (4),(9); CREATE TABLE audit_log(id INTEGER); INSERT INTO audit_log VALUES (7),(8);"
+          }
+        ],
+        "id": "query_target",
+        "kind": "sql_examples",
+        "ordered": false,
+        "role": "target"
+      }
+    ],
+    "kind": "v2_declared_contracts",
+    "original_source": "WITH sales AS (SELECT amount AS gross FROM orders),\naudit AS (SELECT id AS id FROM audit_log)\nSELECT gross AS total FROM sales;\n",
+    "reference_source": "WITH sales AS (SELECT amount * 2 AS gross FROM orders),\naudit AS (SELECT id AS id FROM audit_log)\nSELECT gross AS total FROM sales;\n"
+  },
+  "terraform_service_input": {
+    "contracts": [
+      {
+        "expected": 443,
+        "id": "service_target",
+        "kind": "iac_expected",
+        "path": [
+          "resource",
+          0,
+          "terraform_data",
+          "service",
+          "input"
+        ],
+        "role": "target"
+      }
+    ],
+    "kind": "v2_declared_contracts",
+    "original_source": "resource \"terraform_data\" \"service\" {\n  input = 80\n}\n\nresource \"terraform_data\" \"audit\" {\n  input = 90\n}\n",
+    "reference_source": "resource \"terraform_data\" \"service\" {\n  input = 443\n}\n\nresource \"terraform_data\" \"audit\" {\n  input = 90\n}\n"
+  }
+}

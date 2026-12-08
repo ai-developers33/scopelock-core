@@ -1,0 +1,11 @@
+ScopeLock V2 research prototype
+
+ScopeLock project code is licensed under the MIT License; see LICENSE.
+
+Third-party datasets and implementations retain their own licenses. See
+research/dataset_registry.json, research/related_work.json, and
+configs/published_baselines.json. In particular, CanItEdit's upstream terms and
+Terraform's MPL-2.0 fixture terms are not replaced by the ScopeLock MIT license.
+
+XGrammar, Z3, Transformers, PyTorch and published editing scaffolds are existing
+components. ScopeLock does not claim authorship of those implementations.

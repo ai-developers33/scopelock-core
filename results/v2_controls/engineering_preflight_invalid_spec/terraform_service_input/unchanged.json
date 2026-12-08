@@ -1,0 +1,619 @@
+{
+  "abstention_reason": "Finite generation budget exhausted",
+  "accepted": false,
+  "adaptive": {
+    "abstention_reason": "Finite generation budget exhausted",
+    "accepted": false,
+    "candidate": "resource \"terraform_data\" \"service\" {\n  input = 80\n}\n\nresource \"terraform_data\" \"audit\" {\n  input = 90\n}\n",
+    "generation_attempts": 1,
+    "history": [
+      {
+        "attempt": 1,
+        "event": "generation",
+        "minimality_status": "CERTIFIED_OPTIMAL",
+        "model_digest": "4d9043c05c127bf08b93e954e3d1ffcd053b08eb539ba44c0ee397cc771196e4",
+        "region": [
+          "terraform_data.service"
+        ]
+      },
+      {
+        "attempt": 1,
+        "candidate_digest": "296bb1ee59e6774b70465675aa51bb30c0019972c294cd36edd88496e6f210d7",
+        "event": "validation",
+        "outcome": {
+          "accepted": false,
+          "counterexamples": [
+            {
+              "affected_units": [
+                "terraform_data.service"
+              ],
+              "category": "syntax_error",
+              "contract_id": "candidate_structure",
+              "dependency_path": [],
+              "evidence": {
+                "error": "ValueError: Unsupported normative contract fields: unit"
+              },
+              "identifier": "candidate:syntax_or_scope",
+              "obligation": null,
+              "repair_alternatives": [],
+              "scope_necessity": "candidate_specific"
+            }
+          ],
+          "evidence": {
+            "accepted": false,
+            "counterexamples": [
+              {
+                "affected_units": [
+                  "terraform_data.service"
+                ],
+                "category": "syntax_error",
+                "contract_id": "candidate_structure",
+                "counterexample_id": "candidate:syntax_or_scope",
+                "evidence": {
+                  "error": "ValueError: Unsupported normative contract fields: unit"
+                },
+                "scope_necessity": "candidate_specific"
+              }
+            ],
+            "decoding_membership": {
+              "required": true,
+              "status": "UNKNOWN"
+            },
+            "interface": {
+              "assumptions": [],
+              "counterexamples": [],
+              "evidence": {},
+              "method": "not_reached",
+              "status": "UNKNOWN"
+            },
+            "repairs": {
+              "assumptions": [],
+              "counterexamples": [],
+              "evidence": {},
+              "method": "not_reached",
+              "status": "UNKNOWN"
+            },
+            "semantic": {
+              "assumptions": [],
+              "counterexamples": [],
+              "evidence": {},
+              "method": "not_reached",
+              "status": "UNKNOWN"
+            },
+            "structural": {
+              "assumptions": [],
+              "counterexamples": [],
+              "evidence": {
+                "error": "ValueError: Unsupported normative contract fields: unit"
+              },
+              "method": "candidate_parse_or_scope",
+              "status": "VIOLATED"
+            },
+            "target": {
+              "assumptions": [],
+              "counterexamples": [],
+              "evidence": {},
+              "method": "not_reached",
+              "status": "UNKNOWN"
+            }
+          },
+          "interface_status": "UNKNOWN",
+          "semantic_status": "UNKNOWN",
+          "structural_status": "VIOLATED"
+        }
+      },
+      {
+        "counterexample": {
+          "affected_units": [
+            "terraform_data.service"
+          ],
+          "category": "syntax_error",
+          "contract_id": "candidate_structure",
+          "dependency_path": [],
+          "evidence": {
+            "error": "ValueError: Unsupported normative contract fields: unit"
+          },
+          "identifier": "candidate:syntax_or_scope",
+          "obligation": null,
+          "repair_alternatives": [],
+          "scope_necessity": "candidate_specific"
+        },
+        "decision": "retry_same_region",
+        "event": "scope_decision",
+        "reason": "A candidate-specific failure or unchecked claim does not establish necessary scope expansion"
+      }
+    ],
+    "model": {
+      "assumptions": [
+        "Terraform resource/reference syntax; provider behavior is not modeled",
+        "Variables, modules and data sources require declared external contracts"
+      ],
+      "cost_metadata": {},
+      "costs": {
+        "source_bytes": {
+          "terraform_data.audit": 50,
+          "terraform_data.service": 52
+        }
+      },
+      "forbidden": [],
+      "graph_digest": "feb39a5300d4fbdaf0986d0e1577f882b88deac00041543f7cb987a419f28efb",
+      "mandatory": [],
+      "repairs": [],
+      "schema": "scopelock.finite-repair.v1",
+      "seeds": [
+        "terraform_data.service"
+      ],
+      "units": [
+        "terraform_data.audit",
+        "terraform_data.service"
+      ]
+    },
+    "note": "VALIDATED is not an independent end-to-end certificate; run the separate certificate verifier",
+    "optimization_certificate": {
+      "activated_obligations": [],
+      "evidence": {
+        "checked_subsets": 4,
+        "feasible_subsets": 2,
+        "independent_recheck_required": true,
+        "kind": "exhaustive_enumeration",
+        "variable_order": [
+          "terraform_data.audit",
+          "terraform_data.service"
+        ]
+      },
+      "graph_digest": "feb39a5300d4fbdaf0986d0e1577f882b88deac00041543f7cb987a419f28efb",
+      "level": "B",
+      "mandatory_seeds": [
+        "terraform_data.service"
+      ],
+      "model_digest": "4d9043c05c127bf08b93e954e3d1ffcd053b08eb539ba44c0ee397cc771196e4",
+      "optimization": {
+        "cost": 1,
+        "objective": "units",
+        "tie_break": [
+          "minimum_unit_count",
+          "lexicographic_sorted_unit_ids"
+        ]
+      },
+      "rejected_alternatives": [],
+      "schema": "scopelock.region.v1",
+      "scope": "finite_permission_model_only; realized_repair_contracts_require_separate_verification",
+      "selected_alternatives": [],
+      "selected_units": [
+        "terraform_data.service"
+      ],
+      "status": "CERTIFIED_OPTIMAL",
+      "witness_paths": {
+        "terraform_data.service": []
+      }
+    },
+    "refinements": 0,
+    "region": [
+      "terraform_data.service"
+    ],
+    "status": "ABSTAINED",
+    "validation": {
+      "accepted": false,
+      "counterexamples": [
+        {
+          "affected_units": [
+            "terraform_data.service"
+          ],
+          "category": "syntax_error",
+          "contract_id": "candidate_structure",
+          "dependency_path": [],
+          "evidence": {
+            "error": "ValueError: Unsupported normative contract fields: unit"
+          },
+          "identifier": "candidate:syntax_or_scope",
+          "obligation": null,
+          "repair_alternatives": [],
+          "scope_necessity": "candidate_specific"
+        }
+      ],
+      "evidence": {
+        "accepted": false,
+        "counterexamples": [
+          {
+            "affected_units": [
+              "terraform_data.service"
+            ],
+            "category": "syntax_error",
+            "contract_id": "candidate_structure",
+            "counterexample_id": "candidate:syntax_or_scope",
+            "evidence": {
+              "error": "ValueError: Unsupported normative contract fields: unit"
+            },
+            "scope_necessity": "candidate_specific"
+          }
+        ],
+        "decoding_membership": {
+          "required": true,
+          "status": "UNKNOWN"
+        },
+        "interface": {
+          "assumptions": [],
+          "counterexamples": [],
+          "evidence": {},
+          "method": "not_reached",
+          "status": "UNKNOWN"
+        },
+        "repairs": {
+          "assumptions": [],
+          "counterexamples": [],
+          "evidence": {},
+          "method": "not_reached",
+          "status": "UNKNOWN"
+        },
+        "semantic": {
+          "assumptions": [],
+          "counterexamples": [],
+          "evidence": {},
+          "method": "not_reached",
+          "status": "UNKNOWN"
+        },
+        "structural": {
+          "assumptions": [],
+          "counterexamples": [],
+          "evidence": {
+            "error": "ValueError: Unsupported normative contract fields: unit"
+          },
+          "method": "candidate_parse_or_scope",
+          "status": "VIOLATED"
+        },
+        "target": {
+          "assumptions": [],
+          "counterexamples": [],
+          "evidence": {},
+          "method": "not_reached",
+          "status": "UNKNOWN"
+        }
+      },
+      "interface_status": "UNKNOWN",
+      "semantic_status": "UNKNOWN",
+      "structural_status": "VIOLATED"
+    }
+  },
+  "attempts": [
+    {
+      "attempt": 1,
+      "candidate": "resource \"terraform_data\" \"service\" {\n  input = 80\n}\n\nresource \"terraform_data\" \"audit\" {\n  input = 90\n}\n",
+      "candidate_sha256": "296bb1ee59e6774b70465675aa51bb30c0019972c294cd36edd88496e6f210d7",
+      "region": [
+        "terraform_data.service"
+      ]
+    }
+  ],
+  "candidate": "resource \"terraform_data\" \"service\" {\n  input = 80\n}\n\nresource \"terraform_data\" \"audit\" {\n  input = 90\n}\n",
+  "certificate": {
+    "activated_dependency_constraints": [],
+    "actual_changed_units": [],
+    "authorized_editable_region": [
+      "terraform_data.service"
+    ],
+    "contracts": [
+      {
+        "id": "audit_stable",
+        "kind": "iac_invariant",
+        "path": [
+          "resource",
+          1,
+          "terraform_data",
+          "audit",
+          "input"
+        ],
+        "role": "preservation",
+        "unit": "terraform_data.audit"
+      },
+      {
+        "expected": 443,
+        "id": "service_target",
+        "kind": "iac_expected",
+        "path": [
+          "resource",
+          0,
+          "terraform_data",
+          "service",
+          "input"
+        ],
+        "role": "target",
+        "unit": "terraform_data.service"
+      }
+    ],
+    "contracts_sha256": "baefa4acf8d0f688457d0928bbc2b71965c3ce66bdfd17f80ad9100ffabbe87d",
+    "counterexample_refinement_history": [
+      {
+        "attempt": 1,
+        "event": "generation",
+        "minimality_status": "CERTIFIED_OPTIMAL",
+        "model_digest": "4d9043c05c127bf08b93e954e3d1ffcd053b08eb539ba44c0ee397cc771196e4",
+        "region": [
+          "terraform_data.service"
+        ]
+      },
+      {
+        "attempt": 1,
+        "candidate_digest": "296bb1ee59e6774b70465675aa51bb30c0019972c294cd36edd88496e6f210d7",
+        "event": "validation",
+        "outcome": {
+          "accepted": false,
+          "counterexamples": [
+            {
+              "affected_units": [
+                "terraform_data.service"
+              ],
+              "category": "syntax_error",
+              "contract_id": "candidate_structure",
+              "dependency_path": [],
+              "evidence": {
+                "error": "ValueError: Unsupported normative contract fields: unit"
+              },
+              "identifier": "candidate:syntax_or_scope",
+              "obligation": null,
+              "repair_alternatives": [],
+              "scope_necessity": "candidate_specific"
+            }
+          ],
+          "evidence": {
+            "accepted": false,
+            "counterexamples": [
+              {
+                "affected_units": [
+                  "terraform_data.service"
+                ],
+                "category": "syntax_error",
+                "contract_id": "candidate_structure",
+                "counterexample_id": "candidate:syntax_or_scope",
+                "evidence": {
+                  "error": "ValueError: Unsupported normative contract fields: unit"
+                },
+                "scope_necessity": "candidate_specific"
+              }
+            ],
+            "decoding_membership": {
+              "required": true,
+              "status": "UNKNOWN"
+            },
+            "interface": {
+              "assumptions": [],
+              "counterexamples": [],
+              "evidence": {},
+              "method": "not_reached",
+              "status": "UNKNOWN"
+            },
+            "repairs": {
+              "assumptions": [],
+              "counterexamples": [],
+              "evidence": {},
+              "method": "not_reached",
+              "status": "UNKNOWN"
+            },
+            "semantic": {
+              "assumptions": [],
+              "counterexamples": [],
+              "evidence": {},
+              "method": "not_reached",
+              "status": "UNKNOWN"
+            },
+            "structural": {
+              "assumptions": [],
+              "counterexamples": [],
+              "evidence": {
+                "error": "ValueError: Unsupported normative contract fields: unit"
+              },
+              "method": "candidate_parse_or_scope",
+              "status": "VIOLATED"
+            },
+            "target": {
+              "assumptions": [],
+              "counterexamples": [],
+              "evidence": {},
+              "method": "not_reached",
+              "status": "UNKNOWN"
+            }
+          },
+          "interface_status": "UNKNOWN",
+          "semantic_status": "UNKNOWN",
+          "structural_status": "VIOLATED"
+        }
+      },
+      {
+        "counterexample": {
+          "affected_units": [
+            "terraform_data.service"
+          ],
+          "category": "syntax_error",
+          "contract_id": "candidate_structure",
+          "dependency_path": [],
+          "evidence": {
+            "error": "ValueError: Unsupported normative contract fields: unit"
+          },
+          "identifier": "candidate:syntax_or_scope",
+          "obligation": null,
+          "repair_alternatives": [],
+          "scope_necessity": "candidate_specific"
+        },
+        "decision": "retry_same_region",
+        "event": "scope_decision",
+        "reason": "A candidate-specific failure or unchecked claim does not establish necessary scope expansion"
+      }
+    ],
+    "decoding": {},
+    "dependency_graph": {
+      "assumptions": [
+        "Terraform resource/reference syntax; provider behavior is not modeled",
+        "Variables, modules and data sources require declared external contracts"
+      ],
+      "complete_for_fragment": true,
+      "domain": "iac",
+      "edges": [],
+      "schema_version": 2,
+      "source_sha256": "296bb1ee59e6774b70465675aa51bb30c0019972c294cd36edd88496e6f210d7",
+      "unit_order": [
+        "terraform_data.service",
+        "terraform_data.audit"
+      ],
+      "units": {
+        "terraform_data.audit": {
+          "domain": "iac",
+          "end_char": 104,
+          "exported_symbols": [
+            "terraform_data.audit",
+            "terraform_data.audit.input"
+          ],
+          "referenced_symbols": [],
+          "signature_repr": "terraform_data.audit[input]",
+          "source_text": "resource \"terraform_data\" \"audit\" {\n  input = 90\n}",
+          "start_char": 54,
+          "unit_id": "terraform_data.audit"
+        },
+        "terraform_data.service": {
+          "domain": "iac",
+          "end_char": 52,
+          "exported_symbols": [
+            "terraform_data.service",
+            "terraform_data.service.input"
+          ],
+          "referenced_symbols": [],
+          "signature_repr": "terraform_data.service[input]",
+          "source_text": "resource \"terraform_data\" \"service\" {\n  input = 80\n}",
+          "start_char": 0,
+          "unit_id": "terraform_data.service"
+        }
+      }
+    },
+    "dependency_graph_sha256": "feb39a5300d4fbdaf0986d0e1577f882b88deac00041543f7cb987a419f28efb",
+    "domain": "iac",
+    "edit_instruction_sha256": "4bf8ed0ab2dd2345e04748cb49d7edb4bc54fad3818af4621253b1ba645f6e9d",
+    "edited_artifact_sha256": "296bb1ee59e6774b70465675aa51bb30c0019972c294cd36edd88496e6f210d7",
+    "final_certification_status": "REJECTED",
+    "graph_context": {},
+    "history_evidence_scope": "Recorded telemetry, not an independently authenticated history of generation or masking.",
+    "mandatory_seeds": [
+      "terraform_data.service"
+    ],
+    "minimum_cost_evidence": {
+      "activated_obligations": [],
+      "evidence": {
+        "checked_subsets": 4,
+        "feasible_subsets": 2,
+        "independent_recheck_required": true,
+        "kind": "exhaustive_enumeration",
+        "variable_order": [
+          "terraform_data.audit",
+          "terraform_data.service"
+        ]
+      },
+      "graph_digest": "feb39a5300d4fbdaf0986d0e1577f882b88deac00041543f7cb987a419f28efb",
+      "level": "B",
+      "mandatory_seeds": [
+        "terraform_data.service"
+      ],
+      "model_digest": "4d9043c05c127bf08b93e954e3d1ffcd053b08eb539ba44c0ee397cc771196e4",
+      "optimization": {
+        "cost": 1,
+        "objective": "units",
+        "tie_break": [
+          "minimum_unit_count",
+          "lexicographic_sorted_unit_ids"
+        ]
+      },
+      "rejected_alternatives": [],
+      "schema": "scopelock.region.v1",
+      "scope": "finite_permission_model_only; realized_repair_contracts_require_separate_verification",
+      "selected_alternatives": [],
+      "selected_units": [
+        "terraform_data.service"
+      ],
+      "status": "CERTIFIED_OPTIMAL",
+      "witness_paths": {
+        "terraform_data.service": []
+      }
+    },
+    "model_and_tokenizer": {
+      "evidence_kind": "reference_control_no_model"
+    },
+    "original_artifact_sha256": "296bb1ee59e6774b70465675aa51bb30c0019972c294cd36edd88496e6f210d7",
+    "protected_source_spans": [
+      {
+        "end_byte": 0,
+        "end_char": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "start_byte": 0,
+        "start_char": 0
+      },
+      {
+        "end_byte": 105,
+        "end_char": 105,
+        "sha256": "7c1886a4b7bc8e2a9cb0a7029d50fcf19189dd18568e494644dda75b3fdf8853",
+        "start_byte": 52,
+        "start_char": 52
+      }
+    ],
+    "region_model": {
+      "assumptions": [
+        "Terraform resource/reference syntax; provider behavior is not modeled",
+        "Variables, modules and data sources require declared external contracts"
+      ],
+      "cost_metadata": {},
+      "costs": {
+        "source_bytes": {
+          "terraform_data.audit": 50,
+          "terraform_data.service": 52
+        }
+      },
+      "forbidden": [],
+      "graph_digest": "feb39a5300d4fbdaf0986d0e1577f882b88deac00041543f7cb987a419f28efb",
+      "mandatory": [],
+      "repairs": [],
+      "schema": "scopelock.finite-repair.v1",
+      "seeds": [
+        "terraform_data.service"
+      ],
+      "units": [
+        "terraform_data.audit",
+        "terraform_data.service"
+      ]
+    },
+    "schema": "scopelock.edit-certificate.v2",
+    "specification_sha256": "943f4eb001dbc7721bb1b13c1122d1cb4ffdbeb288db2e76ba79fb1a33a59e83",
+    "unit_replacements": {
+      "terraform_data.service": "resource \"terraform_data\" \"service\" {\n  input = 80\n}"
+    },
+    "verification": {},
+    "verification_assumptions": [
+      "Terraform resource/reference syntax; provider behavior is not modeled",
+      "Variables, modules and data sources require declared external contracts",
+      "Terraform resource/reference syntax; provider behavior is not modeled",
+      "Variables, modules and data sources require declared external contracts"
+    ],
+    "versions": {
+      "packages": {
+        "python-hcl2": "7.3.1",
+        "torch": "2.9.1+cpu",
+        "transformers": "4.57.3",
+        "xgrammar": "0.2.9",
+        "z3-solver": "4.15.4.0"
+      },
+      "python_ast": "3.12.16"
+    }
+  },
+  "evidence_kind": "reference_control_no_model",
+  "status": "ABSTAINED",
+  "timings": {
+    "adaptive_seconds": 0.0004489940001803916,
+    "certificate_generation_seconds": 0.004581809000228532,
+    "independent_verification_seconds": 0.00037996300125087146,
+    "total_seconds": 0.005872239000382251
+  },
+  "verification": {
+    "accepted": false,
+    "errors": [
+      "ValueError: Unsupported normative contract fields: unit"
+    ],
+    "status": "REJECTED",
+    "valid": false,
+    "verification": {},
+    "warnings": []
+  }
+}

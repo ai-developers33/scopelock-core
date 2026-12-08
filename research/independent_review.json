@@ -1,0 +1,184 @@
+{
+  "approved_pilot_scope": {
+    "evaluators_sha256": "441d9e1e9918dd1908988a09b945dd832241f58e19d6c5709f46fabf8cb47036",
+    "max_context_tokens": 8192,
+    "max_generations": 1,
+    "max_models": 1,
+    "max_total_new_tokens": 1024,
+    "methods": [
+      "Full-Regen",
+      "Grammar-Only-Localized",
+      "ScopeLock-V2"
+    ],
+    "model_names": [
+      "qwen3b"
+    ],
+    "scope_note": "Only the exact three synthetic development tasks and this complete protocol template; no main evaluation, published methods, or live scope expansion.",
+    "seeds": [
+      20261207
+    ],
+    "specs_sha256": "0d90b3ed7128e1ca224c6eec6759ed719b81fff53cae50e296c6d718d399dcfe",
+    "task_ids": [
+      "payment_optional_fee",
+      "sql_sales_adjustment",
+      "terraform_service_input"
+    ],
+    "task_records_sha256": "d51250c834c1cc50728a2bceca521d2bba518c8a755433790af4e52cd3525bcc",
+    "template_sha256": "5588f9874b2c7591805ab9ba233806dc325e6d838f25b10c8ad570cf4a6e26e4"
+  },
+  "blocking_findings": [],
+  "control_evidence": {
+    "engineering": {
+      "file": "results/v2_controls/engineering/summary.json",
+      "reference_passes": 3,
+      "sha256": "b89a459de4edcd5829717f53e14d8e46b1f5fb32215ac95ac32f9cb06d5afb25",
+      "unchanged_passes": 0,
+      "unique_tasks": 3
+    },
+    "objectives": {
+      "distinct_models": 3,
+      "file": "results/v2_controls/objectives.json",
+      "objective_checks": 15,
+      "sha256": "ce9f9036db30869fab48f480d2d4c922ebd422f5957557e458b6b475cb6cfec8"
+    },
+    "refinement": {
+      "accepted": true,
+      "evidence_kind": "fixed_candidate_mechanism_control_not_LLM",
+      "file": "results/v2_controls/refinement.json",
+      "sha256": "a30e9c57c5243769f60f6633680569d696b73cb7988d2bb7daf79a76567753aa",
+      "unique_programs": 1
+    }
+  },
+  "corrected_findings": [
+    "compiler and scope semantics",
+    "permission-superset necessity",
+    "normative external domain/objective",
+    "frozen-boundary comment escape",
+    "zero-mask callback claim",
+    "HCL template references",
+    "whole pilot template identity",
+    "typed literal equality",
+    "unknown emitted-token accounting"
+  ],
+  "decision": "PASS_FOR_PILOT",
+  "inspected_published_methods": [],
+  "limitations": [
+    "This review is not an external human review or independent laboratory replication",
+    "No 9/10 rating or acceptance guarantee is established",
+    "Historical V1 inference is not V2 validation"
+  ],
+  "main_campaign_blockers": [
+    "Public official evaluation and final eligibility are incomplete",
+    "Published live baselines are deliberately gated",
+    "V2 model experiments and live ablations are incomplete",
+    "Large-model optimality lacks independently checkable solver proofs",
+    "Semantic and dependency coverage is restricted",
+    "Raw-result archival and external reproduction remain incomplete"
+  ],
+  "main_campaign_decision": "BLOCKED",
+  "report": "docs/independent_review.md",
+  "review_date": "2026-12-07",
+  "reviewed_components": [
+    "algorithm",
+    "verification_contracts",
+    "baseline_implementations",
+    "proof_assumptions",
+    "runtime_protocol_gate"
+  ],
+  "reviewer_kind": "separate_agent_adversarial_review_not_external_peer_review",
+  "schema": "scopelock.independent-review.v2",
+  "source_identity_files": {
+    "configs/decoder-requirements.lock": "3ef26b6fc50c8e279e0bfc83a632c6f0dd2fd0d048c7b4deed396e4c867f25fd",
+    "configs/gpu-requirements.lock": "8dda4bd214995a8da5a880f136d7601e93a4e4e4d5fc7b0d0331b526e8290a75",
+    "configs/oracle-requirements.lock": "2df119bb8549ae38728e81c192db00a039b9a410bacfc97f62f5dbc55fcbec75",
+    "configs/published_baselines.json": "c217102f60ad25b6d5b0b28232140903c249331e93f6061b1672a9d2e72b6def",
+    "pyproject.toml": "10e9767a57fdf1f331814d13ac828548898d5ffce115d21a895fe3950176c250",
+    "scopelock/__init__.py": "13da9988132a8a2530397a1e2cdbe4a1a05dacae52f12fbae476254458686b84",
+    "scopelock/adaptive_closure.py": "5395545f6f2d40eac8bf1748a6c8903098db569c0c8c194521dddb4ad84191cd",
+    "scopelock/automaton.py": "9608f8d4e5ddf796f6ae8a4cf8b23a0eacdf2352db805d2d7385d468140b8d91",
+    "scopelock/benchmarks.py": "e9ec0220c46df798809334ecd5236ce63bd4a08a2193d4a2bcf4c72594fe7986",
+    "scopelock/certificates.py": "4d130b8b42ee5e6204b28b1dfee9e0dc91f3bece0950aa1af49994d508173e00",
+    "scopelock/closure.py": "bab555e75681ee75cb1b19ee0fd87854259641a33f2104ab60c61e1131b029c2",
+    "scopelock/constrained_decoder.py": "89f697cc69b5b943ea3011ae2ffb7236d56a845a02ab3450fd93f7dc4187a794",
+    "scopelock/counterexamples.py": "a07c3d0404829472922b20b213d09a61426a2f7006687437ccd4c1a17d6d4a8c",
+    "scopelock/dependency_constraints.py": "dcb3ccc4cea41bcb189fb0b191ac2c128a92bf0e7cdfdd3e1bec0586df328b7a",
+    "scopelock/effect_analysis.py": "2363f7054ac17119415878d975fa5d036cb74ec36d041882011f4aa561706827",
+    "scopelock/evaluate.py": "0dc3a9583bf6421a254f98687cd68ec92d26b04837aed9a97c5363167903cf10",
+    "scopelock/experiments/__init__.py": "22091c667bfca9b618f0d69ac04d7c21b3d6a081283aa0496ebe432593db11c3",
+    "scopelock/experiments/analyze.py": "cc49420f9a32e46c01f09805e11e6033710e48401801c340a08f4838eea6bd9d",
+    "scopelock/experiments/audit_repositories.py": "e6ed637289e6dd97d7efe8974b1eee5fd6bfda7f3fcbb676c6efefa8ed83f8fd",
+    "scopelock/experiments/common.py": "4704ae74a1b9308333d7f227c48060d909192c7f3c671a2e28949bde5186391b",
+    "scopelock/experiments/editing.py": "90f0d4ef5c36ccff6000dc38b48c263a84873bfc2ddab337f031e82bb710c388",
+    "scopelock/experiments/live.py": "e075d95e28e1de95e39111f10c0297002ffa0fd0bf64cabce62324976ff162c5",
+    "scopelock/experiments/prepare.py": "f23b4fdaf2cab43682ab91ca61b3515e21fa08d2f4bcffefbf1354080b0f5332",
+    "scopelock/experiments/protocol.py": "59f1dc77ac274827c2bb6afd2ba7e7381b2c6fe328c711aefb8a444081b2c6c2",
+    "scopelock/experiments/public_data.py": "93d264ef21146452b55b82c9063abb69b8d3ade43e8a6dc1a2b3adff8f24cd31",
+    "scopelock/experiments/sandbox.py": "1fb2c157a7ab85707e2b6d744fba3b12501d20b18aaf65c23dd00a22bd9e81ad",
+    "scopelock/experiments/statistics.py": "8cd390e6f35a5cffeb72b24d15b69ac2644966ae67dfaf54fc5c42551f3cee28",
+    "scopelock/experiments/v2_live.py": "7ea268ed608df912040836e40b1c7494a6fa590c6974d1fe6986b85cd0e047af",
+    "scopelock/experiments/validate.py": "5a4fc92c22dc3db3f27218fcfe7f3652bc10d42846a2aa0974c7e85ba3d25b04",
+    "scopelock/experiments/worker.py": "3a7e9dc8090c0d36c97e9df0f001da992f1f39f3a87460f926f46bda6327db98",
+    "scopelock/hf_processor.py": "0d3d74c60376a043093a82f514defdd8e4172228fdf0a3e30ba6d2feb2dc060a",
+    "scopelock/pdg.py": "64ae4ce83e74b5dfa7bf087acb12630a3de74a00886e94f5e801e2e027988156",
+    "scopelock/pipeline.py": "10ed0259aabe4bf0a6dab6b9c73cf5dcb54e56e1e5e118ecbd59264b3bae8b82",
+    "scopelock/refinement_evidence.py": "1be683eda4252202ec0ae15cee68667baa9170b80a3c785576bd4f9074f4438c",
+    "scopelock/region_optimizer.py": "10c671d7c192f3be1ed65345dbae6d4bc6d27033aa03c568a4a65a780479d5d7",
+    "scopelock/semantic_contracts.py": "44a8121fbcf66f7d1fb9d0833c42b1d197c7bd619a3dd533e2a6a3df983a066d",
+    "scopelock/verification/__init__.py": "3d0e0613a009daa095cb4fc0795e1c0ca856653159d7e7f19619bded2e70d3d2",
+    "scopelock/verification/iac_verifier.py": "955812d3a604c4401cded2725a214ce0e5df970009838d22e4d789ce80b9fdac",
+    "scopelock/verification/python_verifier.py": "ac0c98939e15fa4c9073ed46d85e61d0ba9bee8474e5ec1cc3a67f2baa159bf8",
+    "scopelock/verification/sql_verifier.py": "aef62a40914f68d552d0ac58c23c61dbd5768b6d2978d092841f31b5d48011d5",
+    "scopelock/verifier.py": "9baefd7f2195ad62afbe5f742fa5a6f86bc6f06665e7803da0a4d6558bef6c47",
+    "scripts/analyze_primary.py": "1610a83029c7138a99d8ed321ab8c79575741ad37b4f8a8313f6954c14b431dc",
+    "scripts/audit_claim_boundaries.py": "3e51a519313bb2d3e968bb2db1bc6d1fab8a150b093c898e8b280bb875b30c55",
+    "scripts/audit_token_budget.py": "789c32dd21984891d029ac2e1b2def3ea35166731e4be649cf41ebb9907486cf",
+    "scripts/benchmark_v2_objectives.py": "ddfcc94d4c7b833ce9df854b5d85f90494d62c1216d34de0b949aca6e1134efa",
+    "scripts/benchmark_v2_scalability.py": "5826638ed8d5f641ece129a255eb5fc03d145f55b799a960b4bf68d0c86ee283",
+    "scripts/plot_v2_results.py": "fff1d989d6bccf121cd8917171ce285d0add677a5fd2df7ca8e25af7794b795f",
+    "scripts/prepare_canitedit_primary.py": "faede91017eed2b631097e8bf04c343d8b17a0adf3a261fd5b2f50bffe8c1a7f",
+    "scripts/prepare_public_benchmarks.py": "375cb5e5452c25c8945a2ff3d6bea5b6faaacb5e76531c7f9904d27b6718e893",
+    "scripts/prepare_published_baselines.py": "90d69d4c5364011d01e46cd49a769118baa0e116b2513029537da69db4a8866f",
+    "scripts/prepare_v2_engineering_cases.py": "8562a4d4e0b756ea8888912542ce8a9981858d12c022b94f56ed685a93b7aa4e",
+    "scripts/run_published_baseline.py": "5c096ccee6c7bb95ed128e3300e72ad7ef7e76919623d9721bd2d8e99e162d0c",
+    "scripts/run_v2_engineering_controls.py": "a43ec55ab6d678d3ccd46b75516fbc4a7666c407ed2f5bda910bfd4df3a5e8c8",
+    "scripts/run_v2_refinement_control.py": "214ed116e92879feea1790708b3f8920f07d465db7c0e4f5e768ef0cc9d878fb",
+    "tests/test_adaptive_closure.py": "4767c8249be627ebc6c16a7e90cea30b53034b5d73132b7970f891e8732e9a10",
+    "tests/test_constrained_decoder.py": "eba0e9d86fd2b297ae5700cfd4079c0709ee4ed386fd05dd0c48f3c053c1d088",
+    "tests/test_experiment_regressions.py": "226a4770f255d1f1ad418efda28b6a67aea1cf7449b117947749d5397322ac64",
+    "tests/test_independent_audit.py": "b91d04f691e6311cc5437d985df3982e7efbffa52f301f674f2d8b43279b4545",
+    "tests/test_protocol_gate.py": "cda24baee3478943a66df9e33e5d13b263eb403430c3fd5da17ace3f7cd5fefd",
+    "tests/test_public_data.py": "f7f96ab096fbfc7a333fec6f4f1d30124789d3973c147f743f4e8cb73d2226e1",
+    "tests/test_published_baseline_adapter.py": "12aa804d3f5723e60969a963ce7aa6be62538a80db9c55527a454cb85484bf22",
+    "tests/test_refinement_replay.py": "0b9be19a402dd7230c02f914716daf23df4b6594d457f317e2b2f3b94376ec52",
+    "tests/test_region_optimizer.py": "46b401ea7e21354de3c5a59fe5db975769284580f75f8b76eb80ddb9d4ea2729",
+    "tests/test_scopelock.py": "cbe8eb0bf386f162ded6dfa7339ac167a9e38f5d2f1a3b207449877330367a11",
+    "tests/test_statistics.py": "5b039b0f04387c812ecd6da9b0d98d844acbac5f631d53833bb54cc319eb896c",
+    "tests/test_v2_dependencies.py": "782ae4372d5675ced411b2b9747d110234048a3f7c5c0172552da498a22c0269",
+    "tests/test_v2_pipeline.py": "4740f52ef40f563f46981fdaf6b8f4dc141619d491a81cbe407940afda1356db",
+    "tests/test_v2_runner.py": "d81a086cffbc6bcc586257cc66f183387d87af45475612eaa7b87af419416e5f",
+    "tests/test_v2_verification.py": "f9c5e9bed7fb32733ec5433c2803da232799988be46f32fb4c563666a25e9c35"
+  },
+  "source_sha256": "38a74d15a3bb5937ded5b400e49e26daed5ab0a7723b283e29623c313fd66721",
+  "tests": {
+    "final_source_suite": {
+      "command": "SCOPELOCK_TOKENIZER_TESTS=1 HF_HUB_OFFLINE=1 PYTHONPATH=/workspace/scratch/b6db32a68457/decoder-work/vendor:$PWD /workspace/scratch/b6db32a68457/scopelock-experiments/.venv/bin/python -m unittest discover -s tests -v",
+      "errors": 0,
+      "failures": 0,
+      "log": "research/independent_test_output.log",
+      "log_sha256": "ed92d3a7ce451e6a3d9f4511cbc3f0fdee4dfc76ae0e78128cfae8fa87ff3c67",
+      "seconds": 26.471,
+      "skip_reason": "Optional published-scaffold fixed-response integration requires SCOPELOCK_PUBLISHED_WORK; parent runs it separately.",
+      "skipped": 1,
+      "source_sha256": "38a74d15a3bb5937ded5b400e49e26daed5ab0a7723b283e29623c313fd66721",
+      "status": "passed",
+      "tests": 175,
+      "tokenizer_replays": "Three pinned research tokenizers, byte-exact Unicode known-string replay; no model weights or inference."
+    },
+    "preliminary_full_suite": {
+      "failures": 0,
+      "skipped": 2,
+      "status": "passed_before_later_source_edits",
+      "tests": 148
+    }
+  }
+}

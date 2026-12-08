@@ -1,83 +1,113 @@
-# ScopeLock
+# ScopeLock V2
 
-Research artifact for dependency-aware editing of Python, SQL CTEs and HCL-like configurations. Target journal: *Engineering Applications of Artificial Intelligence* (EAAI). This repository is a research prototype, not an accepted-paper claim.
+ScopeLock is a training-free research prototype for editing a declared region of a Python, SQL or infrastructure artifact. V2 adds finite repair alternatives, independently checked region certificates, explicit observation contracts and actual token-level grammar masks.
 
-## Evidence and implementation scope
+**Status: development implementation, not an EAAI-ready experimental result.** The full public-benchmark campaign, published-method live comparisons, live ablations and independent external replication are incomplete. The proposed 500 × 3 × 9 evaluations have not been performed. Earlier GPU pilots are V1 evidence and must not be presented as V2 results.
 
-The `experiment-validation` branch separates original simulation results from new oracle controls and real model inference. Frozen spans are copied verbatim and edited units receive **post-generation** boundary checks. The implementation does not provide token-time vocabulary masks, cross-hole KV-cache reuse, general semantic preservation, or a sound dependency analysis for arbitrary programs.
+## Implemented guarantees and limits
 
-| Evidence | Location | Interpretation |
-| --- | --- | --- |
-| Original CPU simulation | `results/per_seed_metrics.csv`, `results/results_summary.json` | Gold-derived candidate edits with a stochastic error channel; speedups are modeled decode steps |
-| Internal task inventory | `data/legacy/` (regenerated below) | 600 legacy rows reduce to 276 distinct specifications: Python 200, SQL 16, IaC 60; only three structural families, all development data |
-| External benchmark | `data/canitedit/` (regenerated below) | 105 CanItEdit programs / 210 instruction views; views share programs and must be grouped statistically |
-| Oracle controls | `results/validation/` | Reference, unchanged-input and collateral-mutation controls; not LLM accuracy |
-| Real inference | `scopelock/experiments/live.py` | Saves every prompt, raw response, generated artifact, token count, failure, timing, model revision and run manifest |
+| Component | Implemented evidence | Boundary |
+|---|---|---|
+| Typed dependency model | Edge types, provenance, activation conditions, iterative cycles/SCCs, explicit unknowns | Restricted static fragments; unresolved effects abstain by default |
+| Mandatory closure | Worklist fixed point and checkable witness paths | Least region for the declared mandatory model |
+| Alternative repair optimization | Five integer-weight objectives, exact small-model enumeration, deterministic ties | Up to 20 units by default; larger solver witnesses are `FEASIBLE`, not certified optimal |
+| Preservation | Exact span reconstruction, static interfaces, bounded pure-Python SMT, finite Python/SQLite/HCL observations | `PROVED`, `TESTED`, `UNKNOWN`, `VIOLATED` remain distinct |
+| Constrained decoding | XGrammar-based Hugging Face logits masking, accepting termination, strict assembly | Restricted grammars, batch one, no beam/speculative generation or cross-hole KV reuse |
+| Proof-carrying pipeline | Optimization → bounded retries → checks → independent certificate verification | Optional frozen finite-catalog expansions are independently replayed; arbitrary expansions abstain |
+| Adaptive framework | Candidate retries, repeated-candidate detection and finite-catalog necessity checks | Catalog exhaustiveness is a declared restriction, not universal repair necessity |
 
-CanItEdit has 74 programs structurally supported by the current top-level-unit editing scope. The other 31 require module/import changes or added/removed top-level declarations. Reference execution varied between 103/105 and 104/105 across control passes. One case requires `vllm`; timing-based upstream assertions also varied under CPU contention. These test-harness limitations must be resolved or reported separately before a final external benchmark table. This coverage limitation must accompany any restricted-subset result. Whole-program comparators can additionally be reported on a broader set in a separate protocol.
+A certificate is relative to an externally supplied specification. It cannot select its own protected contracts or declare itself authoritative. Permission alternatives do not prove that an adapter was implemented correctly; its named realization contracts must also pass. Frozen source bytes alone do not prove preserved runtime behavior.
 
-The current SQL controls check empty and edge-case data, including NULLs and duplicate rows, and explicitly verify requested alias changes. IaC checks include HCL parsing and finite custom assertions; they do not establish Terraform provider-schema validity.
+See [formal model](docs/formal_model.md), [proofs](docs/proofs.md), [refinement replay](docs/refinement_replay.md), [verification](docs/verification.md), [decoder](docs/constrained_decoding.md), and [independent review](docs/independent_review.md). The review is a separate agent audit, not external human replication.
 
-## Install and validate
+## Install and test
 
-Use Linux and Python 3.12 or later. The isolated evaluator requires bubblewrap and libseccomp; it fails closed if isolation is unavailable.
+Use Linux with Python 3.12 or newer. Executable candidates run through bubblewrap and a socket-denying seccomp filter; the harness fails closed if this isolation is unavailable.
 
 ```bash
-git clone --branch experiment-validation https://github.com/ai-developers33/scopelock-core.git
-cd scopelock-core
 python3 -m venv .venv
 source .venv/bin/activate
-python -m pip install -e '.[data,test]'
-# Debian/Ubuntu, where permitted:
-sudo apt-get install bubblewrap libseccomp2
-python3 -m unittest discover -s tests -v
-python -m scopelock.experiments.prepare --out data
-python -m scopelock.experiments.validate --data data/legacy --out results/validation/legacy_controls.jsonl --workers 2 --timeout 10
-python -m scopelock.experiments.validate --data data/canitedit --out results/validation/canitedit_controls.jsonl --workers 2 --timeout 30
+python -m pip install torch==2.9.1 --index-url https://download.pytorch.org/whl/cpu
+python -m pip install -e '.[verification,decoder,data,test]'
+# Install bubblewrap and libseccomp2 using the host package manager.
+python -m unittest discover -s tests -v
 ```
 
-For all external reference tests, install the evaluator dependencies pinned in `configs/gpu-requirements.lock`. `vllm` is not installed by that lock and its dependent case remains explicitly unsupported. The dataset importer pins the upstream revision, checks the download SHA-256, separates model-facing inputs from reference solutions/tests, and records provenance. CanItEdit's dataset card and current code license differ; the preserved upstream license includes an evaluation-only restriction against model training. Do not use this copy to train models.
+`configs/oracle-requirements.lock` pins direct CPU oracle dependencies. GPU generation uses a separate environment with CUDA PyTorch and `configs/gpu-requirements.lock` plus `configs/decoder-requirements.lock`. Every live run records both environments. Direct pins are not a substitute for the saved full `pip freeze`.
 
-## Live GPU pilot
-
-[Open the prepared Colab session](https://colab.research.google.com/drive/1H_2Vbl8X-UDIBDGNtlclEGFcqAVMPzAs).
-
-Use an NVIDIA GPU, install `configs/gpu-requirements.lock`, and save `pip freeze` with the run. Direct dependency pins are provided; the actual run also records its complete installed environment. Qwen2.5-Coder 7B, DeepSeek-Coder 6.7B and Qwen2.5-Coder 3B model/tokenizer revisions are immutable in `configs/live_pilot.json`. NF4 quantization is used on CUDA. No API key is required for these public weights.
+The optional cached tokenizer replay checks are integration tests, not model-performance experiments:
 
 ```bash
-python -m scopelock.experiments.live --model qwen3b --limit 24 --plan-only
-python -m scopelock.experiments.live --model qwen3b --limit 24 --out results/live
-python -m scopelock.experiments.live --model qwen7b --limit 24 --out results/live
-python -m scopelock.experiments.live --model deepseek7b --limit 24 --out results/live
-# Replace RUN_DIRECTORY with the exact directory printed by the collector:
-python -m scopelock.experiments.analyze RUN_DIRECTORY
+SCOPELOCK_TOKENIZER_TESTS=1 python -m unittest discover -s tests -p test_constrained_decoder.py -v
 ```
 
-The 24-case pilot selects four cases from each domain/edit-type stratum, without using model outcomes. Ten methods give 240 task/method records per model. The pilot is development evidence; it is not a held-out generalization result. Greedy decoding uses one accuracy seed. Any latency repetitions need a separate protocol and cannot be counted as independent accuracy samples.
-
-Implemented comparators: full regeneration, prompt fencing, Hugging Face prompt lookup, strict unified-diff patching, local AST-unit infilling, conservative graph closure, ScopeLock, and three ablations. **Prompt-Lookup is not upstream EfficientEdit.** The upstream EfficientEdit draft-model integration is still pending. Every method has the same aggregate output-token ceiling; multi-call methods spend probe tokens from that ceiling. Method order is randomized and logged. No silent fallback or silent prompt truncation is allowed.
-
-The collector verifies exact configuration/data/code/environment identity on resume. The analyzer rejects missing, duplicated or mixed-run records and resamples whole program/family groups. It suppresses confidence intervals for fewer than ten independent groups. Preserve failed attempts in accuracy denominators. Report quality alongside latency; early failures can appear artificially fast.
-
-## Original simulation reproduction
-
-The original CPU data were reproduced byte-for-byte at commit `453112411e04d410437c70b3c1500d4c86d9aa72`. Check out that revision in a separate worktree to reproduce those unchanged archived numbers; this branch contains correctness fixes that may change new evaluations.
+## Reproduce mechanism controls
 
 ```bash
-git worktree add ../scopelock-baseline 453112411e04d410437c70b3c1500d4c86d9aa72
-cd ../scopelock-baseline
-python3 -m unittest discover -s tests -v
-python - <<'PYCODE'
-from pathlib import Path
-from scopelock.evaluate import run_full_evaluation
-run_full_evaluation(Path('reproduction'), seeds=[202601,202602,202603,202604,202605])
-PYCODE
+python scripts/prepare_v2_engineering_cases.py
+python scripts/run_v2_engineering_controls.py
+python scripts/run_v2_refinement_control.py
+python scripts/benchmark_v2_objectives.py
+python scripts/benchmark_v2_scalability.py --repeats 3
+python scripts/plot_v2_results.py
 ```
 
-The baseline executes 27,000 simulated task/configuration/seed evaluations. Its aggregate scores must not be combined with live LLM scores or described as measured GPU acceleration.
+The three engineering controls have explicit reference edits and unchanged-input negative controls. Reference edits are never fed to the model. They demonstrate a compatible payment API change, SQL result modification with a protected CTE observation, and a literal infrastructure attribute change. They are synthetic development examples, not industrial deployments.
 
-## Work still needed for journal-level evidence
+The separate adaptive control uses a predeclared catalog containing complete candidate programs, including a valid repair. It demonstrates replayable catalog-relative refinement, not discovery of an unknown repair by an LLM. Catalog artifacts are not included in generation prompts.
 
-Complete and audit live inference; add independently grouped, structurally diverse controlled tasks and real project edits; integrate relevant upstream baselines fairly; validate real Terraform configurations; freeze the held-out protocol before model evaluation; measure runtime/memory at matched quality; and perform an independent rerun. A notebook running successfully alone does not justify a 9/10 experimental rating or guarantee journal acceptance.
+Raw control records and certificates are written under `results/v2_controls/`. Scalability measures graph extraction, mandatory closure, explicit witness size and verification on 100–10,000-line synthetic artifacts. Repeated timings are not additional independent programs.
 
-Manuscript, submission files and paper figures are maintained separately. Only this README is permitted among Markdown files in the code repository.
+## Independently verify a certificate
+
+Provide the original and edited source, instruction and normative specification independently from the certificate:
+
+```bash
+python -m scopelock.verifier \
+  --certificate edit-certificate.json \
+  --original original.py --edited edited.py \
+  --instruction instruction.txt --spec specification.json \
+  --out verification.json
+```
+
+`CERTIFIED_MODEL_RELATIVE` is a proof claim only within the implemented finite model and declared supported observations. `VERIFIED_TESTED` uses finite executable evidence. `FEASIBLE_VERIFIED` does not establish optimality. `PARTIAL_UNKNOWN`, `UNBOUND_SPECIFICATION`, `REJECTED` and abstentions must remain visible.
+
+The verifier recomputes final grammar membership; historical masking telemetry alone cannot independently prove what happened during generation.
+
+## Public benchmarks and published baselines
+
+See [dataset preparation](docs/datasets.md) and [published baseline adapters](docs/published_baselines.md). The pinned inventory covers CanItEdit, CodeEditorBench, SWE-bench Lite, Spider-derived SQL edits and Terraform-derived controls. An inventory row is not a successfully evaluated task.
+
+Current dependency-fragment coverage is narrow: 7 of 105 CanItEdit programs and 223 of 1,257 Python CodeEditorBench inputs in the recorded source audit. Unknown cases and exclusions remain in the manifests. All public rows are initially `main_campaign_eligible: false`.
+
+Official CodeEditorBench and SWE-bench evaluators have not produced ScopeLock V2 scores. Spider database controls are gated on database access. Terraform controls execute isolated `terraform validate` without deployment. Derived SQL/infrastructure tasks are labeled as derived data, not official benchmark tasks.
+
+RepoGraph/its embedded Agentless scaffold are prepared as explicitly adapted published baselines. Fixed-response adapter tests are not live-model results. Official repository-test scoring and actual runtime model identity remain prerequisites for comparative claims. Prompt lookup is not EfficientEdit.
+
+The [related-work matrix](docs/related_work.md) documents close optimization, counterexample-guided repair, type-constrained decoding and proof-carrying predecessors. No priority or “first method” claim is established.
+
+## GPU evaluation and analysis
+
+Use `notebooks/scopelock_v2_colab_t4.ipynb` for V2. The older notebook and `scopelock.experiments.live` are V1 paths. The V2 collector is `scopelock.experiments.v2_live` and must use the integrated proof-carrying pipeline.
+
+A frozen protocol must match the independently reviewed source, task contents, normative specifications, evaluators, model revisions and approved pilot scope. The main-campaign gate additionally requires public-data controls and the required audited baseline roles. Do not widen a pilot by editing its task list or budgets after approval.
+
+```bash
+python -m scopelock.experiments.protocol \
+  --template configs/v2_pilot.template.json \
+  --tasks data/v2_engineering/tasks.jsonl \
+  --review research/independent_review.json \
+  --out protocols/v2_pilot.json
+
+python -m scopelock.experiments.statistics \
+  --records merged-records.jsonl --protocol protocols/v2_pilot.json \
+  --out results/v2_analysis.json
+```
+
+Statistical analysis rejects incomplete grids, mixed revisions, duplicated records and contradictory failure/success labels. It uses paired program-level comparisons, bootstrap intervals, exact McNemar tests when there is one observation per program, paired permutation tests and Holm correction across primary contrasts. Small template-controlled pilots do not establish generalization or speedup.
+
+## Provenance, citation and licensing
+
+`CITATION.cff` identifies this development software. `research/references.bib` records the inspected related work. A manuscript draft is not a peer-reviewed publication.
+
+ScopeLock code uses the [MIT License](LICENSE); see `NOTICE` for third-party scope. Dataset and upstream implementation licenses remain separate. Keep their notices and usage restrictions, including CanItEdit's no-training terms. No employer code or private engineering data is included.

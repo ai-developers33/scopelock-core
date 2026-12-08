@@ -40,8 +40,14 @@ def sha256_file(path: Path) -> str:
 
 
 def code_identity(root: Path) -> dict:
-    files = {str(p.relative_to(root)): sha256_file(p)
-             for p in sorted((root / "scopelock").rglob("*.py"))}
+    # Bind all executable research code and dependency/baseline definitions.
+    # Frozen protocols and result/review documents are deliberately outside this
+    # set: including a protocol's own source digest would be self-referential.
+    paths = {p for directory in ("scopelock", "scripts", "tests")
+             for p in (root / directory).rglob("*.py")}
+    paths.update((root / "configs").glob("*.lock"))
+    paths.update(p for p in (root / "pyproject.toml", root / "configs/published_baselines.json") if p.exists())
+    files = {str(p.relative_to(root)): sha256_file(p) for p in sorted(paths)}
     try:
         commit = subprocess.check_output(["git", "rev-parse", "HEAD"], cwd=root, text=True).strip()
         dirty = bool(subprocess.check_output(["git", "status", "--porcelain"], cwd=root, text=True))

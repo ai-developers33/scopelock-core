@@ -1,0 +1,87 @@
+{
+  "schema_version": 1,
+  "phase": "adapter_validation_only",
+  "main_campaign_supported": false,
+  "upstream": {
+    "name": "RepoGraph official embedded Agentless scaffold",
+    "repository": "https://github.com/ozyyshr/RepoGraph",
+    "commit": "6c3977d87845993bf2c0359b4ac752278d7f3c45",
+    "license": "Apache-2.0 at repository root; retain reused-source notices"
+  },
+  "arms": {
+    "repograph_local": {
+      "graph_context": true,
+      "label": "RepoGraph official scaffold, local-model adaptation"
+    },
+    "agentless_host_local": {
+      "graph_context": false,
+      "label": "RepoGraph embedded Agentless host, graph disabled, local-model adaptation"
+    }
+  },
+  "claims": {
+    "reproduces_original_paper_model_results": false,
+    "is_current_agentless_v1_5": false,
+    "official_swebench_evaluation_included": false,
+    "fixed_response_tests_are_experiments": false,
+    "model_runtime_revision_verified": false,
+    "repository_execution_sandboxed": false
+  },
+  "parameters": {
+    "top_n": 3,
+    "context_window_source_lines": 10,
+    "max_context_tokens": 8192,
+    "repair_samples": 10,
+    "localization_samples": 1,
+    "repair_output_tokens": 1024,
+    "localization_output_tokens": 300,
+    "sample_temperature": 0.8,
+    "seed": 20261207,
+    "max_request_attempts": 3,
+    "request_timeout_seconds": 180,
+    "stage_timeout_seconds": 1800,
+    "max_concurrent_sequences": 1
+  },
+  "dependencies": [
+    "tree-sitter==0.21.3",
+    "tree-sitter-languages==1.10.2",
+    "grep-ast==0.3.2",
+    "networkx==3.2.1",
+    "pygments==2.18.0",
+    "tqdm==4.67.1",
+    "datasets==3.2.0",
+    "openai==1.42.0",
+    "httpx==0.27.2",
+    "tiktoken==0.7.0",
+    "libcst==1.4.0",
+    "flake8==7.1.2",
+    "pandas==2.2.3",
+    "transformers==4.51.3"
+  ],
+  "audited_files": {
+    "agentless/fl/localize.py": "884a86d9b708ec21e1fd0284b5b1babd4735c57c9b79d635fdde384274cfae22",
+    "agentless/fl/FL.py": "d6be3111010803ae52fbd96df63c7c705fb078905397b15e6fff133a92757a4e",
+    "agentless/repair/repair.py": "f9af424488fc6a943319a66fa4bdc9fd400a749c4fed6deb55370ee245c806ca",
+    "agentless/util/api_requests.py": "f734952b1b100e0dd0c7878bf6cb8cb6d751dda4026ac64bdc402018f7871e79",
+    "agentless/get_repo_structure/get_repo_structure.py": "12888907c4e43cddf7ca83d67fdca60567ce264df020ea4723fed9a41dda8c24",
+    "repograph/construct_graph.py": "6fe72908e8334dc9bcd2a9ca330a05269b63c99659e135bf7e77bbbb2cdad5f3"
+  },
+  "adaptations": [
+    "Remove the unconditional skip of the first 55 dataset rows; execute an explicit manifest.",
+    "Prepare a local-model transport interface with HF chat tokenization and a loopback endpoint; requested model revisions are not runtime weight attestation, so live execution is disabled.",
+    "Serialize independent sampled requests; report actual repeated prefilling and token usage without cache speedup claims.",
+    "Repair stale RepoMap entrypoint to use released CodeGraph; normalize its dictionary tags to the expected per-task JSON arrays.",
+    "Normalize released Tag namedtuples to dictionaries before upstream tag_to_graph; use repository-relative root-file paths consistently.",
+    "Prepare immutable repository structures at base commits and do not expose gold patch/test_patch fields to generation.",
+    "Keep upstream prompts, graph retrieval, patch parsing, normalization and majority voting.",
+    "The embedded reranker hardcodes plausible=True: omit misleading --plausible and label outputs NOT_OFFICIALLY_EVALUATED."
+  ],
+  "gates": [
+    "Live execution is disabled in code; changing configuration alone cannot enable it.",
+    "The fixed-response integration test accepts only the exact built-in non-importing fixture source. This is an adapter test, not a model experiment.",
+    "Real repository extraction requires a reviewed sandbox because upstream CodeGraph executes import statements.",
+    "Live inference requires verifiable loaded model and tokenizer revisions, quantization and serving environment, not just request metadata or endpoint model names.",
+    "A frozen protocol and independent review must approve concrete tasks, budgets and source before a development GPU pilot.",
+    "Official SWE-bench success requires the separate pinned Docker harness. Main evaluation is unsupported."
+  ],
+  "live_execution_supported": false
+}

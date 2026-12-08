@@ -3,7 +3,8 @@
 from __future__ import annotations
 import math
 import re
-from dataclasses import dataclass
+from collections import deque
+from dataclasses import dataclass, field
 from typing import Dict, List, Set
 from .pdg import ProgramDependenceGraph
 
@@ -52,6 +53,11 @@ class AttributionResult:
     interface_mutating_units: Set[str]
     closed_region: Set[str]
     frozen_units: Set[str]
+    status: str = "OK"
+    confidence: float = 0.0
+    reasons: dict = field(default_factory=dict)
+    unresolved_dependencies: tuple = ()
+    abstention_reason: str | None = None
 
 
 def score_prompt_to_units(prompt_edit: str, pdg: ProgramDependenceGraph) -> Dict[str, float]:
@@ -148,52 +154,141 @@ def detect_interface_mutation(
     return probe_mutated or prompt_mutated
 
 
-def compute_signature_adaptive_closure(
-    prompt_edit: str,
-    pdg: ProgramDependenceGraph,
-    seed_ratio_threshold: float = 0.72,
-    draft_probes: Dict[str, str] | None = None,
-    force_single_node_only: bool = False,
-) -> AttributionResult:
-    """Compute R* = mu R. S_0 U_{u in R : eta_hat(u)=1} Gamma_sig^+(u)."""
-    scores = score_prompt_to_units(prompt_edit, pdg)
-    if not scores:
-        return AttributionResult({}, set(), set(), set(), set())
-
-    best_uid = max(pdg.unit_order, key=lambda u: scores[u])
-    if force_single_node_only:
-        frozen = set(pdg.unit_order) - {best_uid}
-        return AttributionResult(scores, {best_uid}, set(), {best_uid}, frozen)
-
-    seeds = {best_uid}
-    prompt_low = prompt_edit.lower()
+def _protected_targets(prompt, pdg):
+    protected = set()
     for uid in pdg.unit_order:
-        short_name = uid.split(".")[-1].lower()
-        if uid != best_uid and len(short_name) >= 4 and re.search(rf"\b{re.escape(short_name)}\b", prompt_low):
-            seeds.add(uid)
+        name = uid.split('.')[-1]
+        pattern = r"(?<![A-Za-z0-9_])" + re.escape(name) + r"(?![A-Za-z0-9_])"
+        negative = r"(?:preserve|keep|leave|do not (?:change|edit|modify|touch)|without (?:changing|editing|modifying|touching))\s+(?:the\s+)?(?:function\s+)?"
+        if re.search(negative + pattern, prompt, re.I): protected.add(uid)
+    return protected
 
-    interface_mutating: Set[str] = set()
-    closed_region: Set[str] = set(seeds)
-    worklist = [u for u in pdg.unit_order if u in seeds]
 
+def _explicit_targets(prompt, pdg):
+    requested = set()
+    protected = _protected_targets(prompt, pdg)
+    # Named objects in an edit clause are targets; names used after a purpose
+    # phrase ("alpha to call beta") are dependencies, not automatically targets.
+    action = r"\b(?:edit|update|modify|change|optimize|adjust|fix|rewrite|refactor|extend|improve|adapt|rename|add|introduce|incorporate)\b"
+    segments = []
+    for clause in re.split(r"[.;\n]", prompt):
+        for match in re.finditer(action, clause, re.I):
+            segment = clause[match.end():]
+            segment = re.split(r"\b(?:to (?:call|use|invoke|return|compute|calculate)|using|without|while|so that|because)\b", segment, maxsplit=1, flags=re.I)[0]
+            segments.append(segment)
+        context = re.match(r"\s*In\s+([^,]+),", clause, re.I)
+        if context and re.search(action, clause, re.I): segments.append(context.group(1))
+    for uid in pdg.unit_order:
+        if uid in protected: continue
+        name = uid.split('.')[-1]
+        pattern = r"(?<![A-Za-z0-9_])" + re.escape(name) + r"(?![A-Za-z0-9_])"
+        if any(re.search(pattern, segment, re.I) for segment in segments): requested.add(uid)
+    return requested
+
+
+def attribute_edit_seeds(prompt_edit, pdg, seed_ratio_threshold=0.72, explicit_targets=None):
+    """Heuristic confidence is a score margin, not a calibrated probability.
+
+    The threshold determines competing near-best lexical matches. Without an
+    explicit named target, more than one such match causes abstention.
+    """
+    if not 0 < seed_ratio_threshold <= 1:
+        raise ValueError('seed_ratio_threshold must be in (0,1]')
+    scores = score_prompt_to_units(prompt_edit, pdg)
+    protected = _protected_targets(prompt_edit, pdg)
+    named = set(explicit_targets) if explicit_targets is not None else _explicit_targets(prompt_edit, pdg)
+    if not named <= pdg.units.keys():
+        raise ValueError('Explicit target is not an artifact unit')
+    if named & protected:
+        return scores, set(), 0.0, {}, 'Explicit targets conflict with protected-unit instructions'
+    if named:
+        return scores, named, 1.0, {u: {'kind': 'explicit_target', 'reason': 'Explicitly named requested edit target'} for u in named}, None
+    ranked = sorted((u for u in scores if u not in protected), key=lambda u: (-scores[u], u))
+    if not ranked or scores[ranked[0]] <= 0:
+        return scores, set(), 0.0, {}, 'No attributable edit target; provide explicit unit identifiers'
+    top = scores[ranked[0]]
+    contenders = [u for u in ranked if scores[u] >= top * seed_ratio_threshold]
+    second = scores[ranked[1]] if len(ranked) > 1 else 0.0
+    confidence = (top - second) / top
+    if len(contenders) > 1:
+        return scores, set(), confidence, {}, 'Ambiguous lexical targets: ' + ', '.join(contenders)
+    return scores, {ranked[0]}, confidence, {ranked[0]: {'kind': 'lexical_attribution', 'score': top, 'margin': confidence}}, None
+
+
+def compute_signature_adaptive_closure(
+    prompt_edit: str, pdg: ProgramDependenceGraph, seed_ratio_threshold: float = 0.72,
+    draft_probes: Dict[str, str] | None = None, force_single_node_only: bool = False,
+    explicit_targets=None, unknown_policy='abstain',
+) -> AttributionResult:
+    """Legacy signature heuristic with complete worklist propagation.
+
+    This is not a semantic necessity proof. V2 optimization uses
+    build_dependency_model and checked repair constraints. Predictions are
+    recorded as such and cannot discharge an unresolved dependency.
+    """
+    if unknown_policy not in {'abstain', 'conservative'}:
+        raise ValueError('unknown_policy must be abstain or conservative')
+    scores, seeds, confidence, reasons, ambiguity = attribute_edit_seeds(
+        prompt_edit, pdg, seed_ratio_threshold, explicit_targets)
+    if force_single_node_only and scores:
+        seeds = {min(scores, key=lambda u: (-scores[u], u))}
+        ambiguity = None
+        reasons = {next(iter(seeds)): {'kind': 'single_node_ablation'}}
+    unknown = tuple(e.to_dict() for e in pdg.unresolved_dependencies)
+    if ambiguity or (unknown and unknown_policy == 'abstain'):
+        return AttributionResult(scores, seeds, set(), set(), set(pdg.units), 'ABSTAINED', confidence,
+                                 reasons, unknown, ambiguity or 'Unresolved dependencies require additional context/contracts')
+    if unknown:
+        region = set(pdg.units)
+        for uid in region - seeds:
+            reasons[uid] = {'kind': 'conservative_unknown', 'reason': 'Unlock all internal units; external preservation remains UNKNOWN'}
+        return AttributionResult(scores, seeds, set(), region, set(), 'UNKNOWN_DEPENDENCIES', confidence, reasons, unknown)
+    if force_single_node_only:
+        return AttributionResult(scores, seeds, set(), set(seeds), set(pdg.units) - seeds,
+                                 confidence=confidence, reasons=reasons)
+    interface_mutating, region = set(), set(seeds)
+    worklist = deque(sorted(seeds))
     while worklist:
-        u = worklist.pop(0)
-        probe = draft_probes.get(u) if draft_probes else None
-        if detect_interface_mutation(prompt_edit, u, pdg, draft_header_probe=probe):
-            interface_mutating.add(u)
-            for dep_v in pdg.dependents_of(u):
-                if dep_v not in closed_region:
-                    closed_region.add(dep_v)
-                    # Every newly reached unit must be examined. Otherwise a
-                    # static interface cue cannot propagate past one edge when
-                    # no probe was supplied for the intermediate unit.
-                    worklist.append(dep_v)
+        uid = worklist.popleft()
+        probe = (draft_probes or {}).get(uid)
+        if detect_interface_mutation(prompt_edit, uid, pdg, draft_header_probe=probe):
+            interface_mutating.add(uid)
+            for dependent in sorted(pdg.dependents_of(uid)):
+                if dependent not in region:
+                    region.add(dependent); worklist.append(dependent)
+                    reasons[dependent] = {'kind': 'predicted_interface_dependency', 'parent': uid,
+                                          'probe_used': probe is not None,
+                                          'reason': 'Dependent of a unit with a predicted interface change; not proven necessary'}
+    return AttributionResult(scores, seeds, interface_mutating, region, set(pdg.units) - region,
+                             confidence=confidence, reasons=reasons)
 
-    frozen_units = set(pdg.unit_order) - closed_region
-    return AttributionResult(
-        unit_scores=scores,
-        seed_units=seeds,
-        interface_mutating_units=interface_mutating,
-        closed_region=closed_region,
-        frozen_units=frozen_units,
-    )
+
+def build_dependency_model(pdg, seeds, conditions=None, costs=None, unknown_policy='abstain'):
+    """Map declared dependency obligations to the finite repair optimizer.
+
+    Missing activation facts are conservatively active. An explicit False is a
+    caller-declared assumption and must be justified by the certificate's contract
+    evidence; this function does not infer semantic inactivity from an LLM probe.
+    """
+    from .dependency_constraints import FiniteRepairModel, MandatoryObligation
+    if unknown_policy not in {'abstain', 'conservative'}:
+        raise ValueError('Unknown dependency policy')
+    if pdg.unresolved_dependencies and unknown_policy == 'abstain':
+        raise ValueError('Unresolved dependencies: additional context/contracts required')
+    seeds = set(seeds)
+    if not seeds <= pdg.units.keys(): raise ValueError('Unknown edit seed')
+    conditions = dict(conditions or {})
+    if any(not isinstance(v, bool) for v in conditions.values()):
+        raise ValueError('Activation facts must be explicit booleans')
+    obligations = tuple(MandatoryObligation(e.edge_id, e.source, e.target,
+        active=conditions.get(e.activation_condition, True), provenance=e.provenance,
+        activation_condition=e.activation_condition) for e in pdg.edges if e.resolved and e.mandatory)
+    assumptions = list(pdg.assumptions)
+    assumptions.extend('Declared inactive dependency condition: ' + k for k, v in sorted(conditions.items()) if not v)
+    if pdg.unresolved_dependencies:
+        seeds = set(pdg.units)
+        assumptions.append('Unresolved external dependencies remain UNKNOWN despite unlocking all internal units')
+    default_costs = {'source_bytes': {u: len(v.source_text.encode('utf-8')) for u, v in pdg.units.items()}}
+    default_costs.update(costs or {})
+    return FiniteRepairModel(units=tuple(sorted(pdg.units)), seeds=tuple(sorted(seeds)),
+        mandatory=obligations, repairs=(), costs=default_costs, graph_digest=pdg.digest(), assumptions=tuple(assumptions))

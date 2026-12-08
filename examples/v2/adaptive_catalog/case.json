@@ -1,0 +1,115 @@
+{
+  "evidence_kind": "synthetic_fixed_candidate_mechanism_control_not_LLM_inference",
+  "original": "def price(amount):\n    return amount + 5\n\ndef quote(amount):\n    return price(amount)\n\ndef receipt(amount):\n    return amount\n",
+  "instruction": "Increase price by five while preserving quote and receipt.",
+  "domain": "python",
+  "specification": {
+    "domain": "python",
+    "objective": "units",
+    "contracts": [
+      {
+        "id": "quote",
+        "kind": "python_smt_equivalence",
+        "role": "preservation",
+        "unit": "quote",
+        "inputs": {
+          "amount": {
+            "type": "int",
+            "min": 0,
+            "max": 100
+          }
+        }
+      },
+      {
+        "id": "receipt",
+        "kind": "python_smt_equivalence",
+        "role": "preservation",
+        "unit": "receipt",
+        "inputs": {
+          "amount": {
+            "type": "int",
+            "min": 0,
+            "max": 100
+          }
+        }
+      },
+      {
+        "id": "price",
+        "kind": "python_smt_property",
+        "role": "target",
+        "unit": "price",
+        "inputs": {
+          "amount": {
+            "type": "int",
+            "min": 0,
+            "max": 100
+          }
+        },
+        "postcondition": "result == amount + 10"
+      }
+    ],
+    "mandatory_seeds": [
+      "price"
+    ],
+    "region_model": {
+      "schema": "scopelock.finite-repair.v1",
+      "units": [
+        "price",
+        "quote",
+        "receipt"
+      ],
+      "seeds": [
+        "price"
+      ],
+      "forbidden": [],
+      "mandatory": [],
+      "repairs": [],
+      "costs": {},
+      "graph_digest": "291a22c0f05b2413f3b68fabc8f19a613c7a90d3affa35048d755e9d8bc84dee",
+      "assumptions": [],
+      "cost_metadata": {}
+    },
+    "graph_context": {},
+    "dependency_conditions": {},
+    "refinement_catalogs": [
+      {
+        "id": "quote-repairs",
+        "contract_id": "quote",
+        "enumeration_limit": 16,
+        "exhaustive_assumption": "The finite demonstration repair language contains exactly these two artifacts. This is not exhaustive over Python programs.",
+        "candidates": [
+          {
+            "id": "callee-only",
+            "artifact": "def price(amount):\n    return amount + 10\n\ndef quote(amount):\n    return price(amount)\n\ndef receipt(amount):\n    return amount\n"
+          },
+          {
+            "id": "caller-adjustment",
+            "artifact": "def price(amount):\n    return amount + 10\n\ndef quote(amount):\n    return price(amount) - 5\n\ndef receipt(amount):\n    return amount\n"
+          }
+        ],
+        "obligation": {
+          "kind": "mandatory",
+          "constraint": {
+            "id": "preserve-quote",
+            "source": "price",
+            "target": "quote",
+            "provenance": "Externally declared two-artifact repair catalog"
+          }
+        }
+      }
+    ]
+  },
+  "candidate_sequence": [
+    "def price(amount):\n    return amount + 10\n\ndef quote(amount):\n    return price(amount)\n\ndef receipt(amount):\n    return amount\n",
+    "def price(amount):\n    return amount + 10\n\ndef quote(amount):\n    return price(amount) - 5\n\ndef receipt(amount):\n    return amount\n"
+  ],
+  "expected_regions": [
+    [
+      "price"
+    ],
+    [
+      "price",
+      "quote"
+    ]
+  ]
+}

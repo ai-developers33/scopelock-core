@@ -1,0 +1,2378 @@
+{
+  "checks": [
+    {
+      "independent_check": {
+        "errors": [],
+        "status": "CERTIFIED_OPTIMAL",
+        "valid": true
+      },
+      "model": {
+        "assumptions": [
+          "Artifact-unit granularity; no external-module body analysis",
+          "Reflection, dynamic dispatch and alias mutation are unresolved",
+          "External specification permits keeping the consumer frozen only if the named realization contracts pass."
+        ],
+        "cost_metadata": {
+          "criticality": "Declared weight: reflexive reachable-unit count in extracted graph.",
+          "risk": "Declared demonstration weights: seed 2, other units 5. Not empirically estimated risk.",
+          "source_tokens": {
+            "add_special_tokens": false,
+            "revision": "488639f1ff808d1d3d0ba301aef8c11461451ec5",
+            "tokenizer": "Qwen/Qwen2.5-Coder-3B-Instruct"
+          }
+        },
+        "costs": {
+          "criticality": {
+            "price": 2,
+            "quote": 1,
+            "receipt": 1
+          },
+          "risk": {
+            "price": 2,
+            "quote": 5,
+            "receipt": 5
+          },
+          "source_bytes": {
+            "price": 41,
+            "quote": 44,
+            "receipt": 39
+          },
+          "source_tokens": {
+            "price": 11,
+            "quote": 9,
+            "receipt": 8
+          },
+          "units": {
+            "price": 1,
+            "quote": 1,
+            "receipt": 1
+          }
+        },
+        "forbidden": [],
+        "graph_digest": "e29751798b00be61f84af54e3bd21451cceaef20124d10e9d05d105e976cab65",
+        "mandatory": [],
+        "repairs": [
+          {
+            "active": true,
+            "choices": [
+              {
+                "contract_ids": [
+                  "price_extended",
+                  "quote_stable"
+                ],
+                "description": "",
+                "forbidden_units": [],
+                "id": "compatible_interface",
+                "required_units": [
+                  "price"
+                ]
+              },
+              {
+                "contract_ids": [
+                  "price_extended",
+                  "quote_stable"
+                ],
+                "description": "",
+                "forbidden_units": [],
+                "id": "update_consumer",
+                "required_units": [
+                  "price",
+                  "quote"
+                ]
+              }
+            ],
+            "id": "declared_compatibility_alternative",
+            "provenance": "",
+            "trigger_units": [
+              "price"
+            ]
+          }
+        ],
+        "schema": "scopelock.finite-repair.v1",
+        "seeds": [
+          "price"
+        ],
+        "units": [
+          "price",
+          "quote",
+          "receipt"
+        ]
+      },
+      "objective": "units",
+      "result": {
+        "certificate": {
+          "activated_obligations": [
+            "declared_compatibility_alternative"
+          ],
+          "evidence": {
+            "checked_subsets": 8,
+            "feasible_subsets": 4,
+            "independent_recheck_required": true,
+            "kind": "exhaustive_enumeration",
+            "variable_order": [
+              "price",
+              "quote",
+              "receipt"
+            ]
+          },
+          "graph_digest": "e29751798b00be61f84af54e3bd21451cceaef20124d10e9d05d105e976cab65",
+          "level": "B",
+          "mandatory_seeds": [
+            "price"
+          ],
+          "model_digest": "5088616a209d7f0819d0e47d753927952ce5c810053e27613cf23b254a25598f",
+          "optimization": {
+            "cost": 1,
+            "objective": "units",
+            "tie_break": [
+              "minimum_unit_count",
+              "lexicographic_sorted_unit_ids"
+            ]
+          },
+          "rejected_alternatives": [
+            {
+              "choice_id": "update_consumer",
+              "missing_required_units": [
+                "quote"
+              ],
+              "obligation_id": "declared_compatibility_alternative",
+              "permission_feasible": false,
+              "reason": "permission_constraints_unsatisfied",
+              "unlocked_forbidden_units": []
+            }
+          ],
+          "schema": "scopelock.region.v1",
+          "scope": "finite_permission_model_only; realized_repair_contracts_require_separate_verification",
+          "selected_alternatives": [
+            {
+              "choice_id": "compatible_interface",
+              "contract_ids": [
+                "price_extended",
+                "quote_stable"
+              ],
+              "forbidden_units": [],
+              "obligation_id": "declared_compatibility_alternative",
+              "required_units": [
+                "price"
+              ]
+            }
+          ],
+          "selected_units": [
+            "price"
+          ],
+          "status": "CERTIFIED_OPTIMAL",
+          "witness_paths": {
+            "price": []
+          }
+        },
+        "cost": 1,
+        "elapsed_seconds": 0.00011427099889260717,
+        "feasible": true,
+        "region": [
+          "price"
+        ],
+        "status": "CERTIFIED_OPTIMAL"
+      },
+      "task_id": "payment_optional_fee",
+      "verification_seconds": 7.619299867656082e-05
+    },
+    {
+      "independent_check": {
+        "errors": [],
+        "status": "CERTIFIED_OPTIMAL",
+        "valid": true
+      },
+      "model": {
+        "assumptions": [
+          "Artifact-unit granularity; no external-module body analysis",
+          "Reflection, dynamic dispatch and alias mutation are unresolved",
+          "External specification permits keeping the consumer frozen only if the named realization contracts pass."
+        ],
+        "cost_metadata": {
+          "criticality": "Declared weight: reflexive reachable-unit count in extracted graph.",
+          "risk": "Declared demonstration weights: seed 2, other units 5. Not empirically estimated risk.",
+          "source_tokens": {
+            "add_special_tokens": false,
+            "revision": "488639f1ff808d1d3d0ba301aef8c11461451ec5",
+            "tokenizer": "Qwen/Qwen2.5-Coder-3B-Instruct"
+          }
+        },
+        "costs": {
+          "criticality": {
+            "price": 2,
+            "quote": 1,
+            "receipt": 1
+          },
+          "risk": {
+            "price": 2,
+            "quote": 5,
+            "receipt": 5
+          },
+          "source_bytes": {
+            "price": 41,
+            "quote": 44,
+            "receipt": 39
+          },
+          "source_tokens": {
+            "price": 11,
+            "quote": 9,
+            "receipt": 8
+          },
+          "units": {
+            "price": 1,
+            "quote": 1,
+            "receipt": 1
+          }
+        },
+        "forbidden": [],
+        "graph_digest": "e29751798b00be61f84af54e3bd21451cceaef20124d10e9d05d105e976cab65",
+        "mandatory": [],
+        "repairs": [
+          {
+            "active": true,
+            "choices": [
+              {
+                "contract_ids": [
+                  "price_extended",
+                  "quote_stable"
+                ],
+                "description": "",
+                "forbidden_units": [],
+                "id": "compatible_interface",
+                "required_units": [
+                  "price"
+                ]
+              },
+              {
+                "contract_ids": [
+                  "price_extended",
+                  "quote_stable"
+                ],
+                "description": "",
+                "forbidden_units": [],
+                "id": "update_consumer",
+                "required_units": [
+                  "price",
+                  "quote"
+                ]
+              }
+            ],
+            "id": "declared_compatibility_alternative",
+            "provenance": "",
+            "trigger_units": [
+              "price"
+            ]
+          }
+        ],
+        "schema": "scopelock.finite-repair.v1",
+        "seeds": [
+          "price"
+        ],
+        "units": [
+          "price",
+          "quote",
+          "receipt"
+        ]
+      },
+      "objective": "source_tokens",
+      "result": {
+        "certificate": {
+          "activated_obligations": [
+            "declared_compatibility_alternative"
+          ],
+          "evidence": {
+            "checked_subsets": 8,
+            "feasible_subsets": 4,
+            "independent_recheck_required": true,
+            "kind": "exhaustive_enumeration",
+            "variable_order": [
+              "price",
+              "quote",
+              "receipt"
+            ]
+          },
+          "graph_digest": "e29751798b00be61f84af54e3bd21451cceaef20124d10e9d05d105e976cab65",
+          "level": "B",
+          "mandatory_seeds": [
+            "price"
+          ],
+          "model_digest": "5088616a209d7f0819d0e47d753927952ce5c810053e27613cf23b254a25598f",
+          "optimization": {
+            "cost": 11,
+            "objective": "source_tokens",
+            "tie_break": [
+              "minimum_unit_count",
+              "lexicographic_sorted_unit_ids"
+            ]
+          },
+          "rejected_alternatives": [
+            {
+              "choice_id": "update_consumer",
+              "missing_required_units": [
+                "quote"
+              ],
+              "obligation_id": "declared_compatibility_alternative",
+              "permission_feasible": false,
+              "reason": "permission_constraints_unsatisfied",
+              "unlocked_forbidden_units": []
+            }
+          ],
+          "schema": "scopelock.region.v1",
+          "scope": "finite_permission_model_only; realized_repair_contracts_require_separate_verification",
+          "selected_alternatives": [
+            {
+              "choice_id": "compatible_interface",
+              "contract_ids": [
+                "price_extended",
+                "quote_stable"
+              ],
+              "forbidden_units": [],
+              "obligation_id": "declared_compatibility_alternative",
+              "required_units": [
+                "price"
+              ]
+            }
+          ],
+          "selected_units": [
+            "price"
+          ],
+          "status": "CERTIFIED_OPTIMAL",
+          "witness_paths": {
+            "price": []
+          }
+        },
+        "cost": 11,
+        "elapsed_seconds": 5.9316000260878354e-05,
+        "feasible": true,
+        "region": [
+          "price"
+        ],
+        "status": "CERTIFIED_OPTIMAL"
+      },
+      "task_id": "payment_optional_fee",
+      "verification_seconds": 5.4479001846630126e-05
+    },
+    {
+      "independent_check": {
+        "errors": [],
+        "status": "CERTIFIED_OPTIMAL",
+        "valid": true
+      },
+      "model": {
+        "assumptions": [
+          "Artifact-unit granularity; no external-module body analysis",
+          "Reflection, dynamic dispatch and alias mutation are unresolved",
+          "External specification permits keeping the consumer frozen only if the named realization contracts pass."
+        ],
+        "cost_metadata": {
+          "criticality": "Declared weight: reflexive reachable-unit count in extracted graph.",
+          "risk": "Declared demonstration weights: seed 2, other units 5. Not empirically estimated risk.",
+          "source_tokens": {
+            "add_special_tokens": false,
+            "revision": "488639f1ff808d1d3d0ba301aef8c11461451ec5",
+            "tokenizer": "Qwen/Qwen2.5-Coder-3B-Instruct"
+          }
+        },
+        "costs": {
+          "criticality": {
+            "price": 2,
+            "quote": 1,
+            "receipt": 1
+          },
+          "risk": {
+            "price": 2,
+            "quote": 5,
+            "receipt": 5
+          },
+          "source_bytes": {
+            "price": 41,
+            "quote": 44,
+            "receipt": 39
+          },
+          "source_tokens": {
+            "price": 11,
+            "quote": 9,
+            "receipt": 8
+          },
+          "units": {
+            "price": 1,
+            "quote": 1,
+            "receipt": 1
+          }
+        },
+        "forbidden": [],
+        "graph_digest": "e29751798b00be61f84af54e3bd21451cceaef20124d10e9d05d105e976cab65",
+        "mandatory": [],
+        "repairs": [
+          {
+            "active": true,
+            "choices": [
+              {
+                "contract_ids": [
+                  "price_extended",
+                  "quote_stable"
+                ],
+                "description": "",
+                "forbidden_units": [],
+                "id": "compatible_interface",
+                "required_units": [
+                  "price"
+                ]
+              },
+              {
+                "contract_ids": [
+                  "price_extended",
+                  "quote_stable"
+                ],
+                "description": "",
+                "forbidden_units": [],
+                "id": "update_consumer",
+                "required_units": [
+                  "price",
+                  "quote"
+                ]
+              }
+            ],
+            "id": "declared_compatibility_alternative",
+            "provenance": "",
+            "trigger_units": [
+              "price"
+            ]
+          }
+        ],
+        "schema": "scopelock.finite-repair.v1",
+        "seeds": [
+          "price"
+        ],
+        "units": [
+          "price",
+          "quote",
+          "receipt"
+        ]
+      },
+      "objective": "source_bytes",
+      "result": {
+        "certificate": {
+          "activated_obligations": [
+            "declared_compatibility_alternative"
+          ],
+          "evidence": {
+            "checked_subsets": 8,
+            "feasible_subsets": 4,
+            "independent_recheck_required": true,
+            "kind": "exhaustive_enumeration",
+            "variable_order": [
+              "price",
+              "quote",
+              "receipt"
+            ]
+          },
+          "graph_digest": "e29751798b00be61f84af54e3bd21451cceaef20124d10e9d05d105e976cab65",
+          "level": "B",
+          "mandatory_seeds": [
+            "price"
+          ],
+          "model_digest": "5088616a209d7f0819d0e47d753927952ce5c810053e27613cf23b254a25598f",
+          "optimization": {
+            "cost": 41,
+            "objective": "source_bytes",
+            "tie_break": [
+              "minimum_unit_count",
+              "lexicographic_sorted_unit_ids"
+            ]
+          },
+          "rejected_alternatives": [
+            {
+              "choice_id": "update_consumer",
+              "missing_required_units": [
+                "quote"
+              ],
+              "obligation_id": "declared_compatibility_alternative",
+              "permission_feasible": false,
+              "reason": "permission_constraints_unsatisfied",
+              "unlocked_forbidden_units": []
+            }
+          ],
+          "schema": "scopelock.region.v1",
+          "scope": "finite_permission_model_only; realized_repair_contracts_require_separate_verification",
+          "selected_alternatives": [
+            {
+              "choice_id": "compatible_interface",
+              "contract_ids": [
+                "price_extended",
+                "quote_stable"
+              ],
+              "forbidden_units": [],
+              "obligation_id": "declared_compatibility_alternative",
+              "required_units": [
+                "price"
+              ]
+            }
+          ],
+          "selected_units": [
+            "price"
+          ],
+          "status": "CERTIFIED_OPTIMAL",
+          "witness_paths": {
+            "price": []
+          }
+        },
+        "cost": 41,
+        "elapsed_seconds": 4.865200025960803e-05,
+        "feasible": true,
+        "region": [
+          "price"
+        ],
+        "status": "CERTIFIED_OPTIMAL"
+      },
+      "task_id": "payment_optional_fee",
+      "verification_seconds": 5.2547999075613916e-05
+    },
+    {
+      "independent_check": {
+        "errors": [],
+        "status": "CERTIFIED_OPTIMAL",
+        "valid": true
+      },
+      "model": {
+        "assumptions": [
+          "Artifact-unit granularity; no external-module body analysis",
+          "Reflection, dynamic dispatch and alias mutation are unresolved",
+          "External specification permits keeping the consumer frozen only if the named realization contracts pass."
+        ],
+        "cost_metadata": {
+          "criticality": "Declared weight: reflexive reachable-unit count in extracted graph.",
+          "risk": "Declared demonstration weights: seed 2, other units 5. Not empirically estimated risk.",
+          "source_tokens": {
+            "add_special_tokens": false,
+            "revision": "488639f1ff808d1d3d0ba301aef8c11461451ec5",
+            "tokenizer": "Qwen/Qwen2.5-Coder-3B-Instruct"
+          }
+        },
+        "costs": {
+          "criticality": {
+            "price": 2,
+            "quote": 1,
+            "receipt": 1
+          },
+          "risk": {
+            "price": 2,
+            "quote": 5,
+            "receipt": 5
+          },
+          "source_bytes": {
+            "price": 41,
+            "quote": 44,
+            "receipt": 39
+          },
+          "source_tokens": {
+            "price": 11,
+            "quote": 9,
+            "receipt": 8
+          },
+          "units": {
+            "price": 1,
+            "quote": 1,
+            "receipt": 1
+          }
+        },
+        "forbidden": [],
+        "graph_digest": "e29751798b00be61f84af54e3bd21451cceaef20124d10e9d05d105e976cab65",
+        "mandatory": [],
+        "repairs": [
+          {
+            "active": true,
+            "choices": [
+              {
+                "contract_ids": [
+                  "price_extended",
+                  "quote_stable"
+                ],
+                "description": "",
+                "forbidden_units": [],
+                "id": "compatible_interface",
+                "required_units": [
+                  "price"
+                ]
+              },
+              {
+                "contract_ids": [
+                  "price_extended",
+                  "quote_stable"
+                ],
+                "description": "",
+                "forbidden_units": [],
+                "id": "update_consumer",
+                "required_units": [
+                  "price",
+                  "quote"
+                ]
+              }
+            ],
+            "id": "declared_compatibility_alternative",
+            "provenance": "",
+            "trigger_units": [
+              "price"
+            ]
+          }
+        ],
+        "schema": "scopelock.finite-repair.v1",
+        "seeds": [
+          "price"
+        ],
+        "units": [
+          "price",
+          "quote",
+          "receipt"
+        ]
+      },
+      "objective": "risk",
+      "result": {
+        "certificate": {
+          "activated_obligations": [
+            "declared_compatibility_alternative"
+          ],
+          "evidence": {
+            "checked_subsets": 8,
+            "feasible_subsets": 4,
+            "independent_recheck_required": true,
+            "kind": "exhaustive_enumeration",
+            "variable_order": [
+              "price",
+              "quote",
+              "receipt"
+            ]
+          },
+          "graph_digest": "e29751798b00be61f84af54e3bd21451cceaef20124d10e9d05d105e976cab65",
+          "level": "B",
+          "mandatory_seeds": [
+            "price"
+          ],
+          "model_digest": "5088616a209d7f0819d0e47d753927952ce5c810053e27613cf23b254a25598f",
+          "optimization": {
+            "cost": 2,
+            "objective": "risk",
+            "tie_break": [
+              "minimum_unit_count",
+              "lexicographic_sorted_unit_ids"
+            ]
+          },
+          "rejected_alternatives": [
+            {
+              "choice_id": "update_consumer",
+              "missing_required_units": [
+                "quote"
+              ],
+              "obligation_id": "declared_compatibility_alternative",
+              "permission_feasible": false,
+              "reason": "permission_constraints_unsatisfied",
+              "unlocked_forbidden_units": []
+            }
+          ],
+          "schema": "scopelock.region.v1",
+          "scope": "finite_permission_model_only; realized_repair_contracts_require_separate_verification",
+          "selected_alternatives": [
+            {
+              "choice_id": "compatible_interface",
+              "contract_ids": [
+                "price_extended",
+                "quote_stable"
+              ],
+              "forbidden_units": [],
+              "obligation_id": "declared_compatibility_alternative",
+              "required_units": [
+                "price"
+              ]
+            }
+          ],
+          "selected_units": [
+            "price"
+          ],
+          "status": "CERTIFIED_OPTIMAL",
+          "witness_paths": {
+            "price": []
+          }
+        },
+        "cost": 2,
+        "elapsed_seconds": 4.7948000428732485e-05,
+        "feasible": true,
+        "region": [
+          "price"
+        ],
+        "status": "CERTIFIED_OPTIMAL"
+      },
+      "task_id": "payment_optional_fee",
+      "verification_seconds": 0.00019681299818330444
+    },
+    {
+      "independent_check": {
+        "errors": [],
+        "status": "CERTIFIED_OPTIMAL",
+        "valid": true
+      },
+      "model": {
+        "assumptions": [
+          "Artifact-unit granularity; no external-module body analysis",
+          "Reflection, dynamic dispatch and alias mutation are unresolved",
+          "External specification permits keeping the consumer frozen only if the named realization contracts pass."
+        ],
+        "cost_metadata": {
+          "criticality": "Declared weight: reflexive reachable-unit count in extracted graph.",
+          "risk": "Declared demonstration weights: seed 2, other units 5. Not empirically estimated risk.",
+          "source_tokens": {
+            "add_special_tokens": false,
+            "revision": "488639f1ff808d1d3d0ba301aef8c11461451ec5",
+            "tokenizer": "Qwen/Qwen2.5-Coder-3B-Instruct"
+          }
+        },
+        "costs": {
+          "criticality": {
+            "price": 2,
+            "quote": 1,
+            "receipt": 1
+          },
+          "risk": {
+            "price": 2,
+            "quote": 5,
+            "receipt": 5
+          },
+          "source_bytes": {
+            "price": 41,
+            "quote": 44,
+            "receipt": 39
+          },
+          "source_tokens": {
+            "price": 11,
+            "quote": 9,
+            "receipt": 8
+          },
+          "units": {
+            "price": 1,
+            "quote": 1,
+            "receipt": 1
+          }
+        },
+        "forbidden": [],
+        "graph_digest": "e29751798b00be61f84af54e3bd21451cceaef20124d10e9d05d105e976cab65",
+        "mandatory": [],
+        "repairs": [
+          {
+            "active": true,
+            "choices": [
+              {
+                "contract_ids": [
+                  "price_extended",
+                  "quote_stable"
+                ],
+                "description": "",
+                "forbidden_units": [],
+                "id": "compatible_interface",
+                "required_units": [
+                  "price"
+                ]
+              },
+              {
+                "contract_ids": [
+                  "price_extended",
+                  "quote_stable"
+                ],
+                "description": "",
+                "forbidden_units": [],
+                "id": "update_consumer",
+                "required_units": [
+                  "price",
+                  "quote"
+                ]
+              }
+            ],
+            "id": "declared_compatibility_alternative",
+            "provenance": "",
+            "trigger_units": [
+              "price"
+            ]
+          }
+        ],
+        "schema": "scopelock.finite-repair.v1",
+        "seeds": [
+          "price"
+        ],
+        "units": [
+          "price",
+          "quote",
+          "receipt"
+        ]
+      },
+      "objective": "criticality",
+      "result": {
+        "certificate": {
+          "activated_obligations": [
+            "declared_compatibility_alternative"
+          ],
+          "evidence": {
+            "checked_subsets": 8,
+            "feasible_subsets": 4,
+            "independent_recheck_required": true,
+            "kind": "exhaustive_enumeration",
+            "variable_order": [
+              "price",
+              "quote",
+              "receipt"
+            ]
+          },
+          "graph_digest": "e29751798b00be61f84af54e3bd21451cceaef20124d10e9d05d105e976cab65",
+          "level": "B",
+          "mandatory_seeds": [
+            "price"
+          ],
+          "model_digest": "5088616a209d7f0819d0e47d753927952ce5c810053e27613cf23b254a25598f",
+          "optimization": {
+            "cost": 2,
+            "objective": "criticality",
+            "tie_break": [
+              "minimum_unit_count",
+              "lexicographic_sorted_unit_ids"
+            ]
+          },
+          "rejected_alternatives": [
+            {
+              "choice_id": "update_consumer",
+              "missing_required_units": [
+                "quote"
+              ],
+              "obligation_id": "declared_compatibility_alternative",
+              "permission_feasible": false,
+              "reason": "permission_constraints_unsatisfied",
+              "unlocked_forbidden_units": []
+            }
+          ],
+          "schema": "scopelock.region.v1",
+          "scope": "finite_permission_model_only; realized_repair_contracts_require_separate_verification",
+          "selected_alternatives": [
+            {
+              "choice_id": "compatible_interface",
+              "contract_ids": [
+                "price_extended",
+                "quote_stable"
+              ],
+              "forbidden_units": [],
+              "obligation_id": "declared_compatibility_alternative",
+              "required_units": [
+                "price"
+              ]
+            }
+          ],
+          "selected_units": [
+            "price"
+          ],
+          "status": "CERTIFIED_OPTIMAL",
+          "witness_paths": {
+            "price": []
+          }
+        },
+        "cost": 2,
+        "elapsed_seconds": 5.499699909705669e-05,
+        "feasible": true,
+        "region": [
+          "price"
+        ],
+        "status": "CERTIFIED_OPTIMAL"
+      },
+      "task_id": "payment_optional_fee",
+      "verification_seconds": 4.841799818677828e-05
+    },
+    {
+      "independent_check": {
+        "errors": [],
+        "status": "CERTIFIED_OPTIMAL",
+        "valid": true
+      },
+      "model": {
+        "assumptions": [
+          "Non-recursive SELECT/CTE fragment; unquoted case-insensitive identifiers",
+          "External relation schemas and contents require declared contracts",
+          "External specification permits keeping the consumer frozen only if the named realization contracts pass."
+        ],
+        "cost_metadata": {
+          "criticality": "Declared weight: reflexive reachable-unit count in extracted graph.",
+          "risk": "Declared demonstration weights: seed 2, other units 5. Not empirically estimated risk.",
+          "source_tokens": {
+            "add_special_tokens": false,
+            "revision": "488639f1ff808d1d3d0ba301aef8c11461451ec5",
+            "tokenizer": "Qwen/Qwen2.5-Coder-3B-Instruct"
+          }
+        },
+        "costs": {
+          "criticality": {
+            "audit": 1,
+            "final_select": 1,
+            "sales": 2
+          },
+          "risk": {
+            "audit": 5,
+            "final_select": 5,
+            "sales": 2
+          },
+          "source_bytes": {
+            "audit": 41,
+            "final_select": 34,
+            "sales": 45
+          },
+          "source_tokens": {
+            "audit": 11,
+            "final_select": 7,
+            "sales": 10
+          },
+          "units": {
+            "audit": 1,
+            "final_select": 1,
+            "sales": 1
+          }
+        },
+        "forbidden": [],
+        "graph_digest": "8dff54b98568ddfe5f21f9c9973b12aa75baab86ac9d1773a330e94be555b053",
+        "mandatory": [],
+        "repairs": [
+          {
+            "active": true,
+            "choices": [
+              {
+                "contract_ids": [
+                  "query_schema",
+                  "query_target"
+                ],
+                "description": "",
+                "forbidden_units": [],
+                "id": "compatible_interface",
+                "required_units": [
+                  "sales"
+                ]
+              },
+              {
+                "contract_ids": [
+                  "query_schema",
+                  "query_target"
+                ],
+                "description": "",
+                "forbidden_units": [],
+                "id": "update_consumer",
+                "required_units": [
+                  "final_select",
+                  "sales"
+                ]
+              }
+            ],
+            "id": "declared_compatibility_alternative",
+            "provenance": "",
+            "trigger_units": [
+              "sales"
+            ]
+          }
+        ],
+        "schema": "scopelock.finite-repair.v1",
+        "seeds": [
+          "sales"
+        ],
+        "units": [
+          "audit",
+          "final_select",
+          "sales"
+        ]
+      },
+      "objective": "units",
+      "result": {
+        "certificate": {
+          "activated_obligations": [
+            "declared_compatibility_alternative"
+          ],
+          "evidence": {
+            "checked_subsets": 8,
+            "feasible_subsets": 4,
+            "independent_recheck_required": true,
+            "kind": "exhaustive_enumeration",
+            "variable_order": [
+              "audit",
+              "final_select",
+              "sales"
+            ]
+          },
+          "graph_digest": "8dff54b98568ddfe5f21f9c9973b12aa75baab86ac9d1773a330e94be555b053",
+          "level": "B",
+          "mandatory_seeds": [
+            "sales"
+          ],
+          "model_digest": "d7553b1241c713b14ceaf3fa98b10f9ed2708142bcf35876648895f9a7922f10",
+          "optimization": {
+            "cost": 1,
+            "objective": "units",
+            "tie_break": [
+              "minimum_unit_count",
+              "lexicographic_sorted_unit_ids"
+            ]
+          },
+          "rejected_alternatives": [
+            {
+              "choice_id": "update_consumer",
+              "missing_required_units": [
+                "final_select"
+              ],
+              "obligation_id": "declared_compatibility_alternative",
+              "permission_feasible": false,
+              "reason": "permission_constraints_unsatisfied",
+              "unlocked_forbidden_units": []
+            }
+          ],
+          "schema": "scopelock.region.v1",
+          "scope": "finite_permission_model_only; realized_repair_contracts_require_separate_verification",
+          "selected_alternatives": [
+            {
+              "choice_id": "compatible_interface",
+              "contract_ids": [
+                "query_schema",
+                "query_target"
+              ],
+              "forbidden_units": [],
+              "obligation_id": "declared_compatibility_alternative",
+              "required_units": [
+                "sales"
+              ]
+            }
+          ],
+          "selected_units": [
+            "sales"
+          ],
+          "status": "CERTIFIED_OPTIMAL",
+          "witness_paths": {
+            "sales": []
+          }
+        },
+        "cost": 1,
+        "elapsed_seconds": 7.18060000508558e-05,
+        "feasible": true,
+        "region": [
+          "sales"
+        ],
+        "status": "CERTIFIED_OPTIMAL"
+      },
+      "task_id": "sql_sales_adjustment",
+      "verification_seconds": 0.0001226739987032488
+    },
+    {
+      "independent_check": {
+        "errors": [],
+        "status": "CERTIFIED_OPTIMAL",
+        "valid": true
+      },
+      "model": {
+        "assumptions": [
+          "Non-recursive SELECT/CTE fragment; unquoted case-insensitive identifiers",
+          "External relation schemas and contents require declared contracts",
+          "External specification permits keeping the consumer frozen only if the named realization contracts pass."
+        ],
+        "cost_metadata": {
+          "criticality": "Declared weight: reflexive reachable-unit count in extracted graph.",
+          "risk": "Declared demonstration weights: seed 2, other units 5. Not empirically estimated risk.",
+          "source_tokens": {
+            "add_special_tokens": false,
+            "revision": "488639f1ff808d1d3d0ba301aef8c11461451ec5",
+            "tokenizer": "Qwen/Qwen2.5-Coder-3B-Instruct"
+          }
+        },
+        "costs": {
+          "criticality": {
+            "audit": 1,
+            "final_select": 1,
+            "sales": 2
+          },
+          "risk": {
+            "audit": 5,
+            "final_select": 5,
+            "sales": 2
+          },
+          "source_bytes": {
+            "audit": 41,
+            "final_select": 34,
+            "sales": 45
+          },
+          "source_tokens": {
+            "audit": 11,
+            "final_select": 7,
+            "sales": 10
+          },
+          "units": {
+            "audit": 1,
+            "final_select": 1,
+            "sales": 1
+          }
+        },
+        "forbidden": [],
+        "graph_digest": "8dff54b98568ddfe5f21f9c9973b12aa75baab86ac9d1773a330e94be555b053",
+        "mandatory": [],
+        "repairs": [
+          {
+            "active": true,
+            "choices": [
+              {
+                "contract_ids": [
+                  "query_schema",
+                  "query_target"
+                ],
+                "description": "",
+                "forbidden_units": [],
+                "id": "compatible_interface",
+                "required_units": [
+                  "sales"
+                ]
+              },
+              {
+                "contract_ids": [
+                  "query_schema",
+                  "query_target"
+                ],
+                "description": "",
+                "forbidden_units": [],
+                "id": "update_consumer",
+                "required_units": [
+                  "final_select",
+                  "sales"
+                ]
+              }
+            ],
+            "id": "declared_compatibility_alternative",
+            "provenance": "",
+            "trigger_units": [
+              "sales"
+            ]
+          }
+        ],
+        "schema": "scopelock.finite-repair.v1",
+        "seeds": [
+          "sales"
+        ],
+        "units": [
+          "audit",
+          "final_select",
+          "sales"
+        ]
+      },
+      "objective": "source_tokens",
+      "result": {
+        "certificate": {
+          "activated_obligations": [
+            "declared_compatibility_alternative"
+          ],
+          "evidence": {
+            "checked_subsets": 8,
+            "feasible_subsets": 4,
+            "independent_recheck_required": true,
+            "kind": "exhaustive_enumeration",
+            "variable_order": [
+              "audit",
+              "final_select",
+              "sales"
+            ]
+          },
+          "graph_digest": "8dff54b98568ddfe5f21f9c9973b12aa75baab86ac9d1773a330e94be555b053",
+          "level": "B",
+          "mandatory_seeds": [
+            "sales"
+          ],
+          "model_digest": "d7553b1241c713b14ceaf3fa98b10f9ed2708142bcf35876648895f9a7922f10",
+          "optimization": {
+            "cost": 10,
+            "objective": "source_tokens",
+            "tie_break": [
+              "minimum_unit_count",
+              "lexicographic_sorted_unit_ids"
+            ]
+          },
+          "rejected_alternatives": [
+            {
+              "choice_id": "update_consumer",
+              "missing_required_units": [
+                "final_select"
+              ],
+              "obligation_id": "declared_compatibility_alternative",
+              "permission_feasible": false,
+              "reason": "permission_constraints_unsatisfied",
+              "unlocked_forbidden_units": []
+            }
+          ],
+          "schema": "scopelock.region.v1",
+          "scope": "finite_permission_model_only; realized_repair_contracts_require_separate_verification",
+          "selected_alternatives": [
+            {
+              "choice_id": "compatible_interface",
+              "contract_ids": [
+                "query_schema",
+                "query_target"
+              ],
+              "forbidden_units": [],
+              "obligation_id": "declared_compatibility_alternative",
+              "required_units": [
+                "sales"
+              ]
+            }
+          ],
+          "selected_units": [
+            "sales"
+          ],
+          "status": "CERTIFIED_OPTIMAL",
+          "witness_paths": {
+            "sales": []
+          }
+        },
+        "cost": 10,
+        "elapsed_seconds": 6.232799933059141e-05,
+        "feasible": true,
+        "region": [
+          "sales"
+        ],
+        "status": "CERTIFIED_OPTIMAL"
+      },
+      "task_id": "sql_sales_adjustment",
+      "verification_seconds": 5.238700032350607e-05
+    },
+    {
+      "independent_check": {
+        "errors": [],
+        "status": "CERTIFIED_OPTIMAL",
+        "valid": true
+      },
+      "model": {
+        "assumptions": [
+          "Non-recursive SELECT/CTE fragment; unquoted case-insensitive identifiers",
+          "External relation schemas and contents require declared contracts",
+          "External specification permits keeping the consumer frozen only if the named realization contracts pass."
+        ],
+        "cost_metadata": {
+          "criticality": "Declared weight: reflexive reachable-unit count in extracted graph.",
+          "risk": "Declared demonstration weights: seed 2, other units 5. Not empirically estimated risk.",
+          "source_tokens": {
+            "add_special_tokens": false,
+            "revision": "488639f1ff808d1d3d0ba301aef8c11461451ec5",
+            "tokenizer": "Qwen/Qwen2.5-Coder-3B-Instruct"
+          }
+        },
+        "costs": {
+          "criticality": {
+            "audit": 1,
+            "final_select": 1,
+            "sales": 2
+          },
+          "risk": {
+            "audit": 5,
+            "final_select": 5,
+            "sales": 2
+          },
+          "source_bytes": {
+            "audit": 41,
+            "final_select": 34,
+            "sales": 45
+          },
+          "source_tokens": {
+            "audit": 11,
+            "final_select": 7,
+            "sales": 10
+          },
+          "units": {
+            "audit": 1,
+            "final_select": 1,
+            "sales": 1
+          }
+        },
+        "forbidden": [],
+        "graph_digest": "8dff54b98568ddfe5f21f9c9973b12aa75baab86ac9d1773a330e94be555b053",
+        "mandatory": [],
+        "repairs": [
+          {
+            "active": true,
+            "choices": [
+              {
+                "contract_ids": [
+                  "query_schema",
+                  "query_target"
+                ],
+                "description": "",
+                "forbidden_units": [],
+                "id": "compatible_interface",
+                "required_units": [
+                  "sales"
+                ]
+              },
+              {
+                "contract_ids": [
+                  "query_schema",
+                  "query_target"
+                ],
+                "description": "",
+                "forbidden_units": [],
+                "id": "update_consumer",
+                "required_units": [
+                  "final_select",
+                  "sales"
+                ]
+              }
+            ],
+            "id": "declared_compatibility_alternative",
+            "provenance": "",
+            "trigger_units": [
+              "sales"
+            ]
+          }
+        ],
+        "schema": "scopelock.finite-repair.v1",
+        "seeds": [
+          "sales"
+        ],
+        "units": [
+          "audit",
+          "final_select",
+          "sales"
+        ]
+      },
+      "objective": "source_bytes",
+      "result": {
+        "certificate": {
+          "activated_obligations": [
+            "declared_compatibility_alternative"
+          ],
+          "evidence": {
+            "checked_subsets": 8,
+            "feasible_subsets": 4,
+            "independent_recheck_required": true,
+            "kind": "exhaustive_enumeration",
+            "variable_order": [
+              "audit",
+              "final_select",
+              "sales"
+            ]
+          },
+          "graph_digest": "8dff54b98568ddfe5f21f9c9973b12aa75baab86ac9d1773a330e94be555b053",
+          "level": "B",
+          "mandatory_seeds": [
+            "sales"
+          ],
+          "model_digest": "d7553b1241c713b14ceaf3fa98b10f9ed2708142bcf35876648895f9a7922f10",
+          "optimization": {
+            "cost": 45,
+            "objective": "source_bytes",
+            "tie_break": [
+              "minimum_unit_count",
+              "lexicographic_sorted_unit_ids"
+            ]
+          },
+          "rejected_alternatives": [
+            {
+              "choice_id": "update_consumer",
+              "missing_required_units": [
+                "final_select"
+              ],
+              "obligation_id": "declared_compatibility_alternative",
+              "permission_feasible": false,
+              "reason": "permission_constraints_unsatisfied",
+              "unlocked_forbidden_units": []
+            }
+          ],
+          "schema": "scopelock.region.v1",
+          "scope": "finite_permission_model_only; realized_repair_contracts_require_separate_verification",
+          "selected_alternatives": [
+            {
+              "choice_id": "compatible_interface",
+              "contract_ids": [
+                "query_schema",
+                "query_target"
+              ],
+              "forbidden_units": [],
+              "obligation_id": "declared_compatibility_alternative",
+              "required_units": [
+                "sales"
+              ]
+            }
+          ],
+          "selected_units": [
+            "sales"
+          ],
+          "status": "CERTIFIED_OPTIMAL",
+          "witness_paths": {
+            "sales": []
+          }
+        },
+        "cost": 45,
+        "elapsed_seconds": 5.408200013334863e-05,
+        "feasible": true,
+        "region": [
+          "sales"
+        ],
+        "status": "CERTIFIED_OPTIMAL"
+      },
+      "task_id": "sql_sales_adjustment",
+      "verification_seconds": 4.8038000386441126e-05
+    },
+    {
+      "independent_check": {
+        "errors": [],
+        "status": "CERTIFIED_OPTIMAL",
+        "valid": true
+      },
+      "model": {
+        "assumptions": [
+          "Non-recursive SELECT/CTE fragment; unquoted case-insensitive identifiers",
+          "External relation schemas and contents require declared contracts",
+          "External specification permits keeping the consumer frozen only if the named realization contracts pass."
+        ],
+        "cost_metadata": {
+          "criticality": "Declared weight: reflexive reachable-unit count in extracted graph.",
+          "risk": "Declared demonstration weights: seed 2, other units 5. Not empirically estimated risk.",
+          "source_tokens": {
+            "add_special_tokens": false,
+            "revision": "488639f1ff808d1d3d0ba301aef8c11461451ec5",
+            "tokenizer": "Qwen/Qwen2.5-Coder-3B-Instruct"
+          }
+        },
+        "costs": {
+          "criticality": {
+            "audit": 1,
+            "final_select": 1,
+            "sales": 2
+          },
+          "risk": {
+            "audit": 5,
+            "final_select": 5,
+            "sales": 2
+          },
+          "source_bytes": {
+            "audit": 41,
+            "final_select": 34,
+            "sales": 45
+          },
+          "source_tokens": {
+            "audit": 11,
+            "final_select": 7,
+            "sales": 10
+          },
+          "units": {
+            "audit": 1,
+            "final_select": 1,
+            "sales": 1
+          }
+        },
+        "forbidden": [],
+        "graph_digest": "8dff54b98568ddfe5f21f9c9973b12aa75baab86ac9d1773a330e94be555b053",
+        "mandatory": [],
+        "repairs": [
+          {
+            "active": true,
+            "choices": [
+              {
+                "contract_ids": [
+                  "query_schema",
+                  "query_target"
+                ],
+                "description": "",
+                "forbidden_units": [],
+                "id": "compatible_interface",
+                "required_units": [
+                  "sales"
+                ]
+              },
+              {
+                "contract_ids": [
+                  "query_schema",
+                  "query_target"
+                ],
+                "description": "",
+                "forbidden_units": [],
+                "id": "update_consumer",
+                "required_units": [
+                  "final_select",
+                  "sales"
+                ]
+              }
+            ],
+            "id": "declared_compatibility_alternative",
+            "provenance": "",
+            "trigger_units": [
+              "sales"
+            ]
+          }
+        ],
+        "schema": "scopelock.finite-repair.v1",
+        "seeds": [
+          "sales"
+        ],
+        "units": [
+          "audit",
+          "final_select",
+          "sales"
+        ]
+      },
+      "objective": "risk",
+      "result": {
+        "certificate": {
+          "activated_obligations": [
+            "declared_compatibility_alternative"
+          ],
+          "evidence": {
+            "checked_subsets": 8,
+            "feasible_subsets": 4,
+            "independent_recheck_required": true,
+            "kind": "exhaustive_enumeration",
+            "variable_order": [
+              "audit",
+              "final_select",
+              "sales"
+            ]
+          },
+          "graph_digest": "8dff54b98568ddfe5f21f9c9973b12aa75baab86ac9d1773a330e94be555b053",
+          "level": "B",
+          "mandatory_seeds": [
+            "sales"
+          ],
+          "model_digest": "d7553b1241c713b14ceaf3fa98b10f9ed2708142bcf35876648895f9a7922f10",
+          "optimization": {
+            "cost": 2,
+            "objective": "risk",
+            "tie_break": [
+              "minimum_unit_count",
+              "lexicographic_sorted_unit_ids"
+            ]
+          },
+          "rejected_alternatives": [
+            {
+              "choice_id": "update_consumer",
+              "missing_required_units": [
+                "final_select"
+              ],
+              "obligation_id": "declared_compatibility_alternative",
+              "permission_feasible": false,
+              "reason": "permission_constraints_unsatisfied",
+              "unlocked_forbidden_units": []
+            }
+          ],
+          "schema": "scopelock.region.v1",
+          "scope": "finite_permission_model_only; realized_repair_contracts_require_separate_verification",
+          "selected_alternatives": [
+            {
+              "choice_id": "compatible_interface",
+              "contract_ids": [
+                "query_schema",
+                "query_target"
+              ],
+              "forbidden_units": [],
+              "obligation_id": "declared_compatibility_alternative",
+              "required_units": [
+                "sales"
+              ]
+            }
+          ],
+          "selected_units": [
+            "sales"
+          ],
+          "status": "CERTIFIED_OPTIMAL",
+          "witness_paths": {
+            "sales": []
+          }
+        },
+        "cost": 2,
+        "elapsed_seconds": 4.5325999963097274e-05,
+        "feasible": true,
+        "region": [
+          "sales"
+        ],
+        "status": "CERTIFIED_OPTIMAL"
+      },
+      "task_id": "sql_sales_adjustment",
+      "verification_seconds": 4.638099926523864e-05
+    },
+    {
+      "independent_check": {
+        "errors": [],
+        "status": "CERTIFIED_OPTIMAL",
+        "valid": true
+      },
+      "model": {
+        "assumptions": [
+          "Non-recursive SELECT/CTE fragment; unquoted case-insensitive identifiers",
+          "External relation schemas and contents require declared contracts",
+          "External specification permits keeping the consumer frozen only if the named realization contracts pass."
+        ],
+        "cost_metadata": {
+          "criticality": "Declared weight: reflexive reachable-unit count in extracted graph.",
+          "risk": "Declared demonstration weights: seed 2, other units 5. Not empirically estimated risk.",
+          "source_tokens": {
+            "add_special_tokens": false,
+            "revision": "488639f1ff808d1d3d0ba301aef8c11461451ec5",
+            "tokenizer": "Qwen/Qwen2.5-Coder-3B-Instruct"
+          }
+        },
+        "costs": {
+          "criticality": {
+            "audit": 1,
+            "final_select": 1,
+            "sales": 2
+          },
+          "risk": {
+            "audit": 5,
+            "final_select": 5,
+            "sales": 2
+          },
+          "source_bytes": {
+            "audit": 41,
+            "final_select": 34,
+            "sales": 45
+          },
+          "source_tokens": {
+            "audit": 11,
+            "final_select": 7,
+            "sales": 10
+          },
+          "units": {
+            "audit": 1,
+            "final_select": 1,
+            "sales": 1
+          }
+        },
+        "forbidden": [],
+        "graph_digest": "8dff54b98568ddfe5f21f9c9973b12aa75baab86ac9d1773a330e94be555b053",
+        "mandatory": [],
+        "repairs": [
+          {
+            "active": true,
+            "choices": [
+              {
+                "contract_ids": [
+                  "query_schema",
+                  "query_target"
+                ],
+                "description": "",
+                "forbidden_units": [],
+                "id": "compatible_interface",
+                "required_units": [
+                  "sales"
+                ]
+              },
+              {
+                "contract_ids": [
+                  "query_schema",
+                  "query_target"
+                ],
+                "description": "",
+                "forbidden_units": [],
+                "id": "update_consumer",
+                "required_units": [
+                  "final_select",
+                  "sales"
+                ]
+              }
+            ],
+            "id": "declared_compatibility_alternative",
+            "provenance": "",
+            "trigger_units": [
+              "sales"
+            ]
+          }
+        ],
+        "schema": "scopelock.finite-repair.v1",
+        "seeds": [
+          "sales"
+        ],
+        "units": [
+          "audit",
+          "final_select",
+          "sales"
+        ]
+      },
+      "objective": "criticality",
+      "result": {
+        "certificate": {
+          "activated_obligations": [
+            "declared_compatibility_alternative"
+          ],
+          "evidence": {
+            "checked_subsets": 8,
+            "feasible_subsets": 4,
+            "independent_recheck_required": true,
+            "kind": "exhaustive_enumeration",
+            "variable_order": [
+              "audit",
+              "final_select",
+              "sales"
+            ]
+          },
+          "graph_digest": "8dff54b98568ddfe5f21f9c9973b12aa75baab86ac9d1773a330e94be555b053",
+          "level": "B",
+          "mandatory_seeds": [
+            "sales"
+          ],
+          "model_digest": "d7553b1241c713b14ceaf3fa98b10f9ed2708142bcf35876648895f9a7922f10",
+          "optimization": {
+            "cost": 2,
+            "objective": "criticality",
+            "tie_break": [
+              "minimum_unit_count",
+              "lexicographic_sorted_unit_ids"
+            ]
+          },
+          "rejected_alternatives": [
+            {
+              "choice_id": "update_consumer",
+              "missing_required_units": [
+                "final_select"
+              ],
+              "obligation_id": "declared_compatibility_alternative",
+              "permission_feasible": false,
+              "reason": "permission_constraints_unsatisfied",
+              "unlocked_forbidden_units": []
+            }
+          ],
+          "schema": "scopelock.region.v1",
+          "scope": "finite_permission_model_only; realized_repair_contracts_require_separate_verification",
+          "selected_alternatives": [
+            {
+              "choice_id": "compatible_interface",
+              "contract_ids": [
+                "query_schema",
+                "query_target"
+              ],
+              "forbidden_units": [],
+              "obligation_id": "declared_compatibility_alternative",
+              "required_units": [
+                "sales"
+              ]
+            }
+          ],
+          "selected_units": [
+            "sales"
+          ],
+          "status": "CERTIFIED_OPTIMAL",
+          "witness_paths": {
+            "sales": []
+          }
+        },
+        "cost": 2,
+        "elapsed_seconds": 0.00012695400073425844,
+        "feasible": true,
+        "region": [
+          "sales"
+        ],
+        "status": "CERTIFIED_OPTIMAL"
+      },
+      "task_id": "sql_sales_adjustment",
+      "verification_seconds": 4.634800279745832e-05
+    },
+    {
+      "independent_check": {
+        "errors": [],
+        "status": "CERTIFIED_OPTIMAL",
+        "valid": true
+      },
+      "model": {
+        "assumptions": [
+          "Terraform resource/reference syntax; provider behavior is not modeled",
+          "Variables, modules and data sources require declared external contracts"
+        ],
+        "cost_metadata": {
+          "criticality": "Declared weight: reflexive reachable-unit count in extracted graph.",
+          "risk": "Declared demonstration weights: seed 2, other units 5. Not empirically estimated risk.",
+          "source_tokens": {
+            "add_special_tokens": false,
+            "revision": "488639f1ff808d1d3d0ba301aef8c11461451ec5",
+            "tokenizer": "Qwen/Qwen2.5-Coder-3B-Instruct"
+          }
+        },
+        "costs": {
+          "criticality": {
+            "terraform_data.audit": 1,
+            "terraform_data.service": 1
+          },
+          "risk": {
+            "terraform_data.audit": 5,
+            "terraform_data.service": 2
+          },
+          "source_bytes": {
+            "terraform_data.audit": 50,
+            "terraform_data.service": 52
+          },
+          "source_tokens": {
+            "terraform_data.audit": 17,
+            "terraform_data.service": 17
+          },
+          "units": {
+            "terraform_data.audit": 1,
+            "terraform_data.service": 1
+          }
+        },
+        "forbidden": [],
+        "graph_digest": "feb39a5300d4fbdaf0986d0e1577f882b88deac00041543f7cb987a419f28efb",
+        "mandatory": [],
+        "repairs": [],
+        "schema": "scopelock.finite-repair.v1",
+        "seeds": [
+          "terraform_data.service"
+        ],
+        "units": [
+          "terraform_data.audit",
+          "terraform_data.service"
+        ]
+      },
+      "objective": "units",
+      "result": {
+        "certificate": {
+          "activated_obligations": [],
+          "evidence": {
+            "checked_subsets": 4,
+            "feasible_subsets": 2,
+            "independent_recheck_required": true,
+            "kind": "exhaustive_enumeration",
+            "variable_order": [
+              "terraform_data.audit",
+              "terraform_data.service"
+            ]
+          },
+          "graph_digest": "feb39a5300d4fbdaf0986d0e1577f882b88deac00041543f7cb987a419f28efb",
+          "level": "B",
+          "mandatory_seeds": [
+            "terraform_data.service"
+          ],
+          "model_digest": "f90515333c7c15c98f21b70e347b0bb6e69007512a68967bbeb26dd096d7ed38",
+          "optimization": {
+            "cost": 1,
+            "objective": "units",
+            "tie_break": [
+              "minimum_unit_count",
+              "lexicographic_sorted_unit_ids"
+            ]
+          },
+          "rejected_alternatives": [],
+          "schema": "scopelock.region.v1",
+          "scope": "finite_permission_model_only; realized_repair_contracts_require_separate_verification",
+          "selected_alternatives": [],
+          "selected_units": [
+            "terraform_data.service"
+          ],
+          "status": "CERTIFIED_OPTIMAL",
+          "witness_paths": {
+            "terraform_data.service": []
+          }
+        },
+        "cost": 1,
+        "elapsed_seconds": 0.0001747169990267139,
+        "feasible": true,
+        "region": [
+          "terraform_data.service"
+        ],
+        "status": "CERTIFIED_OPTIMAL"
+      },
+      "task_id": "terraform_service_input",
+      "verification_seconds": 4.374299896880984e-05
+    },
+    {
+      "independent_check": {
+        "errors": [],
+        "status": "CERTIFIED_OPTIMAL",
+        "valid": true
+      },
+      "model": {
+        "assumptions": [
+          "Terraform resource/reference syntax; provider behavior is not modeled",
+          "Variables, modules and data sources require declared external contracts"
+        ],
+        "cost_metadata": {
+          "criticality": "Declared weight: reflexive reachable-unit count in extracted graph.",
+          "risk": "Declared demonstration weights: seed 2, other units 5. Not empirically estimated risk.",
+          "source_tokens": {
+            "add_special_tokens": false,
+            "revision": "488639f1ff808d1d3d0ba301aef8c11461451ec5",
+            "tokenizer": "Qwen/Qwen2.5-Coder-3B-Instruct"
+          }
+        },
+        "costs": {
+          "criticality": {
+            "terraform_data.audit": 1,
+            "terraform_data.service": 1
+          },
+          "risk": {
+            "terraform_data.audit": 5,
+            "terraform_data.service": 2
+          },
+          "source_bytes": {
+            "terraform_data.audit": 50,
+            "terraform_data.service": 52
+          },
+          "source_tokens": {
+            "terraform_data.audit": 17,
+            "terraform_data.service": 17
+          },
+          "units": {
+            "terraform_data.audit": 1,
+            "terraform_data.service": 1
+          }
+        },
+        "forbidden": [],
+        "graph_digest": "feb39a5300d4fbdaf0986d0e1577f882b88deac00041543f7cb987a419f28efb",
+        "mandatory": [],
+        "repairs": [],
+        "schema": "scopelock.finite-repair.v1",
+        "seeds": [
+          "terraform_data.service"
+        ],
+        "units": [
+          "terraform_data.audit",
+          "terraform_data.service"
+        ]
+      },
+      "objective": "source_tokens",
+      "result": {
+        "certificate": {
+          "activated_obligations": [],
+          "evidence": {
+            "checked_subsets": 4,
+            "feasible_subsets": 2,
+            "independent_recheck_required": true,
+            "kind": "exhaustive_enumeration",
+            "variable_order": [
+              "terraform_data.audit",
+              "terraform_data.service"
+            ]
+          },
+          "graph_digest": "feb39a5300d4fbdaf0986d0e1577f882b88deac00041543f7cb987a419f28efb",
+          "level": "B",
+          "mandatory_seeds": [
+            "terraform_data.service"
+          ],
+          "model_digest": "f90515333c7c15c98f21b70e347b0bb6e69007512a68967bbeb26dd096d7ed38",
+          "optimization": {
+            "cost": 17,
+            "objective": "source_tokens",
+            "tie_break": [
+              "minimum_unit_count",
+              "lexicographic_sorted_unit_ids"
+            ]
+          },
+          "rejected_alternatives": [],
+          "schema": "scopelock.region.v1",
+          "scope": "finite_permission_model_only; realized_repair_contracts_require_separate_verification",
+          "selected_alternatives": [],
+          "selected_units": [
+            "terraform_data.service"
+          ],
+          "status": "CERTIFIED_OPTIMAL",
+          "witness_paths": {
+            "terraform_data.service": []
+          }
+        },
+        "cost": 17,
+        "elapsed_seconds": 3.7623001844622195e-05,
+        "feasible": true,
+        "region": [
+          "terraform_data.service"
+        ],
+        "status": "CERTIFIED_OPTIMAL"
+      },
+      "task_id": "terraform_service_input",
+      "verification_seconds": 2.988699998240918e-05
+    },
+    {
+      "independent_check": {
+        "errors": [],
+        "status": "CERTIFIED_OPTIMAL",
+        "valid": true
+      },
+      "model": {
+        "assumptions": [
+          "Terraform resource/reference syntax; provider behavior is not modeled",
+          "Variables, modules and data sources require declared external contracts"
+        ],
+        "cost_metadata": {
+          "criticality": "Declared weight: reflexive reachable-unit count in extracted graph.",
+          "risk": "Declared demonstration weights: seed 2, other units 5. Not empirically estimated risk.",
+          "source_tokens": {
+            "add_special_tokens": false,
+            "revision": "488639f1ff808d1d3d0ba301aef8c11461451ec5",
+            "tokenizer": "Qwen/Qwen2.5-Coder-3B-Instruct"
+          }
+        },
+        "costs": {
+          "criticality": {
+            "terraform_data.audit": 1,
+            "terraform_data.service": 1
+          },
+          "risk": {
+            "terraform_data.audit": 5,
+            "terraform_data.service": 2
+          },
+          "source_bytes": {
+            "terraform_data.audit": 50,
+            "terraform_data.service": 52
+          },
+          "source_tokens": {
+            "terraform_data.audit": 17,
+            "terraform_data.service": 17
+          },
+          "units": {
+            "terraform_data.audit": 1,
+            "terraform_data.service": 1
+          }
+        },
+        "forbidden": [],
+        "graph_digest": "feb39a5300d4fbdaf0986d0e1577f882b88deac00041543f7cb987a419f28efb",
+        "mandatory": [],
+        "repairs": [],
+        "schema": "scopelock.finite-repair.v1",
+        "seeds": [
+          "terraform_data.service"
+        ],
+        "units": [
+          "terraform_data.audit",
+          "terraform_data.service"
+        ]
+      },
+      "objective": "source_bytes",
+      "result": {
+        "certificate": {
+          "activated_obligations": [],
+          "evidence": {
+            "checked_subsets": 4,
+            "feasible_subsets": 2,
+            "independent_recheck_required": true,
+            "kind": "exhaustive_enumeration",
+            "variable_order": [
+              "terraform_data.audit",
+              "terraform_data.service"
+            ]
+          },
+          "graph_digest": "feb39a5300d4fbdaf0986d0e1577f882b88deac00041543f7cb987a419f28efb",
+          "level": "B",
+          "mandatory_seeds": [
+            "terraform_data.service"
+          ],
+          "model_digest": "f90515333c7c15c98f21b70e347b0bb6e69007512a68967bbeb26dd096d7ed38",
+          "optimization": {
+            "cost": 52,
+            "objective": "source_bytes",
+            "tie_break": [
+              "minimum_unit_count",
+              "lexicographic_sorted_unit_ids"
+            ]
+          },
+          "rejected_alternatives": [],
+          "schema": "scopelock.region.v1",
+          "scope": "finite_permission_model_only; realized_repair_contracts_require_separate_verification",
+          "selected_alternatives": [],
+          "selected_units": [
+            "terraform_data.service"
+          ],
+          "status": "CERTIFIED_OPTIMAL",
+          "witness_paths": {
+            "terraform_data.service": []
+          }
+        },
+        "cost": 52,
+        "elapsed_seconds": 2.8947000828338787e-05,
+        "feasible": true,
+        "region": [
+          "terraform_data.service"
+        ],
+        "status": "CERTIFIED_OPTIMAL"
+      },
+      "task_id": "terraform_service_input",
+      "verification_seconds": 0.00013456400120048784
+    },
+    {
+      "independent_check": {
+        "errors": [],
+        "status": "CERTIFIED_OPTIMAL",
+        "valid": true
+      },
+      "model": {
+        "assumptions": [
+          "Terraform resource/reference syntax; provider behavior is not modeled",
+          "Variables, modules and data sources require declared external contracts"
+        ],
+        "cost_metadata": {
+          "criticality": "Declared weight: reflexive reachable-unit count in extracted graph.",
+          "risk": "Declared demonstration weights: seed 2, other units 5. Not empirically estimated risk.",
+          "source_tokens": {
+            "add_special_tokens": false,
+            "revision": "488639f1ff808d1d3d0ba301aef8c11461451ec5",
+            "tokenizer": "Qwen/Qwen2.5-Coder-3B-Instruct"
+          }
+        },
+        "costs": {
+          "criticality": {
+            "terraform_data.audit": 1,
+            "terraform_data.service": 1
+          },
+          "risk": {
+            "terraform_data.audit": 5,
+            "terraform_data.service": 2
+          },
+          "source_bytes": {
+            "terraform_data.audit": 50,
+            "terraform_data.service": 52
+          },
+          "source_tokens": {
+            "terraform_data.audit": 17,
+            "terraform_data.service": 17
+          },
+          "units": {
+            "terraform_data.audit": 1,
+            "terraform_data.service": 1
+          }
+        },
+        "forbidden": [],
+        "graph_digest": "feb39a5300d4fbdaf0986d0e1577f882b88deac00041543f7cb987a419f28efb",
+        "mandatory": [],
+        "repairs": [],
+        "schema": "scopelock.finite-repair.v1",
+        "seeds": [
+          "terraform_data.service"
+        ],
+        "units": [
+          "terraform_data.audit",
+          "terraform_data.service"
+        ]
+      },
+      "objective": "risk",
+      "result": {
+        "certificate": {
+          "activated_obligations": [],
+          "evidence": {
+            "checked_subsets": 4,
+            "feasible_subsets": 2,
+            "independent_recheck_required": true,
+            "kind": "exhaustive_enumeration",
+            "variable_order": [
+              "terraform_data.audit",
+              "terraform_data.service"
+            ]
+          },
+          "graph_digest": "feb39a5300d4fbdaf0986d0e1577f882b88deac00041543f7cb987a419f28efb",
+          "level": "B",
+          "mandatory_seeds": [
+            "terraform_data.service"
+          ],
+          "model_digest": "f90515333c7c15c98f21b70e347b0bb6e69007512a68967bbeb26dd096d7ed38",
+          "optimization": {
+            "cost": 2,
+            "objective": "risk",
+            "tie_break": [
+              "minimum_unit_count",
+              "lexicographic_sorted_unit_ids"
+            ]
+          },
+          "rejected_alternatives": [],
+          "schema": "scopelock.region.v1",
+          "scope": "finite_permission_model_only; realized_repair_contracts_require_separate_verification",
+          "selected_alternatives": [],
+          "selected_units": [
+            "terraform_data.service"
+          ],
+          "status": "CERTIFIED_OPTIMAL",
+          "witness_paths": {
+            "terraform_data.service": []
+          }
+        },
+        "cost": 2,
+        "elapsed_seconds": 2.6759000320453197e-05,
+        "feasible": true,
+        "region": [
+          "terraform_data.service"
+        ],
+        "status": "CERTIFIED_OPTIMAL"
+      },
+      "task_id": "terraform_service_input",
+      "verification_seconds": 2.7738999051507562e-05
+    },
+    {
+      "independent_check": {
+        "errors": [],
+        "status": "CERTIFIED_OPTIMAL",
+        "valid": true
+      },
+      "model": {
+        "assumptions": [
+          "Terraform resource/reference syntax; provider behavior is not modeled",
+          "Variables, modules and data sources require declared external contracts"
+        ],
+        "cost_metadata": {
+          "criticality": "Declared weight: reflexive reachable-unit count in extracted graph.",
+          "risk": "Declared demonstration weights: seed 2, other units 5. Not empirically estimated risk.",
+          "source_tokens": {
+            "add_special_tokens": false,
+            "revision": "488639f1ff808d1d3d0ba301aef8c11461451ec5",
+            "tokenizer": "Qwen/Qwen2.5-Coder-3B-Instruct"
+          }
+        },
+        "costs": {
+          "criticality": {
+            "terraform_data.audit": 1,
+            "terraform_data.service": 1
+          },
+          "risk": {
+            "terraform_data.audit": 5,
+            "terraform_data.service": 2
+          },
+          "source_bytes": {
+            "terraform_data.audit": 50,
+            "terraform_data.service": 52
+          },
+          "source_tokens": {
+            "terraform_data.audit": 17,
+            "terraform_data.service": 17
+          },
+          "units": {
+            "terraform_data.audit": 1,
+            "terraform_data.service": 1
+          }
+        },
+        "forbidden": [],
+        "graph_digest": "feb39a5300d4fbdaf0986d0e1577f882b88deac00041543f7cb987a419f28efb",
+        "mandatory": [],
+        "repairs": [],
+        "schema": "scopelock.finite-repair.v1",
+        "seeds": [
+          "terraform_data.service"
+        ],
+        "units": [
+          "terraform_data.audit",
+          "terraform_data.service"
+        ]
+      },
+      "objective": "criticality",
+      "result": {
+        "certificate": {
+          "activated_obligations": [],
+          "evidence": {
+            "checked_subsets": 4,
+            "feasible_subsets": 2,
+            "independent_recheck_required": true,
+            "kind": "exhaustive_enumeration",
+            "variable_order": [
+              "terraform_data.audit",
+              "terraform_data.service"
+            ]
+          },
+          "graph_digest": "feb39a5300d4fbdaf0986d0e1577f882b88deac00041543f7cb987a419f28efb",
+          "level": "B",
+          "mandatory_seeds": [
+            "terraform_data.service"
+          ],
+          "model_digest": "f90515333c7c15c98f21b70e347b0bb6e69007512a68967bbeb26dd096d7ed38",
+          "optimization": {
+            "cost": 1,
+            "objective": "criticality",
+            "tie_break": [
+              "minimum_unit_count",
+              "lexicographic_sorted_unit_ids"
+            ]
+          },
+          "rejected_alternatives": [],
+          "schema": "scopelock.region.v1",
+          "scope": "finite_permission_model_only; realized_repair_contracts_require_separate_verification",
+          "selected_alternatives": [],
+          "selected_units": [
+            "terraform_data.service"
+          ],
+          "status": "CERTIFIED_OPTIMAL",
+          "witness_paths": {
+            "terraform_data.service": []
+          }
+        },
+        "cost": 1,
+        "elapsed_seconds": 2.546199903008528e-05,
+        "feasible": true,
+        "region": [
+          "terraform_data.service"
+        ],
+        "status": "CERTIFIED_OPTIMAL"
+      },
+      "task_id": "terraform_service_input",
+      "verification_seconds": 2.4344997655134648e-05
+    }
+  ],
+  "evidence_kind": "executed_permission_model_controls_not_LLM_results",
+  "limitations": [
+    "A five-objective comparison is not 15 independent engineering programs.",
+    "These compatible-interface examples may have the same minimizer for every positive objective.",
+    "Risk and criticality weights are explicit normative choices; semantic realizability is checked separately."
+  ],
+  "objectives": 5,
+  "source": {
+    "commit": "9a65dc406ea1dd3d2bc1c5578317e05b81c5879e",
+    "dirty": true,
+    "files": {
+      "configs/decoder-requirements.lock": "3ef26b6fc50c8e279e0bfc83a632c6f0dd2fd0d048c7b4deed396e4c867f25fd",
+      "configs/gpu-requirements.lock": "8dda4bd214995a8da5a880f136d7601e93a4e4e4d5fc7b0d0331b526e8290a75",
+      "configs/oracle-requirements.lock": "2df119bb8549ae38728e81c192db00a039b9a410bacfc97f62f5dbc55fcbec75",
+      "configs/published_baselines.json": "c217102f60ad25b6d5b0b28232140903c249331e93f6061b1672a9d2e72b6def",
+      "pyproject.toml": "10e9767a57fdf1f331814d13ac828548898d5ffce115d21a895fe3950176c250",
+      "scopelock/__init__.py": "13da9988132a8a2530397a1e2cdbe4a1a05dacae52f12fbae476254458686b84",
+      "scopelock/adaptive_closure.py": "5395545f6f2d40eac8bf1748a6c8903098db569c0c8c194521dddb4ad84191cd",
+      "scopelock/automaton.py": "9608f8d4e5ddf796f6ae8a4cf8b23a0eacdf2352db805d2d7385d468140b8d91",
+      "scopelock/benchmarks.py": "e9ec0220c46df798809334ecd5236ce63bd4a08a2193d4a2bcf4c72594fe7986",
+      "scopelock/certificates.py": "4d130b8b42ee5e6204b28b1dfee9e0dc91f3bece0950aa1af49994d508173e00",
+      "scopelock/closure.py": "bab555e75681ee75cb1b19ee0fd87854259641a33f2104ab60c61e1131b029c2",
+      "scopelock/constrained_decoder.py": "89f697cc69b5b943ea3011ae2ffb7236d56a845a02ab3450fd93f7dc4187a794",
+      "scopelock/counterexamples.py": "a07c3d0404829472922b20b213d09a61426a2f7006687437ccd4c1a17d6d4a8c",
+      "scopelock/dependency_constraints.py": "dcb3ccc4cea41bcb189fb0b191ac2c128a92bf0e7cdfdd3e1bec0586df328b7a",
+      "scopelock/effect_analysis.py": "2363f7054ac17119415878d975fa5d036cb74ec36d041882011f4aa561706827",
+      "scopelock/evaluate.py": "0dc3a9583bf6421a254f98687cd68ec92d26b04837aed9a97c5363167903cf10",
+      "scopelock/experiments/__init__.py": "22091c667bfca9b618f0d69ac04d7c21b3d6a081283aa0496ebe432593db11c3",
+      "scopelock/experiments/analyze.py": "cc49420f9a32e46c01f09805e11e6033710e48401801c340a08f4838eea6bd9d",
+      "scopelock/experiments/audit_repositories.py": "e6ed637289e6dd97d7efe8974b1eee5fd6bfda7f3fcbb676c6efefa8ed83f8fd",
+      "scopelock/experiments/common.py": "4704ae74a1b9308333d7f227c48060d909192c7f3c671a2e28949bde5186391b",
+      "scopelock/experiments/editing.py": "90f0d4ef5c36ccff6000dc38b48c263a84873bfc2ddab337f031e82bb710c388",
+      "scopelock/experiments/live.py": "e075d95e28e1de95e39111f10c0297002ffa0fd0bf64cabce62324976ff162c5",
+      "scopelock/experiments/prepare.py": "f23b4fdaf2cab43682ab91ca61b3515e21fa08d2f4bcffefbf1354080b0f5332",
+      "scopelock/experiments/protocol.py": "59f1dc77ac274827c2bb6afd2ba7e7381b2c6fe328c711aefb8a444081b2c6c2",
+      "scopelock/experiments/public_data.py": "93d264ef21146452b55b82c9063abb69b8d3ade43e8a6dc1a2b3adff8f24cd31",
+      "scopelock/experiments/sandbox.py": "1fb2c157a7ab85707e2b6d744fba3b12501d20b18aaf65c23dd00a22bd9e81ad",
+      "scopelock/experiments/statistics.py": "8cd390e6f35a5cffeb72b24d15b69ac2644966ae67dfaf54fc5c42551f3cee28",
+      "scopelock/experiments/v2_live.py": "7ea268ed608df912040836e40b1c7494a6fa590c6974d1fe6986b85cd0e047af",
+      "scopelock/experiments/validate.py": "5a4fc92c22dc3db3f27218fcfe7f3652bc10d42846a2aa0974c7e85ba3d25b04",
+      "scopelock/experiments/worker.py": "3a7e9dc8090c0d36c97e9df0f001da992f1f39f3a87460f926f46bda6327db98",
+      "scopelock/hf_processor.py": "0d3d74c60376a043093a82f514defdd8e4172228fdf0a3e30ba6d2feb2dc060a",
+      "scopelock/pdg.py": "64ae4ce83e74b5dfa7bf087acb12630a3de74a00886e94f5e801e2e027988156",
+      "scopelock/pipeline.py": "10ed0259aabe4bf0a6dab6b9c73cf5dcb54e56e1e5e118ecbd59264b3bae8b82",
+      "scopelock/refinement_evidence.py": "1be683eda4252202ec0ae15cee68667baa9170b80a3c785576bd4f9074f4438c",
+      "scopelock/region_optimizer.py": "10c671d7c192f3be1ed65345dbae6d4bc6d27033aa03c568a4a65a780479d5d7",
+      "scopelock/semantic_contracts.py": "44a8121fbcf66f7d1fb9d0833c42b1d197c7bd619a3dd533e2a6a3df983a066d",
+      "scopelock/verification/__init__.py": "3d0e0613a009daa095cb4fc0795e1c0ca856653159d7e7f19619bded2e70d3d2",
+      "scopelock/verification/iac_verifier.py": "955812d3a604c4401cded2725a214ce0e5df970009838d22e4d789ce80b9fdac",
+      "scopelock/verification/python_verifier.py": "ac0c98939e15fa4c9073ed46d85e61d0ba9bee8474e5ec1cc3a67f2baa159bf8",
+      "scopelock/verification/sql_verifier.py": "aef62a40914f68d552d0ac58c23c61dbd5768b6d2978d092841f31b5d48011d5",
+      "scopelock/verifier.py": "9baefd7f2195ad62afbe5f742fa5a6f86bc6f06665e7803da0a4d6558bef6c47",
+      "scripts/analyze_primary.py": "1610a83029c7138a99d8ed321ab8c79575741ad37b4f8a8313f6954c14b431dc",
+      "scripts/audit_claim_boundaries.py": "3e51a519313bb2d3e968bb2db1bc6d1fab8a150b093c898e8b280bb875b30c55",
+      "scripts/audit_token_budget.py": "789c32dd21984891d029ac2e1b2def3ea35166731e4be649cf41ebb9907486cf",
+      "scripts/benchmark_v2_objectives.py": "ddfcc94d4c7b833ce9df854b5d85f90494d62c1216d34de0b949aca6e1134efa",
+      "scripts/benchmark_v2_scalability.py": "5826638ed8d5f641ece129a255eb5fc03d145f55b799a960b4bf68d0c86ee283",
+      "scripts/plot_v2_results.py": "fff1d989d6bccf121cd8917171ce285d0add677a5fd2df7ca8e25af7794b795f",
+      "scripts/prepare_canitedit_primary.py": "faede91017eed2b631097e8bf04c343d8b17a0adf3a261fd5b2f50bffe8c1a7f",
+      "scripts/prepare_public_benchmarks.py": "375cb5e5452c25c8945a2ff3d6bea5b6faaacb5e76531c7f9904d27b6718e893",
+      "scripts/prepare_published_baselines.py": "90d69d4c5364011d01e46cd49a769118baa0e116b2513029537da69db4a8866f",
+      "scripts/prepare_v2_engineering_cases.py": "8562a4d4e0b756ea8888912542ce8a9981858d12c022b94f56ed685a93b7aa4e",
+      "scripts/run_published_baseline.py": "5c096ccee6c7bb95ed128e3300e72ad7ef7e76919623d9721bd2d8e99e162d0c",
+      "scripts/run_v2_engineering_controls.py": "a43ec55ab6d678d3ccd46b75516fbc4a7666c407ed2f5bda910bfd4df3a5e8c8",
+      "scripts/run_v2_refinement_control.py": "214ed116e92879feea1790708b3f8920f07d465db7c0e4f5e768ef0cc9d878fb",
+      "tests/test_adaptive_closure.py": "4767c8249be627ebc6c16a7e90cea30b53034b5d73132b7970f891e8732e9a10",
+      "tests/test_constrained_decoder.py": "eba0e9d86fd2b297ae5700cfd4079c0709ee4ed386fd05dd0c48f3c053c1d088",
+      "tests/test_experiment_regressions.py": "226a4770f255d1f1ad418efda28b6a67aea1cf7449b117947749d5397322ac64",
+      "tests/test_independent_audit.py": "b91d04f691e6311cc5437d985df3982e7efbffa52f301f674f2d8b43279b4545",
+      "tests/test_protocol_gate.py": "cda24baee3478943a66df9e33e5d13b263eb403430c3fd5da17ace3f7cd5fefd",
+      "tests/test_public_data.py": "f7f96ab096fbfc7a333fec6f4f1d30124789d3973c147f743f4e8cb73d2226e1",
+      "tests/test_published_baseline_adapter.py": "12aa804d3f5723e60969a963ce7aa6be62538a80db9c55527a454cb85484bf22",
+      "tests/test_refinement_replay.py": "0b9be19a402dd7230c02f914716daf23df4b6594d457f317e2b2f3b94376ec52",
+      "tests/test_region_optimizer.py": "46b401ea7e21354de3c5a59fe5db975769284580f75f8b76eb80ddb9d4ea2729",
+      "tests/test_scopelock.py": "cbe8eb0bf386f162ded6dfa7339ac167a9e38f5d2f1a3b207449877330367a11",
+      "tests/test_statistics.py": "5b039b0f04387c812ecd6da9b0d98d844acbac5f631d53833bb54cc319eb896c",
+      "tests/test_v2_dependencies.py": "782ae4372d5675ced411b2b9747d110234048a3f7c5c0172552da498a22c0269",
+      "tests/test_v2_pipeline.py": "4740f52ef40f563f46981fdaf6b8f4dc141619d491a81cbe407940afda1356db",
+      "tests/test_v2_runner.py": "d81a086cffbc6bcc586257cc66f183387d87af45475612eaa7b87af419416e5f",
+      "tests/test_v2_verification.py": "f9c5e9bed7fb32733ec5433c2803da232799988be46f32fb4c563666a25e9c35"
+    },
+    "source_sha256": "38a74d15a3bb5937ded5b400e49e26daed5ab0a7723b283e29623c313fd66721"
+  },
+  "unique_models": 3
+}

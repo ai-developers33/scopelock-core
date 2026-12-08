@@ -1,0 +1,225 @@
+{
+  "evidence_kind": "colab_output_observation",
+  "version": "V1 only; not V2 evidence",
+  "method_commit": "7d1365476e38cb4c13e3b861853fd7167d0ec48f",
+  "unique_tasks": 6,
+  "template_families": 3,
+  "model_method_task_records": 180,
+  "greedy_seed": 20261207,
+  "raw_records_exported_to_repository": false,
+  "notebook_url": "https://colab.research.google.com/drive/1H_2Vbl8X-UDIBDGNtlclEGFcqAVMPzAs",
+  "models": {
+    "qwen3b": {
+      "run": "qwen3b_3451cc1005abff0b",
+      "records_sha256": "08a719bd5f61e04dfe1e605bc7d476b1b31f424987221d9c2c00fe81000700ec",
+      "complete": true,
+      "methods": {
+        "Full-Regen": {
+          "attempts": 6,
+          "joint_success": 5,
+          "target_pass": 5,
+          "median_e2e_seconds": 18.249153015500042
+        },
+        "Prompt-Fence": {
+          "attempts": 6,
+          "joint_success": 5,
+          "target_pass": 5,
+          "median_e2e_seconds": 18.81963116899999
+        },
+        "Prompt-Lookup": {
+          "attempts": 6,
+          "joint_success": 5,
+          "target_pass": 5,
+          "median_e2e_seconds": 6.256851684999901
+        },
+        "Unified-Diff-Patch": {
+          "attempts": 6,
+          "joint_success": 0,
+          "target_pass": 0,
+          "median_e2e_seconds": 18.34000488250001
+        },
+        "Local-AST-Infill": {
+          "attempts": 6,
+          "joint_success": 2,
+          "target_pass": 2,
+          "median_e2e_seconds": 5.724516939500063
+        },
+        "Conservative-Closure": {
+          "attempts": 6,
+          "joint_success": 3,
+          "target_pass": 3,
+          "median_e2e_seconds": 12.882246581499999
+        },
+        "ScopeLock": {
+          "attempts": 6,
+          "joint_success": 2,
+          "target_pass": 2,
+          "median_e2e_seconds": 12.564523208500077
+        },
+        "ScopeLock-NoSigClosure": {
+          "attempts": 6,
+          "joint_success": 2,
+          "target_pass": 2,
+          "median_e2e_seconds": 11.075473422499954
+        },
+        "ScopeLock-NoBoundaryGate": {
+          "attempts": 6,
+          "joint_success": 2,
+          "target_pass": 2,
+          "median_e2e_seconds": 12.217456423499925
+        },
+        "ScopeLock-NoHeaderProbe": {
+          "attempts": 6,
+          "joint_success": 2,
+          "target_pass": 2,
+          "median_e2e_seconds": 5.954870973499965
+        }
+      }
+    },
+    "qwen7b": {
+      "run": "qwen7b_572210e4232ed09c",
+      "records_sha256": "bd397fb8c6451f11788603d1af32a47d2c1e4387c98cdf6a1c1e0602c520aac4",
+      "complete": true,
+      "methods": {
+        "Full-Regen": {
+          "attempts": 6,
+          "joint_success": 5,
+          "target_pass": 5,
+          "median_e2e_seconds": 15.324987457499901
+        },
+        "Prompt-Fence": {
+          "attempts": 6,
+          "joint_success": 5,
+          "target_pass": 5,
+          "median_e2e_seconds": 16.100905063000027
+        },
+        "Prompt-Lookup": {
+          "attempts": 6,
+          "joint_success": 5,
+          "target_pass": 5,
+          "median_e2e_seconds": 8.109578412000246
+        },
+        "Unified-Diff-Patch": {
+          "attempts": 6,
+          "joint_success": 0,
+          "target_pass": 0,
+          "median_e2e_seconds": 8.564293867500055
+        },
+        "Local-AST-Infill": {
+          "attempts": 6,
+          "joint_success": 3,
+          "target_pass": 3,
+          "median_e2e_seconds": 4.450638935999905
+        },
+        "Conservative-Closure": {
+          "attempts": 6,
+          "joint_success": 3,
+          "target_pass": 3,
+          "median_e2e_seconds": 9.999741820500049
+        },
+        "ScopeLock": {
+          "attempts": 6,
+          "joint_success": 4,
+          "target_pass": 4,
+          "median_e2e_seconds": 9.918714766000221
+        },
+        "ScopeLock-NoSigClosure": {
+          "attempts": 6,
+          "joint_success": 3,
+          "target_pass": 3,
+          "median_e2e_seconds": 7.114966127000116
+        },
+        "ScopeLock-NoBoundaryGate": {
+          "attempts": 6,
+          "joint_success": 4,
+          "target_pass": 4,
+          "median_e2e_seconds": 10.076885324999921
+        },
+        "ScopeLock-NoHeaderProbe": {
+          "attempts": 6,
+          "joint_success": 3,
+          "target_pass": 3,
+          "median_e2e_seconds": 4.335302334000062
+        }
+      }
+    },
+    "deepseek7b": {
+      "run": "deepseek7b_deda6c5960cebe08",
+      "records_sha256": "fc593aa2136e2d39b392bf4e7491f95c09ab8d163e631280afe2763c20f6343e",
+      "complete": true,
+      "methods": {
+        "Full-Regen": {
+          "attempts": 6,
+          "joint_success": 5,
+          "target_pass": 5,
+          "median_e2e_seconds": 19.221868669500054
+        },
+        "Prompt-Fence": {
+          "attempts": 6,
+          "joint_success": 4,
+          "target_pass": 5,
+          "median_e2e_seconds": 19.651206619500044
+        },
+        "Prompt-Lookup": {
+          "attempts": 6,
+          "joint_success": 5,
+          "target_pass": 5,
+          "median_e2e_seconds": 10.782430789000045
+        },
+        "Unified-Diff-Patch": {
+          "attempts": 6,
+          "joint_success": 0,
+          "target_pass": 0,
+          "median_e2e_seconds": 21.63595603900012
+        },
+        "Local-AST-Infill": {
+          "attempts": 6,
+          "joint_success": 3,
+          "target_pass": 3,
+          "median_e2e_seconds": 4.791725585500444
+        },
+        "Conservative-Closure": {
+          "attempts": 6,
+          "joint_success": 3,
+          "target_pass": 3,
+          "median_e2e_seconds": 13.730182527000352
+        },
+        "ScopeLock": {
+          "attempts": 6,
+          "joint_success": 3,
+          "target_pass": 3,
+          "median_e2e_seconds": 9.07174344699979
+        },
+        "ScopeLock-NoSigClosure": {
+          "attempts": 6,
+          "joint_success": 3,
+          "target_pass": 3,
+          "median_e2e_seconds": 9.480851718500162
+        },
+        "ScopeLock-NoBoundaryGate": {
+          "attempts": 6,
+          "joint_success": 3,
+          "target_pass": 3,
+          "median_e2e_seconds": 9.742050877500105
+        },
+        "ScopeLock-NoHeaderProbe": {
+          "attempts": 6,
+          "joint_success": 3,
+          "target_pass": 3,
+          "median_e2e_seconds": 4.926023714999928
+        }
+      }
+    }
+  },
+  "archive": {
+    "runtime_path": "/content/scopelock_v1_complete_evidence.zip",
+    "bytes": 139429,
+    "sha256": "8eec5f34a615ef046b8e490901fb336002ba914d8f546f26fe84021284e3a489"
+  },
+  "limitations": [
+    "Summary observed directly in Colab; archive download has not completed.",
+    "Only three independent template families; no inferential intervals.",
+    "All-attempt latency includes fast failures; it is not a matched-quality speedup.",
+    "Original full ScopeLock was less successful than Full-Regen in these small development pilots."
+  ]
+}

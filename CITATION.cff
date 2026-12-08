@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "Please cite the software version and exact commit used. The V2 manuscript is a research draft, not a published article."
+title: "ScopeLock: finite-model certified editing research prototype"
+type: software
+authors:
+  - family-names: Thadishetti
+    given-names: Ravi Shanker
+    orcid: "https://orcid.org/0009-0000-7088-0531"
+repository-code: "https://github.com/ai-developers33/scopelock-core"
+version: "2.0.0.dev0"
+abstract: "Training-free editing with finite permission models, explicit preservation contracts, constrained generation, and independently checked certificates. Research prototype; final experimental campaign is incomplete."
+license: MIT

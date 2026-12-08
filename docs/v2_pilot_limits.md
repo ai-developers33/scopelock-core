@@ -40,7 +40,19 @@ All raw prompts, candidate artifacts, token IDs, failure records, certificates,
 verification results, model/software identities and the complete grid must be
 exported and checked before manuscript tables are populated. A visible Colab
 progress line is an operational observation, not a substitute for the archive.
-The draft manuscript currently withholds numerical V2 GPU outcomes.
+The draft manuscript currently withholds numerical V2 GPU outcomes. The
+[provisional UI-observed checkpoint](../results/v2_observed/colab_pilot_summary.json)
+records all nine attempts: joint success was 2/3 for Full-Regen, 1/3 for
+grammar-only localization, and 1/3 for ScopeLock V2. ScopeLock abstained twice.
+This pilot does not demonstrate an effectiveness improvement. Four constrained
+attempts reached the token cap with whitespace or repeated statements.
+
+The first grammar-only SQL attempt recorded approximately 479.102 seconds end
+to end but 99.469 seconds of generation and 0.120 seconds of tokenization/grammar
+compilation. The large residual is not evidence of GPU compilation overhead;
+time outside the recorded generation phase requires investigation. No speedup
+claim is made. See the [post-pilot diagnostic review](v2_pilot_failure_review.md)
+for the confirmed grammar-comparability and completion-policy defects.
 
 The three functional evaluation fixtures reuse declared target contracts;
 they are not independent held-out test suites. SQL and literal infrastructure

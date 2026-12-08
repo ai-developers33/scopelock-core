@@ -13,12 +13,12 @@ No requested rating is an acceptance test; negative results must be retained.
 | Finite region optimization | Exact small-model certificates and tamper tests | Five objectives; independent small-model enumeration; larger instances only feasible |
 | Adaptive refinement | Justified obligations, bounded retries, abstention | Finite-catalog replay implemented and checked; arbitrary-program necessity unsupported |
 | Preservation | Separate structural/interface/semantic outcomes | Bounded Python proofs and finite SQL/HCL observations; unsupported semantics unknown |
-| Token constraints | Actual logits masks, accepting termination, live pilot | Implemented; three pinned tokenizer replay tests; live pilot launched |
+| Token constraints | Actual logits masks, accepting termination, live pilot | Implemented; tokenizer replay and nine-attempt pilot; whitespace/repetition failures observed |
 | Independent verifier | Recomputed evidence and corruption rejection | Standalone entry point and adversarial checks; shared trusted libraries remain |
 | Related work | Original sources, status, mechanism-level differences | Primary-source matrix and publication qualifications recorded; no priority claim |
 | Public datasets | Pinned provenance, licenses, splits, compatibility | Inventory prepared; official V2 evaluation and main eligibility incomplete |
 | Baselines | Faithful published methods or explicit omissions | Three live pilot arms; published adapters limited to fixed-response fixtures |
-| GPU evaluation | Frozen protocol and complete raw model records | Exact nine-attempt pilot launched; archive verification pending; main blocked |
+| GPU evaluation | Frozen protocol and complete raw model records | Exact nine-attempt pilot completed in Colab; archive verification pending; main blocked |
 | Ablations and robustness | Live ablations and case-level outcomes | Not started |
 | Statistics | Paired analysis, intervals, multiplicity control | Implemented and tested; no completed main dataset supports an inferential claim |
 | Scalability and case studies | Actual timed runs and supported-domain cases | CPU controls through 10,000 lines and three synthetic engineering cases recorded |
@@ -38,3 +38,7 @@ limitation. All figures and claims must retain these qualifications.
 
 ScopeLock code is MIT licensed. Dataset and upstream implementation terms remain
 separate. The full 15-phase acceptance criteria are **not yet satisfied**.
+
+The completed pilot exposed additional decoder and comparator defects. The
+[post-pilot review](v2_pilot_failure_review.md) records them separately from the
+immutable pre-pilot approval and defines the next correction requirements.

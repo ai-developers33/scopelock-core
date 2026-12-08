@@ -69,6 +69,16 @@ def evaluate_isolated(payload: dict, timeout: float = 30, memory_gib: int = 4) -
         for p in sorted(mounts):
             if p.exists():
                 args += ["--ro-bind", str(p), str(p)]
+        # Colab's venv interpreter can resolve through /etc/alternatives.
+        # Bind only the selected interpreter's external link targets, not /etc.
+        link = Path(sys.executable)
+        visited = set()
+        while link.is_symlink() and link not in visited:
+            visited.add(link)
+            target = Path(os.readlink(link))
+            link = target if target.is_absolute() else link.parent / target
+            if not any(link.is_relative_to(root) for root in mounts):
+                args += ["--ro-bind", str(link.resolve()), str(link)]
         args += ["--ro-bind", str(package), "/code/scopelock",
                  "--ro-bind", str(folder / "input.json"), "/input.json"]
         if Path("/etc/ld.so.cache").exists():
